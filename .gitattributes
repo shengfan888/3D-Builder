@@ -1,0 +1,13 @@
+# Historical receipts and the iPhone bundle refer to exact file bytes.
+* -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.blend binary
+*.glb binary
+*.bin binary
+*.stl binary
+*.gz binary
+*.zip binary
+*.npz binary
+

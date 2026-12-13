@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>取景助手 · iPhone 试拍</title>
+<link rel="stylesheet" href="Check/guide.tokens.css">
+<style>
+
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1060px;padding:0 32px 40px;color:var(--ink);background:var(--bg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header,nav,.brand,button,label{display:flex;align-items:center}
+header{min-height:94px;border-bottom:1px solid var(--edge);justify-content:space-between;gap:16px}
+.brand{gap:11px;font-size:var(--brand-size);font-weight:700}
+.brand img{border-radius:var(--r-soft);width:42px;height:42px}
+nav{gap:14px}button,label{font:inherit;font-weight:600;cursor:pointer;min-height:44px;border:0;border-radius:var(--r-pill);padding:8px 18px;background:transparent;color:var(--teal);justify-content:center}
+button[aria-pressed=true],label{background:var(--teal);color:var(--paper)}
+button:hover,label:hover{filter:brightness(1.13)}
+button:focus-visible,label:focus-within,a:focus-visible{outline:3px solid var(--orange);outline-offset:4px} 
+section{margin-top:44px}
+h1,h2,p,ol{margin:0}h1{font-size:clamp(27px,3.2vw,39px);line-height:1.24;letter-spacing:-.03em;margin:8px 0 16px}h2{font-size:var(--body-lg);line-height:1.45;margin-bottom:7px}
+a{color:var(--teal);text-underline-offset:4px}
+small,p{color:var(--muted)}small{font-size:var(--body-sm)}
+ol{padding:0;list-style:none;counter-reset:steps;margin-top:22px}
+li{counter-increment:steps;padding:19px 0 19px 50px;position:relative;border-top:1px solid var(--edge)}
+li:before{content:counter(steps);position:absolute;left:0;top:19px;display:grid;place-items:center;background:var(--green);color:var(--teal);font-weight:650;width:32px;height:32px;border-radius:50%}
+.area{display:grid;grid-template-columns:1.3fr 1fr;align-items:start;gap:58px}
+figure{padding:0;margin:0;overflow:hidden}
+figure img{display:block;width:100%;height:auto;border-radius:var(--r-photo)}
+figcaption{font-size:var(--body-sm);color:var(--muted);margin-top:14px}
+b{color:var(--ink)}code{font: .92em ui-monospace,monospace;color:var(--ink);overflow-wrap:anywhere}
+.foot{background:var(--green);border-radius:var(--r-note);padding:15px 20px;margin-top:14px}
+#verify{max-width:820px;margin-inline:auto}
+.picks{margin:32px 0 12px;border-block:1px solid var(--edge)}
+.entry{display:flex;align-items:center;gap:22px;padding:20px 0}
+.entry:first-child{border-bottom:1px solid var(--edge)}
+label{position:relative;min-width:172px}
+input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+#out{margin:20px 0;font-size:var(--body-lg);font-weight:650;white-space:pre-line;color:var(--teal)}
+#out.bad{color:var(--warn)}
+#list{display:grid;gap:6px;margin:0 0 16px;overflow-wrap:anywhere}
+#list p{background:var(--paper);border:1px solid var(--edge);border-radius:var(--r-soft);padding:8px 14px}
+.break{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:760px){.area{grid-template-columns:1fr;gap:24px}header{flex-wrap:wrap;padding:16px 0}nav{width:100%;gap:5px}button{padding:6px 13px;font-size:var(--body-sm)}body{padding:0 17px 32px}section{margin-top:24px}figure{max-width:400px}.entry{flex-direction:column;gap:8px;align-items:start}label{width:100%}li{padding-left:44px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><img src="FrameKit/Assets.xcassets/AppIcon.appiconset/FrameKit.png" alt="">取景助手</div>
+<nav aria-label="测试步骤"><button data-panel="install" aria-pressed="true">安装到手机</button><button data-panel="test" aria-pressed="false">现场试拍</button><button data-panel="verify" aria-pressed="false">核对原片</button></nav>
+</header>
+<main>
+<section id="install"><div class="area">
+<div>
+<small>iPhone 14 Pro　·　iOS 17 及以上　·　个人测试版 18</small>
+<h1>用自己的 Mac 装到 iPhone</h1>
+<p>准备一根能传数据的线和普通 Apple 账户。签名只在你的 Xcode 里完成。无需付费会员、终端或第三方签名平台。</p>
+<ol>
+<li><h2>打开工程</h2><p>先完整解压。用 Xcode 打开与本页同目录的 <code>FrameKit.xcodeproj</code>。macOS 26.5 可配 Xcode 26.6 或 26.5。已有兼容版本就直接用。缺少时从 <a href="https://developer.apple.com/download/all/?q=Xcode%2026.6" target="_blank" rel="noreferrer">Apple 下载</a>，首次启动按提示装好 iOS 支持。</p></li>
+<li><h2>选一次自己的签名</h2><p>在 Xcode → Settings → Accounts 或 Apple Accounts 添加普通 Apple 账户。点左边蓝色工程 → TARGETS 下的 FrameKit → Signing &amp; Capabilities。保留 Automatically manage signing，在 Team 选自己的 <b>Personal Team</b>。只有标识冲突时才在 Bundle Identifier 末尾加几个英文字母，并一直沿用。</p></li>
+<li><h2>连线，选中自己的 iPhone</h2><p>解锁手机，按提示信任并配对。Xcode 顶部运行设备选你的 iPhone 14 Pro。按提示到设置 → 隐私与安全性 → 开发者模式，打开后重启，再确认。选项未出现时先发起配对。只在自己的设备上开启。</p></li>
+<li><h2>按 ⌘R，第一次点「开始拍摄」</h2><p>允许相机。若提示未受信任，在设置 → 通用 → VPN 与设备管理中核实并只信任你自己的开发者身份。成功打开后即可拔线，自行从手机桌面启动。</p></li>
+</ol>
+</div>
+<figure><img src="FrameKit/Examples/arch0.jpg" alt="来自三维练习的第一张整体示例"><figcaption>工程包含本地拍法图解，可先查看示例再授权相机。</figcaption>
+<div class="foot">免费签名自签发起 7 天有效。提前复制并核对原片，之后使用同一账号、同一工程标识再次按 ⌘R。请勿先卸载。</div>
+<p style="margin-top:16px"><small><a href="https://developer.apple.com/help/account/basics/about-your-developer-account/" target="_blank" rel="noreferrer">免费测试限制</a>　<a href="https://developer.apple.com/support/xcode/" target="_blank" rel="noreferrer">系统兼容表</a>　<a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device" target="_blank" rel="noreferrer">开发者模式</a></small></p>
+</figure>
+</div></section>
+<section id="test" hidden><div class="area">
+<div>
+<small>用一组随手可拍的静物先走完全程</small>
+<h1>第一组，只拍六张</h1>
+<p>选一个既有直边，又有文字和细纹的静物。光线保持稳定，竖拿手机，先别用微距。六张用于检查工作流，不代表足够完成三维建模。</p>
+<ol>
+<li><h2>组名填「试拍一」</h2><p>在组名下选择预先建好的 iCloud Drive 或支持「文件」的网盘测试目录。找不到目录就先存本机。点开始，只有相机需要授权。</p></li>
+<li><h2>001 到 003，固定位置对照</h2><p>固定手机，等画面清晰。依次用「引导开、引导关、引导开」各拍一张。点左下角的最近照片打开原文件，确认没有框线。留意下面显示的实际格式与尺寸。</p></li>
+<li><h2>004 到 006，走位、暂停和补拍</h2><p>往旁边绕一小步拍第 4 张。用左上角暂离，锁屏再回来，继续同一组。切「拍细节」先带周围拍 005，再稍靠近拍 006。打开走位图不应计数。</p></li>
+<li><h2>点一次「结束」</h2><p>保持在前台直到写入完成。看照片组 → 重新校验本机原片。点「分享核对记录」，将 JSON 单独隔空投送到 Mac。等网盘同步，在 Mac 下载这个测试目录中的六张原件，点上方「核对原片」。</p></li>
+</ol>
+</div>
+<figure>
+<img src="FrameKit/Examples/arch2.jpg" alt="相邻视角要留住同一个细节">
+<img src="FrameKit/Examples/arch2-map.png" alt="绕拍时手机的走位">
+<div class="foot">想和系统相机比较，再用系统相机 1×、4∶3 在相同位置拍一张。用相同显示倍率观察细纹、小字和边缘。曝光、对焦、计算摄影都会带来变化，不能仅用文件大小判断清晰度。</div>
+</figure>
+</div></section>
+<section id="verify" hidden>
+<small>照片和核对记录只在本页读取</small>
+<h1>网盘里的照片，还是同一份吗？</h1>
+<p>从手机分享核对记录，另从网盘下载同一组的完整原件。按文件名、字节数和 SHA-256 逐张比对。仅核验原件是否发生变化，清晰度请直接查看照片。</p>
+<div class="picks">
+<div class="entry"><label><input type="file" id="json" accept=".json,application/json" aria-label="打开核对记录">打开核对记录</label><p id="record" class="break">选手机导出的 JSON 文件</p></div>
+<div class="entry"><label><input type="file" id="photos" multiple accept=".jpg,.jpeg,.heic,.heif,.JPG,.HEIC,.HEIF" aria-label="选择网盘原片">选择网盘原片</label><p id="chosen">可多选，选择后自动核对</p></div>
+</div>
+<div id="out" role="status"></div><div id="list"></div><p id="note"></p>
+</section>
+</main>
+<script>
+const get=id=>document.getElementById(id)
+function page(){
+ const tab=['install','test','verify'].includes(location.hash.slice(1))?location.hash.slice(1):'install'
+ for(const b of document.querySelectorAll('[data-panel]')){
+  const active=b.dataset.panel===tab
+  b.setAttribute('aria-pressed',String(active));get(b.dataset.panel).hidden=!active
+  b.onclick=()=>{location.hash=b.dataset.panel}
+ }
+ scrollTo(0,0)
+}
+onhashchange=page;page()
+let serial=0
+const hash=async f=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer())),v=>v.toString(16).padStart(2,'0')).join('')
+const say=(s,bad=false)=>{get('out').textContent=s;get('out').classList.toggle('bad',bad)}
+async function check(){
+ const token=++serial,j=get('json').files[0],files=Array.from(get('photos').files)
+ get('chosen').textContent=files.length?'已选 '+files.length+' 张':'可多选，选择后自动核对'
+ get('record').textContent=j?.name||'选手机导出的 JSON 文件'
+ say('');get('list').replaceChildren();get('note').textContent=''
+ if(!j)return
+ try{
+  if(j.size>16777216)throw Error('核对记录太大，请检查文件。')
+  const m=JSON.parse(await j.text())
+  if(token!==serial)return
+  const a=m.frames
+  if(m.schema!=='FrameKit-1'||!Array.isArray(a)||!a.length||new Set(a.map(t=>t.name)).size!==a.length||!a.every((t,i)=>typeof t.name==='string'&&t.number===i+1&&Number.isSafeInteger(t.bytes)&&t.bytes>0&&/^[a-f0-9]{64}$/.test(t.sha256)))throw Error('记录无效，请从已结束的照片组重新分享。')
+  get('record').textContent=m.group+' · '+a.length+' 张'
+  if(!files.length)return
+  if(!window.crypto?.subtle)throw Error('当前浏览器无法本地计算摘要，可用桌面版 Chrome 或 Safari 打开。')
+  const picked=new Map(files.map(f=>[f.name.normalize('NFC'),f]))
+  if(picked.size!==files.length)throw Error('选择中有同名文件，请只选一个组。')
+  let ok=0
+  const lines=[]
+  for(const t of a){
+   const k=t.name.normalize('NFC'),f=picked.get(k);picked.delete(k)
+   say('正在核对 '+t.number+' / '+a.length)
+   let label='缺少'
+   if(f)label=f.size!==t.bytes?'大小改变':await hash(f)===t.sha256?'一致':'内容改变'
+   if(token!==serial)return
+   if(label==='一致')ok++
+   lines.push(label+'　'+t.name+'　'+t.width+' × '+t.height+'　'+(t.guideVisible?'引导开':'引导关'))
+  }
+  for(const f of picked.values())lines.push('多出　'+f.name)
+  const good=ok===a.length&&!picked.size
+  say(good?'全部 '+ok+' 张与拍摄原件逐字节一致':ok+' / '+a.length+' 张一致，另有 '+picked.size+' 个额外文件',!good)
+  for(const line of lines){const p=document.createElement('p');p.textContent=line;get('list').append(p)}
+  get('note').textContent=good?'该结果只针对所选文件。请确认它们来自网盘下载目录。':'请检查原名，确认已完整下载原件，排除自动转码、未同步和错组。'
+ }catch(e){if(token===serial)say(e instanceof SyntaxError?'读不到有效的 JSON 记录。':e.message||'无法读取这些文件，请先下载原件。',true)}
+}
+get('photos').onchange=get('json').onchange=check
+</script></body></html>

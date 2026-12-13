@@ -1,0 +1,25 @@
+{
+  "files": 1,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [
+        "iPhone试拍18/FrameKit/先打开我.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "iPhone试拍18/FrameKit/先打开我.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

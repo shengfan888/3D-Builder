@@ -1,0 +1,30 @@
+{
+  "sources": [
+    "AppState.swift",
+    "Camera.swift",
+    "Files.swift",
+    "FrameKitApp.swift",
+    "History.swift",
+    "Model.swift",
+    "ShootView.swift"
+  ],
+  "scheme": "A850EDAA4E41E5BCDAAF4AEF",
+  "thirdPartyLibraries": 0,
+  "examplePhotos": 22,
+  "maps": 22,
+  "appIcon": "1024x1024 RGB",
+  "swiftParse": true,
+  "treeParse": true,
+  "signing": "Automatic, team not set",
+  "minimumIOS": "17.0",
+  "compiler": "Swift version 6.2.4 (swift-6.2.4-RELEASE)\nTarget: x86_64-unknown-windows-msvc\nBuild config: +assertions",
+  "limitations": [
+    "No Apple SDK on Windows",
+    "No Xcode build, signing, device camera or external provider test on this host",
+    "PhotoTest.swift packaged for the Mac, not executed here"
+  ],
+  "htmlStaticErrors": 0,
+  "files": 62,
+  "size": 4710727,
+  "zip": "557f0b15b54598f9fb7bd05419bc5ec78b593b568ea7f444a22e4df40063f610"
+}
