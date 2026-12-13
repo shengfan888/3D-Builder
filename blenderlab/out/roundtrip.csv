@@ -1,0 +1,9 @@
+﻿tag,export_apply,use_selection,export_extras,return_code,n_bytes,polygons,border_y,central_open,grooves,groove_y,dots,hotspot,extras,modifiers,accepted
+apply0_sel0_props0,False,False,False,['FINISHED'],81072,12,-0.11,False,0,"[-0.11, -0.11, -0.11]",2,True,False,0,False
+full,False,False,True,['FINISHED'],81184,12,-0.11,False,0,"[-0.11, -0.11, -0.11]",2,True,True,0,False
+apply0_sel1_props0,False,True,False,['FINISHED'],2040,12,-0.11,False,0,"[-0.11, -0.11, -0.11]",0,False,False,0,False
+apply0_sel1_props1,False,True,True,['FINISHED'],2068,12,-0.11,False,0,"[-0.11, -0.11, -0.11]",0,False,True,0,False
+apply1_sel0_props0,True,False,False,['FINISHED'],94592,268,-0.11,True,3,"[-0.07, -0.07, -0.07]",2,True,False,0,False
+applied,True,False,True,['FINISHED'],94704,268,-0.11,True,3,"[-0.07, -0.07, -0.07]",2,True,True,0,True
+apply1_sel1_props0,True,True,False,['FINISHED'],15556,268,-0.11,True,3,"[-0.07, -0.07, -0.07]",0,False,False,0,False
+selected,True,True,True,['FINISHED'],15588,268,-0.11,True,3,"[-0.07, -0.07, -0.07]",0,False,True,0,False

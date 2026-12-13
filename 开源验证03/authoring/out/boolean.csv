@@ -1,0 +1,4 @@
+mode,triangles,runs,volume_mm3,wall_by_geometry,wall_by_history,plate_by_history,unassigned,wall_mismatches
+cut,80,2,7117.34037861,32,32,48,0,0
+simplify,80,2,7117.34037861,32,32,48,0,0
+reset,80,1,7117.34037861,32,0,0,80,32

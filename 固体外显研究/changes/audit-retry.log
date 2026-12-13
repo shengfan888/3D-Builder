@@ -1,0 +1,12 @@
+URLError https://cdn.jsdelivr.net/gh/facebookresearch/VidOSC@59575773c97878ea30a0228f28ab00a3ee2f1ea2/data_files/osc_split.csv
+URLError https://fastly.jsdelivr.net/gh/facebookresearch/VidOSC@59575773c97878ea30a0228f28ab00a3ee2f1ea2/data_files/osc_split.csv
+URLError https://cdn.jsdelivr.net/gh/facebookresearch/VidOSC@59575773c97878ea30a0228f28ab00a3ee2f1ea2/data_files/osc_split.csv
+Traceback (most recent call last):
+  File ".\固体外显研究\changes\audit_temporal.py", line 53, in <module>
+    r=check()
+  File ".\固体外显研究\changes\audit_temporal.py", line 24, in check
+    labels, clips = [get(k) for k in data]
+                     ~~~^^^
+  File ".\固体外显研究\changes\audit_temporal.py", line 22, in get
+    raise ConnectionError(file)
+ConnectionError: osc_split.csv

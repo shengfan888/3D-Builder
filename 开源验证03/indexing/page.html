@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN" data-dir="graphite" data-theme="light">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三维资产交付检查手册 · 第 03 批</title>
+<style>@@CSS@@</style>
+<style>
+body{background:var(--surface);line-height:1.72;font-size:var(--fs-lg)}
+main{width:min(1100px,92%);margin:auto;padding-bottom:var(--sp-20)}
+header,nav,#tools,#by,#lead,#sample,#foot{display:flex;gap:var(--sp-3);align-items:center;flex-wrap:wrap}
+header,#foot,#by{justify-content:space-between}
+header,#foot{padding:var(--sp-5) 0;border-bottom:1px solid var(--line-2);font-size:var(--fs-sm)}
+a:not(.btn){color:var(--brand-text);text-decoration:underline;text-underline-offset:3px}
+h1,h2,h3{line-height:1.3;font-weight:var(--fw-semibold);letter-spacing:-.02em}
+h1{font-size:var(--fs-display-s);margin:var(--sp-10) 0 var(--sp-3)}
+h2{font-size:var(--fs-3xl);margin:var(--sp-10) 0 var(--sp-3)}
+p,figure,dl,dd{margin:0}
+#lead{max-width:50em;font-size:var(--fs-xl)}
+#stats,figcaption,small,#by,dt{font-size:var(--fs-sm);color:var(--text-2)}
+#stats,#sample,#tools{margin-block:var(--sp-4)}
+#tools input{min-width:13em;flex:1}
+#tools select{width:auto}
+#figs{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4)}
+figure img{display:block;width:100%;height:auto;border-radius:var(--r-m);margin-bottom:var(--sp-2)}
+figcaption strong{color:var(--text);display:block;font-size:var(--fs-lg)}
+#chart{width:100%;height:auto;display:block;background:var(--bg-sunken);margin:var(--sp-4) 0 var(--sp-1)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:3.4em minmax(0,1fr) minmax(0,30%) 4em 1.1em;gap:var(--sp-3);align-items:center;padding-block:var(--sp-4)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'＋';grid-column:-2;text-align:right;color:var(--text-2)}
+details[open] summary::after{content:'−'}
+details{border-bottom:1px solid var(--line-2);overflow-wrap:anywhere}
+summary small:nth-child(4){text-align:right}
+summary strong{font-weight:var(--fw-medium)}
+summary code,summary small[data-run="实跑"]{color:var(--brand-text)}
+#by{padding-bottom:var(--sp-3);border-bottom:1px solid var(--line-2)}
+dl{display:grid;grid-template-columns:5em 1fr;gap:var(--sp-2);padding:0 var(--sp-5) var(--sp-5) 4.1em}
+dd a{margin-right:var(--sp-4)}
+@media(max-width:720px){
+h1{margin-top:var(--sp-6)}h2{font-size:var(--fs-2xl)}
+#lead{font-size:var(--fs-lg)}
+#figs{gap:var(--sp-2)}figcaption strong{font-size:var(--fs-md)}
+figcaption{font-size:var(--fs-xs)}
+#tools input{flex-basis:100%}#tools select{min-width:0;flex:1}
+summary{grid-template-columns:2.6em 1fr 3em 1em;gap:var(--sp-1);font-size:var(--fs-md)}
+summary small:nth-child(3){grid-row:2;grid-column:2/5}summary::after{grid-row:1}
+dl{grid-template-columns:4.2em 1fr;font-size:var(--fs-md);padding:0 0 var(--sp-4)}
+}
+</style>
+<main>
+<header><strong>三维资产生产实验　/　03</strong><nav><a href="#strategies">查策略</a><a href="README.md">决策报告</a><a href="02-反查与收敛.md">收敛记录</a></nav></header>
+<h1>资产在哪一步失真？</h1>
+<p id="lead">先找一项会破坏用途的细节，在母版、交付文件和网页上重复检查。首次读数发生变化的地方，往往最值得先修。</p>
+<p id="stats">@@COUNTS@@　·　2026 年 12 月 11 日</p>
+<section>
+<h2>能看见内件，还要看颜色和孔洞</h2>
+<p>同一张二值镂空卡和同一层薄透射罩。环上取四点，另查孔心和环外。连续半透明的内件不能套用这一修复。</p>
+<div id="sample"><button class="btn btn-secondary" id="angle">换到斜视</button><span id="position">正视</span><a href="shell/SUMMARY.md">查看各组读数</a></div>
+<div id="figs"><figure><img alt="混合透明的内卡在罩内消失"><figcaption><strong>混合透明</strong>环上可见 0/4</figcaption></figure>
+<figure><img alt="关闭写深度后橙色环可见"><figcaption><strong>关闭深度写入</strong>环可见，罩色缺失</figcaption></figure>
+<figure><img alt="二值遮罩恢复正确的环形和颜色"><figcaption><strong>内卡改用 MASK</strong>环上 4/4，留空 2/2</figcaption></figure></div>
+</section>
+<section><h2>抽查五帧合格，逐帧发现十二处超限</h2>
+<p>固定 24 fps 源动作，比较压缩后信号条最右端的世界坐标偏差。图中每个点是一帧。紫线为默认 30 Hz 重采样，绿线为按 24 Hz 采样。</p>
+<svg id="chart" viewBox="0 0 760 158" role="img" aria-label="25个源帧误差，30 Hz 有12帧超过0.001，24 Hz全部通过">@@GRAPH@@</svg>
+<small>横轴为源帧 1 至 25，虚线为样件容差 0.001。两组保持相同的名称、属性和量化设置。<a href="handoff/SUMMARY.md">核查对照条件</a></small>
+</section>
+<section id="strategies"><h2>按故障和用途查策略</h2>
+<p>点击条目展开操作、判据、例外和来源。实跑指本地检验了所列条件，包含自写对照。源码和文档条目尚需在目标工程验证。</p>
+<div id="tools"><input type="search" id="query" class="input" placeholder="搜索孔槽、配色、Three.js、特征编号…" aria-label="检索策略"><select class="select" id="branch" aria-label="研究方向"></select><select class="select" id="level" aria-label="证据"><option value="">全部证据</option><option>实跑</option><option>源码</option><option>文档</option><option>推演</option></select><button id="clear" class="btn btn-secondary">清除</button></div>
+<div id="by"><span id="count" aria-live="polite"></span><a id="save" download="三维资产策略.csv">下载当前结果</a></div>
+<div id="results"></div></section>
+<div id="foot"><span>图表和检索可离线使用。分组原始记录在同目录资料包内。</span><a href="#">回到开头</a></div>
+</main>
+<script>
+const db=@@DATA@@,imgs=@@IMAGES@@,get=id=>document.getElementById(id),groups=@@GROUPS@@;
+let angle=0;
+function show(){document.querySelectorAll('figure img').forEach((im,i)=>im.src=imgs[angle][i]);get('angle').textContent=angle?'换到正视':'换到斜视';get('position').textContent=angle?'斜视 28°':'正视'}
+show();get('angle').onclick=()=>{angle=1-angle;show()};
+get('branch').add(new Option('全部方向',''));for(const [key,name] of Object.entries(groups))get('branch').add(new Option(name,key));
+const el=(tag,txt='')=>{const n=document.createElement(tag);n.textContent=txt;return n};
+const link=(txt,url)=>{const n=el('a',txt);n.href=url;n.target='_blank';n.rel='noopener';return n};
+let last;
+function apply(){
+const tokens=get('query').value.toLowerCase().trim().split(/\s+/),b=get('branch').value,l=get('level').value;
+const rows=db.filter(r=>(!b||b===r.group)&&(!l||l===r.evidence)&&tokens.every(t=>Object.values(r).join(' ').toLowerCase().includes(t)));
+get('count').textContent='显示 '+rows.length+' / '+db.length+' 条';const box=get('results');box.replaceChildren();
+if(!rows.length)box.append(el('p','没有匹配条目，请换关键词或清除筛选。'));
+for(const r of rows){
+ const d=el('details'),s=el('summary'),k=el('small',r.evidence);k.dataset.run=r.evidence;
+ s.append(el('code',r.id),el('strong',r.problem),el('small',r.tool),k);d.append(s);
+ const dl=el('dl');for(const [label,field] of [['先做','method'],['怎么判','check'],['适用边界','limit'],['建议','decision'],['特征','features']])dl.append(el('dt',label),el('dd',r[field]));
+ const anchors=el('dd');anchors.append(link('分组记录',r.group+'/SUMMARY.md'),link('上游依据',r.url),el('small',r.license));
+ dl.append(el('dt',r.node),anchors);d.append(dl);box.append(d);
+}
+const h=Object.keys(db[0]),csv=[h,...rows.map(r=>h.map(k=>r[k]))].map(a=>a.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n');
+if(last)URL.revokeObjectURL(last);last=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));get('save').href=last;
+}
+for(const n of ['query','branch','level'])get(n).oninput=apply;
+get('clear').onclick=()=>{for(const n of ['query','branch','level'])get(n).value='';apply()};
+apply();
+</script></html>

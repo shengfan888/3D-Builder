@@ -1,0 +1,24 @@
+warning [.WebGL-0x49f4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '159.0.8154.58',
+  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+warning [.WebGL-0x49f4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+apply0_sel0_props0 errors 0 loaded true central_open false grooves 0 dots 2 hotspot true extras false pass false scene center Sole scene groove Sole
+warning [.WebGL-0x49f4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+full errors 0 loaded true central_open false grooves 0 dots 2 hotspot true extras true pass false scene center Sole scene groove Sole
+warning [.WebGL-0x49f4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+apply0_sel1_props0 errors 0 loaded true central_open false grooves 0 dots 0 hotspot false extras false pass false scene center Sole scene groove Sole
+apply0_sel1_props1 errors 0 loaded true central_open false grooves 0 dots 0 hotspot false extras true pass false scene center Sole scene groove Sole
+apply1_sel0_props0 errors 0 loaded true central_open true grooves 3 dots 2 hotspot true extras false pass false scene center undefined scene groove Sole
+applied errors 0 loaded true central_open true grooves 3 dots 2 hotspot true extras true pass true scene center undefined scene groove Sole
+apply1_sel1_props0 errors 0 loaded true central_open true grooves 3 dots 0 hotspot false extras false pass false scene center undefined scene groove Sole
+selected errors 0 loaded true central_open true grooves 3 dots 0 hotspot false extras true pass false scene center undefined scene groove Sole

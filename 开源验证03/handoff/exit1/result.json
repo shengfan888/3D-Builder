@@ -1,0 +1,76 @@
+[
+  {
+    "name": "default",
+    "status": 0,
+    "artifact": true,
+    "sha": "364fc4979cb0ebb7082726f049d8194633d95c54b8758fa87fb4b8a3696d3bab",
+    "check": false,
+    "command": [
+      ".\\blenderlab\\.runtime\\blender-4.5.5-windows-x64\\blender.exe",
+      "-b",
+      "--factory-startup",
+      "--disable-autoexec",
+      "-t",
+      "2",
+      "--python",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit1\\simulate.py"
+    ]
+  },
+  {
+    "name": "strict",
+    "status": 17,
+    "artifact": true,
+    "sha": "364fc4979cb0ebb7082726f049d8194633d95c54b8758fa87fb4b8a3696d3bab",
+    "check": false,
+    "command": [
+      ".\\blenderlab\\.runtime\\blender-4.5.5-windows-x64\\blender.exe",
+      "-b",
+      "--factory-startup",
+      "--disable-autoexec",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "17",
+      "--python",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit1\\simulate.py"
+    ]
+  },
+  {
+    "name": "caught",
+    "status": 0,
+    "artifact": true,
+    "sha": "364fc4979cb0ebb7082726f049d8194633d95c54b8758fa87fb4b8a3696d3bab",
+    "check": false,
+    "command": [
+      ".\\blenderlab\\.runtime\\blender-4.5.5-windows-x64\\blender.exe",
+      "-b",
+      "--factory-startup",
+      "--disable-autoexec",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "17",
+      "--python",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit1\\simulate.py"
+    ]
+  },
+  {
+    "name": "ok",
+    "status": 0,
+    "artifact": true,
+    "sha": "364fc4979cb0ebb7082726f049d8194633d95c54b8758fa87fb4b8a3696d3bab",
+    "check": true,
+    "command": [
+      ".\\blenderlab\\.runtime\\blender-4.5.5-windows-x64\\blender.exe",
+      "-b",
+      "--factory-startup",
+      "--disable-autoexec",
+      "-t",
+      "2",
+      "--python-exit-code",
+      "17",
+      "--python",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit1\\simulate.py"
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+{
+  "check_sha256": "3344dc3b8e197f3ec85285c2a83086ac3c27a11a4c581e54816c54972d56d754",
+  "source_sha256": "4a6584815212ea21bebd53e67824b998ebeb26190886eeb5e6583afac6ac5aa9",
+  "rows": [
+    {
+      "bind": false,
+      "attempt": "default",
+      "actual_exit": 0,
+      "actual_checked": false,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-brief-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\default\\piece.glb"
+      ],
+      "gate_exit": 0,
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    {
+      "bind": false,
+      "attempt": "strict",
+      "actual_exit": 17,
+      "actual_checked": false,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-brief-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\strict\\piece.glb"
+      ],
+      "gate_exit": 0,
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    {
+      "bind": false,
+      "attempt": "caught",
+      "actual_exit": 0,
+      "actual_checked": false,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-brief-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\caught\\piece.glb"
+      ],
+      "gate_exit": 0,
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    {
+      "bind": false,
+      "attempt": "ok",
+      "actual_exit": 0,
+      "actual_checked": true,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-brief-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\shared-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\ok\\piece.glb"
+      ],
+      "gate_exit": 0,
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    {
+      "bind": true,
+      "attempt": "default",
+      "actual_exit": 0,
+      "actual_checked": false,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-brief-default.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\default\\piece.glb"
+      ],
+      "gate_exit": 2,
+      "status": "UNKNOWN",
+      "detail": [
+        "wrong target or stale brief"
+      ]
+    },
+    {
+      "bind": true,
+      "attempt": "strict",
+      "actual_exit": 17,
+      "actual_checked": false,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-brief-strict.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\strict\\piece.glb"
+      ],
+      "gate_exit": 2,
+      "status": "UNKNOWN",
+      "detail": [
+        "wrong target or stale brief"
+      ]
+    },
+    {
+      "bind": true,
+      "attempt": "caught",
+      "actual_exit": 0,
+      "actual_checked": false,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-brief-caught.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\caught\\piece.glb"
+      ],
+      "gate_exit": 2,
+      "status": "UNKNOWN",
+      "detail": [
+        "wrong target or stale brief"
+      ]
+    },
+    {
+      "bind": true,
+      "attempt": "ok",
+      "actual_exit": 0,
+      "actual_checked": true,
+      "command": [
+        "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-brief-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out\\bound-receipt-ok.json",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\exit2\\ok\\piece.glb"
+      ],
+      "gate_exit": 0,
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    }
+  ]
+}

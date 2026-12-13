@@ -1,0 +1,18 @@
+{
+  "target": "slot+signal/web187/24fps/v1",
+  "tests": {
+    "ids": {
+      "eq": true
+    },
+    "shape": {
+      "eq": true
+    },
+    "timestamps": {
+      "eq": 25
+    },
+    "maxerr": {
+      "min": 0,
+      "max": 0.001
+    }
+  }
+}

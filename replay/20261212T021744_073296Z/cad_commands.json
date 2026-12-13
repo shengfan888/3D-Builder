@@ -1,0 +1,18 @@
+[
+  {
+    "step": "cad_test",
+    "cwd": ".\\replay\\20261212T021744_073296Z\\cad",
+    "utc": "2026-12-12T02:17:44.226683+00:00",
+    "cmd": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B -S cad_test.py",
+    "seconds": 4.654,
+    "exit": 0
+  },
+  {
+    "step": "cache",
+    "cwd": ".\\replay\\20261212T021744_073296Z\\cad",
+    "utc": "2026-12-12T02:17:48.882539+00:00",
+    "cmd": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B -S repeat.py",
+    "seconds": 3.097,
+    "exit": 0
+  }
+]

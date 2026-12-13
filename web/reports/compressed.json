@@ -1,0 +1,121 @@
+{
+  "name": "compressed",
+  "from": "source",
+  "command": [
+    "-kn",
+    "-ke",
+    "-km",
+    "-cc"
+  ],
+  "file": "assets/compressed.glb",
+  "hash": "e834de02d60416389a7b9c24baecacec0719d8e828a785ba05b115ed87fc6004",
+  "bytes": 15668,
+  "gzip": 7165,
+  "nodes": 16,
+  "meshes": 3,
+  "required": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ],
+  "names": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Unit_A",
+    "Shell_A",
+    "Door_A",
+    "Pull_A",
+    "Hotspot_A",
+    "Unit_B",
+    "Shell_B",
+    "Door_B",
+    "Pull_B",
+    "Hotspot_B"
+  ],
+  "extras": [
+    {
+      "unitId": "A"
+    },
+    {
+      "partId": "door-A"
+    },
+    {
+      "hotspotId": "pick-A"
+    },
+    {
+      "unitId": "B"
+    },
+    {
+      "partId": "door-B"
+    },
+    {
+      "hotspotId": "pick-B"
+    }
+  ],
+  "validator": {
+    "uri": "assets/compressed.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-12-12T02:07:22.790Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 2,
+      "numHints": 0,
+      "messages": [
+        {
+          "code": "UNSUPPORTED_EXTENSION",
+          "message": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'.",
+          "severity": 2,
+          "pointer": "/extensionsUsed/1"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/buffers/0"
+        }
+      ],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "gltfpack 1.3",
+      "extensionsUsed": [
+        "KHR_mesh_quantization",
+        "EXT_meshopt_compression"
+      ],
+      "extensionsRequired": [
+        "KHR_mesh_quantization",
+        "EXT_meshopt_compression"
+      ],
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 11444
+        },
+        {
+          "pointer": "/buffers/1",
+          "mimeType": "application/gltf-buffer"
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 3,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 1464,
+      "totalTriangleCount": 2916,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "old": "PASS",
+ "old_against_new": "UNKNOWN",
+ "partial_not_committed": "UNKNOWN",
+ "committed": "PASS",
+ "delayed_old": "UNKNOWN",
+ "partial": "UNKNOWN",
+ "exit_nonzero": "UNKNOWN"
+}

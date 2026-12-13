@@ -1,0 +1,263 @@
+{
+  "blender": "4.5.5 LTS",
+  "rows": [
+    {
+      "mode": "external",
+      "absolute": false,
+      "packed": false,
+      "local": false,
+      "paths": [
+        "//surface.png"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "external",
+      "absolute": false,
+      "packed": false,
+      "local": true,
+      "paths": [
+        "//surface.png"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "external",
+      "absolute": false,
+      "packed": true,
+      "local": false,
+      "paths": [
+        "//surface.png"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "external",
+      "absolute": false,
+      "packed": true,
+      "local": true,
+      "paths": [
+        "//surface.png"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "external",
+      "absolute": true,
+      "packed": false,
+      "local": false,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+      }
+    },
+    {
+      "mode": "external",
+      "absolute": true,
+      "packed": false,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+      }
+    },
+    {
+      "mode": "external",
+      "absolute": true,
+      "packed": true,
+      "local": false,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+      }
+    },
+    {
+      "mode": "external",
+      "absolute": true,
+      "packed": true,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+      }
+    },
+    {
+      "mode": "packed",
+      "absolute": false,
+      "packed": false,
+      "local": false,
+      "paths": [],
+      "file_hashes": null
+    },
+    {
+      "mode": "packed",
+      "absolute": false,
+      "packed": false,
+      "local": true,
+      "paths": [],
+      "file_hashes": null
+    },
+    {
+      "mode": "packed",
+      "absolute": false,
+      "packed": true,
+      "local": false,
+      "paths": [
+        "//surface.png"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "packed",
+      "absolute": false,
+      "packed": true,
+      "local": true,
+      "paths": [
+        "//surface.png"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "packed",
+      "absolute": true,
+      "packed": false,
+      "local": false,
+      "paths": [],
+      "file_hashes": {}
+    },
+    {
+      "mode": "packed",
+      "absolute": true,
+      "packed": false,
+      "local": true,
+      "paths": [],
+      "file_hashes": {}
+    },
+    {
+      "mode": "packed",
+      "absolute": true,
+      "packed": true,
+      "local": false,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+      }
+    },
+    {
+      "mode": "packed",
+      "absolute": true,
+      "packed": true,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+      }
+    },
+    {
+      "mode": "linked",
+      "absolute": false,
+      "packed": false,
+      "local": false,
+      "paths": [
+        "//surface.png",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "linked",
+      "absolute": false,
+      "packed": false,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "linked",
+      "absolute": false,
+      "packed": true,
+      "local": false,
+      "paths": [
+        "//surface.png",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "linked",
+      "absolute": false,
+      "packed": true,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": null
+    },
+    {
+      "mode": "linked",
+      "absolute": true,
+      "packed": false,
+      "local": false,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend": "0e883799d48e6f58fdef19fc5af92d591f7cd7ad2275a6b312a8ca70029299f0"
+      }
+    },
+    {
+      "mode": "linked",
+      "absolute": true,
+      "packed": false,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend": "0e883799d48e6f58fdef19fc5af92d591f7cd7ad2275a6b312a8ca70029299f0"
+      }
+    },
+    {
+      "mode": "linked",
+      "absolute": true,
+      "packed": true,
+      "local": false,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\surface.png": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend": "0e883799d48e6f58fdef19fc5af92d591f7cd7ad2275a6b312a8ca70029299f0"
+      }
+    },
+    {
+      "mode": "linked",
+      "absolute": true,
+      "packed": true,
+      "local": true,
+      "paths": [
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend"
+      ],
+      "file_hashes": {
+        ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\external.blend": "0e883799d48e6f58fdef19fc5af92d591f7cd7ad2275a6b312a8ca70029299f0"
+      }
+    }
+  ]
+}

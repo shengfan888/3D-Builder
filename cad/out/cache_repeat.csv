@@ -1,0 +1,5 @@
+﻿name,lin_mm,angle_rad,fresh,bytes,sha256,faces,watertight,consistent,euler,volume_mm3,delta_volume_pct,max_delta_extent_pct,global_pass,misses,coarse_misses,mid_misses,fine_misses,rib_misses,bore_big_misses,bore_small_misses,combined_pass,matches_fine_bytes,matches_coarse_bytes
+coarse_initial,0.2,2.5,False,3184,7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee,136,True,True,-2,8568.646905,0.021137,4e-06,True,97,0,0,0,0,47,50,False,False,True
+fine_after_coarse,0.005,0.25,False,9596,7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75,492,True,True,-2,8566.86513,0.000338,4e-06,True,0,0,0,0,0,0,0,True,True,False
+coarse_after_fine,0.2,2.5,False,9596,7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75,492,True,True,-2,8566.86513,0.000338,4e-06,True,0,0,0,0,0,0,0,True,True,False
+coarse_clean,0.2,2.5,True,3184,7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee,136,True,True,-2,8568.646905,0.021137,4e-06,True,97,0,0,0,0,47,50,False,False,True

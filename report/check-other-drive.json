@@ -1,0 +1,50 @@
+{
+  "files": 1,
+  "errors": 2,
+  "warnings": 1,
+  "findings": [
+    {
+      "file": "实验结果.html",
+      "line": 134,
+      "id": "own-palette",
+      "sev": "error",
+      "msg": "页面自己定义了 40 个颜色变量（第 134、135、136、137… 行）。不要抄方向文件的值，也不要另起颜色：引入 tokens/base.css 和方向文件；要单个 HTML 文件就照常引用，写完运行 node scripts/inline.mjs 打包",
+      "text": "--bg:        light-dark(oklch(0.985 0.002 270), oklch(0.145 0.006 270));"
+    },
+    {
+      "file": "实验结果.html",
+      "line": 289,
+      "id": "class-collision",
+      "sev": "error",
+      "msg": "页面样式重写了 57 个 ui.css 的组件类（.keep .sr-only .beam .btn-group .field .hint …）：这是把组件库重新写了一遍。直接引入 ui.css，只在页面里补它没有的东西",
+      "text": ".keep { white-space: nowrap; }   /* 护词：浏览器不认识中文的词，标题里\"客服\"\"关节\"会被拆到两行，把它包起来 */"
+    },
+    {
+      "file": "实验结果.html",
+      "line": 0,
+      "id": "forced-colors",
+      "sev": "warn",
+      "msg": "强制配色下有 2 个按钮或输入框没有边框（阴影会被抹掉）：在 @media (forced-colors: active) 里补 1px 的系统色边框",
+      "text": ""
+    }
+  ],
+  "coverage": {
+    "static": {
+      "checked": [
+        "实验结果.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "实验结果.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

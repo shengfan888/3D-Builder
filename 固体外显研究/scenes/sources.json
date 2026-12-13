@@ -1,0 +1,29 @@
+{
+  "P": {
+    "url": "https://raw.githubusercontent.com/CSAILVision/places365/master/categories_places365.txt",
+    "bytes": 6833,
+    "sha256": "2affba635eb657e7ca95f4e6cc69bd9fac29ef4c32aeb83cafdfcd06ec6a1ea6",
+    "count": 365,
+    "normalized_sha256": "fba048b949c00be0b3cf78613d1fa744dfd71e3628ec49478aed711cf7782d89"
+  },
+  "U": {
+    "url": "https://huggingface.co/datasets/tanganke/sun397/raw/main/README.md",
+    "bytes": 13207,
+    "sha256": "86b0abb14604e4a22d47bb4351bb7197aae3e71fac231a2c6b68a18af1203b7c",
+    "count": 397,
+    "normalized_sha256": "35a9e3997632ec86b7f1b468e2f5de4599d7ffeceb8e5e25001c53b895b6873c"
+  },
+  "T": {
+    "url": "https://unstats.un.org/unsd/demographic-social/time-use/icatus-2016/tableview/",
+    "bytes": 354092,
+    "sha256": "0bc7fe83540ea04de96031a1e2a8ab9c67243972240b1acc707b7461a5599a3b",
+    "count": 165,
+    "normalized_sha256": "258eb95c40a9e23434ffc66e3ba83a65c3abc4776c88d292abf3389113f0fa07"
+  },
+  "W": {
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200",
+    "count": 11,
+    "normalized_sha256": "0b18301be0edc8aa25e9d1b0bb8570e8c97ac3d4c5c7723e85158208f6ff3d48",
+    "note": "网页表格，规范化值为十进制代码、空格、英文类名、LF，未下载栅格，非页面哈希。"
+  }
+}

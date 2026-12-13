@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "mug-web-01",
+  "request": "制作一只带把手的哑光青瓷陶杯，交付可编辑模型、正面商品图和可独立旋转查看的网页用模型。",
+  "assumptions": "首单示例。尺寸、配色和视角为创作决定，未承诺实物复刻。",
+  "requiredFiles": [
+    "cup.blend",
+    "cup.glb"
+  ],
+  "tests": {
+    "editable": {
+      "eq": true
+    },
+    "parts": {
+      "eq": true
+    },
+    "height_mm": {
+      "min": 95.8,
+      "max": 96.2
+    },
+    "foot_mm": {
+      "min": -0.1,
+      "max": 0.1
+    },
+    "matte": {
+      "eq": true
+    },
+    "handle_open": {
+      "eq": true
+    },
+    "hollow": {
+      "eq": true
+    },
+    "offline": {
+      "eq": true
+    },
+    "image_px": {
+      "eq": "1024x1024"
+    },
+    "triangles": {
+      "min": 900,
+      "max": 80000
+    },
+    "byte_size": {
+      "min": 2048,
+      "max": 4194304
+    },
+    "glb_matches": {
+      "eq": true
+    }
+  },
+  "review": [
+    "杯口可见，杯内有深度",
+    "把手在画面右侧，负空间清楚",
+    "表面呈哑光青瓷，棱纹和暖色细线可辨",
+    "浏览器可转动，换角度后杯柄与杯身位置一致"
+  ]
+}

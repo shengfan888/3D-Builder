@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN" data-dir="graphite" data-theme="light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>固体外显特征手册 · 读图与验收</title>
+<style>
+@@CSS@@
+</style>
+<style>
+body{background:var(--surface);font-size:var(--fs-lg);line-height:var(--lh-loose)}
+main{max-width:1190px;padding:0 var(--sp-8) var(--sp-12);margin:auto}
+header,nav,footer,#picker,#active,#filters,#actions,#samples,#tab{display:flex;align-items:center;gap:var(--sp-3);flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:var(--sp-5) 0;color:var(--text-2);font-size:var(--fs-md)}
+header{border-bottom:1px solid var(--line-2)}
+nav{gap:var(--sp-5)}
+header strong,a:hover,#free strong,small,#tab [aria-pressed="true"]{color:var(--brand-text)}
+h1,h2,h3,dt,strong{font-weight:var(--fw-semibold);line-height:var(--lh-snug)}
+h1{font-size:var(--fs-display-s);letter-spacing:-.02em;margin:var(--sp-8) 0 var(--sp-2)}
+h1+p{font-size:var(--fs-xl);color:var(--text-2)}
+h2{font-size:var(--fs-3xl);margin-bottom:var(--sp-2)}
+h3{font-size:var(--fs-xl)}
+section,footer{border-top:1px solid var(--line-2);margin-top:var(--sp-10);padding-top:var(--sp-6)}
+#samples{margin-top:var(--sp-6);justify-content:space-between}
+#samples label{display:flex;align-items:center;gap:var(--sp-3);max-width:100%}
+#samples strong{white-space:nowrap}
+#samples span,#count,#sub,dd,#help,#caption,#message{color:var(--text-2);font-size:var(--fs-md)}
+#picker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:var(--sp-4)}
+label{font-size:var(--fs-md);min-width:0}
+main select.select,main input.input{font-size:var(--fs-md);min-height:var(--sp-10);max-width:100%;padding-inline:var(--sp-3);background-color:var(--surface)}
+main select.select{padding-right:var(--sp-8)}
+#picker select{display:block;width:100%;margin-top:var(--sp-1)}
+#samples select{min-width:0}
+#special{margin-top:var(--sp-2);width:100%}
+#filters #special{flex-basis:100%}
+#active,#actions{margin-top:var(--sp-3);gap:var(--sp-2)}
+main button.btn,main a.btn{min-height:var(--sp-10);font-size:var(--fs-md)}
+#active button.btn{min-height:var(--sp-8)}
+#caption{margin:var(--sp-2) 0 var(--sp-5)}
+#sheet{padding:var(--sp-5) var(--sp-6);background:var(--surface-2);border-radius:var(--r-l);border:1px solid var(--line-2)}
+#sheet dl>div{display:grid;grid-template-columns:6em 1fr;gap:var(--sp-3);padding:var(--sp-2) 0;font-size:var(--fs-lg)}
+#sheet h3{padding-bottom:var(--sp-2)}
+#sheet dt{font-size:var(--fs-md);padding-top:var(--sp-1)}
+#sheet dd{color:var(--text);font-size:var(--fs-lg)}
+#sheet #free{border-top:1px solid var(--line-2);padding-top:var(--sp-3);margin-top:var(--sp-3);font-size:var(--fs-md)}
+#actions a{color:var(--brand-text);font-size:var(--fs-md);margin-left:auto}
+#tab{gap:var(--sp-1);margin:var(--sp-3) 0}
+#tab [aria-pressed="true"]{background:var(--brand-soft)}
+#filters>*{flex:auto}
+#filters input{flex:3}
+#count{margin-block:var(--sp-3)}
+article{padding:var(--sp-4) 0;border-top:1px solid var(--line)}
+article small{font-size:var(--fs-sm);display:block;margin-bottom:var(--sp-1)}
+article dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-6);margin-top:var(--sp-3)}
+article dt{font-size:var(--fs-sm);margin-bottom:var(--sp-1)}
+article dd{font-size:var(--fs-lg)}
+article label{display:flex;align-items:center;gap:var(--sp-3);width:fit-content;cursor:pointer}
+article input{width:var(--sp-5);height:var(--sp-5);accent-color:var(--brand)}
+article button{color:var(--brand-text);font-size:var(--fs-md);text-align:left;margin-top:var(--sp-2)}
+#sub{max-width:66em}
+footer{line-height:var(--lh-loose)}
+#more{margin:var(--sp-4) auto}
+[hidden]{display:none!important}
+@media(max-width:740px){
+main{padding:0 var(--sp-4) var(--sp-8)}
+header{padding-block:var(--sp-3);gap:var(--sp-1)}
+h1{font-size:var(--fs-3xl);margin-top:var(--sp-5)}
+h2{font-size:var(--fs-2xl)}
+h1+p{font-size:var(--fs-lg)}
+#samples{gap:var(--sp-2);margin-top:var(--sp-4)}
+#samples label{width:100%}
+#samples select{flex:1}
+#picker{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2)}
+#sheet{padding:var(--sp-4)}
+#sheet dl>div,article dl{grid-template-columns:1fr;gap:var(--sp-2)}
+#sheet dd,article dd{font-size:var(--fs-md)}
+#actions a{margin-left:0}
+#tab button.btn{font-size:var(--fs-sm);padding-inline:var(--sp-2)}
+#filters input{flex-basis:100%}
+#filters select{max-width:100%}
+section{margin-top:var(--sp-6)}
+}
+@media(forced-colors:active){main select.select,main input.input,main button.btn{border:1px solid ButtonText}}
+</style>
+<main id="top">
+<header><strong>三维资产研究　/　02</strong><nav><a href="#top">检查单</a><a href="#library">查特征</a><a href="#about">研究边界</a></nav></header>
+<h1>固体外显特征手册</h1>
+<p>从照片中能确认什么？哪些要做成几何、材质或交互？用同一条证据检查成品。</p>
+<div id="samples"><label><strong>案例</strong><select id="preset" class="select"></select></label><span id="numbers"></span></div>
+<div id="picker">
+<label>生活场景<select class="select" id="scene"></select></label>
+<label>叠加物体类型<select class="select" id="object"></select></label>
+<label>变化或观察干扰<select class="select" id="change"></select></label>
+<label>本次用途<select class="select" id="usage"></select></label>
+</div>
+<div id="active"></div>
+<p id="caption">物体可多选。切换条件会按新任务重选检查项，原案例仅作为示例。</p>
+<div id="sheet"><h3 id="subject"></h3><dl id="card"></dl><p id="free"></p></div>
+<div id="actions"><button id="download" class="btn btn-primary">导出检查单</button><button id="edit" class="btn btn-soft">调整检查项</button><button id="clear" class="btn btn-ghost">重置条件</button><a id="browse" href="#library">浏览全部规则 ↓</a></div>
+<div id="message" role="status"></div>
+<section id="library">
+<h2>特征与验收方法</h2>
+<p id="sub">选中的特征会写入检查单。按任务删减，先验证最可能丢失的局部或关系。编号带“变化”的条目与特征编号分开使用。</p>
+<div id="tab"><button class="btn btn-ghost">当前建议</button><button class="btn btn-ghost">全部特征</button><button class="btn btn-ghost">场景</button><button class="btn btn-ghost">物体</button><button class="btn btn-ghost">变化</button></div>
+<div id="filters"><input id="search" class="input" type="search" aria-label="在当前栏目搜索" placeholder="搜索词或编号，例如 镜像、贯穿、颜色"><select id="domain" class="select" aria-label="维度"></select><select class="select" id="special" aria-label="追加专项检查"><option value="">需要更细的检查？选择专项加入当前清单</option></select></div>
+<div id="count" aria-live="polite"></div><div id="list"></div>
+<button id="more" class="btn btn-soft">继续显示</button>
+</section>
+<section id="about">
+<h2>使用边界</h2>
+<p>这些组合供人工或 Agent 选择检查项，不表示图中必然有该对象，也不代表已完成实图检测。用整图确定位置，用局部确认特征，用另一视角或状态排除歧义。没有足够证据时保留未定。</p>
+<p id="help">公开词表对照、实际样件、数学反例和人工推演分别在研究记录中列出。小样阈值只适用于相应条件。下载为 UTF-8 Markdown，保留编号、核对动作、可填位置与结论栏。所有筛选均在本地内存中进行。</p>
+</section>
+<footer><span>离线版　·　2026 年 12 月 11 日　·　图像理解与三维产物核验</span><a href="#top">回到开头 ↑</a></footer>
+</main>
+<script>
+const d=@@DATA@@;
+const $=id=>document.getElementById(id), f=d.features,entries=d.entries;
+const usage=$('usage'),scene=$('scene'),change=$('change'),preset=$('preset'),ob=$('object'),domain=$('domain'),search=$('search');
+const text=(el,s)=>{el.textContent=s;return el},make=(tag,s='')=>text(document.createElement(tag),s);
+const fields=['画面证据','其他解释','如何制作','如何检查','未定范围'];
+const cat={S:'场景',O:'物体',C:'变化'};
+const label=k=>cat[k[0]]+' '+k+' · '+entries[k].name;
+const purpose=Object.keys(d.purpose);
+const domains=[...new Set(Object.values(f).map(x=>x.domain))];
+$('numbers').textContent=[86+' 个场景族',75+' 个物体族',69+' 类变化',Object.keys(f).length+' 条特征'].join('　');
+let objects=new Set(),selected=new Set(),current=-1,suggestions=[],tab=0,limit=9,cardRows=[];
+const tabButtons=[...$('tab').children];
+for(const [id,prompt,p] of [['scene','场景待定','S'],['object','选择要加入的物体','O'],['change','静态或未确定','C']]){
+ const el=$(id);el.add(new Option(prompt,''));
+ for(const [k,v] of Object.entries(entries))if(k[0]===p)el.add(new Option(k+' '+v.name,k));
+}
+preset.add(new Option('自由组合','-1'));d.cases.forEach((c,i)=>preset.add(new Option(c.title,i)));
+purpose.forEach((p,i)=>usage.add(new Option(p,i)));
+domain.add(new Option('全部维度',''));domains.forEach(v=>domain.add(new Option(v,v)));
+for(const [title,ids] of Object.entries(d.special))$('special').add(new Option(title,ids));
+$('special').onchange=()=>{const ids=$('special').value;if(!ids)return;for(const id of ids.split(' '))selected.add(id);suggestions=[...new Set([...ids.split(' '),...suggestions])];$('special').value='';switchTab(0);text($('message'),'已加入专项检查，当前共 '+selected.size+' 项')};
+function keys(){return [scene.value,...objects,change.value].filter(Boolean)}
+function dlPair(k,s){const r=make('div');r.append(make('dt',k),make('dd',s));return r}
+function state(){return purpose[Number(usage.value)]}
+function generate(){
+ const c=d.cases[current];$('active').replaceChildren();
+ for(const k of objects){const b=make('button',entries[k].name+'　×');b.className='btn btn-soft';b.setAttribute('aria-label','移除'+entries[k].name);b.onclick=()=>{objects.delete(k);custom()};$('active').append(b)}
+ $('message').textContent='';
+ suggestions=[...new Set([...(c?.focus||[]),...keys().flatMap(k=>entries[k].fields),...d.purpose[state()].split(' '),'A05','A09','P10'])];
+ selected=new Set(c?c.focus:suggestions);
+ text($('subject'),c?c.title:state()+' · '+([...objects].map(k=>entries[k].name).join('、')||'先确认观察对象'));
+ cardRows=c?fields.map((n,i)=>[n,c.body[i]]):[
+ ['先定位',keys().length?keys().map(k=>entries[k].scope).join('。'):'选取可见区域并指定来源。目标不存在时可以不选实体。'],
+ ['防止误判',keys().length?keys().map(k=>entries[k].risks).join('。'):'将推断、设计要求和可见事实分别记录。'],
+ ['先做的检查',keys().length?keys().map(k=>entries[k].tests).join('。'):'选择场景、物体或变化，查看对应的取证与核对办法。'],
+ ['用途约束',d.purpose[state()].split(' ').map(k=>f[k].verify).join('。')]];
+ $('card').replaceChildren(...cardRows.map(x=>dlPair(...x)));switchTab(0);
+}
+function custom(){current=-1;preset.value='-1';generate()}
+function choose(i){
+ current=i;preset.value=String(i);const ks=d.cases[i]?.keys||[];
+ objects=new Set(ks.filter(k=>k[0]==='O'));scene.value=ks.find(k=>k[0]==='S')||'';ob.value='';change.value=ks.find(k=>k[0]==='C')||'';
+ usage.value=String([2,3,3,3,0,6,0,0,4,5,0][i]??0);generate();
+}
+scene.onchange=change.onchange=usage.onchange=custom;
+ob.onchange=()=>{if(ob.value)objects.add(ob.value);ob.value='';custom()};
+preset.onchange=()=>choose(Number(preset.value));
+function describe(){
+ const names=[...selected].map(k=>f[k].name);
+ $('free').replaceChildren(make('strong','检查单 '+names.length+' 项　'),document.createTextNode(names.join('、')||'尚未选择特征'));
+ $('download').disabled=!names.length;$('download').textContent='导出检查单 ('+names.length+')';
+}
+function switchTab(i){
+ tab=i;limit=9;search.value='';domain.value='';domain.hidden=i>1;
+ tabButtons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));render()
+}
+function render(){
+ const candidates=tab===0?[...new Set([...suggestions,...selected])].map(k=>f[k]):tab===1?Object.values(f):Object.values(entries).filter(o=>o.id[0]==='SOC'[tab-2]);
+ const words=search.value.toLowerCase().trim().split(/\s+/);
+ const data=candidates.filter(o=>(!domain.value||domain.value===o.domain)&&words.every(w=>Object.values(o).join(' ').toLowerCase().includes(w)));
+ text($('count'),data.length?'找到 '+data.length+' 项　·　已显示 '+Math.min(data.length,limit)+' 项':'此栏目没有匹配项。可清空搜索或查看全部特征。');
+ $('list').replaceChildren();
+ for(const v of data.slice(0,limit)){
+  const el=make('article'),k=v.id, pair=make('dl');
+  if(tab<=1){
+   el.append(make('small','特征 '+k+'　/　'+v.domain));const line=make('label'),cb=make('input');cb.type='checkbox';cb.checked=selected.has(k);cb.value=k;
+   cb.onchange=()=>{cb.checked?selected.add(k):selected.delete(k);describe();$('message').textContent='已选 '+selected.size+' 条检查项'};
+   const name=make('strong',v.name);line.append(cb,name);el.append(line);
+   pair.append(dlPair('读图',v.observe),dlPair('表达',v.represent),dlPair('验收',v.verify));el.append(pair);
+  }else{
+   el.append(make('small',cat[k[0]]+' '+k+'　/　'+v.scope),make('h3',v.name));
+   pair.append(dlPair('例子',v.examples),dlPair('误判风险',v.risks),dlPair('检查',v.tests));el.append(pair);
+   const use=make('button','加入当前检查单　→');use.onclick=()=>{if(k[0]==='S')scene.value=k;else if(k[0]==='O')objects.add(k);else change.value=k;custom();$('top').scrollIntoView()};el.append(use)
+  }
+  $('list').append(el)
+ }
+ $('more').hidden=limit>=data.length;describe();
+}
+tabButtons.forEach((b,i)=>b.onclick=()=>switchTab(i));
+search.oninput=domain.onchange=()=>{limit=9;render()};$('more').onclick=()=>{limit+=16;render()};
+$('clear').onclick=()=>choose(-1);
+$('browse').onclick=()=>switchTab(1);
+$('edit').onclick=()=>{switchTab(0);$('library').scrollIntoView()};
+$('download').onclick=()=>{
+ const rows=['# '+$('subject').textContent,'','用途　'+state(),...keys().map(k=>'- '+label(k)),'','输入版本 ____　实例与区域 ____　机位与有效时间 ____','目标尺寸与容差 ____　必须保留 ____　允许简化 ____',''];
+ if(current>=0)rows.push('以下为示例证据和检查方法。迁移到其他对象时须替换证据。','');
+ for(const [k,v] of cardRows)rows.push('**'+k+'**　'+v,'');
+ for(const k of selected){
+  const v=f[k];rows.push('## 特征 '+k+'　'+v.name,'','- 读图　'+v.observe,'- 表达　'+v.represent,'- 验收　'+v.verify,'- 证据编号与区域 ____　可信来源 ____　替代解释 ____','- 预期及保护项 ____　观测结果 ____　首次偏离环节 ____','- 判定 ____　可填通过、未通过、未定、不适用。禁止将空值视为通过。','');
+ }
+ rows.push('本次结论 ____　有效范围 ____　仍需补证 ____');
+ const u=URL.createObjectURL(new Blob(['\uFEFF'+rows.join('\n')],{type:'text/markdown;charset=utf-8'})),a=make('a');a.href=u;a.download='检查单-'+$('subject').textContent.slice(0,32)+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);text($('message'),'已生成 '+selected.size+' 条本地检查项。');
+};choose(0)
+</script></html>

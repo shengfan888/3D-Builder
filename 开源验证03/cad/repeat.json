@@ -1,0 +1,53 @@
+{
+  "utc": "20261212T034052_838973Z",
+  "files": {
+    "browser.csv": {
+      "sha256": "552c69d87a722b621c164851a39adc02f259267d8392c231b76a5935487ba7b1",
+      "new_sha256": "552c69d87a722b621c164851a39adc02f259267d8392c231b76a5935487ba7b1",
+      "equal": true,
+      "match_except_step_header_date": true
+    },
+    "browser.json": {
+      "sha256": "2ca9a490fea4b90f572597b3a404a66733089bfed04e7f3ac208f8eaa76f0c70",
+      "new_sha256": "2ca9a490fea4b90f572597b3a404a66733089bfed04e7f3ac208f8eaa76f0c70",
+      "equal": true,
+      "match_except_step_header_date": true
+    },
+    "native.csv": {
+      "sha256": "e25455fff078404e3cc0a6cb675702d12447ed230e9b855c709de3cd011c97f4",
+      "new_sha256": "e25455fff078404e3cc0a6cb675702d12447ed230e9b855c709de3cd011c97f4",
+      "equal": true,
+      "match_except_step_header_date": true
+    },
+    "plain.step": {
+      "sha256": "f8f6e433d0794a7b68aa0bdf64dde2573677a5493bb04cb8aed8d42e66589ee5",
+      "new_sha256": "ce52f4c2cc5f14270887c8bd247cdee11ac1c66a376d67ce1badf6b6fffeffb6",
+      "equal": false,
+      "match_except_step_header_date": true
+    },
+    "subnames.step": {
+      "sha256": "773064b050da4c50edfb1bb9cc9b6c95fff354d0137ba8d09cfb5910e665baa0",
+      "new_sha256": "ddbc3e4c81d8c18e40240e4707adec4ffa9cb8097a33797d1dc22e74fb526893",
+      "equal": false,
+      "match_except_step_header_date": true
+    },
+    "xde.step": {
+      "sha256": "52fa3fb72fa4038e9a99d037031e517f122f8e985000185fd9e81aea073e948e",
+      "new_sha256": "c4657f9434a364521af575173903ec890b52d52f3c818b5a47a747eda22fb210",
+      "equal": false,
+      "match_except_step_header_date": true
+    },
+    "zones.json": {
+      "sha256": "4b57efd1fde360a6b317eb313829e2baf2d8e265c9ed54d83fae70d585078809",
+      "new_sha256": "4b57efd1fde360a6b317eb313829e2baf2d8e265c9ed54d83fae70d585078809",
+      "equal": true,
+      "match_except_step_header_date": true
+    }
+  },
+  "checks": {
+    "native": true,
+    "web": true,
+    "color": true,
+    "positions": true
+  }
+}

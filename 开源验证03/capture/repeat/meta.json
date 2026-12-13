@@ -1,0 +1,22 @@
+{
+  "输入摘要": {
+    "real.db": "98daf144893910ecec7194674d512653aa3519cb89a30705f0eb42c3f64f37ad",
+    "control.db": "503597fb15f2eafd22808e0042c67c7f790a652ba206ccfbbf4c38db69e926e6",
+    "run.py": "d50511d18fb7ac1239b864c34c2e420a5316db3dc4a6fb023e5dc5a98f518e21"
+  },
+  "前批未改": true,
+  "脚本": "2fddb1fd5ff6d9e7a9957e6ff67b504dae961556f193b6fea27d217112c04a7e",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "pycolmap": "4.2.1",
+  "opencv": "5.1.0",
+  "种子": 4172,
+  "合成正控": [
+    [
+      4,
+      300,
+      300
+    ]
+  ],
+  "已跑条件": 12
+}

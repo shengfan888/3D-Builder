@@ -1,0 +1,30 @@
+[
+  {
+    "width": 1440,
+    "height": 980,
+    "isolated": true,
+    "offline": true,
+    "errors": [],
+    "view": "159.0.8154.58",
+    "cases": 11,
+    "entryAndUseSwitches": 240,
+    "special": 11,
+    "download": true,
+    "addRemove": true,
+    "search": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "isolated": true,
+    "offline": true,
+    "errors": [],
+    "view": "159.0.8154.58",
+    "cases": 11,
+    "entryAndUseSwitches": 240,
+    "special": 11,
+    "download": true,
+    "addRemove": true,
+    "search": true
+  }
+]

@@ -1,0 +1,328 @@
+{
+  "env": {
+    "browser": "159.0.8154.58",
+    "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "args": [
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--disable-background-networking"
+    ],
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "three": "187"
+  },
+  "runs": [
+    {
+      "name": "flat",
+      "type": "MeshStandardMaterial",
+      "transmission": 0,
+      "ior": null,
+      "opacity": 1,
+      "transparent": false,
+      "hasTexture": false,
+      "colors": [
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ],
+        [
+          69,
+          108,
+          237
+        ]
+      ],
+      "labels": "BBBBBBBBBBBBBBBB",
+      "ref": "BBBBBBBBBBBBBBBB",
+      "matches": 16
+    },
+    {
+      "name": "direct_procedural",
+      "type": "MeshStandardMaterial",
+      "transmission": 0,
+      "ior": null,
+      "opacity": 1,
+      "transparent": false,
+      "hasTexture": false,
+      "colors": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "labels": "????????????????",
+      "ref": "BRBRRBRBBRBRRBRB",
+      "matches": 0
+    },
+    {
+      "name": "baked_texture",
+      "type": "MeshStandardMaterial",
+      "transmission": 0,
+      "ior": null,
+      "opacity": 1,
+      "transparent": false,
+      "hasTexture": true,
+      "colors": [
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          47,
+          87,
+          227
+        ],
+        [
+          233,
+          78,
+          38
+        ],
+        [
+          47,
+          87,
+          227
+        ]
+      ],
+      "labels": "BRBRRBRBBRBRRBRB",
+      "ref": "BRBRRBRBBRBRRBRB",
+      "matches": 16
+    },
+    {
+      "name": "glass_node",
+      "type": "MeshStandardMaterial",
+      "transmission": 0,
+      "ior": null,
+      "opacity": 1,
+      "transparent": false,
+      "hasTexture": false,
+      "colors": []
+    },
+    {
+      "name": "principled_transmission",
+      "type": "MeshPhysicalMaterial",
+      "transmission": 1,
+      "ior": 1.4600000381469727,
+      "opacity": 1,
+      "transparent": false,
+      "hasTexture": false,
+      "colors": []
+    },
+    {
+      "name": "alpha_only",
+      "type": "MeshStandardMaterial",
+      "transmission": 0,
+      "ior": null,
+      "opacity": 0.30000001192092896,
+      "transparent": true,
+      "hasTexture": false,
+      "colors": []
+    }
+  ]
+}

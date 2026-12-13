@@ -1,0 +1,82 @@
+[
+  {
+    "tag": "apply0_sel0_props0",
+    "export_apply": false,
+    "use_selection": false,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 81072
+  },
+  {
+    "tag": "full",
+    "export_apply": false,
+    "use_selection": false,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 81184
+  },
+  {
+    "tag": "apply0_sel1_props0",
+    "export_apply": false,
+    "use_selection": true,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 2040
+  },
+  {
+    "tag": "apply0_sel1_props1",
+    "export_apply": false,
+    "use_selection": true,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 2068
+  },
+  {
+    "tag": "apply1_sel0_props0",
+    "export_apply": true,
+    "use_selection": false,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 94592
+  },
+  {
+    "tag": "applied",
+    "export_apply": true,
+    "use_selection": false,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 94704
+  },
+  {
+    "tag": "apply1_sel1_props0",
+    "export_apply": true,
+    "use_selection": true,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 15556
+  },
+  {
+    "tag": "selected",
+    "export_apply": true,
+    "use_selection": true,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 15588
+  }
+]

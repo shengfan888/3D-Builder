@@ -1,0 +1,26 @@
+{
+  "id": "Cap-F71",
+  "zones": [
+    {
+      "name": "zone-side",
+      "z_bounds_mm": [
+        0.0,
+        15.0
+      ]
+    },
+    {
+      "name": "zone-top",
+      "z_bounds_mm": [
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "name": "zone-bottom",
+      "z_bounds_mm": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

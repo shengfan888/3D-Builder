@@ -1,0 +1,7 @@
+{
+  "dataset": "P",
+  "url": "https://api.github.com/repos/daerduoCarey/partnet_dataset/contents/stats/after_merging_label_ids",
+  "rows": 98,
+  "sha256": "a508acfb95c55340d9d7d9ccf161e3afda7bb58ec52b391c2304704d432a046e",
+  "names_sha256": "a4c066900175ea24afd61c27b6f83c8d89080d61a3397802d7e5e1b2d0c33e49"
+}

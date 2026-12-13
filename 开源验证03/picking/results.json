@@ -1,0 +1,407 @@
+{
+  "node": "v24.21.0",
+  "three": "187",
+  "gltfpack": "1.3.0",
+  "mask": {
+    "bytes": 120844,
+    "sha256": "d4191a5eac22f38188d4c2fed70fa2e6a3967a51c0caa9b954c400443a16addf",
+    "pillow": "13.0.0",
+    "width": 128,
+    "height": 128,
+    "cutoff": 0.5,
+    "rows": [
+      {
+        "x": 0.52,
+        "y": 0,
+        "expected": "Card",
+        "first": "Card",
+        "alpha": 255,
+        "filtered": "Card"
+      },
+      {
+        "x": -0.52,
+        "y": 0,
+        "expected": "Card",
+        "first": "Card",
+        "alpha": 255,
+        "filtered": "Card"
+      },
+      {
+        "x": 0,
+        "y": 0.52,
+        "expected": "Card",
+        "first": "Card",
+        "alpha": 255,
+        "filtered": "Card"
+      },
+      {
+        "x": 0,
+        "y": -0.52,
+        "expected": "Card",
+        "first": "Card",
+        "alpha": 255,
+        "filtered": "Card"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "expected": "Back",
+        "first": "Card",
+        "alpha": 0,
+        "filtered": "Back"
+      },
+      {
+        "x": 0.84,
+        "y": 0,
+        "expected": "Back",
+        "first": "Card",
+        "alpha": 0,
+        "filtered": "Back"
+      }
+    ]
+  },
+  "repack": [
+    {
+      "key": "ab",
+      "before": {
+        "bytes": 212916,
+        "sha256": "5eb5183e6339a76d6a9ab4bd556bf1d0d00767b01f12e555599100a2ed29f5b0",
+        "batches": [
+          {
+            "name": "group_0",
+            "attributes": [
+              "TRANSLATION"
+            ]
+          },
+          {
+            "name": "group_1",
+            "attributes": [
+              "TRANSLATION",
+              "_ID"
+            ]
+          },
+          {
+            "name": "group_2",
+            "attributes": [
+              "TRANSLATION"
+            ]
+          }
+        ],
+        "hits": [
+          {
+            "x": -1.1,
+            "object": "group_1",
+            "material": "Paint",
+            "slot": 0,
+            "id": 101,
+            "z": 0.45000001788139343
+          },
+          {
+            "x": 1.1,
+            "object": "group_1",
+            "material": "Paint",
+            "slot": 1,
+            "id": 202,
+            "z": 0.45000001788139343
+          }
+        ]
+      },
+      "after": [
+        {
+          "args": [
+            "-i",
+            "../runtime/samples/ab.glb",
+            "-o",
+            "ab-plain.glb",
+            "-kn",
+            "-km",
+            "-ke",
+            "-kv"
+          ],
+          "status": 0,
+          "stdout": "Warning: ignoring custom instance attribute _ID in node 1",
+          "stderr": "",
+          "bytes": 38772,
+          "sha256": "5a7d2614611dbf93712567f2a030b1b78f87042a66733782f8cf711770ea40be",
+          "batches": [
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            }
+          ],
+          "hits": [
+            {
+              "x": -1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 0,
+              "id": null,
+              "z": 0.4499480942467921
+            },
+            {
+              "x": 1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 1,
+              "id": null,
+              "z": 0.4499480942467931
+            }
+          ]
+        },
+        {
+          "args": [
+            "-i",
+            "../runtime/samples/ab.glb",
+            "-o",
+            "ab-cc.glb",
+            "-kn",
+            "-km",
+            "-ke",
+            "-kv",
+            "-cc"
+          ],
+          "status": 0,
+          "stdout": "Warning: ignoring custom instance attribute _ID in node 1",
+          "stderr": "",
+          "bytes": 16172,
+          "sha256": "e5310e48b871c1f53c36cad5d198feeeb63a13830a8780e4f291d7db7de1596f",
+          "batches": [
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            }
+          ],
+          "hits": [
+            {
+              "x": -1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 0,
+              "id": null,
+              "z": 0.44993962347507477
+            },
+            {
+              "x": 1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 1,
+              "id": null,
+              "z": 0.44993962347507477
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ba",
+      "before": {
+        "bytes": 212916,
+        "sha256": "42245cd22603704935b669d687a4101260c8cd3e5b53cead77b4884ee75b7696",
+        "batches": [
+          {
+            "name": "group_0",
+            "attributes": [
+              "TRANSLATION"
+            ]
+          },
+          {
+            "name": "group_1",
+            "attributes": [
+              "TRANSLATION",
+              "_ID"
+            ]
+          },
+          {
+            "name": "group_2",
+            "attributes": [
+              "TRANSLATION"
+            ]
+          }
+        ],
+        "hits": [
+          {
+            "x": -1.1,
+            "object": "group_1",
+            "material": "Paint",
+            "slot": 1,
+            "id": 101,
+            "z": 0.45000001788139343
+          },
+          {
+            "x": 1.1,
+            "object": "group_1",
+            "material": "Paint",
+            "slot": 0,
+            "id": 202,
+            "z": 0.45000001788139343
+          }
+        ]
+      },
+      "after": [
+        {
+          "args": [
+            "-i",
+            "../runtime/samples/ba.glb",
+            "-o",
+            "ba-plain.glb",
+            "-kn",
+            "-km",
+            "-ke",
+            "-kv"
+          ],
+          "status": 0,
+          "stdout": "Warning: ignoring custom instance attribute _ID in node 1",
+          "stderr": "",
+          "bytes": 38772,
+          "sha256": "754253a430ee92e8b4ceb69a29fdd3ce8010ccec47325fbea78b6d88023055e8",
+          "batches": [
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            }
+          ],
+          "hits": [
+            {
+              "x": -1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 1,
+              "id": null,
+              "z": 0.4499480942467921
+            },
+            {
+              "x": 1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 0,
+              "id": null,
+              "z": 0.4499480942467931
+            }
+          ]
+        },
+        {
+          "args": [
+            "-i",
+            "../runtime/samples/ba.glb",
+            "-o",
+            "ba-cc.glb",
+            "-kn",
+            "-km",
+            "-ke",
+            "-kv",
+            "-cc"
+          ],
+          "status": 0,
+          "stdout": "Warning: ignoring custom instance attribute _ID in node 1",
+          "stderr": "",
+          "bytes": 16172,
+          "sha256": "995992e25cae1de031e0b306b3d28ebb4311e1ceff41f88f4817eee4f6d10a4e",
+          "batches": [
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            },
+            {
+              "name": null,
+              "attributes": [
+                "TRANSLATION",
+                "ROTATION",
+                "SCALE"
+              ]
+            }
+          ],
+          "hits": [
+            {
+              "x": -1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 1,
+              "id": null,
+              "z": 0.44993962347507477
+            },
+            {
+              "x": 1.1,
+              "object": "mesh_1",
+              "material": "Paint",
+              "slot": 0,
+              "id": null,
+              "z": 0.44993962347507477
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

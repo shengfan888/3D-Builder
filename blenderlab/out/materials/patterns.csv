@@ -1,0 +1,4 @@
+﻿name,status,has_texture,matches,n,max_delta
+flat,['FINISHED'],False,16,16,0.0
+direct_procedural,['FINISHED'],False,0,16,0.8352999999999999
+baked_texture,['FINISHED'],True,16,16,0.015699999999999936

@@ -1,0 +1,9 @@
+tag,export_apply,use_selection,export_extras,n_bytes,errors,warnings,loaded,triangles,central_open,grooves,dots,hotspot,extras,accepted,hash
+apply0_sel0_props0,false,false,false,81072,0,0,true,1068,false,0,2,true,false,false,54c1817c269846cadcbc8641cb660418174f699dd9736b0253851bae8dce4802
+full,false,false,true,81184,0,0,true,1068,false,0,2,true,true,false,1a10ea395b28bc8961ea5a3bff545b001ecdcc3c795dfe25ae7ed397fe44d89e
+apply0_sel1_props0,false,true,false,2040,0,0,true,12,false,0,0,false,false,false,3862b4b65bfc7dd48c6570b6d56e62a7574e59f9e63b7b2b960023d3b5a10f1e
+apply0_sel1_props1,false,true,true,2068,0,0,true,12,false,0,0,false,true,false,84dfe6a7239ad24f9a127c36fbbe6104453ce1c2d0d0b95f5d0d08d75ec6dd5e
+apply1_sel0_props0,true,false,false,94592,0,0,true,1324,true,3,2,true,false,false,a95202cf1c6c98419c0c2d3131b7654fbacd9ca077fa5f7d9ae2dd1bf4831ed0
+applied,true,false,true,94704,0,0,true,1324,true,3,2,true,true,true,4c7efe75d2e883212cb4c8a10e99dbd3209e836b1861faeb1b3af8101e8364cb
+apply1_sel1_props0,true,true,false,15556,0,0,true,268,true,3,0,false,false,false,12ddde6c3d3b586f69d3cd032358bf6ac22ac29aa9c87a6912a18f6b74d1b29f
+selected,true,true,true,15588,0,0,true,268,true,3,0,false,true,false,0fa0e4a5bc69748bcb67820e0ef0a93fc5a810caec329cb0a969300bc2ed06d9

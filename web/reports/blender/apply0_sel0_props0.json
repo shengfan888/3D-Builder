@@ -1,0 +1,323 @@
+{
+  "tag": "apply0_sel0_props0",
+  "export_apply": false,
+  "use_selection": false,
+  "export_extras": false,
+  "return_code": [
+    "FINISHED"
+  ],
+  "n_bytes": 81072,
+  "file": "../blenderlab/out/apply0_sel0_props0.glb",
+  "errors": 0,
+  "warnings": 0,
+  "hash": "54c1817c269846cadcbc8641cb660418174f699dd9736b0253851bae8dce4802",
+  "loaded": true,
+  "empty": false,
+  "checks": {
+    "Sole": 1,
+    "TwinDot_L": 1,
+    "TwinDot_R": 1,
+    "Hotspot": 1
+  },
+  "soleId": null,
+  "centerBlocked": true,
+  "probes": [
+    {
+      "x": 0,
+      "y": 0,
+      "hits": [
+        [
+          0,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0,
+          0,
+          -0.10999999940395355
+        ],
+        [
+          0,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.0800000011920929,
+      "y": 0,
+      "hits": [
+        [
+          0.0800000011920929,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.0800000011920929,
+          0,
+          -0.10999999940395311
+        ]
+      ]
+    },
+    {
+      "x": 0.20000000298023224,
+      "y": 0,
+      "hits": [
+        [
+          0.20000000298023224,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.20000000298023224,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.3200000047683716,
+      "y": 0,
+      "hits": [
+        [
+          0.3200000047683716,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.3200000047683716,
+          0,
+          -0.109999999403954
+        ]
+      ]
+    },
+    {
+      "x": 0.48000000715255736,
+      "y": 0,
+      "hits": [
+        [
+          0.48000000715255736,
+          0,
+          0.10999999940395377
+        ],
+        [
+          0.48000000715255736,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.6400000095367432,
+      "y": 0,
+      "hits": [
+        [
+          0.6400000095367432,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.6400000095367432,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.9600000143051147,
+      "y": 0,
+      "hits": []
+    }
+  ],
+  "visibleNodes": [
+    {
+      "name": "Scene",
+      "type": "Group",
+      "mesh": false,
+      "world": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Sole",
+      "type": "Mesh",
+      "mesh": true,
+      "world": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TwinDot_L",
+      "type": "Mesh",
+      "mesh": true,
+      "world": [
+        -0.38999998569488525,
+        -0.11999999731779099,
+        0.11299999803304672
+      ]
+    },
+    {
+      "name": "TwinDot_R",
+      "type": "Mesh",
+      "mesh": true,
+      "world": [
+        -0.38999998569488525,
+        0.11999999731779099,
+        0.11299999803304672
+      ]
+    },
+    {
+      "name": "Hotspot",
+      "type": "Object3D",
+      "mesh": false,
+      "world": [
+        -0.38999998569488525,
+        0,
+        0.2199999988079071
+      ]
+    }
+  ],
+  "bounds": [
+    [
+      -0.800000011920929,
+      -0.550000011920929,
+      -0.10999999940395355
+    ],
+    [
+      0.800000011920929,
+      0.550000011920929,
+      0.18800000101327896
+    ]
+  ],
+  "calls": 3,
+  "triangles": 1068,
+  "border_z": 0.10999999940395355,
+  "center_z": 0.10999999940395355,
+  "groove_z": [
+    0.10999999940395355,
+    0.10999999940395355,
+    0.10999999940395377
+  ],
+  "central_open": false,
+  "grooves": 0,
+  "dots": 2,
+  "hotspot": true,
+  "extras": false,
+  "accepted": false,
+  "scene_center": [
+    {
+      "name": "Sole",
+      "z": 0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": 0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    }
+  ],
+  "scene_slot": [
+    {
+      "name": "Sole",
+      "z": 0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    }
+  ],
+  "meta": {
+    "file": "../blenderlab/out/apply0_sel0_props0.glb",
+    "hash": "54c1817c269846cadcbc8641cb660418174f699dd9736b0253851bae8dce4802",
+    "bytes": 81072,
+    "gzip": 18099,
+    "nodes": 4,
+    "meshes": 3,
+    "required": [],
+    "names": [
+      "Sole",
+      "TwinDot_L",
+      "TwinDot_R",
+      "Hotspot"
+    ],
+    "extras": [],
+    "validator": {
+      "uri": "../blenderlab/out/apply0_sel0_props0.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatedAt": "2026-12-12T02:08:08.724Z",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 4,
+        "numHints": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "NODE_EMPTY",
+            "message": "Empty node encountered.",
+            "severity": 2,
+            "pointer": "/nodes/3"
+          }
+        ],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "Khronos glTF Blender I/O v4.5.49",
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 77832
+          }
+        ],
+        "animationCount": 0,
+        "materialCount": 2,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 3,
+        "totalVertexCount": 2232,
+        "totalTriangleCount": 1068,
+        "maxUVs": 1,
+        "maxInfluences": 0,
+        "maxAttributes": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "tag": "apply1_sel1_props0",
+  "export_apply": true,
+  "use_selection": true,
+  "export_extras": false,
+  "return_code": [
+    "FINISHED"
+  ],
+  "n_bytes": 15556,
+  "file": "../blenderlab/out/apply1_sel1_props0.glb",
+  "errors": 0,
+  "warnings": 0,
+  "hash": "12ddde6c3d3b586f69d3cd032358bf6ac22ac29aa9c87a6912a18f6b74d1b29f",
+  "loaded": true,
+  "empty": false,
+  "checks": {
+    "Sole": 1,
+    "TwinDot_L": 0,
+    "TwinDot_R": 0,
+    "Hotspot": 0
+  },
+  "soleId": null,
+  "centerBlocked": false,
+  "probes": [
+    {
+      "x": 0,
+      "y": 0,
+      "hits": []
+    },
+    {
+      "x": 0.0800000011920929,
+      "y": 0,
+      "hits": []
+    },
+    {
+      "x": 0.20000000298023224,
+      "y": 0,
+      "hits": [
+        [
+          0.20000000298023224,
+          0,
+          0.06999999284744263
+        ],
+        [
+          0.20000000298023224,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.3200000047683716,
+      "y": 0,
+      "hits": [
+        [
+          0.3200000047683716,
+          0,
+          0.06999999284744263
+        ],
+        [
+          0.3200000047683716,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.48000000715255736,
+      "y": 0,
+      "hits": [
+        [
+          0.48000000715255736,
+          0,
+          0.06999999284744263
+        ],
+        [
+          0.48000000715255736,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.6400000095367432,
+      "y": 0,
+      "hits": [
+        [
+          0.6400000095367432,
+          0,
+          0.10999999940395333
+        ],
+        [
+          0.6400000095367432,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.9600000143051147,
+      "y": 0,
+      "hits": []
+    }
+  ],
+  "visibleNodes": [
+    {
+      "name": "Scene",
+      "type": "Group",
+      "mesh": false,
+      "world": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Sole",
+      "type": "Mesh",
+      "mesh": true,
+      "world": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "bounds": [
+    [
+      -0.800000011920929,
+      -0.550000011920929,
+      -0.10999999940395355
+    ],
+    [
+      0.800000011920929,
+      0.550000011920929,
+      0.10999999940395355
+    ]
+  ],
+  "calls": 1,
+  "triangles": 268,
+  "border_z": 0.10999999940395333,
+  "center_z": null,
+  "groove_z": [
+    0.06999999284744263,
+    0.0699999928474424,
+    0.06999999284744263
+  ],
+  "central_open": true,
+  "grooves": 3,
+  "dots": 0,
+  "hotspot": false,
+  "extras": false,
+  "accepted": false,
+  "scene_center": [],
+  "scene_slot": [
+    {
+      "name": "Sole",
+      "z": 0.0699999928474424
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    }
+  ],
+  "meta": {
+    "file": "../blenderlab/out/apply1_sel1_props0.glb",
+    "hash": "12ddde6c3d3b586f69d3cd032358bf6ac22ac29aa9c87a6912a18f6b74d1b29f",
+    "bytes": 15556,
+    "gzip": 4568,
+    "nodes": 1,
+    "meshes": 1,
+    "required": [],
+    "names": [
+      "Sole"
+    ],
+    "extras": [],
+    "validator": {
+      "uri": "../blenderlab/out/apply1_sel1_props0.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatedAt": "2026-12-12T02:08:09.339Z",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 1,
+        "numHints": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          }
+        ],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "Khronos glTF Blender I/O v4.5.49",
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 14344
+          }
+        ],
+        "animationCount": 0,
+        "materialCount": 1,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 1,
+        "totalVertexCount": 398,
+        "totalTriangleCount": 268,
+        "maxUVs": 1,
+        "maxInfluences": 0,
+        "maxAttributes": 3
+      }
+    }
+  }
+}

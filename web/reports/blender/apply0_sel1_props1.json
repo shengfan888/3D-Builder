@@ -1,0 +1,277 @@
+{
+  "tag": "apply0_sel1_props1",
+  "export_apply": false,
+  "use_selection": true,
+  "export_extras": true,
+  "return_code": [
+    "FINISHED"
+  ],
+  "n_bytes": 2068,
+  "file": "../blenderlab/out/apply0_sel1_props1.glb",
+  "errors": 0,
+  "warnings": 0,
+  "hash": "84dfe6a7239ad24f9a127c36fbbe6104453ce1c2d0d0b95f5d0d08d75ec6dd5e",
+  "loaded": true,
+  "empty": false,
+  "checks": {
+    "Sole": 1,
+    "TwinDot_L": 0,
+    "TwinDot_R": 0,
+    "Hotspot": 0
+  },
+  "soleId": "sole-A",
+  "centerBlocked": true,
+  "probes": [
+    {
+      "x": 0,
+      "y": 0,
+      "hits": [
+        [
+          0,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0,
+          0,
+          -0.10999999940395355
+        ],
+        [
+          0,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.0800000011920929,
+      "y": 0,
+      "hits": [
+        [
+          0.0800000011920929,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.0800000011920929,
+          0,
+          -0.10999999940395311
+        ]
+      ]
+    },
+    {
+      "x": 0.20000000298023224,
+      "y": 0,
+      "hits": [
+        [
+          0.20000000298023224,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.20000000298023224,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.3200000047683716,
+      "y": 0,
+      "hits": [
+        [
+          0.3200000047683716,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.3200000047683716,
+          0,
+          -0.109999999403954
+        ]
+      ]
+    },
+    {
+      "x": 0.48000000715255736,
+      "y": 0,
+      "hits": [
+        [
+          0.48000000715255736,
+          0,
+          0.10999999940395377
+        ],
+        [
+          0.48000000715255736,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.6400000095367432,
+      "y": 0,
+      "hits": [
+        [
+          0.6400000095367432,
+          0,
+          0.10999999940395355
+        ],
+        [
+          0.6400000095367432,
+          0,
+          -0.10999999940395355
+        ]
+      ]
+    },
+    {
+      "x": 0.9600000143051147,
+      "y": 0,
+      "hits": []
+    }
+  ],
+  "visibleNodes": [
+    {
+      "name": "Scene",
+      "type": "Group",
+      "mesh": false,
+      "world": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Sole",
+      "type": "Mesh",
+      "mesh": true,
+      "part_id": "sole-A",
+      "world": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "bounds": [
+    [
+      -0.800000011920929,
+      -0.550000011920929,
+      -0.10999999940395355
+    ],
+    [
+      0.800000011920929,
+      0.550000011920929,
+      0.10999999940395355
+    ]
+  ],
+  "calls": 1,
+  "triangles": 12,
+  "border_z": 0.10999999940395355,
+  "center_z": 0.10999999940395355,
+  "groove_z": [
+    0.10999999940395355,
+    0.10999999940395355,
+    0.10999999940395377
+  ],
+  "central_open": false,
+  "grooves": 0,
+  "dots": 0,
+  "hotspot": false,
+  "extras": true,
+  "accepted": false,
+  "scene_center": [
+    {
+      "name": "Sole",
+      "z": 0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": 0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    }
+  ],
+  "scene_slot": [
+    {
+      "name": "Sole",
+      "z": 0.10999999940395355
+    },
+    {
+      "name": "Sole",
+      "z": -0.10999999940395355
+    }
+  ],
+  "meta": {
+    "file": "../blenderlab/out/apply0_sel1_props1.glb",
+    "hash": "84dfe6a7239ad24f9a127c36fbbe6104453ce1c2d0d0b95f5d0d08d75ec6dd5e",
+    "bytes": 2068,
+    "gzip": 778,
+    "nodes": 1,
+    "meshes": 1,
+    "required": [],
+    "names": [
+      "Sole"
+    ],
+    "extras": [
+      {
+        "part_id": "sole-A"
+      }
+    ],
+    "validator": {
+      "uri": "../blenderlab/out/apply0_sel1_props1.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatedAt": "2026-12-12T02:08:09.079Z",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 1,
+        "numHints": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          }
+        ],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "Khronos glTF Blender I/O v4.5.49",
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 840
+          }
+        ],
+        "animationCount": 0,
+        "materialCount": 1,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 1,
+        "totalVertexCount": 24,
+        "totalTriangleCount": 12,
+        "maxUVs": 1,
+        "maxInfluences": 0,
+        "maxAttributes": 3
+      }
+    }
+  }
+}

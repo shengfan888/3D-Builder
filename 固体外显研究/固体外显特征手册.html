@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN" data-dir="graphite" data-theme="light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>固体外显特征手册 · 读图与验收</title>
+<style>
+/* base.css —— 与方向无关的尺度。任何方向都先引入本文件，再引入一个方向文件。
+ * 规则：组件里只引用变量，不手写数值。这里没有的尺寸，说明不该出现。 */
+
+/* 字体：Latin 可变字体随 skill 自带（OFL-1.1），中文走系统字体栈，见各方向的 --font-* */
+
+
+
+
+
+
+
+
+
+:root {
+  /* 中文字体栈：接在每个方向的 Latin 字体后面 */
+  --cjk-sans: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --cjk-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+
+  /* 间距：4px 基准。组内 4–8，组间 12–24，区块 32–64，版块 80–128 */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px; --sp-5: 20px; --sp-6: 24px;
+  --sp-8: 32px; --sp-10: 40px; --sp-12: 48px; --sp-16: 64px; --sp-20: 80px; --sp-24: 96px; --sp-32: 128px;
+
+  /* 字号：界面用前 9 级；展示字号只给落地页和大数字 */
+  --fs-2xs: 11px; --fs-xs: 12px; --fs-sm: 13px; --fs-md: 14px; --fs-lg: 16px;
+  --fs-xl: 18px;  --fs-2xl: 22px; --fs-3xl: 28px; --fs-4xl: 36px;
+  --fs-display-s: clamp(34px, 4.2vw, 52px);
+  --fs-display-m: clamp(42px, 6.4vw, 84px);
+  --fs-display-l: clamp(52px, 9.6vw, 136px);
+
+  /* 字重：界面只用 400 / 500 / 600。中文字体缺 500 时会落到 400，所以层级不能只靠 500 */
+  --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700;
+
+  /* 行高 */
+  --lh-flat: 1; --lh-tight: 1.2; --lh-snug: 1.4; --lh-normal: 1.55; --lh-loose: 1.75;
+
+  /* 动效：出现用 ease-out，离开更短，实体（开关、抽屉、拖拽）用弹簧 */
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-in: cubic-bezier(.6, 0, .85, .2);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --spring: linear(0, 0.012 1.6%, 0.046 3.5%, 0.111 5.8%, 0.233 9.2%, 0.491 16%, 0.619 19.8%, 0.721 23.4%, 0.803 27%, 0.87 30.8%, 0.924 35.1%, 0.965 40%, 0.992 46%, 1.007 54.4%, 1.005 75.3%, 1);
+  --spring-bouncy: linear(0, 0.011 1.3%, 0.042 2.7%, 0.099 4.3%, 0.19 6.3%, 0.354 9.3%, 0.617 14%, 0.755 16.8%, 0.86 19.3%, 0.945 21.8%, 1.01 24.2%, 1.059 26.9%, 1.091 29.7%, 1.106 32.9%, 1.103 37%, 1.069 43.6%, 1.017 53.2%, 0.994 60.8%, 0.989 70.8%, 1);
+  --t-instant: 80ms;  /* 按下、悬停变色 */
+  --t-fast: 140ms;    /* 菜单、提示、勾选 */
+  --t-base: 220ms;    /* 弹窗、标签指示器、展开 */
+  --t-slow: 360ms;    /* 抽屉、页面级转场 */
+  --t-spring: 460ms;  /* 配 --spring */
+  --t-bouncy: 640ms;  /* 配 --spring-bouncy */
+  /* 叙事时长：只给体验型、说服型页面的手法（fx.css），操作型界面不用 */
+  --t-scene: 800ms;   /* 进场、逐行升起、翻面、换场 */
+  --t-develop: 1600ms; /* 显影、图片退后、数字翻牌 */
+  /* 动效性格：东西"怎么出现"。每个方向文件都会改写这九个值，这里是不写方向时的默认（和瓷一样）。
+     手法只读这些变量，所以同一个"进场显现"在版式下是一刀裁出、在宣下是墨慢慢晕开、在果冻下是掉进来弹一下。 */
+  --m-shift: 8px;            /* 出现前往下偏多少 */
+  --m-scale: 1;              /* 出现前的缩放 */
+  --m-filter: none;          /* 出现前的滤镜：模糊、过曝 */
+  --m-clip: inset(-40px);    /* 出现前的裁切；-40px 是"不裁"，留出阴影的位置 */
+  --m-fade: 0;               /* 出现前的不透明度：1 表示不淡入，只靠裁切出现 */
+  --m-curve: var(--ease-out);
+  --m-time: .9;              /* 叙事时长的倍率 */
+  --m-gap: 40ms;             /* 一组里每个元素错开多久 */
+  --m-pause: 0ms;            /* 每三个一组，组间多停多久 */
+  /* 交互时间：反馈什么时候出现、停多久（规格见 references/interaction.md）。不是动效时长，减弱动效时不变 */
+  --delay-loader: 300ms;     /* 不到 300ms 的操作什么都不显示 */
+  --hold-loader: 500ms;      /* 加载提示一旦出现，至少停 500ms，防闪 */
+  --hold-done: 1200ms;       /* "已保存""已复制"停留 */
+  --delay-intent: 120ms;     /* 悬停意图：停 120ms 才展开 */
+  --grace: 300ms;            /* 离开宽限：300ms 内回来不关 */
+  --delay-tip: 450ms;        /* 文字提示首次出现的延迟 */
+  --topbar-h: 56px;          /* 吸顶栏高度，给 scroll-padding 用；页头更高时改这里 */
+
+  /* 层级 */
+  --z-sticky: 10; --z-dropdown: 30; --z-overlay: 40; --z-modal: 50; --z-toast: 60; --z-tooltip: 70;
+
+  /* 密度：默认"标准"。后台首选 compact，触屏和消费级用 comfortable */
+  --ctl-h-s: 28px; --ctl-h: 32px; --ctl-h-l: 40px; --ctl-h-xl: 48px;
+  --ctl-px: 12px; --row-h: 44px; --fs-base: var(--fs-md);
+
+  /* 滑块、开关上那颗小圆钮的影子（各方向通用） */
+  --shadow-thumb: 0 0 0 .5px oklch(0 0 0 / .1), 0 1px 3px oklch(0 0 0 / .24);
+
+  /* 胶囊圆角：方向可以把它改成 0（方角）或小圆角 */
+  --r-full: 999px;
+
+  /* 布局 */
+  --sidebar-w: 248px; --topbar-h: 52px; --measure: 68ch; --container: 1200px;
+}
+
+[data-density="compact"] {
+  --ctl-h-s: 24px; --ctl-h: 28px; --ctl-h-l: 36px; --ctl-px: 10px; --row-h: 36px; --fs-base: var(--fs-sm);
+}
+[data-density="comfortable"] {
+  --ctl-h-s: 32px; --ctl-h: 38px; --ctl-h-l: 46px; --ctl-px: 14px; --row-h: 52px; --fs-base: 15px;
+}
+@media (pointer: coarse) {
+  :root { --ctl-h-s: 36px; --ctl-h: 44px; --ctl-h-l: 48px; --row-h: 52px; }
+}
+
+/* 明暗：默认跟随系统；用 data-theme 强制。颜色变量都写成 light-dark(亮, 暗)，
+ * 所以给任意容器加 .scheme-dark 就能局部变暗（例如亮色页面里的暗色侧栏）。 */
+:root { color-scheme: light dark; }
+[data-theme="light"] { color-scheme: light; }
+[data-theme="dark"]  { color-scheme: dark; }
+
+/* 由方向变量推导出的语义色，方向文件不用重复写 */
+:root, [data-dir] {
+  --brand-soft: color-mix(in oklch, var(--brand) 11%, transparent);
+  --brand-line: color-mix(in oklch, var(--brand) 32%, transparent);
+  --ok-soft:     color-mix(in oklch, var(--ok) 11%, transparent);
+  --warn-soft:   color-mix(in oklch, var(--warn) 14%, transparent);
+  --danger-soft: color-mix(in oklch, var(--danger) 9%, transparent);
+  --info-soft:   color-mix(in oklch, var(--info) 10%, transparent);
+  --ok-text:     light-dark(oklch(from var(--ok) 0.42 c h),     oklch(from var(--ok) 0.82 c h));
+  --warn-text:   light-dark(oklch(from var(--warn) 0.46 c h),   oklch(from var(--warn) 0.84 c h));
+  --danger-text: light-dark(oklch(from var(--danger) 0.48 c h), oklch(from var(--danger) 0.8 c h));
+  --info-text:   light-dark(oklch(from var(--info) 0.44 c h),   oklch(from var(--info) 0.82 c h));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-instant: 0ms; --t-fast: 0ms; --t-base: 0ms; --t-slow: 0ms; --t-spring: 0ms; --t-bouncy: 0ms; --t-scene: 0ms; --t-develop: 0ms; }
+}
+/* 石墨 Graphite —— 冷静、精密、紧凑。
+ * 适用：SaaS 工作台、项目管理、开发者工具、AI 产品的操作界面。默认暗色、紧凑密度，支持亮色。
+ * 签名：发丝线代替阴影，表面只靠明度分层；主按钮反白；强调色只点在选中和焦点上；键帽提示随处可见。
+ * 改品牌色只改 --brand-h（色相 0–360）。 */
+[data-dir="graphite"] {
+  --brand-h: 277;
+
+  /* 1 底与面：暗色下"越高越亮"，每层只差一点点明度 */
+  --bg:        light-dark(oklch(0.985 0.002 270), oklch(0.145 0.006 270));
+  --bg-sunken: light-dark(oklch(0.962 0.003 270), oklch(0.118 0.006 270));
+  --surface:   light-dark(oklch(1 0 0),           oklch(0.178 0.007 270));
+  --surface-2: light-dark(oklch(0.975 0.003 270), oklch(0.205 0.008 270));
+  --overlay:   light-dark(oklch(1 0 0),           oklch(0.215 0.009 270));
+
+  /* 2 字与线 */
+  --text:   light-dark(oklch(0.2 0.008 270),  oklch(0.955 0.003 270));
+  --text-2: light-dark(oklch(0.45 0.01 270),  oklch(0.72 0.008 270));
+  --text-3: light-dark(oklch(0.54 0.01 270),  oklch(0.61 0.01 270));
+  --line:   light-dark(oklch(0.2 0.01 270 / .08), oklch(1 0 0 / .07));
+  --line-2: light-dark(oklch(0.2 0.01 270 / .14), oklch(1 0 0 / .12));
+  --fill:   light-dark(oklch(0.2 0.01 270 / .03), oklch(1 0 0 / .035));
+  --fill-2: light-dark(oklch(0.2 0.01 270 / .06), oklch(1 0 0 / .065));
+  --fill-3: light-dark(oklch(0.2 0.01 270 / .1),  oklch(1 0 0 / .11));
+
+  /* 3 强调与语义：强调色不做按钮底色，只用于选中、焦点、链接 */
+  --brand:      light-dark(oklch(0.52 0.2 var(--brand-h)),  oklch(0.7 0.16 var(--brand-h)));
+  --brand-fg:   light-dark(oklch(0.99 0 0),                 oklch(0.16 0.03 var(--brand-h)));
+  --brand-text: light-dark(oklch(0.46 0.19 var(--brand-h)), oklch(0.79 0.12 var(--brand-h)));
+  --ok: oklch(0.7 0.15 155); --warn: oklch(0.8 0.14 80); --danger: oklch(0.58 0.2 22); --info: oklch(0.68 0.13 235);
+  --focus: var(--brand);
+  --on: var(--brand); --on-fg: var(--brand-fg);
+  --inverse:    light-dark(oklch(0.2 0.008 270), oklch(0.955 0.003 270));
+  --inverse-fg: light-dark(oklch(0.985 0 0),     oklch(0.16 0.006 270));
+
+  /* 4 图表 */
+  --chart-1: var(--brand);
+  --chart-2: oklch(0.76 0.11 190);
+  --chart-3: oklch(0.81 0.13 80);
+  --chart-4: oklch(0.7 0.16 10);
+  --chart-5: oklch(0.76 0.14 150);
+  --chart-6: oklch(0.76 0.1 235);
+
+  /* 5 形：小圆角，越小越"工具" */
+  --r-xs: 3px; --r-s: 5px; --r-m: 6px; --r-l: 10px; --r-xl: 14px; --r-ctl: 6px;
+
+  /* 6 字 */
+  --font-ui: "Geist", var(--cjk-sans);
+  --font-display: "Geist", var(--cjk-sans);
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, var(--cjk-sans);
+  --display-weight: 500; --display-tracking: -0.045em;
+  --heading-weight: 600; --heading-tracking: -0.02em;
+  --icon-stroke: 1.5;
+
+  /* 7 层级：静止的面只有发丝环和顶部受光边，浮层才有影子 */
+  --hairline: light-dark(oklch(0.2 0.01 270 / .1), oklch(1 0 0 / .08));
+  --edge: light-dark(oklch(1 0 0 / 0),         oklch(1 0 0 / .05));
+  --sh-2: light-dark(oklch(0.2 0.02 270 / .1),  oklch(0 0 0 / .5));
+  --sh-3: light-dark(oklch(0.2 0.02 270 / .16), oklch(0 0 0 / .65));
+  --shadow-1: 0 0 0 1px var(--hairline), inset 0 1px 0 var(--edge);
+  --shadow-2: 0 0 0 1px var(--hairline), inset 0 1px 0 var(--edge), 0 4px 12px -2px var(--sh-2), 0 16px 40px -8px var(--sh-2);
+  --shadow-3: 0 0 0 1px var(--hairline), inset 0 1px 0 var(--edge), 0 8px 24px -4px var(--sh-2), 0 32px 80px -16px var(--sh-3);
+
+  /* 8 控件材质：平，但有一条受光边 */
+  --ctl-bg:       light-dark(oklch(1 0 0),           oklch(0.225 0.009 270));
+  --ctl-bg-hover: light-dark(oklch(0.968 0.003 270), oklch(0.26 0.01 270));
+  --ctl-shadow: 0 0 0 1px light-dark(oklch(0.2 0.01 270 / .14), oklch(1 0 0 / .09)), inset 0 1px 0 light-dark(oklch(1 0 0 / 0), oklch(1 0 0 / .05)), 0 1px 1px light-dark(oklch(0.2 0.01 270 / .05), oklch(0 0 0 / .3));
+  --ctl-shadow-active: 0 0 0 1px light-dark(oklch(0.2 0.01 270 / .18), oklch(1 0 0 / .09)), inset 0 1px 1px light-dark(oklch(0.2 0.01 270 / .1), oklch(0 0 0 / .35));
+  --primary-bg: light-dark(oklch(0.2 0.008 270), oklch(0.955 0.003 270));          /* 反白：暗色下白按钮，亮色下墨按钮 */
+  --primary-fg: light-dark(oklch(0.985 0 0),     oklch(0.16 0.006 270));
+  --solid-hover-l: .05;
+  --solid-sheen: none;
+  --input-bg: light-dark(oklch(1 0 0), oklch(0.155 0.006 270));
+  --input-shadow:       0 0 0 1px light-dark(oklch(0.2 0.01 270 / .14), oklch(1 0 0 / .1));
+  --input-shadow-hover: 0 0 0 1px light-dark(oklch(0.2 0.01 270 / .26), oklch(1 0 0 / .2));
+  --input-shadow-focus: 0 0 0 1px var(--brand), 0 0 0 3px color-mix(in oklch, var(--brand) 28%, transparent);
+  --press: scale(.98);
+
+  /* 9 壳与环境：壳透明，让顶部那一点环境光透出来 */
+  --shell-bg: transparent; --sheet-inset: 8px;
+  --chrome-bg: color-mix(in oklch, var(--surface) 82%, transparent); --chrome-filter: blur(12px);
+  --scrim: light-dark(oklch(0.2 0.01 270 / .28), oklch(0 0 0 / .6)); --scrim-filter: blur(2px);
+  --ambient: radial-gradient(ellipse 70% 46% at 50% -18%, light-dark(oklch(0.52 0.2 var(--brand-h) / .07), oklch(0.7 0.16 var(--brand-h) / .16)), transparent);
+
+  /* 组件级微调 */
+  --nav-on-bg: var(--fill-2); --nav-on-shadow: none;
+  --seg-on-bg: light-dark(oklch(1 0 0), oklch(0.27 0.01 270));
+  --seg-on-shadow: 0 0 0 1px var(--hairline), 0 1px 2px light-dark(oklch(0.2 0.01 270 / .08), oklch(0 0 0 / .3));
+  --table-head-bg: transparent;
+  --r-composer: 14px; --r-bulk: 10px; --r-nav: 12px;
+
+  /* 10 动效性格 —— 精密：像仪器读数，从左到右一格一格裁出来，不淡入 */
+  --m-shift: 0px; --m-scale: 1; --m-filter: none; --m-clip: inset(-40px 100% -40px -40px); --m-fade: 1;
+  --m-curve: steps(6, end); --m-time: .8; --m-gap: 24ms; --m-pause: 0ms;
+}
+
+/* 没写 data-theme 时本色是暗色；没写 data-density 时本色是紧凑 */
+[data-dir="graphite"]:not([data-theme]) { color-scheme: dark; }
+[data-dir="graphite"]:not([data-density]) {
+  --ctl-h-s: 24px; --ctl-h: 28px; --ctl-h-l: 36px; --ctl-px: 10px; --row-h: 38px; --fs-base: var(--fs-sm);
+}
+
+/* 签名：实心按钮很平，只有一条受光边；悬停时向背景色靠拢（白的变暗、墨的变亮） */
+[data-dir="graphite"] :is(.btn-primary, .btn-danger) {
+  --_shadow: inset 0 1px 0 oklch(1 0 0 / .14), inset 0 -1px 0 oklch(0 0 0 / .08), 0 1px 2px oklch(0 0 0 / .22);
+  --_shadow-active: inset 0 1px 2px oklch(0 0 0 / .3);
+}
+[data-dir="graphite"] .btn-primary { --_bg-hover: color-mix(in oklch, var(--_tone) 88%, var(--bg)); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  text-autospace: normal;                              /* 中英文之间自动留白 */
+  scrollbar-width: thin; scrollbar-color: var(--fill-3) transparent;
+}
+body {
+  margin: 0; min-height: 100dvh;
+  background-color: var(--bg); background-image: var(--ambient, none); background-repeat: no-repeat; background-attachment: fixed;
+  color: var(--text);
+  font: var(--fw-regular) var(--fs-base) / var(--lh-normal) var(--font-ui);
+  font-feature-settings: var(--font-features, normal);
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto; text-rendering: optimizeLegibility;
+  accent-color: var(--brand); caret-color: var(--brand);
+}
+/* 方向可以只作用在页面的一块上：<section data-dir="aurora">，这一块的字色、字体、明暗跟着换 */
+[data-dir] { color: var(--text); font-family: var(--font-ui); font-size: var(--fs-base); line-height: var(--lh-normal); }
+h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd { margin: 0; }
+h1, h2, h3, h4, h5, h6 { font-size: inherit; font-weight: inherit; text-wrap: balance; }
+p { text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; margin: 0; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+img, svg, video, canvas { display: block; max-width: 100%; }
+table { border-collapse: collapse; border-spacing: 0; }
+hr { border: 0; height: 1px; background: var(--line); margin: 0; }
+::selection { background: color-mix(in oklch, var(--brand) 26%, transparent); }
+::placeholder { color: var(--text-3); opacity: 1; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* 图标：统一 16px、1.6 描边、跟随文字颜色 */
+.i { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: var(--icon-stroke, 1.6); stroke-linecap: round; stroke-linejoin: round; }
+.i-sm { width: 14px; height: 14px; }
+.i-lg { width: 20px; height: 20px; }
+.i-xl { width: 24px; height: 24px; stroke-width: 1.5; }
+
+/* 文字 */
+.display { font-family: var(--font-display); font-size: var(--fs-display-m); font-weight: var(--display-weight); font-stretch: var(--display-stretch, 100%); line-height: var(--display-lh, 1.04); letter-spacing: var(--display-tracking); text-wrap: balance; }
+.display-s { font-size: var(--fs-display-s); line-height: 1.1; }
+.display-l { font-size: var(--fs-display-l); line-height: var(--display-lh-l, .98); }
+:lang(zh) .display { letter-spacing: max(var(--display-tracking), -0.02em); line-height: max(var(--display-lh, 1.04), 1.14); }
+.h1 { font-family: var(--font-display); font-size: var(--fs-3xl); font-weight: var(--heading-weight); font-stretch: var(--heading-stretch, 100%); letter-spacing: var(--heading-tracking); line-height: 1.2; }
+.h2 { font-family: var(--font-display); font-size: var(--fs-2xl); font-weight: var(--heading-weight); font-stretch: var(--heading-stretch, 100%); letter-spacing: var(--heading-tracking); line-height: 1.3; }
+.h3 { font-size: var(--fs-lg); font-weight: var(--fw-semibold); line-height: 1.4; }
+.h4 { font-size: var(--fs-md); font-weight: var(--fw-semibold); line-height: 1.4; }
+.lead { font-size: var(--fs-xl); line-height: 1.55; color: var(--text-2); }
+.small { font-size: var(--fs-xs); }
+.text-2 { color: var(--text-2); }
+.text-3 { color: var(--text-3); }
+.num { font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--font-mono); font-size: .93em; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.keep { white-space: nowrap; }   /* 护词：浏览器不认识中文的词，标题里"客服""关节"会被拆到两行，把它包起来 */
+[hidden]:not(.chat-jump) { display: none !important; }   /* 组件写了 display 也要能藏起来（撤销、折叠都靠它）；对话的"新内容"胶囊要淡出，单独处理 */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.link { color: var(--brand-text); text-decoration: underline; text-decoration-color: var(--brand-line); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: text-decoration-color var(--t-instant); }
+.link:hover { text-decoration-color: currentColor; }
+.mark { padding-inline: .14em; border-radius: var(--r-xs); background: var(--mark-bg, var(--brand-soft)); color: var(--mark-fg, inherit); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.vertical { writing-mode: vertical-rl; text-orientation: mixed; letter-spacing: .18em; }
+/* 流光边：一道光沿着边框走。只在方向打开 --beam-opacity 时可见，一屏最多用一处 */
+@property --beam-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.beam { position: relative; }
+.beam::after { content: ""; position: absolute; inset: 0; padding: 1px; border-radius: inherit; corner-shape: inherit; pointer-events: none; opacity: var(--beam-opacity, 0);
+  background: conic-gradient(from var(--beam-a), transparent 0 58%, var(--beam-1, var(--brand)) 76%, var(--beam-2, var(--chart-2)) 90%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: beam 5s linear infinite; }
+@keyframes beam { to { --beam-a: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .beam::after, .caret { animation: none; } }
+.scheme-dark { color-scheme: dark; color: var(--text); }
+.scheme-light { color-scheme: light; color: var(--text); }
+
+
+/* 2.1 按钮：材质由方向文件给（--ctl-* 与实心按钮规则），这里只定结构和状态 */
+.btn {
+  --_h: var(--ctl-h); --_bg: var(--ctl-bg); --_bg-hover: var(--ctl-bg-hover); --_fg: var(--text);
+  --_shadow: var(--ctl-shadow); --_shadow-active: var(--ctl-shadow-active); --_sheen: var(--ctl-sheen, none); --_filter: var(--ctl-filter, none);
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: none;
+  height: var(--_h); padding-inline: var(--ctl-px);
+  border-radius: var(--r-ctl); corner-shape: var(--corner-ctl, round);
+  background-color: var(--_bg); background-image: var(--_sheen); color: var(--_fg); box-shadow: var(--_shadow);
+  -webkit-backdrop-filter: var(--_filter); backdrop-filter: var(--_filter);
+  font-size: var(--fs-sm); font-weight: var(--btn-weight, var(--fw-medium)); line-height: 1; white-space: nowrap;
+  user-select: none; -webkit-user-select: none; touch-action: manipulation;
+  transition: background-color var(--t-instant), color var(--t-instant), box-shadow var(--t-fast) var(--ease-out), transform var(--t-instant) var(--ease-out), opacity var(--t-fast);
+}
+.btn:hover { background-color: var(--_bg-hover); }
+.btn:active { transform: var(--press, translateY(1px)); box-shadow: var(--_shadow-active); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.btn[aria-busy="true"] { pointer-events: none; }
+/* 实心：主按钮与危险按钮共用一套材质，色调由 --_tone 决定 */
+.btn-primary { --_tone: var(--primary-bg); --_fg: var(--primary-fg); }
+.btn-danger  { --_tone: var(--danger); --_fg: oklch(1 0 0); }
+.btn-primary, .btn-danger {
+  --_filter: none; --_bg: var(--_tone); --_bg-hover: oklch(from var(--_tone) calc(l + var(--solid-hover-l, .04)) c h);
+  --_sheen: var(--solid-sheen, none); --_shadow: var(--solid-shadow, none); --_shadow-active: var(--solid-shadow-active, none);
+}
+.btn-soft  { --_filter: none; --_bg: var(--brand-soft); --_bg-hover: color-mix(in oklch, var(--brand) 18%, transparent); --_fg: var(--brand-text); --_shadow: none; --_shadow-active: none; --_sheen: none; }
+.btn-ghost { --_filter: none; --_bg: transparent; --_bg-hover: var(--fill-2); --_fg: var(--text-2); --_shadow: none; --_shadow-active: none; --_sheen: none; }
+.btn-ghost:hover { color: var(--text); }
+.btn-sm { --_h: var(--ctl-h-s); padding-inline: calc(var(--ctl-px) - 2px); gap: 4px; font-size: var(--fs-xs); }
+.btn-lg { --_h: var(--ctl-h-l); padding-inline: calc(var(--ctl-px) + 4px); gap: 8px; font-size: var(--fs-md); }
+.btn-xl { --_h: var(--ctl-h-xl); padding-inline: calc(var(--ctl-px) + 10px); gap: 8px; font-size: var(--fs-lg); border-radius: var(--r-cta, var(--r-ctl)); }
+.btn-icon { width: var(--_h); padding: 0; }
+.btn-block { width: 100%; }
+.btn .i { opacity: .86; }
+.btn-arrow .i:last-child { transition: transform var(--t-base) var(--ease-out); }
+.btn-arrow:hover .i:last-child { transform: translateX(3px); }
+/* 按钮组 */
+.btn-group { display: inline-flex; isolation: isolate; }
+.btn-group > .btn { border-radius: 0; margin-left: -1px; }
+.btn-group > .btn:first-child { margin-left: 0; border-start-start-radius: var(--r-ctl); border-end-start-radius: var(--r-ctl); }
+.btn-group > .btn:last-child { border-start-end-radius: var(--r-ctl); border-end-end-radius: var(--r-ctl); }
+.btn-group > .btn:hover, .btn-group > .btn:focus-visible { z-index: 1; }
+/* 加载圈 */
+.spin { width: 14px; height: 14px; flex: none; border-radius: 50%; border: 1.6px solid color-mix(in oklch, currentColor 28%, transparent); border-top-color: currentColor; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(1turn); } }
+
+
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.label { font-size: var(--fs-sm); font-weight: var(--fw-medium); line-height: 1.4; }
+.label .req { color: var(--danger-text); margin-left: 2px; }
+.hint { font-size: var(--fs-xs); color: var(--text-2); line-height: 1.5; }
+.field-error { display: flex; align-items: center; gap: 4px; font-size: var(--fs-xs); color: var(--danger-text); line-height: 1.5; }
+
+/* 设置页分区：左边标题和说明，右边控件；分区之间一条发丝线 */
+.form-section { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: var(--sp-8); padding-block: var(--sp-8); border-bottom: 1px solid var(--line); }
+.form-section:last-of-type { border-bottom: 0; }
+.form-section-title { font-size: var(--fs-md); font-weight: var(--fw-semibold); }
+.form-section-desc { margin-top: var(--sp-1); font-size: var(--fs-sm); color: var(--text-2); }
+.form-fields { display: flex; flex-direction: column; gap: var(--sp-5); max-width: 520px; }
+@media (max-width: 860px) { .form-section { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); } }
+
+/* 3.1 输入框：<input class="input"> 或 <label class="input"><svg/><input/></label> */
+.input, .textarea, .select {
+  width: 100%; min-width: 0; height: var(--ctl-h); padding-inline: var(--input-px, 10px); border: 0; outline: 0;
+  border-radius: var(--r-input, var(--r-ctl)); corner-shape: var(--corner-ctl, round);
+  background-color: var(--input-bg); color: var(--text); box-shadow: var(--input-shadow);
+  -webkit-backdrop-filter: var(--ctl-filter, none); backdrop-filter: var(--ctl-filter, none);
+  font-size: var(--fs-sm); line-height: 1.4;
+  transition: box-shadow var(--t-fast) var(--ease-out), background-color var(--t-fast);
+}
+:is(.input, .textarea, .select):hover { box-shadow: var(--input-shadow-hover); }
+:is(.input, .textarea, .select):is(:focus, :focus-within) { box-shadow: var(--input-shadow-focus); }
+:is(.input, .textarea, .select)[aria-invalid="true"] { box-shadow: 0 0 0 1px var(--danger), 0 0 0 4px var(--danger-soft); }
+:is(.input, .textarea, .select):is(:disabled, [aria-disabled="true"]) { opacity: .5; pointer-events: none; }
+.input:where(label, div) { display: flex; align-items: center; gap: 8px; cursor: text; }
+.input:where(label, div) > input { all: unset; flex: 1; min-width: 0; height: 100%; }
+.input > .i { color: var(--text-3); }
+.input-sm { height: var(--ctl-h-s); font-size: var(--fs-xs); }
+.input-lg { height: var(--ctl-h-l); padding-inline: 14px; font-size: var(--fs-md); }
+.textarea { height: auto; min-height: 84px; padding-block: 8px; border-radius: min(var(--r-input, var(--r-ctl)), 16px); line-height: 1.55; resize: vertical; field-sizing: content; }
+.select { display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; text-align: start; cursor: pointer; }
+.select > .i:last-child { color: var(--text-3); }
+select.select { appearance: none; -webkit-appearance: none; padding-right: 30px; background-repeat: no-repeat; background-position: right 9px center; background-size: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a8f99' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 15 5 5 5-5'/%3E%3Cpath d='m7 9 5-5 5 5'/%3E%3C/svg%3E"); }
+
+/* 3.2 勾选、单选、开关 */
+.check, .radio {
+  appearance: none; -webkit-appearance: none; flex: none; position: relative; display: inline-grid; place-content: center;
+  width: 16px; height: 16px; margin: 0; vertical-align: -3px; cursor: pointer;
+  background-color: var(--input-bg); box-shadow: var(--input-shadow);
+  transition: background-color var(--t-instant), box-shadow var(--t-fast) var(--ease-out);
+}
+.check { border-radius: var(--r-xs); }
+.radio { border-radius: 50%; }
+:is(.check, .radio)::after { content: ""; position: absolute; inset: -5px; }                 /* 看起来 16px，可点区域 26px */
+:is(.check, .radio):hover { box-shadow: var(--input-shadow-hover); }
+.check::before { content: ""; width: 12px; height: 12px; background: var(--on-fg); clip-path: inset(0 100% 0 0); transition: clip-path var(--t-fast) var(--ease-out);
+  -webkit-mask: var(--_mark) center / contain no-repeat; mask: var(--_mark) center / contain no-repeat;
+  --_mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.6 6.3 5 8.6 9.4 3.6'/%3E%3C/svg%3E"); }
+.check:indeterminate::before { --_mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M3 6h6'/%3E%3C/svg%3E"); }
+.radio::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--on-fg); transform: scale(0); transition: transform var(--t-base) var(--spring); }
+:is(.check, .radio):is(:checked, :indeterminate) { background-color: var(--on); box-shadow: var(--on-shadow, inset 0 0 0 1px oklch(0 0 0 / .12)); }
+.check:is(:checked, :indeterminate)::before { clip-path: inset(0); }
+.radio:checked::before { transform: scale(1); }
+.switch {
+  appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 34px; height: 20px; margin: 0; cursor: pointer;
+  border-radius: var(--r-switch, var(--r-full)); background-color: var(--fill-3); box-shadow: var(--switch-shadow, inset 0 0 0 1px var(--line), inset 0 1px 2px oklch(0 0 0 / .06));
+  transition: background-color var(--t-fast);
+}
+.switch::before { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: inherit; background: var(--switch-thumb, oklch(1 0 0)); box-shadow: var(--shadow-thumb);
+  transition: transform var(--t-spring) var(--spring), width var(--t-fast) var(--ease-out); }
+.switch:checked { background-color: var(--on); }
+.switch:checked::before { transform: translateX(14px); background: var(--switch-thumb-on, var(--switch-thumb, oklch(1 0 0))); }
+.switch:active::before { width: 20px; }
+.switch:checked:active::before { transform: translateX(10px); }
+.option { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: var(--fs-sm); line-height: 1.4; }
+.option > :is(.check, .radio) { margin-top: 1px; }
+
+/* 3.3 分段控制：选中块用锚点定位滑动，无需 JS */
+.seg { position: relative; isolation: isolate; display: inline-flex; width: fit-content; max-width: 100%; padding: 2px; border-radius: var(--r-ctl); background: var(--seg-bg, var(--fill-2)); box-shadow: var(--seg-shadow, inset 0 0 0 1px var(--line)); anchor-scope: --seg; }
+.seg-item { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: calc(var(--ctl-h) - 4px); padding-inline: var(--ctl-px); border-radius: calc(var(--r-ctl) - 2px); color: var(--text-2); font-size: var(--fs-sm); font-weight: var(--fw-medium); line-height: 1; white-space: nowrap; cursor: pointer; transition: color var(--t-fast); }
+.seg-item:hover { color: var(--text); }
+.seg-item > input { position: absolute; opacity: 0; pointer-events: none; }
+.seg-item:is(:has(input:checked), [aria-selected="true"], [aria-pressed="true"]) { color: var(--seg-on-fg, var(--text)); anchor-name: --seg; }
+.seg::before { content: ""; position: absolute; z-index: 0; top: anchor(--seg top); bottom: anchor(--seg bottom); left: anchor(--seg left); right: anchor(--seg right); border-radius: calc(var(--r-ctl) - 2px); background: var(--seg-on-bg, var(--surface)); box-shadow: var(--seg-on-shadow, var(--shadow-1));
+  transition: left var(--t-spring) var(--spring), right var(--t-spring) var(--spring); }
+.seg:has(:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+@supports not (anchor-name: --a) {
+  .seg::before { display: none; }
+  .seg-item:is(:has(input:checked), [aria-selected="true"], [aria-pressed="true"]) { background: var(--seg-on-bg, var(--surface)); box-shadow: var(--seg-on-shadow, var(--shadow-1)); }
+}
+
+/* 3.4 滑块、筛选标签、上传、验证码 */
+.slider { --pct: 50%; appearance: none; -webkit-appearance: none; width: 100%; height: 18px; margin: 0; background: transparent; cursor: pointer; }
+.slider::-webkit-slider-runnable-track { height: 4px; border-radius: var(--r-full); background: linear-gradient(to right, var(--on) var(--pct), var(--fill-3) var(--pct)); }
+.slider::-moz-range-track { height: 4px; border-radius: var(--r-full); background: linear-gradient(to right, var(--on) var(--pct), var(--fill-3) var(--pct)); }
+.slider::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; margin-top: -6px; border-radius: 50%; background: oklch(1 0 0); box-shadow: var(--shadow-thumb); transition: transform var(--t-fast) var(--ease-out); }
+.slider::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 50%; background: oklch(1 0 0); box-shadow: var(--shadow-thumb); }
+.slider:active::-webkit-slider-thumb { transform: scale(1.18); }
+.chip { display: inline-flex; align-items: center; gap: 4px; height: 26px; padding-inline: 10px; border-radius: var(--r-chip, var(--r-full)); background: transparent; box-shadow: inset 0 0 0 1px var(--line-2); color: var(--text-2); font-size: var(--fs-xs); font-weight: var(--fw-medium); line-height: 1; white-space: nowrap; cursor: pointer; transition: background-color var(--t-instant), color var(--t-instant), box-shadow var(--t-fast); }
+.chip:hover { background: var(--fill); color: var(--text); }
+.chip > input { position: absolute; opacity: 0; pointer-events: none; }
+.chip:is([aria-pressed="true"], :has(input:checked)) { background: var(--brand-soft); box-shadow: inset 0 0 0 1px var(--brand-line); color: var(--brand-text); }
+.chip-add { box-shadow: none; outline: 1px dashed var(--line-2); outline-offset: -1px; }
+.upload { display: grid; justify-items: center; gap: 6px; padding: var(--sp-8) var(--sp-6); border-radius: var(--r-l); background: var(--fill); outline: 1.5px dashed var(--line-2); outline-offset: -1.5px; color: var(--text-2); font-size: var(--fs-sm); text-align: center; cursor: pointer; transition: background-color var(--t-fast), outline-color var(--t-fast); }
+.upload:is(:hover, .is-over) { background: var(--brand-soft); outline-color: var(--brand); }
+.upload:is(:hover, .is-over) .i { transform: translateY(-2px); color: var(--brand-text); }
+.upload .i { transition: transform var(--t-base) var(--spring), color var(--t-fast); }
+.otp { display: flex; gap: 8px; }
+.otp > input { width: 40px; height: 46px; padding: 0; text-align: center; font-size: var(--fs-xl); font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; }
+
+
+/* 4.1 卡片：只装独立对象；不要卡片套卡片 */
+.card { display: flex; flex-direction: column; min-width: 0; background: var(--surface); border-radius: var(--r-l); corner-shape: var(--corner, round); box-shadow: var(--shadow-1); -webkit-backdrop-filter: var(--surface-filter, none); backdrop-filter: var(--surface-filter, none); }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); padding: var(--sp-4) var(--sp-5) 0; }
+.card-title { font-size: var(--fs-md); font-weight: var(--fw-semibold); line-height: 1.4; }
+.card-body { padding: var(--sp-4) var(--sp-5) var(--sp-5); }
+.card-foot { display: flex; align-items: center; gap: var(--sp-2); padding: var(--sp-3) var(--sp-5); border-top: 1px solid var(--line); }
+a.card, .card-link { transition: box-shadow var(--t-base) var(--ease-out), transform var(--t-base) var(--ease-out); }
+:is(a.card, .card-link):hover { box-shadow: var(--shadow-2); transform: translateY(-2px); }
+:is(a.card, .card-link):active { transform: translateY(0); box-shadow: var(--shadow-1); }
+
+/* 4.2 指标条：共用发丝线的一整条，不是四张带阴影的卡 */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); background: var(--surface); border-radius: var(--r-l); corner-shape: var(--corner, round); box-shadow: var(--shadow-1); -webkit-backdrop-filter: var(--surface-filter, none); backdrop-filter: var(--surface-filter, none); overflow: hidden; }
+.stat { display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: var(--sp-5); box-shadow: -1px 0 0 var(--line), 0 -1px 0 var(--line); }
+.stat-label { display: flex; align-items: center; gap: 6px; font-size: var(--fs-sm); color: var(--text-2); }
+.stat-value { font-family: var(--font-display); font-size: var(--fs-3xl); font-weight: var(--stat-weight, var(--fw-semibold)); font-stretch: var(--stat-stretch, 100%); letter-spacing: var(--stat-tracking, -0.025em); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat-value small { margin-left: 3px; font-size: .5em; font-weight: var(--fw-medium); letter-spacing: 0; color: var(--text-2); }
+.stat-lg .stat-value { font-size: var(--fs-4xl); }
+.delta { display: inline-flex; align-items: center; gap: 2px; font-size: var(--fs-xs); font-weight: var(--fw-medium); font-variant-numeric: tabular-nums; }
+.delta .i { width: 12px; height: 12px; stroke-width: 2; }
+/* 颜色表示好坏，箭头表示方向：退款率下降是 delta-good 配向下的箭头 */
+.delta-good { color: var(--ok-text); }
+.delta-bad { color: var(--danger-text); }
+.spark { width: 100%; height: 40px; overflow: visible; }
+.spark .line { fill: none; stroke: var(--chart-1); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.spark .area { fill: url(#spark-fill); stroke: none; }
+
+/* 4.2b 图表（手写 SVG 或图表库都按这套约定换肤）：不画外框；网格线是虚的发丝线；坐标文字 11px 用弱色；线 2px 圆头；面积从 20% 渐隐到 0 */
+.chart { width: 100%; height: auto; overflow: visible; font-family: var(--font-ui); }
+.chart-grid { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 4; }
+.chart-axis { fill: var(--text-3); font-size: var(--fs-2xs); font-variant-numeric: tabular-nums; }
+.chart-line { fill: none; stroke: var(--_c, var(--chart-1)); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }   /* 刷选缩放时线不跟着变粗 */
+.chart-line.is-ref { stroke: var(--text-3); stroke-width: 1.5; stroke-dasharray: 3 5; }
+.chart-bar { fill: var(--_c, var(--chart-1)); }
+.chart-bar.is-muted { fill: var(--fill-3); }
+.chart-dot { fill: var(--surface); stroke: var(--_c, var(--chart-1)); stroke-width: 2; }
+.legend { display: flex; flex-wrap: wrap; gap: var(--sp-4); font-size: var(--fs-xs); color: var(--text-2); }
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.legend-item::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--_c, var(--chart-1)); }
+.c2 { --_c: var(--chart-2); } .c3 { --_c: var(--chart-3); } .c4 { --_c: var(--chart-4); } .c5 { --_c: var(--chart-5); } .c6 { --_c: var(--chart-6); }
+
+/* 4.3 表格：只留横向发丝线；数字右对齐等宽；行操作悬停出现 */
+.table-wrap { background: var(--surface); border-radius: var(--r-l); corner-shape: var(--corner, round); box-shadow: var(--shadow-1); -webkit-backdrop-filter: var(--surface-filter, none); backdrop-filter: var(--surface-filter, none); overflow: hidden; }
+.table-scroll { overflow-x: auto; }
+.table-scroll > .table { min-width: max(100%, 720px); }   /* 窄屏横向滚动，而不是把列挤到逐字竖排 */
+.table { width: 100%; font-size: var(--fs-sm); }
+.table th { height: 36px; padding-inline: var(--sp-3); text-align: start; white-space: nowrap; font-size: var(--fs-xs); font-weight: var(--fw-medium); color: var(--text-2); background: var(--table-head-bg, var(--surface-2)); border-bottom: 1px solid var(--line-2); }
+.table td { height: var(--row-h); padding-inline: var(--sp-3); border-bottom: 1px solid var(--line); transition: background-color var(--t-instant); }
+.table :is(th, td):first-child { padding-left: var(--sp-4); }
+.table :is(th, td):last-child { padding-right: var(--sp-4); }
+.table tbody tr:last-child td { border-bottom: 0; }
+.table tbody tr:hover td { background: var(--fill); }
+.table tbody tr[aria-selected="true"] td { background: var(--brand-soft); }
+.table :is(th, td).num { text-align: end; font-variant-numeric: tabular-nums; }
+.table .cell-main { font-weight: var(--fw-medium); color: var(--text); }
+.table .cell-sub { font-size: var(--fs-xs); color: var(--text-2); }
+.th-sort { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+.th-sort .i { width: 12px; height: 12px; color: var(--text-3); }
+.row-actions { display: flex; justify-content: flex-end; gap: 2px; opacity: 0; transition: opacity var(--t-fast); }
+tr:is(:hover, :focus-within) .row-actions { opacity: 1; }
+.table-foot { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); padding: var(--sp-2) var(--sp-4); border-top: 1px solid var(--line); font-size: var(--fs-xs); color: var(--text-2); }
+
+/* 4.4 徽标、状态、计数 */
+.badge { width: fit-content; display: inline-flex; align-items: center; gap: 4px; height: 20px; padding-inline: 7px; border-radius: var(--r-badge, var(--r-s)); background: var(--fill-2); color: var(--text-2); font-size: var(--fs-2xs); font-weight: var(--fw-medium); line-height: 1; white-space: nowrap; }
+.badge-accent { background: var(--brand-soft); color: var(--brand-text); }
+.badge-ok { background: var(--ok-soft); color: var(--ok-text); }
+.badge-warn { background: var(--warn-soft); color: var(--warn-text); }
+.badge-danger { background: var(--danger-soft); color: var(--danger-text); }
+.badge-info { background: var(--info-soft); color: var(--info-text); }
+.badge-outline { background: transparent; box-shadow: inset 0 0 0 1px var(--line-2); }
+.badge-solid { background: var(--inverse); color: var(--inverse-fg); }
+.dot { width: 6px; height: 6px; flex: none; border-radius: 50%; background: currentColor; }
+.status { display: inline-flex; align-items: center; gap: 7px; font-size: var(--fs-sm); white-space: nowrap; }
+.status > .dot { --_c: var(--text-3); background: var(--_c); box-shadow: 0 0 0 3px color-mix(in oklch, var(--_c) 18%, transparent); }
+.status-ok > .dot { --_c: var(--ok); }
+.status-warn > .dot { --_c: var(--warn); }
+.status-danger > .dot { --_c: var(--danger); }
+.status-info > .dot { --_c: var(--info); }
+.status-live > .dot { --_c: var(--on); animation: live 1.6s var(--ease-out) infinite; }
+@keyframes live { 0% { box-shadow: 0 0 0 0 color-mix(in oklch, var(--_c) 50%, transparent); } 100% { box-shadow: 0 0 0 7px transparent; } }
+.count { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding-inline: 5px; border-radius: var(--r-full); background: var(--fill-3); color: var(--text-2); font-size: var(--fs-2xs); font-weight: var(--fw-semibold); line-height: 1; font-variant-numeric: tabular-nums; }
+.count-accent { background: var(--on); color: var(--on-fg); }
+
+/* 4.5 头像 */
+.avatar { --_s: 28px; --h: 260; position: relative; display: inline-grid; place-items: center; flex: none; width: var(--_s); height: var(--_s); border-radius: var(--r-avatar, 50%); overflow: hidden; font-size: max(var(--fs-2xs), calc(var(--_s) * .42)); font-weight: var(--fw-semibold); line-height: 1;
+  background: light-dark(oklch(0.92 0.05 var(--h)), oklch(0.36 0.07 var(--h))); color: light-dark(oklch(0.4 0.11 var(--h)), oklch(0.9 0.06 var(--h))); } /* 按色相生成的头像底色。taste-ignore: raw-color */
+.avatar::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--line); }
+.avatar > img { width: 100%; height: 100%; object-fit: cover; }
+.avatar-sm { --_s: 20px; }
+.avatar-lg { --_s: 36px; }
+.avatar-xl { --_s: 48px; }
+.avatar-stack { display: inline-flex; }
+.avatar-stack > .avatar { margin-left: -7px; outline: 2px solid var(--surface); }
+.avatar-stack > .avatar:first-child { margin-left: 0; }
+
+/* 4.6 进度、骨架、空状态 */
+.progress { --pct: 0%; height: 6px; border-radius: var(--r-full); background: var(--fill-3); overflow: hidden; }
+.progress::before { content: ""; display: block; width: var(--pct); height: 100%; border-radius: inherit; background: var(--bar, var(--on)); transition: width var(--t-slow) var(--ease-out); }
+.skeleton { border-radius: var(--r-s); color: transparent; user-select: none; background: linear-gradient(100deg, var(--fill-2) 35%, var(--fill) 50%, var(--fill-2) 65%) 0 0 / 220% 100%; animation: skeleton 1.5s var(--ease-in-out) infinite; }
+@keyframes skeleton { to { background-position: -220% 0; } }
+.empty { display: grid; justify-items: center; gap: var(--sp-1); padding: var(--sp-12) var(--sp-6); text-align: center; }
+.empty-title { margin-top: var(--sp-3); font-size: var(--fs-md); font-weight: var(--fw-semibold); }
+.empty-desc { max-width: 36ch; color: var(--text-2); font-size: var(--fs-sm); }
+.empty-actions { display: flex; gap: var(--sp-2); margin-top: var(--sp-4); }
+.ghost { display: grid; gap: 6px; width: 132px; -webkit-mask: linear-gradient(#000 30%, transparent); mask: linear-gradient(#000 30%, transparent); }
+.ghost > i { display: flex; align-items: center; gap: 6px; height: 26px; padding-inline: 8px; border-radius: var(--r-s); background: var(--surface); box-shadow: var(--shadow-1); }
+.ghost > i::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--fill-3); }
+.ghost > i::after { content: ""; flex: 1; height: 5px; border-radius: 3px; background: var(--fill-2); }
+
+/* 4.7 描述列表、时间线、键帽、代码 */
+.dl { display: grid; grid-template-columns: minmax(96px, max-content) minmax(0, 1fr); column-gap: var(--sp-6); row-gap: var(--sp-3); font-size: var(--fs-sm); }
+.dl > dt { color: var(--text-2); }
+.timeline { display: flex; flex-direction: column; }
+.timeline-item { position: relative; display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: var(--sp-3); padding-bottom: var(--sp-5); font-size: var(--fs-sm); }
+.timeline-item::before { content: ""; position: absolute; left: 9.5px; top: 22px; bottom: 2px; width: 1px; background: var(--line-2); }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item:last-child::before { display: none; }
+.timeline-mark { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line-2); color: var(--text-2); }
+.timeline-mark .i { width: 11px; height: 11px; stroke-width: 2; }
+.timeline-mark.is-done { background: var(--on); box-shadow: none; color: var(--on-fg); }
+.kbd { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding-inline: 5px; border-radius: var(--r-xs); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line-2), inset 0 -1.5px 0 var(--line-2); color: var(--text-2); font-family: var(--font-ui); font-size: var(--fs-2xs); font-weight: var(--fw-medium); line-height: 1; }
+.code { padding: 1px 5px; border-radius: var(--r-xs); background: var(--fill-2); font-family: var(--font-mono); font-size: .9em; }
+.codeblock { border-radius: var(--r-l); background: var(--bg-sunken); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; font-family: var(--font-mono); font-size: var(--fs-xs); line-height: 1.7; }
+.codeblock-head { display: flex; align-items: center; justify-content: space-between; height: 36px; padding-inline: var(--sp-3) var(--sp-1); border-bottom: 1px solid var(--line); color: var(--text-2); font-family: var(--font-ui); }
+.codeblock pre { margin: 0; padding: var(--sp-3) var(--sp-4); overflow-x: auto; }
+.tok-k { color: var(--brand-text); } .tok-s { color: var(--ok-text); } .tok-c { color: var(--text-3); } .tok-n { color: var(--warn-text); }
+
+/* 4.8 设置行 / 列表行 */
+.list { display: flex; flex-direction: column; }
+.list-row { display: flex; align-items: center; gap: var(--sp-4); min-height: 56px; padding-block: var(--sp-3); border-bottom: 1px solid var(--line); }
+.list-row:last-child { border-bottom: 0; }
+.list-title { font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+.list-desc { font-size: var(--fs-xs); color: var(--text-2); }
+
+
+</style>
+<style>
+body{background:var(--surface);font-size:var(--fs-lg);line-height:var(--lh-loose)}
+main{max-width:1190px;padding:0 var(--sp-8) var(--sp-12);margin:auto}
+header,nav,footer,#picker,#active,#filters,#actions,#samples,#tab{display:flex;align-items:center;gap:var(--sp-3);flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:var(--sp-5) 0;color:var(--text-2);font-size:var(--fs-md)}
+header{border-bottom:1px solid var(--line-2)}
+nav{gap:var(--sp-5)}
+header strong,a:hover,#free strong,small,#tab [aria-pressed="true"]{color:var(--brand-text)}
+h1,h2,h3,dt,strong{font-weight:var(--fw-semibold);line-height:var(--lh-snug)}
+h1{font-size:var(--fs-display-s);letter-spacing:-.02em;margin:var(--sp-8) 0 var(--sp-2)}
+h1+p{font-size:var(--fs-xl);color:var(--text-2)}
+h2{font-size:var(--fs-3xl);margin-bottom:var(--sp-2)}
+h3{font-size:var(--fs-xl)}
+section,footer{border-top:1px solid var(--line-2);margin-top:var(--sp-10);padding-top:var(--sp-6)}
+#samples{margin-top:var(--sp-6);justify-content:space-between}
+#samples label{display:flex;align-items:center;gap:var(--sp-3);max-width:100%}
+#samples strong{white-space:nowrap}
+#samples span,#count,#sub,dd,#help,#caption,#message{color:var(--text-2);font-size:var(--fs-md)}
+#picker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:var(--sp-4)}
+label{font-size:var(--fs-md);min-width:0}
+main select.select,main input.input{font-size:var(--fs-md);min-height:var(--sp-10);max-width:100%;padding-inline:var(--sp-3);background-color:var(--surface)}
+main select.select{padding-right:var(--sp-8)}
+#picker select{display:block;width:100%;margin-top:var(--sp-1)}
+#samples select{min-width:0}
+#special{margin-top:var(--sp-2);width:100%}
+#filters #special{flex-basis:100%}
+#active,#actions{margin-top:var(--sp-3);gap:var(--sp-2)}
+main button.btn,main a.btn{min-height:var(--sp-10);font-size:var(--fs-md)}
+#active button.btn{min-height:var(--sp-8)}
+#caption{margin:var(--sp-2) 0 var(--sp-5)}
+#sheet{padding:var(--sp-5) var(--sp-6);background:var(--surface-2);border-radius:var(--r-l);border:1px solid var(--line-2)}
+#sheet dl>div{display:grid;grid-template-columns:6em 1fr;gap:var(--sp-3);padding:var(--sp-2) 0;font-size:var(--fs-lg)}
+#sheet h3{padding-bottom:var(--sp-2)}
+#sheet dt{font-size:var(--fs-md);padding-top:var(--sp-1)}
+#sheet dd{color:var(--text);font-size:var(--fs-lg)}
+#sheet #free{border-top:1px solid var(--line-2);padding-top:var(--sp-3);margin-top:var(--sp-3);font-size:var(--fs-md)}
+#actions a{color:var(--brand-text);font-size:var(--fs-md);margin-left:auto}
+#tab{gap:var(--sp-1);margin:var(--sp-3) 0}
+#tab [aria-pressed="true"]{background:var(--brand-soft)}
+#filters>*{flex:auto}
+#filters input{flex:3}
+#count{margin-block:var(--sp-3)}
+article{padding:var(--sp-4) 0;border-top:1px solid var(--line)}
+article small{font-size:var(--fs-sm);display:block;margin-bottom:var(--sp-1)}
+article dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-6);margin-top:var(--sp-3)}
+article dt{font-size:var(--fs-sm);margin-bottom:var(--sp-1)}
+article dd{font-size:var(--fs-lg)}
+article label{display:flex;align-items:center;gap:var(--sp-3);width:fit-content;cursor:pointer}
+article input{width:var(--sp-5);height:var(--sp-5);accent-color:var(--brand)}
+article button{color:var(--brand-text);font-size:var(--fs-md);text-align:left;margin-top:var(--sp-2)}
+#sub{max-width:66em}
+footer{line-height:var(--lh-loose)}
+#more{margin:var(--sp-4) auto}
+[hidden]{display:none!important}
+@media(max-width:740px){
+main{padding:0 var(--sp-4) var(--sp-8)}
+header{padding-block:var(--sp-3);gap:var(--sp-1)}
+h1{font-size:var(--fs-3xl);margin-top:var(--sp-5)}
+h2{font-size:var(--fs-2xl)}
+h1+p{font-size:var(--fs-lg)}
+#samples{gap:var(--sp-2);margin-top:var(--sp-4)}
+#samples label{width:100%}
+#samples select{flex:1}
+#picker{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2)}
+#sheet{padding:var(--sp-4)}
+#sheet dl>div,article dl{grid-template-columns:1fr;gap:var(--sp-2)}
+#sheet dd,article dd{font-size:var(--fs-md)}
+#actions a{margin-left:0}
+#tab button.btn{font-size:var(--fs-sm);padding-inline:var(--sp-2)}
+#filters input{flex-basis:100%}
+#filters select{max-width:100%}
+section{margin-top:var(--sp-6)}
+}
+@media(forced-colors:active){main select.select,main input.input,main button.btn{border:1px solid ButtonText}}
+</style>
+<main id="top">
+<header><strong>三维资产研究　/　02</strong><nav><a href="#top">检查单</a><a href="#library">查特征</a><a href="#about">研究边界</a></nav></header>
+<h1>固体外显特征手册</h1>
+<p>从照片中能确认什么？哪些要做成几何、材质或交互？用同一条证据检查成品。</p>
+<div id="samples"><label><strong>案例</strong><select id="preset" class="select"></select></label><span id="numbers"></span></div>
+<div id="picker">
+<label>生活场景<select class="select" id="scene"></select></label>
+<label>叠加物体类型<select class="select" id="object"></select></label>
+<label>变化或观察干扰<select class="select" id="change"></select></label>
+<label>本次用途<select class="select" id="usage"></select></label>
+</div>
+<div id="active"></div>
+<p id="caption">物体可多选。切换条件会按新任务重选检查项，原案例仅作为示例。</p>
+<div id="sheet"><h3 id="subject"></h3><dl id="card"></dl><p id="free"></p></div>
+<div id="actions"><button id="download" class="btn btn-primary">导出检查单</button><button id="edit" class="btn btn-soft">调整检查项</button><button id="clear" class="btn btn-ghost">重置条件</button><a id="browse" href="#library">浏览全部规则 ↓</a></div>
+<div id="message" role="status"></div>
+<section id="library">
+<h2>特征与验收方法</h2>
+<p id="sub">选中的特征会写入检查单。按任务删减，先验证最可能丢失的局部或关系。编号带“变化”的条目与特征编号分开使用。</p>
+<div id="tab"><button class="btn btn-ghost">当前建议</button><button class="btn btn-ghost">全部特征</button><button class="btn btn-ghost">场景</button><button class="btn btn-ghost">物体</button><button class="btn btn-ghost">变化</button></div>
+<div id="filters"><input id="search" class="input" type="search" aria-label="在当前栏目搜索" placeholder="搜索词或编号，例如 镜像、贯穿、颜色"><select id="domain" class="select" aria-label="维度"></select><select class="select" id="special" aria-label="追加专项检查"><option value="">需要更细的检查？选择专项加入当前清单</option></select></div>
+<div id="count" aria-live="polite"></div><div id="list"></div>
+<button id="more" class="btn btn-soft">继续显示</button>
+</section>
+<section id="about">
+<h2>使用边界</h2>
+<p>这些组合供人工或 Agent 选择检查项，不表示图中必然有该对象，也不代表已完成实图检测。用整图确定位置，用局部确认特征，用另一视角或状态排除歧义。没有足够证据时保留未定。</p>
+<p id="help">公开词表对照、实际样件、数学反例和人工推演分别在研究记录中列出。小样阈值只适用于相应条件。下载为 UTF-8 Markdown，保留编号、核对动作、可填位置与结论栏。所有筛选均在本地内存中进行。</p>
+</section>
+<footer><span>离线版　·　2026 年 12 月 11 日　·　图像理解与三维产物核验</span><a href="#top">回到开头 ↑</a></footer>
+</main>
+<script>
+const d={"features":{"A01":{"id":"A01","domain":"观察与证据","name":"原始来源","observe":"拍摄、渲染、转发裁片还是再拍屏幕","represent":"保留原始帧和派生链","verify":"按共同投影去重，裁图不累计视差"},"A02":{"id":"A02","domain":"观察与证据","name":"观察单位","observe":"画面宽、物宽、局部宽各占多少像素","represent":"标注实际输出尺寸和感兴趣区","verify":"从成品读像素，避开编辑器放大倍率"},"A03":{"id":"A03","domain":"观察与证据","name":"投影与尺度","observe":"直线汇聚、透视缩短、参照物及畸变","represent":"记录内外参或比例区间","verify":"同一视角对齐后用未参与拟合的角度复查"},"A04":{"id":"A04","domain":"观察与证据","name":"坐标与朝向","observe":"图左、物左、世界上方是否相同","represent":"声明坐标系、基准面和镜像次数","verify":"用不对称标记查翻面、翻字和转轴"},"A05":{"id":"A05","domain":"观察与证据","name":"可见区域","observe":"可见、被挡、出框、背向、过曝或低于分辨率","represent":"逐区存可见掩膜与未知原因","verify":"推断轮廓另存，不能用补全去验证自身"},"A06":{"id":"A06","domain":"观察与证据","name":"光与环境","observe":"光源数、尺度、色偏、环境图案","represent":"把灯光和环境列为观察条件","verify":"改变入射方向区分色块、阴影与高光"},"A07":{"id":"A07","domain":"观察与证据","name":"采样时刻","observe":"单帧、帧序、曝光区间、时段","represent":"保留时间、顺序和同步依据","verify":"先对齐时刻再比较变化"},"A08":{"id":"A08","domain":"观察与证据","name":"视野与媒介","observe":"室内外、雾层、水下、隔窗、放大镜、显微或远摄","represent":"记录传播路径、外加介质与仪器","verify":"改变介质或视角查重影、散射及尺度失真"},"A09":{"id":"A09","domain":"观察与证据","name":"证据资格","observe":"直接可见、由多证据约束、设计指定或只是假设","represent":"为每项附区域、来源和竞争解释","verify":"把缺图、相互矛盾、实际缺失分开"},"A10":{"id":"A10","domain":"观察与证据","name":"裁切和变换","observe":"裁窗、拉伸、留边、旋转与后期改动","represent":"保留像素坐标变换和色彩处理","verify":"原图回投影核对圆与矩形的比例"},"B01":{"id":"B01","domain":"对象与数量","name":"本体边界","observe":"固体本身、附着物、投影、映像或画中画","represent":"建立物理实例与画面出现次数两套编号","verify":"镜像和印花不新增实体"},"B02":{"id":"B02","domain":"对象与数量","name":"观察层级","observe":"整场、总成、单件、局部、表层还是微粒","represent":"选当前尺度下可稳定追踪的最小单元","verify":"改变距离，核对层级聚合与拆分"},"B03":{"id":"B03","domain":"对象与数量","name":"计数和单位","observe":"个、对、排、片、束、粒、丛或堆","represent":"分别写可见下限、推断区间和设计总数","verify":"重复计数检查遮挡和成对规则"},"B04":{"id":"B04","domain":"对象与数量","name":"跨视图同一性","observe":"划痕、缺口和纹理能否对应同一件","represent":"跟踪独特地标和候选匹配","verify":"打乱视角重配，防止把同款当同件"},"B05":{"id":"B05","domain":"对象与数量","name":"型号与实例偏差","observe":"哪些特征为共性，哪些仅属于当前样本","represent":"分开保存模板与个体偏差","verify":"比较同类邻件，保留有意差异"},"B06":{"id":"B06","domain":"对象与数量","name":"密集群体","observe":"个体能否逐个分开，密度与空斑如何变化","represent":"近处列实例，远处用空间统计","verify":"抽样查数量区间、遮蔽率和聚集性"},"B07":{"id":"B07","domain":"对象与数量","name":"整体或残件","observe":"完整件、切片、分体、碎屑、空壳、遗留基座","represent":"标注边界证据和原属关系的可信度","verify":"区别裁掉的边和真实断面"},"B08":{"id":"B08","domain":"对象与数量","name":"内容层与载体","observe":"实体、缩微模型、雕像、图像和屏内物体","represent":"对嵌套画面单独编号并绑定承载面","verify":"换角看视差和边界，嵌套层不可混入主场景"},"B09":{"id":"B09","domain":"对象与数量","name":"零实例与排除","observe":"只看见天空、光迹、影子或相关文字吗","represent":"允许当前视域实体集合为空","verify":"无直接证据时不创建实体"},"C01":{"id":"C01","domain":"体量与形态","name":"轮廓和负空间","observe":"极值点、切线转折、剪影凹口和空白形状","represent":"分段记录外轮廓与间隙","verify":"同机位叠轮廓，另核小凹口"},"C02":{"id":"C02","domain":"体量与形态","name":"外廓比例","observe":"高宽深、头身比、局部长短和相对面积","represent":"保存无单位比值，另存有标尺的尺寸","verify":"分轴算偏差，禁止各轴分别拉伸对齐"},"C03":{"id":"C03","domain":"体量与形态","name":"截面变化","observe":"圆、扁、多边、收腰、渐缩、局部鼓出","represent":"沿主轴布多个截面站点","verify":"正侧视或实测截面查截面顺序"},"C04":{"id":"C04","domain":"体量与形态","name":"主轴与骨架","observe":"轴线直弯、拐点、分叉和扭转","represent":"以节点和空间曲线约束姿态","verify":"比较端点、切线、弯曲方向与分支先后"},"C05":{"id":"C05","domain":"体量与形态","name":"表面曲率","observe":"平、凸、凹、鞍、波动和曲率连续性","represent":"规定连续面与折线的交界","verify":"移动条形光，查高光轨迹和断点"},"C06":{"id":"C06","domain":"体量与形态","name":"尺度与厚薄","observe":"薄片边、壳厚、厚薄渐变和包边","represent":"按可见侧边记录厚度或未知区间","verify":"从边缘视角与剖面复核，勿把暗边当厚度"},"C07":{"id":"C07","domain":"体量与形态","name":"棱角与圆角","observe":"锐边、倒角、圆唇、卷边、磨圆","represent":"按位置分配边缘截面和半径比例","verify":"掠射光和近景核查边缘宽度"},"C08":{"id":"C08","domain":"体量与形态","name":"局部浮凸","observe":"浅槽、凸筋、压纹、凹坑和纹理高度","represent":"区分凸凹符号、深度和宽度","verify":"反向侧光或高度探点查符号与存在性"},"C09":{"id":"C09","domain":"体量与形态","name":"对称与破缺","observe":"左右、旋转、径向、近似对称及例外","represent":"记录对称轴和禁止镜像区域","verify":"先对称配准，再查差异图的关键局部"},"C10":{"id":"C10","domain":"体量与形态","name":"手性与缠绕","observe":"旋向、螺距、卷曲圈数、结与跨越次序","represent":"保存有方向的中心线和上下穿越","verify":"沿起点追踪一周，检查镜像后旋向"},"C11":{"id":"C11","domain":"体量与形态","name":"薄弱比例部位","observe":"细杆、尖端、毛发和渐细末梢","represent":"单列最小宽度、末端走向和截断位置","verify":"多角度查断裂、过早消失与钝化"},"C12":{"id":"C12","domain":"体量与形态","name":"空间量感","observe":"重心的视觉分布、厚重或空透的区域","represent":"比较各高度带的投影面积及前后层","verify":"多机位核对面积分布，不从画面推断质量"},"D01":{"id":"D01","domain":"拓扑与内部可见结构","name":"通孔与盲孔","observe":"孔内能否看穿、底面是否显露","represent":"分别编码贯穿、凹入和未定","verify":"换背景、剖视或从双侧发射探线"},"D02":{"id":"D02","domain":"拓扑与内部可见结构","name":"开口和边界环","observe":"杯口、袋口、袖口、包边及封闭处","represent":"指定必须保持的开口和内外壁","verify":"检查沿口连续性，避免补洞误封"},"D03":{"id":"D03","domain":"拓扑与内部可见结构","name":"连通和分离","observe":"相切、真连接、重叠或仅投影相交","represent":"记录连通分量与邻接对","verify":"移动观察或对网格查连通，避免粘连"},"D04":{"id":"D04","domain":"拓扑与内部可见结构","name":"孔网与孔隙","observe":"网眼、筛孔、海绵孔、蜂窝和格栅","represent":"记孔径分布、开孔率和连通方向","verify":"透光及斜视检查封孔和假透明"},"D05":{"id":"D05","domain":"拓扑与内部可见结构","name":"内外嵌套","observe":"透明壳、内胆、夹层、壳腔与内部物件","represent":"逐层保存内外顺序、间隙和各自形体","verify":"分别隐藏外层与内层再合成"},"D06":{"id":"D06","domain":"拓扑与内部可见结构","name":"翻面和双面","observe":"叶片正反、纸页正背、衣料里外及翻卷","represent":"指定两面的法线、图案与连接边","verify":"翻到背面核对消失、镜像和面材质"},"D07":{"id":"D07","domain":"拓扑与内部可见结构","name":"路径与绕行","observe":"穿线、链节、打结和交错结构","represent":"标出孔与穿过它的实体及路径","verify":"逐段追踪交错，不能用平面交点代替"},"D08":{"id":"D08","domain":"拓扑与内部可见结构","name":"截面暴露","observe":"切开、透明剖示、破损后看见的构成","represent":"区分真实断面与展示剖切","verify":"核对外皮、芯层和剖面边界的延续"},"D09":{"id":"D09","domain":"拓扑与内部可见结构","name":"最小间隙","observe":"指间、叠层、枝叶间和镂空边的负形","represent":"单列不得合并的成对边界","verify":"最窄处和活动极值检查闭合或穿透"},"E01":{"id":"E01","domain":"部件组织与构造","name":"部件清单","observe":"根件、子件、附件、替换件和缺件","represent":"为必要部件指定稳定编号和数量规则","verify":"逐级核对唯一性、可见性和归属"},"E02":{"id":"E02","domain":"部件组织与构造","name":"接口和接缝","observe":"拼缝、搭边、焊痕、缝线、嵌条和扣合处","represent":"记录接口位置、方向和高低差","verify":"斜视检查间距及跨缝图案是否连续"},"E03":{"id":"E03","domain":"部件组织与构造","name":"重复与阵列","observe":"等距、交错、环列、递变、随机及缺位","represent":"保存基元、步长、相位和例外清单","verify":"核对首末项、数量与局部变奏"},"E04":{"id":"E04","domain":"部件组织与构造","name":"层叠顺序","observe":"叠片、瓦、鳞、书页、台阶和露边","represent":"记录覆盖方向和露出比例","verify":"从侧面查错层和深度闪烁"},"E05":{"id":"E05","domain":"部件组织与构造","name":"分枝与层级","observe":"主干、子枝、叶脉和网络汇合","represent":"以分枝层数、角度和粗细递变描述","verify":"核查末梢数量与异常连接"},"E06":{"id":"E06","domain":"部件组织与构造","name":"编织和线束","observe":"经纬、辫、绳股、缆束和纤维方向","represent":"分别写束形、交替规律和散端","verify":"近看交织顺序，远看纹向和轮廓"},"E07":{"id":"E07","domain":"部件组织与构造","name":"关节与活动件","observe":"轴、铰接、滑移、折线、弹性连接","represent":"记录相对运动、枢轴及可见限制","verify":"检查开始、中间、极限和邻件干涉"},"E08":{"id":"E08","domain":"部件组织与构造","name":"填充与容纳","observe":"容器壳、内容物、露出量和空余空间","represent":"分开内容物与容器，记录可见高度和分布","verify":"换角验装填关系，不据可见高度推精确体积"},"E09":{"id":"E09","domain":"部件组织与构造","name":"共享与独立部分","observe":"相同外观的多个部件能否单独变化","represent":"结构实例与可变状态分别绑定","verify":"改一件，检查相邻件和重复件"},"E10":{"id":"E10","domain":"部件组织与构造","name":"构成条件","observe":"左右配对、互斥选件、顺序与共现","represent":"把允许的组合写成条件句","verify":"插入缺件、对调或多余件作反例"},"F01":{"id":"F01","domain":"位置、接触与用途线索","name":"相对位姿","observe":"谁在谁的哪侧、距多远、朝向何处","represent":"以参照物为原点写相对位置和姿态","verify":"对齐参照物后查其他对象的偏差"},"F02":{"id":"F02","domain":"位置、接触与用途线索","name":"深度和遮挡","observe":"交界处谁挡谁、前后层是否局部互换","represent":"在交叉区域记录前后关系","verify":"看局部边缘终止和多视角视差"},"F03":{"id":"F03","domain":"位置、接触与用途线索","name":"接触与支承","observe":"脚点、悬挂点、压痕、接触影和离地间隙","represent":"列接触点、支撑面和有意悬空项","verify":"低机位查浮空与穿插，投影不能单独证明接触"},"F04":{"id":"F04","domain":"位置、接触与用途线索","name":"容纳与覆盖","observe":"在内、包住、披挂、夹持或穿过","represent":"区分包裹者、被包者及露出区","verify":"旋转检查相对运动与包覆边缘"},"F05":{"id":"F05","domain":"位置、接触与用途线索","name":"装配配准","observe":"插入深度、孔位、对缝、共面、齐平及轴向","represent":"记录配合基准和可见偏移","verify":"局部剖切或配准后比较对应点"},"F06":{"id":"F06","domain":"位置、接触与用途线索","name":"交互部位","observe":"手持处、坐卧接触面、把手、触控区及操作痕迹","represent":"区分可见构造、预期用途和已观察动作","verify":"没有操作证据不填真实功能，交互件另做命中测试"},"F07":{"id":"F07","domain":"位置、接触与用途线索","name":"环境布局","observe":"路径、排队、疏密、对齐、散落与空间分区","represent":"记录局部邻域、留白和群体走向","verify":"比较网格占据率与异常空位"},"F08":{"id":"F08","domain":"位置、接触与用途线索","name":"环境作用","observe":"积雪、泥水线、投色、接触变形和反射邻物","represent":"为痕迹或光学影响注明作用范围","verify":"单独移除环境层查哪些效果应随之消失"},"F09":{"id":"F09","domain":"位置、接触与用途线索","name":"方向与重力","observe":"下垂、沉积、迎风偏斜、落体方向和直立参照","represent":"声明世界方向及能否确定","verify":"换机位或换时间检验，避免用图下代替重力"},"G01":{"id":"G01","domain":"颜色与外观分区","name":"色相与色域","observe":"主次颜色、近似色、偏色和中性色","represent":"同时存观测色与目标色，注明空间","verify":"在相同显示变换下取稳定区色样"},"G02":{"id":"G02","domain":"颜色与外观分区","name":"明度与层次","observe":"明暗阶次、深浅、高亮裁切和暗区压缩","represent":"保留相对亮度、直方图与剪切掩膜","verify":"改变曝光检查暗部与亮部是否仍有信息"},"G03":{"id":"G03","domain":"颜色与外观分区","name":"饱和与综合色","observe":"浓淡、灰雾、混色、邻色影响","represent":"分明度与彩度记录","verify":"放中性背景并固定曝光复核"},"G04":{"id":"G04","domain":"颜色与外观分区","name":"配色分布","observe":"主色面积、辅色比例、点缀色位置与数量","represent":"颜色绑定对象和区域，保留稀有小色块","verify":"分别查每个颜色区域，禁止只用平均值"},"G05":{"id":"G05","domain":"颜色与外观分区","name":"边界和梯度","observe":"硬边、软边、喷涂过渡、渗色与色带","represent":"记录边缘宽度、渐变轴和停止点","verify":"跨界采剖面检查方向及过渡顺序"},"G06":{"id":"G06","domain":"颜色与外观分区","name":"固有色与光色","observe":"变色区是否随光线、视角或阴影移动","represent":"基色、光照、镜面和遮蔽独立记","verify":"检查无光照底色及不同光下的同一区域"},"G07":{"id":"G07","domain":"颜色与外观分区","name":"同色异观","observe":"换灯变色、荧光候选、两材料是否只在一种光下近似","represent":"记录光源条件与各条件色样","verify":"多光源单独比，单张 RGB 不能确定光谱"},"G08":{"id":"G08","domain":"颜色与外观分区","name":"局部对应关系","observe":"字色、包边色、内外色、左右件的配对差","represent":"按部件编号存颜色指派","verify":"交换两件颜色做负控，直方图不变仍应拦截"},"H01":{"id":"H01","domain":"纹理与表面微结构","name":"图元与纹样","observe":"点、线、格、花、云纹、块面和图案语义","represent":"标记最小重复单元和例外","verify":"对照局部图元类型与缺失项"},"H02":{"id":"H02","domain":"纹理与表面微结构","name":"周期与相位","observe":"间距、频率、线宽、条数和错位","represent":"将重复参数锚定边、缝或中心","verify":"首尾连续性与峰距检查，避免跨缝跳纹"},"H03":{"id":"H03","domain":"纹理与表面微结构","name":"方向与流线","observe":"拉丝、木纹、毛流、年轮或等高线如何绕开节点","represent":"保存局部方向和弯曲场","verify":"检查纹向能否沿曲面连续传递"},"H04":{"id":"H04","domain":"纹理与表面微结构","name":"随机性和尺度谱","observe":"颗粒级配、空斑、团聚、相关长度和层次","represent":"分别描述粗中细三个可见尺度","verify":"抽多个等大区域查分布，避免平铺重复"},"H05":{"id":"H05","domain":"纹理与表面微结构","name":"粗糙起伏","observe":"颗粒、条脊、皱褶和砂面是否产生视差","represent":"按轮廓、遮挡和高度需要选几何或法线","verify":"斜视反向光分辨平面绘制与真起伏"},"H06":{"id":"H06","domain":"纹理与表面微结构","name":"纤维与散边","observe":"绒长、绒密、飞丝、羽毛和轮廓蓬松度","represent":"轮廓丝束与内部毛向分开","verify":"逆光查边缘透空及毛向，避免一整块硬壳"},"H07":{"id":"H07","domain":"纹理与表面微结构","name":"织造和网格","observe":"交叉、针脚、编结、网孔及网格缺陷","represent":"记录交织次序和局部透空","verify":"从正背面检查，远景重验摩尔纹"},"H08":{"id":"H08","domain":"纹理与表面微结构","name":"多层纹理注册","observe":"印刷、凹版、清漆、磨耗和基底是否重合","represent":"记录各层坐标关系及有意偏移","verify":"单层开关查错位、拉伸和 UV 缝"},"H09":{"id":"H09","domain":"纹理与表面微结构","name":"微裂与斑驳","observe":"线状、网状、脱皮、斑点、粉化及边缘渐变","represent":"记录裂纹分叉、覆盖率与分布偏向","verify":"随机纹不逐像素苛求，独特裂痕须定位"},"H10":{"id":"H10","domain":"纹理与表面微结构","name":"采样和混叠","observe":"细纹是否随距离或小位移跳动","represent":"注明最小占屏及允许的简化版本","verify":"跨距离、角度和亚像素偏移读实际输出"},"I01":{"id":"I01","domain":"光学响应","name":"漫反射与阴影","observe":"明暗随法向变化、阴影软硬、反弹光","represent":"分开漫反射、接触遮蔽和投影","verify":"改变灯位且保持物体不动，查烘死阴影"},"I02":{"id":"I02","domain":"光学响应","name":"镜面强度与光泽","observe":"高光峰值、宽度、拖尾和环境反射清晰度","represent":"以高光形状约束表面响应范围","verify":"固定光源尺度扫描角度，勿把光源大小等同粗糙度"},"I03":{"id":"I03","domain":"光学响应","name":"方向性反射","observe":"旋转物体后高光是否沿材料方向拉长","represent":"注明切向方向和方向性强度候选","verify":"围绕法线旋转比较光斑长轴"},"I04":{"id":"I04","domain":"光学响应","name":"金属感与覆膜","observe":"本色反射、带色镜面、双层高光和清漆","represent":"记录可见响应，底层与外涂层分开","verify":"换环境看两层亮斑，金色不等于金属"},"I05":{"id":"I05","domain":"光学响应","name":"透光和遮蔽","observe":"清晰透视、乳浊、局部遮罩、镂空或背景漏出","represent":"区分几何孔、覆盖掩膜、透射和模糊","verify":"用明暗格底查透视、边缘及背景清晰度"},"I06":{"id":"I06","domain":"光学响应","name":"折射与厚度吸收","observe":"背景错位、边缘增色、重像与透射畸变","represent":"记录壳厚、内外界面和背景偏移的候选","verify":"格底移位、分层隐藏和边沿视角复核"},"I07":{"id":"I07","domain":"光学响应","name":"内部散射","observe":"背光显亮、薄边透色、阴影扩散","represent":"把内部散射与表面亮度分列","verify":"比较薄厚区正照与逆光差"},"I08":{"id":"I08","domain":"光学响应","name":"随角变色","observe":"珠光、虹彩、衍射、结构色与角度色移","represent":"将颜色写为角度条件序列","verify":"至少比较不同几何条件，不能由彩虹图案断因"},"I09":{"id":"I09","domain":"光学响应","name":"闪点与微片","observe":"闪烁密度、亮点更替和片状反射","represent":"将统计闪点和固定白点分开","verify":"小幅移动视角查亮点是否换位"},"I10":{"id":"I10","domain":"光学响应","name":"自发光与响应","observe":"屏显、透光件、受激发光、余辉候选","represent":"分开信号源、外照、溢光与曝光","verify":"比较开关、暗场和时间衰减，不据过曝断发光"},"I11":{"id":"I11","domain":"光学响应","name":"回归反射和偏振外观","observe":"近同轴变亮、观察方向或滤镜改变导致亮暗翻转","represent":"保留观察几何与滤镜条件","verify":"切换光眼夹角或滤镜复核，不从亮条猜材质"},"I12":{"id":"I12","domain":"光学响应","name":"二次光路","observe":"反射中的影像、透光花纹、焦散、彩边和多重反射","represent":"把接收面、传播界面和来源物分开","verify":"移动其中一层，判断亮纹跟随哪个坐标系"},"J01":{"id":"J01","domain":"材料、层次与力学外显","name":"材质候选","observe":"像陶瓷、纸、石、木、金属、皮革还是仿制表面","represent":"列候选和支持它的纹理、光泽与边缘","verify":"同色换材质做对照，未辨成分保持候选"},"J02":{"id":"J02","domain":"材料、层次与力学外显","name":"层状与复合","observe":"涂层、膜、镶嵌、夹芯、复合和包覆","represent":"记录各层露出的边、接缝和遮蔽","verify":"检查磨损处、断口和背面是否一致"},"J03":{"id":"J03","domain":"材料、层次与力学外显","name":"相态与界面","observe":"固相、凝胶、泡沫、粉体、表面液滴或冰水交界","represent":"标注可见固相及支撑界面，不假设纯物质","verify":"按局部分区和时刻查边界移动"},"J04":{"id":"J04","domain":"材料、层次与力学外显","name":"刚柔与顺应性","observe":"承载下弯、压陷、弛垂、回弹及局部变形","represent":"记录观测状态、载荷线索和对应位移","verify":"比较作用前后，静照不赋真实弹性模量"},"J05":{"id":"J05","domain":"材料、层次与力学外显","name":"褶皱与张力","observe":"折峰、谷线、张紧区、褶距和起点","represent":"锚定约束点与褶系走向","verify":"变姿后查褶皱能否随接触和支点改变"},"J06":{"id":"J06","domain":"材料、层次与力学外显","name":"颗粒聚合","observe":"堆坡、分层、粗细分选和局部空隙","represent":"用粒径、轮廓和堆积分布描述","verify":"比较物堆剖面及表层统计，颗粒数未知可留区间"},"J07":{"id":"J07","domain":"材料、层次与力学外显","name":"加工痕迹","observe":"模线、车纹、层纹、切口、刷痕和接合痕","represent":"记录痕迹几何，工艺名称为解释","verify":"按局部方向、工具痕间距及断口验证外观"},"J08":{"id":"J08","domain":"材料、层次与力学外显","name":"不可见本性","observe":"硬度、重量、冷热、有效性和成分是否有额外测量","represent":"只登记可见形变、凝露或标签等代理证据","verify":"无测量不把物性假设纳入视觉硬验收"},"J09":{"id":"J09","domain":"材料、层次与力学外显","name":"基层和附着物","observe":"苔、霜、粉尘、薄膜、碎屑及污渍在哪一层","represent":"分载体、接触区与表面附着层","verify":"移去附着层时基础形状和环境不随之错误消失"},"K01":{"id":"K01","domain":"生命形态与有机结构","name":"身体分段与地标","observe":"头躯、附肢、关节、鳍翼和成对器官的相对位置","represent":"以物种或设计为参照标定骨架、比例和变体","verify":"数地标和对齐关节，辨清遮挡与真实缺失"},"K02":{"id":"K02","domain":"生命形态与有机结构","name":"姿势与支点","observe":"弯伸、负重侧、悬空部位、重心投影与姿态轮廓","represent":"把姿势参数和基础体形分开","verify":"对照骨架角和接触点，换角检查缩短"},"K03":{"id":"K03","domain":"生命形态与有机结构","name":"表情与视线","observe":"嘴角、眼裂、眉眼和头部朝向的左右差","represent":"只写可见形态，另记情绪解读","verify":"以局部地标复核眼睑开度、目光方向与嘴部起伏"},"K04":{"id":"K04","domain":"生命形态与有机结构","name":"皮表与附属","observe":"皱纹、鳞、壳、羽、毛、刺和角质边","represent":"分区记录方向、密度、覆盖与露底","verify":"局部核查生长方向、交叠顺序和边缘过渡"},"K05":{"id":"K05","domain":"生命形态与有机结构","name":"植物和菌体构形","observe":"叶序、叶缘、脉络、节间、菌盖、菌褶和根系露出","represent":"区分整叶、小叶、叶簇、个体与群落","verify":"沿叶柄或分枝追溯归属，查层数和生长方向"},"K06":{"id":"K06","domain":"生命形态与有机结构","name":"生长与成熟迹象","observe":"萌发、花果、色斑、萎蔫、干缩及周期性变化","represent":"记录部位和阶段线索，保留共存阶段","verify":"以时序或独立记录复查，颜色不能单独定成熟度"},"K07":{"id":"K07","domain":"生命形态与有机结构","name":"穿戴与共生","observe":"衣饰与身体、藤蔓与树体、附生物与宿主","represent":"逐物分离边界，记录跟随与独立运动","verify":"改变姿势检查贴合、滑移和遮蔽"},"K08":{"id":"K08","domain":"生命形态与有机结构","name":"身份推断边界","observe":"相似外表是否被写成身份、心理、健康或精确年龄","represent":"保留可见姿态、装扮与个体地标，删除无依据分类断言","verify":"以不泄露身份的局部形态执行检查"},"K09":{"id":"K09","domain":"生命形态与有机结构","name":"有机不规则性","observe":"自然形态的左右差、生长节律和个体差异","represent":"保留关键不规则，群体变体分配范围","verify":"查批量复制的重复疤痕、完美镜像和同相运动"},"L01":{"id":"L01","domain":"文字、图像与可读信号","name":"文字与数字内容","observe":"字形、语言、标点、数值、单位、顺序和缺字","represent":"原样转录，无法辨识的字占位并标证据","verify":"逐字对读，词义近似不能替代号码一致"},"L02":{"id":"L02","domain":"文字、图像与可读信号","name":"排版与方向","observe":"横竖、字重、字距、基线、曲面排布和阅读方向","represent":"记录文本坐标、路径、字形与朝向","verify":"从阅读角度和最远使用距离检查截断与反字"},"L03":{"id":"L03","domain":"文字、图像与可读信号","name":"标志和图形","observe":"符号、徽记、箭头、图标、花纹与朝向","represent":"保留图形拓扑、空白形状、笔画和版本","verify":"核对小孔、镜像、颜色和局部位置"},"L04":{"id":"L04","domain":"文字、图像与可读信号","name":"标签附着方式","observe":"印刷、贴纸、雕刻、压印、浮字、投影或显示层","represent":"分开内容、物理载体和固定方式","verify":"在侧光、掠射及运动中核对视差和随动"},"L05":{"id":"L05","domain":"文字、图像与可读信号","name":"机器可读内容","observe":"二维码、条纹编码、易混字符及边界空区","represent":"按用途区别装饰、复现和需要读取的已知测试码","verify":"只对允许读取的样码做解码比对，视觉相似不算可读"},"L06":{"id":"L06","domain":"文字、图像与可读信号","name":"指针与刻度","observe":"分格、读数、单位、量程、指示方向和遮蔽","represent":"将数值、可见标记与几何位置关联","verify":"用两个已知状态复核指示和刻度关系"},"L07":{"id":"L07","domain":"文字、图像与可读信号","name":"屏幕和状态信号","observe":"显示区、状态灯、明灭节奏、图像、像素及反光","represent":"区分硬件边框、内容、反射和状态变量","verify":"切换内容，外框不变，核查时间同步"},"L08":{"id":"L08","domain":"文字、图像与可读信号","name":"空白与缺省","observe":"空白面、擦除、无字、背面、部分遮挡及模糊","represent":"分别编码可确认空白与不可读","verify":"用换角或清晰视图确认，不能擅填常见文案"},"L09":{"id":"L09","domain":"文字、图像与可读信号","name":"内容与实物一致","observe":"图示指向、标签归属与实物配置是否对应","represent":"建立内容到对象和位置的关系","verify":"对调标签或指针使检查必须失败"},"M01":{"id":"M01","domain":"表面状态与经历","name":"洁净和覆盖","observe":"尘、污、油、锈、泥、霜与边界堆积","represent":"分区记录颜色、厚薄、覆盖率和边缘","verify":"查重力偏向、接触区和局部遮蔽"},"M02":{"id":"M02","domain":"表面状态与经历","name":"润湿和干燥","observe":"水痕、深色带、吸湿、结露、边缘高光与液滴","represent":"干湿外观和物理含水量分开","verify":"在不同光照或时刻复查局部反光与边界"},"M03":{"id":"M03","domain":"表面状态与经历","name":"磨损和老化","observe":"磨亮、褪色、包浆、泛黄、起球、划痕及脱皮","represent":"把痕迹与年代、价值判断分开","verify":"核对接触带、方向、深浅与多个尺度"},"M04":{"id":"M04","domain":"表面状态与经历","name":"损伤与缺损","observe":"断裂、缺边、崩角、凹瘪、破洞及碎片","represent":"记录损伤位置、范围及是否贯穿","verify":"与完好基准比较，确认自然边缘与故意缺口"},"M05":{"id":"M05","domain":"表面状态与经历","name":"修补和替换","observe":"补丁、胶带、缝补、接枝和异色替换件","represent":"保留修补物与基底之间的边界","verify":"局部换光查搭接、覆盖和双层结构"},"M06":{"id":"M06","domain":"表面状态与经历","name":"残余与压印","observe":"折痕、轮印、脚印、残胶、退色轮廓与脱模痕","represent":"分开残痕和目前存在的对象","verify":"不能由痕迹在场推定原物仍在"},"M07":{"id":"M07","domain":"表面状态与经历","name":"使用与配置","observe":"封装、拆开、摆放、折叠、装填、耗尽和收纳","represent":"写状态变量、允许区间和适用部件","verify":"按参照状态检查锁合、余量和展开部位"},"M08":{"id":"M08","domain":"表面状态与经历","name":"新旧与完好标准","observe":"旧痕属于实物特征还是交付缺陷","represent":"区分忠实复现、修复目标与创作取舍","verify":"同一裂纹在不同目标下分别应保留或修复"},"M09":{"id":"M09","domain":"表面状态与经历","name":"不可见经历","observe":"加工、使用、所有权和寿命是否仅为猜测","represent":"把可见结果和历史叙事分栏","verify":"多个原因都能解释时，标记成因未定"},"N01":{"id":"N01","domain":"变化、时间与约束","name":"独立时间区段","observe":"初态、过程、终态各有几段，哪些没拍到","represent":"按部件记录区间列表、证据号和缺测原因","verify":"允许重复和重叠，验证时间次序再声称因果"},"N02":{"id":"N02","domain":"变化、时间与约束","name":"刚体运动","observe":"位移、转动、轨迹、相对速度与视差","represent":"在选定参考系记录位姿序列","verify":"消除镜头运动再检查相对位置"},"N03":{"id":"N03","domain":"变化、时间与约束","name":"变形场","observe":"弯曲、压缩、拉伸、剪切、起伏和残余形变","represent":"按跟踪点比较局部相对距离","verify":"检验恢复、永久形变和不可见点的不确定性"},"N04":{"id":"N04","domain":"变化、时间与约束","name":"连接与拓扑事件","observe":"分裂、汇合、破开、重新连接和相变边界","represent":"建立变化前后多对多编号关系","verify":"跟踪各碎片去向，勿强制一一对应"},"N05":{"id":"N05","domain":"变化、时间与约束","name":"数量和物质转移","observe":"加入、移出、堆积、侵蚀、耗用和沉降","represent":"分输入、输出、遮挡和残留列账","verify":"对已知封闭集合核对数量，未观测流量另列"},"N06":{"id":"N06","domain":"变化、时间与约束","name":"状态与触发条件","observe":"开合、按压、颜色切换、点亮和显隐是否关联","represent":"分别写触发、变化项和不变量","verify":"含中间态和无触发对照，防止邻件串改"},"N07":{"id":"N07","domain":"变化、时间与约束","name":"速率、相位和周期","observe":"同步、延迟、先后、回差、停顿和重复","represent":"记录可观察时间尺度与重复序列","verify":"改变播放和采样步长，排查漏帧与混叠"},"N08":{"id":"N08","domain":"变化、时间与约束","name":"持续性和可逆性","observe":"往返是否回到原态，表面是否留下痕迹","represent":"分开当前状态与历史依赖条件","verify":"同一终点从不同起态进入，检查滞后和缓存"},"N09":{"id":"N09","domain":"变化、时间与约束","name":"局部传播","observe":"裂纹扩展、色变前沿、潮湿迁移或成片倒伏","represent":"记录前沿、速度区间与受影响区域","verify":"比较多时刻边界，避免整件同步变换"},"N10":{"id":"N10","domain":"变化、时间与约束","name":"现象与原因","observe":"物体变化、照明、遮挡或镜头变化竞争","represent":"列可证伪解释与最省力的追加观察","verify":"只改变一项再复核，未排除时并列解释"},"N11":{"id":"N11","domain":"变化、时间与约束","name":"连续性和复现","observe":"目标离场再入、被挡后重现、表面滑移","represent":"给跨段匹配保留多个候选和身份依据","verify":"区分同物、替代品、纹样运动与空间运动"},"P01":{"id":"P01","domain":"图像链与交付","name":"焦点和运动模糊","observe":"清晰平面、拖尾、虚化边与景深","represent":"保留镜头模糊与物体边缘两份估计","verify":"缩短曝光或重新对焦查细节是否恢复"},"P02":{"id":"P02","domain":"图像链与交付","name":"噪声与重建伪影","observe":"颗粒、压缩块、锐化光晕、生成补纹和接缝","represent":"记录首次出现的文件版本或处理步骤","verify":"不同帧和无损源对比，避免把伪影做进资产"},"P03":{"id":"P03","domain":"图像链与交付","name":"分辨率与层级","observe":"最近和最远的轮廓、字样、细线及切换点","represent":"按占屏宽规划局部细节和特写","verify":"直接测目标端各档及过渡处的可见性"},"P04":{"id":"P04","domain":"图像链与交付","name":"时间采样伪影","observe":"条带、频闪、滚动快门倾斜、逆转和重影","represent":"把设备时序与实体运动分开","verify":"比较不同快门、帧率或静态对照"},"P05":{"id":"P05","domain":"图像链与交付","name":"色彩链与动态范围","observe":"色域、伽马、透明预乘、色调映射和背景","represent":"声明输入、工作与显示条件","verify":"同一测试色在源、未优化件和页面取样"},"P06":{"id":"P06","domain":"图像链与交付","name":"视角依赖与遮面","observe":"背面消失、透明排序、重合闪烁和裁切","represent":"记录允许视域及遮面策略","verify":"逐步环视、近裁和交叠视角复查"},"P07":{"id":"P07","domain":"图像链与交付","name":"产物状态与版本","observe":"当前看见的是代理、求值结果、母版还是缓存","represent":"将输入、执行参数、版本和输出哈希关联","verify":"新进程重开并读取实际交付文件"},"P08":{"id":"P08","domain":"图像链与交付","name":"功能和业务身份","observe":"对象能看到时能否命中、换色、独立显示和定位","represent":"把稳定 ID、热点与可见网格对应","verify":"实际点击并查邻件，截图一致仍需测"},"P09":{"id":"P09","domain":"图像链与交付","name":"跨端近似与故障","observe":"缺纹理、解码失败、材质降级与默认替代","represent":"分别保留源、基础导出、优化件、网页读数","verify":"首个变化环节单独返工，缺读数不可判通过"},"P10":{"id":"P10","domain":"图像链与交付","name":"观察域与预算","observe":"交付的角度、距离、时间、终端、性能和简化权","represent":"先定各用途的必保项、允许偏差及缺测处置","verify":"功能与资源均满足才放行，不能互相抵分"},"Q01":{"id":"Q01","domain":"视觉组织与表现目标","name":"主次和注意力","observe":"最先识别的部位、尺度反差和稀有线索","represent":"按辨识、结构、功能、装饰指定优先级","verify":"遮去一项再比识别，关键小项不可被整体均分"},"Q02":{"id":"Q02","domain":"视觉组织与表现目标","name":"风格与设计比例","observe":"写实、夸张、抽象、平面化、剪影和透视约定","represent":"明确哪些比例与光影是创作目标","verify":"按约定风格稿核验，不默认修成实物比例"},"Q03":{"id":"Q03","domain":"视觉组织与表现目标","name":"节律和整体关系","observe":"对比、疏密、留白、视线方向与平衡","represent":"以局部间隔序列和群体边界描述","verify":"保留共同参照，查整体位置与单件准确性"},"Q04":{"id":"Q04","domain":"视觉组织与表现目标","name":"辨识性与容许变化","observe":"同类物中哪些差别决定具体款式和角色","represent":"制定必保组合、可替代项和禁改项","verify":"交换左右、抹掉地标或均匀化，检验是否能发现"},"Q05":{"id":"Q05","domain":"视觉组织与表现目标","name":"信息冲突与替代解释","observe":"不同参考的形态、颜色、版本或时间互相矛盾吗","represent":"保留每项证据和使用优先次序","verify":"先验证同物同态，禁止简单平均成不存在的版本"},"Q06":{"id":"Q06","domain":"视觉组织与表现目标","name":"代表方式与有效域","observe":"平面贴片、视角相关表示和完整立体是否可区分","represent":"声明交付允许的观察路径和不可用区域","verify":"偏离正视、换背景或移动镜头，检查是否仍成立"},"Q07":{"id":"Q07","domain":"视觉组织与表现目标","name":"社会与风格词的边界","observe":"昂贵、愉悦、现代等判断有何可见依据","represent":"将主观标签转写为可比的形状、材料外观或构图目标","verify":"有明确参照才做偏好比较，未经证据不判事实"},"D10":{"id":"D10","domain":"拓扑与内部可见结构","name":"闭合回路与定向","observe":"沿纸带、缝口或网格走一圈，两侧或法线标记是否互换","represent":"分别存中面、外壳、边界环数及绕行拼接映射","verify":"沿回路检查横向标记和法向一致性，另查自由边界成环方式"},"L10":{"id":"L10","domain":"文字、图像与可读信号","name":"观察通道与内容","observe":"同一时刻不同眼位、视区、滤色通道应分别看到什么","represent":"将内容版本绑定眼位、角度区间和通道而非图片集合","verify":"调换通道作负控，复核串扰、视差符号与切换顺序"},"F10":{"id":"F10","domain":"位置、接触与用途线索","name":"可达路线","observe":"给定外形的物体、相机或观察者能否到达指定区域","represent":"定义起终区、外形包络、允许姿态、障碍和阶段","verify":"用指定外形检查是否存在连续路线，局部净宽及点连通均不足"},"N12":{"id":"N12","domain":"变化、时间与约束","name":"全程扫掠与短暂相交","observe":"同一路径上关键帧之间是否出现瞬时接触或穿插","represent":"区分已给轨迹、姿态插值、包络及允许净距","verify":"用扫掠、连续距离或带误差界的细分，离散样本只证明已查时刻"},"H11":{"id":"H11","domain":"纹理与表面微结构","name":"纹样时间连续性","observe":"移动时微纹固定在材料上、随方向闪动还是被逐帧重画","represent":"指定载体坐标、可比较区域与预期的跨帧关联","verify":"按载体对齐后测邻帧相关或重合率，排除真遮挡与角度变光区"},"P11":{"id":"P11","domain":"图像链与交付","name":"观察能否检出缺陷","observe":"当前视角、采样与指标能否发现指定最小错误","represent":"成对保留完好例与单项缺陷例，记录缺陷类型、位置和大小","verify":"若两例无法分开，即使待测样本看似一致也只判该检查无辨别力"},"P12":{"id":"P12","domain":"图像链与交付","name":"测量不确定区间","observe":"误差来自配准、标尺、遮挡还是量化，是否跨越允许值","represent":"记录误差界依据、单位、阈值、测量区间和比较规则","verify":"整段落入允许区才通过，完全在外才失败，跨界则未定须补证"},"A11":{"id":"A11","domain":"观察与证据","name":"全组共同解释","observe":"所有指定视图、状态和尺度是否存在同一个物体解","represent":"列共享变量、每图可变参数和有效约束，声明哪些需锁定","verify":"同时检验全部约束。两两有解仍可能整体无解，冲突时定位最小冲突组"},"Q08":{"id":"Q08","domain":"视觉组织与表现目标","name":"跨实体合成的图形","observe":"哪些分离物件、阴影或空隙在规定视区合成图形","represent":"为合成目标另建投影层，绑定贡献物、眼位和解读尺度","verify":"按指定视域检查合成形状、图像连通和断笔，单件及物理连通另验"},"A12":{"id":"A12","domain":"观察与证据","name":"对焦与立体深度","observe":"图像最清晰位置、会聚参照和双眼视差所指深度是否一致","represent":"分别写入调焦平面、视差参照与允许范围，只在约定时绑定","verify":"固定眼位分档扫焦并测局部清晰度峰，再独立核双眼对应点"},"I13":{"id":"I13","domain":"光学响应","name":"局部入光与异处出光","observe":"局部照亮后其他位置是否发亮，范围和颜色怎样随距离改变","represent":"给定入光范围、受测表面坐标和亮度扩散剖面","verify":"用局部光斑及遮挡对照，区分材质内传播、镜头眩光与后期泛光"},"L11":{"id":"L11","domain":"文字、图像与可读信号","name":"可提取文字与字形","observe":"看起来一样的字符、组合符、语言方向和空格能否按要求提取","represent":"按用途分别约定可见字形、逻辑字符序列和允许的规范化","verify":"导出后复制、检索并逐码点核对，纯位图不据此声称字符编码"},"Q09":{"id":"Q09","domain":"视觉组织与表现目标","name":"多解与识读条件","observe":"同一视角能否在不同提示下产生多种预期解读","represent":"写明所需读法、观察时限、提示顺序与观察者范围","verify":"分无提示和有提示记录独立识读结果，几何通过不能替代受众验证"},"P13":{"id":"P13","domain":"图像链与交付","name":"多通道取层和配准","observe":"颜色、深度、实例、法线和遮罩分别对应光线上哪一次命中","represent":"每通道声明像素中心、坐标与单位、混合规则、无效值和层号","verify":"在玻璃与前后景交界抽同一射线，核对所选层及观测量，允许按约定取不同层"},"P14":{"id":"P14","domain":"图像链与交付","name":"批次与联合分布","observe":"各款式单独频率正确时，搭配、空间或时间相关是否也符合目标","represent":"规定独立采样单位、重置方法、联合目标、分层、样本量与判法","verify":"按约定单元复测联合和条件频数，样本不足不推断总体，固定清单逐件验"},"P15":{"id":"P15","domain":"图像链与交付","name":"未示范条件下的复现","observe":"要复现已给样本，还是对新对象、新操作地点、未见组合和整段交互同样成立","represent":"按委托声明需外推的变量、训练或调整用证据和独立验收集，按完整对象或试次隔离后锁定","verify":"冻结候选后测试留出的整组条件。相邻帧、同源裁片及同次操作的重投影不充当独立盲测，分别报告见过与未见过的表现"}},"entries":{"S01":{"id":"S01","name":"起居与家庭影音","scope":"客厅及休闲室","examples":"沙发坐垫与扶手·遥控器·电视边框","risks":"坐压轮廓和面料缝线丢失。屏中物算成室内实物","tests":"检查受力与离座两态。关屏复核边界","fields":["E09","J04","L07","B08"]},"S02":{"id":"S02","name":"睡眠与婴幼儿","scope":"寝室和宿舍及照护角","examples":"被套翻边·床栏·床垫·摇篮","risks":"褶皱画成硬边。重复床具数目受遮挡误判","tests":"斜视看厚度和压痕。按可见床脚分组","fields":["J05","F03","K02"]},"S03":{"id":"S03","name":"厨房与备餐","scope":"家庭灶台和后厨及舱内厨区","examples":"带柄杯·锅盖·刀切食品断面·砧板","risks":"蒸汽遮住实边。圆柄封孔。食材纹理跨切面","tests":"遮蔽层单列。斜视把手负空间。比外皮和断面","fields":["E08","J03","M07"]},"S04":{"id":"S04","name":"洗浴与卫生","scope":"浴厕淋浴及户外厕所","examples":"磨砂隔断·龙头·地漏·毛巾架","risks":"水亮点误认为孔。镜像重复计数","tests":"对齐接触点和镜面边界。区分排孔与污斑","fields":["I06","M02","F08"]},"S05":{"id":"S05","name":"更衣与织物护理","scope":"衣帽间洗衣房和更衣室","examples":"挂衣·洗衣机圆窗·衣架·烘干袋","risks":"混淆衣褶与接缝。透明门遮挡内筒","tests":"分层验衣架穿套与垂坠。检查门开合两态","fields":["K07","J05","I03"]},"S06":{"id":"S06","name":"家庭收纳与附属空间","scope":"阁楼地下室储藏室与小棚","examples":"叠箱·搁板·米袋·折叠梯","risks":"箱体被合并。受压袋仍呈刚体","tests":"核对堆叠层级和支撑。记录不可见后排","fields":["F04","E01","M07"]},"S07":{"id":"S07","name":"住宅庭院与附属平台","scope":"天井露台门廊和阳台","examples":"栏杆·遮雨篷·排水口·晾衣绳","risks":"杆距透视缩短。细绳被背景吞没","tests":"按近远节距重投影。移动视点看透空区","fields":["F09","M03","K05"]},"S08":{"id":"S08","name":"办公室与协作","scope":"独立工位开放办公和会议中心","examples":"旋转椅·透光桌面·投影幕布·白板","risks":"镜面产生假文本。桌腿交叠","tests":"禁用投影核对白板。按座位和支架计数","fields":["L07","F06","F05"]},"S09":{"id":"S09","name":"教学与校园","scope":"托育课堂中小学大学及讲堂","examples":"课桌集群·黑板·教具·书包挂钩","risks":"高低年级家具比例错配。小字倒置","tests":"用门把和座高作相对检查。按原图核对文字方向","fields":["L01","F02","B08"]},"S10":{"id":"S10","name":"图书与档案","scope":"书库档案室和阅览空间","examples":"书脊·卷宗盒·压缩档案架·标号","risks":"书脊贴成重复平纹。书本厚薄与顺序脱节","tests":"近景核对几本厚薄和排列。缺字标未知","fields":["L02","D06","E04"]},"S11":{"id":"S11","name":"实验与精密环境","scope":"科研教学实验场所洁净区和消声室","examples":"玻璃罩·试样夹具·反射标尺·吸声楔","risks":"透明外壳与夹具混为一体。重复楔角错","tests":"分离壳体与内件。用截面核对尖端及间距","fields":["A02","L06","E10"]},"S12":{"id":"S12","name":"医疗与长期照护","scope":"诊室病房护理机构和口腔诊所","examples":"病床折栏·轮椅脚托·牙椅罩·吊帘","risks":"人体遮挡器具。外露金属被画成断续白线","tests":"看空载与在用状态。保留可见关节层级","fields":["F03","F06","K08"]},"S13":{"id":"S13","name":"行政与公共事务","scope":"法庭议事厅政务建筑及限制进入空间","examples":"席位牌·门牌·栏杆·条形窗","risks":"徽记镜像。栏杆遮挡错误。从场所名猜内部","tests":"检查文字朝向及层次。仅记录画面能支持的结构","fields":["L09","L01","A05"]},"S14":{"id":"S14","name":"公共服务与候办","scope":"柜台候车厅服务亭和社区设施","examples":"号牌机·排椅·隔板开口·票据","risks":"印刷号与动态屏混淆。隔窗开口封死","tests":"核对动态区与框体。从另一边看透空范围","fields":["F07","L06","N01"]},"S15":{"id":"S15","name":"零售与陈列","scope":"服饰药妆百货家电金饰及专门店","examples":"首饰爪托·鞋底纹·样机·货架价签","risks":"镜柜虚像重复。成套商品左右件错配","tests":"同型号按底座定位。核对价签归属和朝向","fields":["B05","L09","F07"]},"S16":{"id":"S16","name":"食品销售与加工","scope":"面包房肉铺冷柜酿造和加工点","examples":"面包裂纹·奶酪孔隙·肉片层次·糖纸","risks":"色块当独立物件。薄膜与表皮混淆","tests":"对照整件和切口。区分包装反光与食物表面","fields":["D08","K06","H04"]},"S17":{"id":"S17","name":"饮食与聚会","scope":"餐厅茶馆酒吧宴席和露天餐饮","examples":"杯碟·菜单·叠盘·串签·餐垫","risks":"杯中液面误作硬盖。叠盘计数漏底","tests":"单列液体遮挡。查盘沿阴影和桌面接触","fields":["E08","F04","N05"]},"S18":{"id":"S18","name":"旅居与短住","scope":"酒店旅馆青年旅舍及度假小屋","examples":"房卡·行李架·折叠沙发床·行李牌","risks":"房型和家具造型被刻板模板覆盖","tests":"核对展开前后尺寸。核对实例位置和房号","fields":["M08","B04","M01"]},"S19":{"id":"S19","name":"演出与观众席","scope":"剧场演唱会影院露天舞台和乐池","examples":"布景板·座椅·帷幕·乐器·讲台","risks":"光斑变实物。平面背景被做成立体空间","tests":"分舞台灯光与底色。斜视检查板景厚度和座列坡度","fields":["I10","P04","N07"]},"S20":{"id":"S20","name":"艺术创作与影音制作","scope":"画室排练房录音棚和摄影棚","examples":"油画厚涂·支架·调音台·背景纸","risks":"画中物被复制。旋钮阵列同位。绿幕边界遗漏","tests":"底色与侧光比厚度。核对画框和实物关系","fields":["A10","G06","B08"]},"S21":{"id":"S21","name":"文博与科学展示","scope":"画廊博物馆科技馆和观测馆","examples":"实物标本·缩尺模型·展签·防尘罩","risks":"标本误作活体。模型比例混到展厅尺度","tests":"保存展品独立尺度。从玻璃两侧复核多层遮挡","fields":["I12","B08","M08"]},"S22":{"id":"S22","name":"礼仪与宗教空间","scope":"寺院教堂清真寺及地方信仰空间","examples":"柱列·檐饰·壁龛·镶嵌图形·织毯","risks":"擅自补符号。混用地域样式。文字反向","tests":"按可见实物逐处记录纹样和方向。缺面不套默认样式","fields":["Q07","E03","L03"]},"S23":{"id":"S23","name":"墓园与追思","scope":"墓园陵寝地下纪念室","examples":"碑刻·花束·叠石·纪念墙","risks":"浅浮雕与凹刻颠倒。花束与底座重叠","tests":"换照明方向看起伏。碑文未知部分不补写","fields":["L01","M03","E01"]},"S24":{"id":"S24","name":"遗产建筑与考古","scope":"宫殿古城遗址发掘和修复区","examples":"残墙·瓦片·裸露地层·补配石材","risks":"把残缺自动补全。年代差异被统一风格抹平","tests":"原状和复原分版。核对缺口与修补边界","fields":["B07","D08","M05"]},"S25":{"id":"S25","name":"游乐与室内游戏","scope":"游乐场桌游室儿童游戏区及娱乐厅","examples":"积木·泡沫球池·秋千·转马","risks":"玩具微型比例混淆。密集小球误当贴图","tests":"按主次距离选择单粒或群体。核对旋转及悬挂点","fields":["E10","N06","L09"]},"S26":{"id":"S26","name":"场馆与运动场","scope":"露天场地室内馆赛场和健身空间","examples":"球网·场线·座席·赛道标志·计时屏","risks":"网格孔封死。线距错。场地名称替代画面判断","tests":"按实际可见标线和投影复查。远近各看网眼与遮挡","fields":["K02","N02","P01"]},"S27":{"id":"S27","name":"冰雪运动","scope":"冰场雪道和冬季活动区","examples":"冰面划痕·滑板·清雪边缘·护栏","risks":"冰面被误作水。槽痕忽明忽暗","tests":"看接触划痕和侧边堆积。高光分开检查","fields":["G02","M06","H05"]},"S28":{"id":"S28","name":"泳池与水上娱乐","scope":"室内外泳池水滑道及岸边设施","examples":"浮线·扶梯·池砖·泳道标识","risks":"水下折射造成扶梯断裂。水面算成盖板","tests":"水线上下分区。用非折射参考或侧视核对连接","fields":["A08","I06","I12"]},"S29":{"id":"S29","name":"宠物与伴侣动物","scope":"宠物店笼舍诊疗及家庭养宠","examples":"毛爪·羽片·笼门·项圈·宠物床","risks":"活体与玩偶混淆。毛发穿过栏杆","tests":"核对眼鼻和毛向。检查网孔遮挡与接触变形","fields":["K04","K07","N03"]},"S30":{"id":"S30","name":"城乡聚落与居住外观","scope":"城郊街区村落自建房公寓和简易住处","examples":"屋面·楼块·外挂装置·架空支柱","risks":"重复立面过度规则。从建筑样貌推测住户属性","tests":"按门窗和道路分组。清楚记录加建与不规则轮廓","fields":["F07","A03","E03"]},"S31":{"id":"S31","name":"建筑节点与围护","scope":"拱券门洞立面窗台和塔体","examples":"门扇·百叶·檐口·玻璃幕墙·凹槽","risks":"反射误作内部楼层。壁龛与洞口混淆","tests":"沿斜角查洞口是否贯穿。门框窗格分层","fields":["E02","F05","I02"]},"S32":{"id":"S32","name":"楼内通行与竖向交通","scope":"走廊门厅夹层楼梯电梯和楼外梯","examples":"踢面·扶手·轿厢缝·按钮·平台","risks":"阶梯纹理化。俯视错连楼层。电梯门缝消失","tests":"追踪踏步连续性和平台标高。按开合态复核","fields":["E07","D09","F03"]},"S33":{"id":"S33","name":"街巷与步行公共空间","scope":"街面广场散步道商店外侧及过街处","examples":"路桩·砖缝·井盖·路缘石·招牌","risks":"地面印刷与凸起混淆。路人遮住小障碍","tests":"贴地斜视查高差。区分影子和真实接触","fields":["F01","B06","L09"]},"S34":{"id":"S34","name":"公路与乡间路径","scope":"城市道路高速乡道和林间车道","examples":"分隔带·车辙·标线·轮胎·收费岛","risks":"道路漆当浮雕。方向箭头左右翻转","tests":"比较标线和结构缝。按视角检查边线会聚","fields":["A03","L03","M03"]},"S35":{"id":"S35","name":"车辆停放和养护","scope":"车库停车区加油站及维修工位","examples":"车位挡块·支撑架·车毂·举升平台","risks":"反光车身混入环境。轮胎悬空","tests":"用轮地接触和轮拱校对。移除环境反射再看漆面","fields":["M02","E01","F03"]},"S36":{"id":"S36","name":"桥梁与跨越结构","scope":"桥梁高架栈道及隧道口","examples":"桥板·拉索·伸缩缝·桥墩·隧洞衬砌","risks":"杆索细节丢失。上下两路投影相交被误作贯通","tests":"查桥下净空和上下层交叠。抽验索端与锚点","fields":["C04","F03","D09"]},"S37":{"id":"S37","name":"轨道与站台","scope":"火车地铁站及露天轨道","examples":"钢轨·轨枕·车门·站台边缘·站名牌","risks":"轨面反光被判空隙。车门与站台门合并","tests":"沿轨查重复节距。按主体区分两套门叶","fields":["E03","F02","N02"]},"S38":{"id":"S38","name":"交通枢纽与换乘","scope":"机场巴士站候机区和行李交接","examples":"行李转盘·拉杆箱·闸口·吊牌","risks":"物件移动后身份重置。悬牌和背景粘连","tests":"跨帧跟踪同一箱的标签。侧视核对悬挂","fields":["L02","F07","F01"]},"S39":{"id":"S39","name":"车厢与驾驶舱","scope":"车船机舱客席卧铺和车载餐区","examples":"座椅头枕·车窗·遮阳板·安全带·折桌","risks":"窗外景物并入内舱。织带被硬化","tests":"分舱内和窗外。检查座姿与折桌铰点及挂带弧线","fields":["L06","I12","F06"]},"S40":{"id":"S40","name":"港岸与泊位","scope":"码头船库港湾和岸标","examples":"缆桩·浮坞·泊船·船台·灯塔","risks":"潮位变化误作建筑移动。倒影多出第二艘船","tests":"按固定岸线和浮动体分组。水线附近单独复核","fields":["F03","M02","F04"]},"S41":{"id":"S41","name":"飞行场地","scope":"机场跑道机库起降台和航空场坪","examples":"起落轮·导引标线·机翼端部·机库门","risks":"运动拖影变成真实翼面。远端部件截断","tests":"短曝光参照轮廓。核对地面阴影和接地点","fields":["A03","P01","F03"]},"S42":{"id":"S42","name":"船舶与水上平台","scope":"甲板船筏和船上露台","examples":"甲板排水孔·船帮·缆绳·浮筒","risks":"波动引起姿态变化被判结构变形","tests":"先按甲板局部坐标对齐。核对绳索交叉和浮体边缘","fields":["F09","N02","A08"]},"S43":{"id":"S43","name":"制造与流水线","scope":"车间生产线及工业园","examples":"传送带·半成品·夹具·叠板·装配工位","risks":"生产中间态误判缺件。传送带贴图方向错","tests":"按工序和时刻验件。追踪零件所属工位","fields":["E10","J07","N07"]},"S44":{"id":"S44","name":"建筑施工与采掘","scope":"在建场地采石场土方与沟槽","examples":"脚手架·临时支模·土堆·骨料·围挡","risks":"临时构件误作永久。土堆内部推测过度","tests":"按施工阶段区分临时件。检查孔隙与开挖轮廓","fields":["B07","D08","F03"]},"S45":{"id":"S45","name":"仓储与配送","scope":"仓库装卸台中转分拣和桶装存储","examples":"货盘·打包带·堆箱·封条·条码","risks":"底层被遮却强行计数。标签位置串件","tests":"只数可证层。按箱与托盘绑定标记","fields":["B03","B04","L09"]},"S46":{"id":"S46","name":"能源与机电设施","scope":"机房变配电场风电水塔附属设备及海上设施","examples":"管线·风轮·散热片·绝缘瓷件·法兰","risks":"管线交叠误判连接。旋转模糊误判叶片数","tests":"看多角度相交处。对照静止状态和重复部件","fields":["N06","L06","E09"]},"S47":{"id":"S47","name":"水工与给排水","scope":"渠坝船闸喷泉储水塔及引水设施","examples":"闸门·坝阶·管口·水痕线·溢流边","risks":"喷流当实体。水痕线与当前位置混淆","tests":"干湿边界分开。核对固定结构和液面接触关系","fields":["M02","J09","E08"]},"S48":{"id":"S48","name":"废弃与循环回收","scope":"废品站填埋地垃圾分类和旧件再用","examples":"压扁罐·破袋·缠绕线材·碎片","risks":"将压扁自动复原。混合碎片强行归同材质","tests":"记录变形和破断。按可分辨程度选个体或料堆","fields":["M05","B07","N05"]},"S49":{"id":"S49","name":"种植与农田","scope":"旱地水田果园葡萄园温室菜园及经济林","examples":"稻秆·垄沟·果串·支架·覆膜","risks":"作物阶段错。反光膜被误当水。垄距漂移","tests":"对照生长阶段和行列方向。交叉看稀疏与密集区域","fields":["E03","K06","H03"]},"S50":{"id":"S50","name":"畜牧与水产","scope":"谷仓马棚牧场围栏及养殖塘","examples":"草捆·牲畜·食槽·栅格·养殖浮架","risks":"动物投影合并。移动围栏层级误判","tests":"按可见身体片段关联。分别查饲料堆和围栏通透","fields":["B06","K01","F04"]},"S51":{"id":"S51","name":"园林与城市绿地","scope":"公共公园庭园植物园景亭及屋顶绿地","examples":"修剪树冠·假山·木亭·落叶·园路","risks":"把受修剪轮廓画成随机树。假山与自然山体尺度混淆","tests":"核对冠层负空间。用园路和栏杆约束相对尺度","fields":["K05","K09","N09"]},"S52":{"id":"S52","name":"森林与林下","scope":"雨林竹林阔叶针叶林及林下小径","examples":"分叉枝·藤蔓·树皮·菌盖·腐木","risks":"枝杈穿插错连。树皮比例和叶片方向混乱","tests":"近查分枝和叶片着生。远查冠层孔隙与明暗分组","fields":["E05","H04","K05"]},"S53":{"id":"S53","name":"草甸与低矮植被","scope":"野草丛灌丛苔原苔藓和地衣","examples":"细苔·枯茎·种穗·覆盖斑块","risks":"细叶被当噪点。贴地群落被做成整片硬面","tests":"比近景局部与远处群聚轮廓。标清未分辨叶片","fields":["B06","H03","N07"]},"S54":{"id":"S54","name":"冰雪与冻土","scope":"冰川积雪冰架冰山浮冰和冰裂缝","examples":"雪檐·冰层·裂口·冰棱·霜晶","risks":"白色高光掩盖层级。混淆冰和积雪","tests":"用侧光查棱线和层理。区分悬浮颗粒与实体冰","fields":["I07","M06","J03"]},"S55":{"id":"S55","name":"内陆水域与湿地","scope":"河溪湖塘沼泽泉瀑和滩涂","examples":"岸石·枯木·芦苇·河床砾石·露根","risks":"反射树冠再计数。瀑布本体强塞为固体","tests":"标注岸线和可见床面。纯水部分允许没有固体","fields":["F08","A08","K05"]},"S56":{"id":"S56","name":"海滨与海岛","scope":"海岸沙滩礁滩岛屿泻湖和潮间带","examples":"贝壳·珊瑚碎屑·滩砂·漂木·礁石","risks":"浪花误作泡沫实体。湿砂颜色误读","tests":"比潮线和干湿带。记录单颗粒可辨尺度","fields":["J06","I02","M02"]},"S57":{"id":"S57","name":"水下与水族展示","scope":"潜水影像深海礁区及水族缸","examples":"珊瑚骨架·水草·鱼鳍·沉积物·缸壁","risks":"折射偏移。漂浮颗粒与镜头污点混淆","tests":"区分玻璃水体和主体。对照视角移动时的相对运动","fields":["I06","A08","I12"]},"S58":{"id":"S58","name":"山地地貌与岩层","scope":"峰谷岩拱峡谷悬崖火山和侵蚀丘陵","examples":"岩脊·节理·碎屑坡·裸岩和冻凝熔壳","risks":"阴影被挖成峡谷。熔融区误认实心地表","tests":"看多视轮廓和沉积走向。液态区域分层","fields":["E04","D08","C03"]},"S59":{"id":"S59","name":"洞窟与自然地下","scope":"溶洞岩穴和岩棚","examples":"钟乳石·石笋·晶簇·洞口·岩柱","risks":"暗区误作无底深孔。前后柱相叠误连","tests":"用多视与多曝光查轮廓。不可见纵深标未知","fields":["A06","D05","C08"]},"S60":{"id":"S60","name":"干旱区与松散地表","scope":"沙丘戈壁盐滩和荒漠植被","examples":"波纹砂·风磨砾石·盐壳·耐旱灌木","risks":"砂纹比例失真。盐壳龟裂与阴影混淆","tests":"近处看颗粒和硬壳裂缝。远处查坡面方向","fields":["H04","J06","F09"]},"S61":{"id":"S61","name":"可能没有可见固体的画面","scope":"纯天空海面波浪雾幕及过曝画面","examples":"清空背景·逆光云边·远处浮标·可见冰雹","risks":"凭环境名虚构对象。将不可见与确无物混同","tests":"分可见实体、仅介质、遮挡未知和画质不足。只收有依据的粒子","fields":["B09","A08","A05"]},"S62":{"id":"S62","name":"临时居住与户外活动","scope":"野营集会应急安置和流动摊点","examples":"篷布·拉绳·折凳·压袋·活动围挡","risks":"薄片无垂坠。临时状态被永久固定","tests":"检查受力点和风下轮廓。搭建与拆收分态","fields":["F03","J05","E07"]},"S63":{"id":"S63","name":"信息与通信设备","scope":"数据机房控制室终端维护和通信节点","examples":"机柜·跳线·光点·旋钮·风扇格栅","risks":"光晕当凸起。线缆同色导致误连","tests":"关灯核对孔位与面板。端点可见才建立线缆连接","fields":["E06","L07","P08"]},"S64":{"id":"S64","name":"市集与交换","scope":"室内外集市跳蚤市场夜市和流动售卖","examples":"编筐·堆果·手写价牌·遮阳布·旧物","risks":"陈列堆当单块。价签错配。地方文字丢失方向","tests":"查堆叠自遮挡和归属。定向核对图文","fields":["F04","B04","N05"]},"S65":{"id":"S65","name":"热浴与蒸汽环境","scope":"温泉浴场桑拿房及高湿室内","examples":"竹木座板·石块·挂巾·雾面玻璃","risks":"水汽掩盖轮廓。干湿区域被认成两种材质","tests":"在不同雾量下对照稳定轮廓。查湿润范围","fields":["A08","M02","P01"]},"S66":{"id":"S66","name":"体表与穿戴近景","scope":"理发化妆首饰试戴及姿态变化","examples":"发丝·眼镜·绷带·手套·衣襟·耳饰","risks":"皮肤压痕与遮挡线混淆。左右反转","tests":"核对受压变形、毛向、孔位与左右差异。不从外貌推断身份","fields":["K07","K04","I07"]},"S67":{"id":"S67","name":"高空俯视与遥感","scope":"航拍卫星图和地图式影像","examples":"建筑群·水田块·道路网·岸线·大林斑","risks":"从混合像素捏造单体。把图例颜色当物体底色","tests":"核对地面采样范围和比例尺。只验可分辨斑块边界及连接","fields":["A02","A03","H04"]},"S68":{"id":"S68","name":"受损与灾后现场","scope":"风损洪水退去及旧物修复前后","examples":"倒伏树木·裂墙·漂移物·泥线·临时补丁","risks":"把损坏当低质自动修好。从痕迹断定原因","tests":"记录断面与错位。分离观察、成因假设和修复版本","fields":["B07","M04","N04"]},"S69":{"id":"S69","name":"放大与剖面观察","scope":"显微图微距照片切片及拆解","examples":"织线交点·晶粒·蜂窝孔·封层·机械剖件","risks":"切片边缘误作自然轮廓。比例尺遗漏","tests":"记倍率和切面方向。分清人工剖开与原生开口","fields":["D08","A03","A08"]},"S70":{"id":"S70","name":"天体与远距观测","scope":"望远镜观月及行星固态地貌照片","examples":"星体轮廓·环形坑·投影边界·表面亮斑","risks":"从明暗猜高度。把发光天体都当固体","tests":"标注光向和分辨极限。无固体表面证据则暂不判","fields":["A03","A07","B09"]},"S71":{"id":"S71","name":"媒介与实物并置","scope":"屏幕取景镜面虚像纸面立体画和橱窗","examples":"镜框·屏幕玻璃·印刷照片·画面中的模型","risks":"屏中物、倒影与现场复制三份。透明层错位","tests":"分别列载体与内容。用视差和边界判断是否同一实体","fields":["B08","I12","A10"]},"S72":{"id":"S72","name":"失重与弱重力可视场景","scope":"空间站舱内和自由漂浮实验影像","examples":"悬浮工具袋·绑带·固定点·漂浮纸片","risks":"按地面规则强加接触。将飘动误作掉落","tests":"先核对重力参照和约束关系。用连续帧验相对位置","fields":["F09","N02","A04"]},"S73":{"id":"S73","name":"家务与手工修造","scope":"缝补编织家具组装以及日常修复","examples":"线圈·针脚·木榫·胶层·待装零件","risks":"中间步骤被判缺件。编织上下穿插颠倒","tests":"核对步骤和正反面。检查线端及接缝方向","fields":["M05","E02","J07"]},"S74":{"id":"S74","name":"通勤与随身携行","scope":"共享单车步行骑行及临时停靠","examples":"车筐·脚撑·头盔带·包带·背包褶皱","risks":"人物与载具粘连。晃动带尾误判脱落","tests":"检查骑乘与停放状态。按帧看接触归属和悬垂","fields":["F06","K07","B04"]},"S75":{"id":"S75","name":"互助与社区应急","scope":"公益分发社区清扫消防站和救助场点","examples":"反光背心·担架筐·折箱·临时指示牌","risks":"高反光区无底色。物资交接中出现双重计数","tests":"分配对前后同一件物资做身份追踪。查反光与底材","fields":["K02","F04","E01"]},"S76":{"id":"S76","name":"冷链与冻藏","scope":"冷库冰柜配送和解冻过程","examples":"冰霜·冻品·保温层·封口·冷凝水珠","risks":"霜壳和内容物边界混淆。冷凝液算成固体装饰","tests":"按拍摄时刻和相态分层。核对开封及融化前后的形态","fields":["J03","M02","M01"]},"S77":{"id":"S77","name":"地方性建造与器用","scope":"夯土院落干栏民居游牧毡房及水上住居","examples":"覆毡·编篾·榫接·夯土层·架空地板","risks":"用地域标签套用固定图案。材料与结构被同质化","tests":"分屋顶墙脚节点与表面纹理。只保留有出处的地方特征","fields":["Q02","J07","M08"]},"S78":{"id":"S78","name":"无障碍与辅助生活","scope":"坡道导行触觉阅读和辅助握持","examples":"盲道凸条·点字·扶手端部·轮椅脚踏","risks":"可触凸点被画成无高度点阵。扶手接头中断","tests":"检查局部高度、方向、连续性和相对位置。外观检查不作合规认证","fields":["F06","L09","F05"]},"S79":{"id":"S79","name":"极端温度与加工相变","scope":"窑炉铸造玻璃吹制及陶坯干燥","examples":"坩埚边·冷却壳·软坯·釉裂·烧结颗粒","risks":"发光遮蔽外轮廓。从颜色直接推定相态","tests":"按时刻标固皮、软材、液相与未知。检查冷却前后轮廓","fields":["J03","I10","N09"]},"S80":{"id":"S80","name":"包装与开封","scope":"电商静物开箱寄递和真空包装","examples":"气泡膜·吸塑盒·防拆签·封口折边·内托","risks":"包装反光遮住实物。破封后残条误作新品结构","tests":"分别核对封装层数、拆开顺序和内外物归属","fields":["E04","N04","M07"]},"S81":{"id":"S81","name":"多人共同照护与交接","scope":"喂食陪行协助穿衣物资传递和亲子共读","examples":"握柄·餐勺·同一本书·轮椅推把·托抱接触面","risks":"两只手接触一个物体被分成两件。忽略负重与接触变形","tests":"按时间跟踪物体身份和每方接触区域。不得从接触推定关系","fields":["F03","N01","B04"]},"S82":{"id":"S82","name":"家庭管理与纸面事务","scope":"缴费求职记账通信和排期","examples":"信封·账单·回执·手机界面·日历贴纸","risks":"将电子界面变成桌面实物。根据纸张臆造个人信息","tests":"只验载体层次与合法可见图文。结果状态须另有证据","fields":["L01","L02","L09"]},"S83":{"id":"S83","name":"静止与不可见活动","scope":"休息等候陪伴独处及未指明地点的活动","examples":"可见人体姿态·座位压痕·随身物件·未被使用的容器","risks":"把闭眼认作熟睡。从姿态或器物推断心理报酬与意图","tests":"只标姿态接触和在场物。活动细分未证实时保留多个候选","fields":["A09","K08","N01"]},"S84":{"id":"S84","name":"节庆与集体仪式","scope":"节日庆典游行婚礼和社区活动","examples":"临时装饰·旗帜·面具·队列·彩带","risks":"行进人物串件。印花与穿戴归属错误。误读文化含义","tests":"抽查人物和装饰连接。分临时布置与永久场地","fields":["B06","E03","N07"]},"S85":{"id":"S85","name":"取水采集与装运","scope":"自然采集取水挑运和散装分拣","examples":"提桶·背篓·散装果实·木捆·承重杆","risks":"只画容器而漏装载重量表现。把水面填作实心","tests":"核对吊点受力和装载前后形变。内容按可见程度分层","fields":["M07","F03","N05"]},"S86":{"id":"S86","name":"同一地点跨用途切换","scope":"家庭开店居家学习临时办公及一室多用","examples":"桌上材料·可折设备·移动屏风·标签·零散工具","risks":"把场地推定为唯一用途。跨帧切换时整室替换","tests":"保留不变的空间与物件身份。列举每个时刻的新增移除和移动","fields":["B04","N01","F07"]},"O01":{"id":"O01","name":"人体整体与姿态","scope":"人物全身、半身及多人互动","examples":"坐姿读者、舞者、拥抱的两人","risks":"镜像左右，衣褶冒充关节，接触只在投影中成立","tests":"按个体追踪头肩胯膝踝，换侧视核对重心投影、落脚和接触","fields":["K01","K02","K07"]},"O02":{"id":"O02","name":"面部、头部与五官","scope":"人脸及对表情敏感的拟人局部","examples":"眨眼、笑纹、侧脸耳廓","risks":"模板化五官抹去左右差别，转头看似眼距变化","tests":"分左右，先定头部朝向，再核眼睑开度、嘴角、鼻颏剖面及耳廓负形","fields":["K03","C09","G08"]},"O03":{"id":"O03","name":"躯体局部与组织","scope":"有分支、层次、关节或剖面的生物局部","examples":"握杯的手、爪印模型、可见骨骼标本","risks":"指节粘连，被挡住的趾误减，外皮替代断面","tests":"从附着端向末端清点可见分叉与缝隙，独立核接触压痕和断面层次","fields":["K01","J04","K08"]},"O04":{"id":"O04","name":"毛发、羽枝与细丝簇","scope":"根部成簇，末端分散或顺向覆盖","examples":"胡须、眉睫、绒毛、流苏、羽毛","risks":"透明发片边缘变硬，层层同长，顺逆毛方向反转","tests":"以根区、主束走向、稀密分区、外缘游丝四项分别核对，缩小后再看锯齿","fields":["H06","I03","E06"]},"O05":{"id":"O05","name":"陆生脊椎动物","scope":"躯干与四肢、翼膜或无肢躯段","examples":"猫、犬、蝙蝠、蛇、蛙、陆龟","risks":"强套四足模板，尾根位置错，曲线穿体","tests":"沿脊柱查头、躯、尾顺序，按可见肢体与膜边连线，核落点和花纹方向","fields":["K01","K04","K02"]},"O06":{"id":"O06","name":"鸟与羽翼","scope":"喙、足、羽区与折展翼","examples":"鸽、鹤、企鹅、幼鸟","risks":"翅折叠层反向，喙与额头合成球，脚趾省掉","tests":"轮廓核头喙、翼尖、尾羽和足姿，分折翼与展翼状态清点覆盖关系","fields":["K04","E04","C11"]},"O07":{"id":"O07","name":"水生流线脊椎动物","scope":"以鳍、鳍肢或叶状附肢为主的水中外形","examples":"鱼、海马、海龟、鲸、海豹","risks":"水面折射错作躯干弯曲，附肢被水草遮挡","tests":"标水线、鳍根、尾部摆轴和可见侧，跨水面分段比对","fields":["K02","A08","C03"]},"O08":{"id":"O08","name":"分节与外骨骼生物","scope":"节段、铰接足、硬壳或膜翅","examples":"蜂、蝶、蛛、蜈蚣、蟹、虾","risks":"触角断失，足接错节，两翅纹理复制","tests":"分节清点可见附肢及其着生点，保留薄翅开合、纹路与壳缝","fields":["E03","E07","K01"]},"O09":{"id":"O09","name":"软体、辐射体与生物壳体","scope":"触手、伞体、螺旋壳、腕、环节","examples":"蜗牛、章鱼、海星、水母、贝壳","risks":"螺旋手性错，软组织与硬壳混，透明边界缩短","tests":"分别核开口侧、螺旋方向、辐射中心、可见腕数及形变范围","fields":["K04","C10","J04"]},"O10":{"id":"O10","name":"群体生物与营造结构","scope":"重复个体形成群落或共同筑成结构","examples":"珊瑚群体、蜂巢、燕窝、菌落","risks":"局部孔洞被封，外轮廓对但单元尺度错","tests":"标个体、骨架或巢单元，比较间距分布、边缘生长、缺损与基底附着","fields":["B06","D04","E05"]},"O11":{"id":"O11","name":"木本与可辨枝干","scope":"主干、分枝、皮层及切段","examples":"柳树、棕榈、修剪树冠、原木","risks":"树冠遮住错误连接，树皮方向与年轮矛盾","tests":"从基部抽追几条完整枝路，核分叉级别、粗细递减和切面","fields":["E05","C03","H03"]},"O12":{"id":"O12","name":"草本、藤蔓与铺生植被","scope":"细茎、节、缠绕与丛生系统","examples":"竹秆、藤条、草坪、浮萍、苔藓","risks":"高频纹理平铺，卷须悬空，远近密度不连贯","tests":"看丛界、高度变化、附着、节距及绕向，近看代表茎，远看覆盖率","fields":["K05","F04","F09"]},"O13":{"id":"O13","name":"叶片、叶簇及可见叶部","scope":"单叶、复叶、针叶和卷缘","examples":"枫叶、蕨叶、针叶、虫蚀叶","risks":"小叶当整叶，透光当破洞，锯齿消失","tests":"循叶柄到主脉、侧脉、叶缘，区分复叶分叉与裂片，换背景查虫孔","fields":["K05","D06","I07"]},"O14":{"id":"O14","name":"花、花序与繁殖结构","scope":"单朵、成簇花序、孢子囊、球果","examples":"向日葵花盘、松果、花蕾、蒲公英冠毛","risks":"整簇归为一朵，放射重复过整齐，开合期错","tests":"区分花序和单元，核中心、瓣层、鳞片覆盖方向及开放阶段","fields":["E03","C09","K06"]},"O15":{"id":"O15","name":"菌体与复合附生物","scope":"伞状、层板状和斑块附生结构","examples":"蘑菇、树舌、地衣、菌丝垫","risks":"顶部花纹当鳃片，地衣被当平面污痕","tests":"核顶面、侧缘、底部纹理与附着基底，缺底视则不推断褶孔形态","fields":["J09","K05","E04"]},"O16":{"id":"O16","name":"地貌及天然大型固面","scope":"连续地表、洞穴、岩壁和堆积体","examples":"崖壁、山脊、沙丘、熔岩面、土坡","risks":"光照反转凹凸，侵蚀沟误作材质，尺度不明","tests":"标高低转折、坡折线、沟脊连通及参照物，换光或侧视核形体","fields":["C03","D08","Q06"]},"O17":{"id":"O17","name":"矿物、岩块与晶体","scope":"可分辨单体、晶簇和内含物","examples":"水晶簇、卵石、矿脉、宝石","risks":"晶面被平滑，反光边误作棱线，透射复制轮廓","tests":"核晶面邻接、断口、棱角、包体和透光边，变化光源区分几何与高光","fields":["C07","I09","J01"]},"O18":{"id":"O18","name":"颗粒、粉料与散体","scope":"以大量独立小固粒构成的堆、流、床","examples":"盐粒、面粉、谷粉、砂砾、碎屑堆","risks":"颗粒全部同径，堆边像硬切，流动误认为液体","tests":"近看粒径范围与团聚，远看坡面、堆脚和分选，分散后追踪同类颗粒","fields":["J06","H04","B06"]},"O19":{"id":"O19","name":"冰、雪、霜与结冻层","scope":"结晶、粒化、压实和融蚀的固态水","examples":"雪人、冰挂、窗霜、冰裂、浮冰","risks":"白色一概当实心，融水高亮误作冰缘","tests":"按新雪、压实、融蚀及液膜分区，侧逆光看透光深浅、气泡与边缘","fields":["J03","I07","M02"]},"O20":{"id":"O20","name":"可见天体与远距固体表面","scope":"能辨识的地外固体与望远影像中的地貌","examples":"月面、岩质小天体、陨石坑","risks":"明暗界当球缘，低分辨亮点被补成精细地貌","tests":"分外轮廓、明暗分界、地形影及观测尺度，点状或大气遮蔽时内部未知","fields":["A08","A03","B09"]},"O21":{"id":"O21","name":"果蔬及块根","scope":"鲜果、蔬菜、果串、采收切块","examples":"菠萝、草莓、菜花、胡萝卜、番茄切面","risks":"叶柄方向错，皮和瓤共用纹理，蜡光冒充湿润","tests":"核蒂部、接合、外皮分区、籽腔和切口，整果与切面分开验","fields":["D08","K06","H09"]},"O22":{"id":"O22","name":"谷物、种子与坚果","scope":"独粒、荚内、带壳及去壳果仁","examples":"豆荚、杏仁、麦穗、米粒","risks":"粒数不连贯，壳缝消失，切口当表皮","tests":"近看抽样粒长宽、脐点及壳层，串穗核基部到末端的取向","fields":["B06","J06","H04"]},"O23":{"id":"O23","name":"肉、蛋与动物性制品","scope":"整块、片层、绞碎重组或带壳材料","examples":"切片火腿、鱼肉、剥壳蛋","risks":"动物与食材混淆，断面纹理方向错，湿膜吞掉边界","tests":"分可见皮、壳、纤维、脂层与切面，外形和组织纹理分别查","fields":["D08","J02","M02"]},"O24":{"id":"O24","name":"面点、焙烤与定型零食","scope":"外壳、脆层、气孔、糖衣和断屑","examples":"面包、曲奇、薯片、爆米花、棒糖","risks":"孔洞全贴图，边缘焦色与突起无关，碎屑等距","tests":"比较外壳与断口孔隙、糖衣厚薄、鼓泡和局部焦色","fields":["D04","C03","G05"]},"O25":{"id":"O25","name":"组装与混合食物","scope":"多层、卷包、拌合或切份后仍可区分组分","examples":"三明治、寿司、披萨、拌面","risks":"层间黏连，配料嵌入错误层，只凭菜名补馅料","tests":"沿切口排列各层，核重叠、局部浸润与分散配料，隐藏馅料未知","fields":["E04","E08","N05"]},"O26":{"id":"O26","name":"软固体、凝胶及定形膏体","scope":"在当前观察时间内保形或局部屈服的材料","examples":"豆腐、冻糕、奶酪、口红、挤出的膏体","risks":"软硬由颜色猜测，熔化前后等同，液体混入","tests":"标观察时刻及轮廓，比较切痕、塌边、拉伸和回弹，流动相另记","fields":["J03","J04","I07"]},"O27":{"id":"O27","name":"布、毯与柔性铺面","scope":"自由悬垂、覆盖或摊开的织物皮革","examples":"披毯、毛巾、吊床、窗帘、皮料","risks":"每处同样波浪，织纹不跟随褶皱，背面消失","tests":"追踪固定点、谷线、悬垂、包边及纹理弯曲，复核两个面的差异","fields":["J05","H07","H06"]},"O28":{"id":"O28","name":"衣物与贴合穿戴件","scope":"裁片、袖口与包覆身体的柔性层","examples":"衬衣、裙、袜、手套、雨衣","risks":"贴身穿模，空衣仍保持人体体积，门襟逆向","tests":"标穿着或平铺，逐层查衣缘、受力褶、接缝位置、扣位与穿插","fields":["K07","J05","E02"]},"O29":{"id":"O29","name":"鞋靴及足部装备","scope":"鞋楦、鞋面、足底和附着装置","examples":"拖鞋、运动鞋、靴、轮滑鞋","risks":"左右同楦，鞋底沟槽磨平，脚底未着地","tests":"核内外侧、鞋头后跟和接地，底视查沟槽条数、轮组与厚度分区","fields":["C08","F03","C10"]},"O30":{"id":"O30","name":"帽、冠与头部罩壳","scope":"帽檐、硬壳、软冠和头巾","examples":"遮阳帽、针织帽、头盔、缠头巾","risks":"无内侧厚度，发束穿出，边缘像平环","tests":"核开口、帽沿剖面、与头部接触、系带出口和正反朝向","fields":["C06","F04","D05"]},"O31":{"id":"O31","name":"随身包与软硬行李","scope":"可折袋体、组合包、硬箱和夹层","examples":"购物袋、书包、行李箱、钱包","risks":"提带无接点，空袋充实，袋口与内部不通","tests":"按负载状态核底部、提带两端、袋口、插袋、拉链行程及轮架","fields":["M07","E08","J05"]},"O32":{"id":"O32","name":"首饰、币章与精细饰件","scope":"贴附、垂挂、串联、镶嵌的小件","examples":"戒指、珠链、发卡、耳饰、硬币","risks":"链节熔合，镶件漂浮，正反纹镜像","tests":"放大核链路、镶爪接触与浮雕，转面查孔与背面标记","fields":["I09","E07","C07"]},"O33":{"id":"O33","name":"纸品、薄片与装订物","scope":"单页、折页、页叠、覆膜与载印薄片","examples":"书、护照、收据、信封、金属箔","risks":"封面内页合并，字反向，纸边零厚度闪烁","tests":"核正反、阅读方向、装订边、卷角与页叠分层，验最小可读尺寸","fields":["D06","L02","E04"]},"O34":{"id":"O34","name":"线、缆、管与丝束","scope":"截面沿路径延展、可中空或打结","examples":"软管、耳机线、缝线、吸管、编绳","risks":"交叉误作连接，空心端封死，直径突变","tests":"沿两端追路径，查交叉上下、弯折半径、接头和截面内外径","fields":["D07","C04","C03"]},"O35":{"id":"O35","name":"网、格栅与多孔薄层","scope":"孔阵列、编织、格架或多孔滤面","examples":"纱网、鸟笼、洞洞板、茶包","risks":"缝隙糊死，网纹摩尔，叠两层仍等密","tests":"换背景核透孔和网距，转斜角看边框交点，按最小显示尺寸复验","fields":["D04","H07","H10"]},"O36":{"id":"O36","name":"张拉膜与充气结构","scope":"由气压、撑杆或张索维持形态的表皮","examples":"气球、帐篷、风帆、风筝、充气垫","risks":"所有面同样鼓，边缝无牵引，漏气与充满混淆","tests":"按边索、固定点、接缝和垂度核曲率变化，分撑开与收起状态","fields":["J05","C05","F03"]},"O37":{"id":"O37","name":"承托框架与架式家具","scope":"桌、椅、床架及支撑式工位","examples":"折椅、画架、双层床、三脚架、梯","risks":"横撑消失，落脚漂浮，镜像支腿误接","tests":"核底面着点、框间负形、支撑方向和连接层次，折叠前后分别验","fields":["E02","F03","D09"]},"O38":{"id":"O38","name":"软包、软垫与填充体","scope":"可压陷或由内充物支撑的块状物","examples":"沙发、床垫、豆袋、坐垫、睡袋","risks":"棱边一律圆角，缝线与凹陷无关，承压不变形","tests":"核表皮张力、滚边、受压面和填充饱满度，空载与受压分开","fields":["J04","J05","E02"]},"O39":{"id":"O39","name":"柜、匣与分格收纳","scope":"层板、隔间、抽屉和活动门组合","examples":"橱柜、酒架、档案柜、床头柜","risks":"格位数错，拉手在铰链侧，打开后无内部","tests":"清点行列与缺格，追踪门板、导轨、拉手，检查开合两端及中间状态","fields":["E07","E09","E10"]},"O40":{"id":"O40","name":"开口器皿与可见内腔","scope":"主要由口沿、内腔及底足定义的容器","examples":"碗、花瓶、水族箱、篮、杯、桶","risks":"沿口被封，壁为单层，内外底重合，柄不通","tests":"俯看口沿和内底，斜视核壁厚、内外表面、倒影与把手负形","fields":["D02","D05","C06"]},"O41":{"id":"O41","name":"瓶罐、硬箱与封装件","scope":"由颈口、盖、塞、卷边或接缝定义的封装","examples":"喷瓶、罐头、纸盒、保温瓶、工具箱","risks":"盖与颈熔合，商标倒置，液面误作外壁","tests":"查肩颈、盖缝、封边和标签环绕，透明包装另核内容物及液面","fields":["E08","M07","L04"]},"O42":{"id":"O42","name":"餐厨器具与备餐件","scope":"盛放、搅拌、夹持、过滤或烹煮的成型件","examples":"平底锅、筷、漏勺、滤网、茶壶","risks":"勺凹消失，网孔填实，壶嘴接到实心体","tests":"核工作端截面、握持位置、配对数量及盖把口相对朝向","fields":["D06","I02","F06"]},"O43":{"id":"O43","name":"光学件、镜面与透明组件","scope":"主要依赖反射、透射或多层镜片的物体","examples":"眼镜、相机、梳妆镜、透明展示罩","risks":"倒影当独立物，双影改轮廓，内容物浮在壳面","tests":"分开看不透明替代壳、隐藏壳后的内部及最终合成，换背景核厚度和透视","fields":["I05","I06","I12"]},"O44":{"id":"O44","name":"连接件、紧固与可动接口","scope":"钩、扣、合页、键、把手、盖塞及其对应口","examples":"拉链头、衣扣、抽屉把手、瓶盖","risks":"接口浮空，闭合缝封死，转轴偏离边界","tests":"一一配对两端，标开闭方向与轴线，查穿孔、间隙及活动时接触","fields":["F05","E02","E07"]},"O45":{"id":"O45","name":"手持工具与书写器具","scope":"可区分握持端、操作端、刻线与附件的制品","examples":"笔、尺、订书机、修枝剪、胶擦","risks":"前后端调换，刻度反向，铰接面合并","tests":"核两端朝向、刻度起止、开口间隙和附件有无，分合状态各看一次","fields":["F06","C07","M03"]},"O46":{"id":"O46","name":"刷毛、清洁头与海绵","scope":"具有分簇毛束、泡孔与受压工作面的物体","examples":"牙刷、扫帚、画笔、百洁海绵","risks":"毛束变平块，尖端齐截，泡孔被误判为实孔","tests":"查根部排列、边缘翘毛、孔隙等级和接触变形","fields":["H06","D04","N03"]},"O47":{"id":"O47","name":"管路终端、固定洁具与池体","scope":"与墙地或流体界面相接的固定构件","examples":"龙头、浴缸、洗手盆、泳池、暖气片","risks":"水面替代内底，孔口与倒影混，固定面错位","tests":"分别核固体轮廓、壁厚、进出端和墙地接缝，液体与水汽另记","fields":["D01","C04","M02"]},"O48":{"id":"O48","name":"发光器、灯饰与指示灯","scope":"发光元件、透光罩、支座和非固态光效","examples":"吊灯、蜡烛、车灯、交通灯","risks":"光晕当灯罩，亮区溢出掩盖灯珠，关灯后无实体","tests":"减曝光核元件数量和罩体边界，比开关两态及点亮顺序","fields":["I10","L07","I12"]},"O49":{"id":"O49","name":"屏面、仪表与读数器","scope":"屏幕、刻盘、指针、数字窗与可变读数","examples":"钟表、秤、温度计、电视、记分牌","risks":"玻璃反光吞字，指针与数字不符，屏中图像当真物","tests":"分显示层、保护层、实体壳，核位置、顺序、方向、状态和读数可见性","fields":["L06","L07","P04"]},"O50":{"id":"O50","name":"电子终端、输入输出与载体","scope":"以区分按键、端口、活动拼缝或存储外形为主","examples":"键盘、手机、打印机、磁带、唱片","risks":"键数和布局错误，接口丢失，翻盖轴偏，重复材质串改","tests":"核行列与异形键，追踪接口、缝隙和开合方向，检查目标与邻件响应","fields":["E09","H10","P08"]},"O51":{"id":"O51","name":"供电、信号与线路设备","scope":"线缆相接、阵列接收或有标记端子的设备","examples":"插座、墙开关、电池、路由器、光伏板","risks":"线缆凭空截断，面板方向错，阵列相位跳变","tests":"仅查可见端面、标记、插接朝向、线缆去向和重复单元边界","fields":["E06","F05","L03"]},"O52":{"id":"O52","name":"旋转、往复与传动件","scope":"以轴心、旋转面、叶片、轮圈或往复轨迹为特征","examples":"轮胎、风扇、缝纫机、风向标、摆锤","risks":"运动模糊当实体，转动方向错，轴与轮不同心","tests":"核轴、半径、节距、可见叶片数，静止与运动分开，查多个时刻的包络","fields":["E07","N07","P04"]},"O53":{"id":"O53","name":"家电、厨电与自助设备","scope":"箱体、门盖、视窗、工作腔及托盘的组合","examples":"冰箱、烤箱、洗衣机、咖啡机、售货机","risks":"只剩外箱，门窗不分层，内部架空，面板状态错","tests":"关门查边缝，与打开状态对照内腔层级，核显示与实体件对应","fields":["F06","M07","L07"]},"O54":{"id":"O54","name":"作业设备、升降与大型机械","scope":"多节框架、移动底盘与铰接附件","examples":"拖拉机、扫雪车、叉车、电梯轿厢、摩天轮","risks":"左右构件互换，可动件粘合，极限位置相交","tests":"用静态对照核支撑、连杆、各节相对位置及可见轨迹，不推断未见机构","fields":["F03","E07","F05"]},"O55":{"id":"O55","name":"照护、康复与测量外用品","scope":"贴合身体、可调节或有标记的辅助制品","examples":"绷带、护眼贴、轮椅、听诊器、拐杖","risks":"接触点悬空，左右装反，软硬材料混，管线中断","tests":"核贴合边、支撑位、握持和管路外观，图像结论不含功效与适用性","fields":["F05","L06","K08"]},"O56":{"id":"O56","name":"乐器、声学器具与音频设备","scope":"可见共鸣腔、弦、键、网罩或拾音结构","examples":"琴、笛、鼓、风铃、耳机、音箱","risks":"弦线不连续，孔位颠倒，网罩替代所有内部层","tests":"核弦键数与排列、孔与腔、膜面和接头，不能从外观确认音质","fields":["D05","E06","N07"]},"O57":{"id":"O57","name":"实物艺品、雕塑与纪念物","scope":"需保留特定造型、载体或历史表面的作品","examples":"肖像雕像、漆器、画框、手办、浮雕、地球仪","risks":"只满足类别忽略个体，绘制阴影当起伏，修掉标志性缺损","tests":"对照左右特异点、底座接触和转面轮廓，分离印刷、刻痕、浮雕与旧痕","fields":["Q02","C01","M08"]},"O58":{"id":"O58","name":"玩具、棋具与微缩组装","scope":"会被分配角色、配套数量或装配位置的制品","examples":"积木、纸偶、棋盘、毛绒熊、娃娃屋","risks":"配色串改，棋格错位，模型误当实物尺度，关节端点漏件","tests":"核配套清单、相对尺度、孔柱对位、格位与每个角色的独立变化","fields":["K03","E01","Q04"]},"O59":{"id":"O59","name":"运动、游乐与户外器材","scope":"具有明确形制、工作面或场地参照的器材","examples":"球、球拍、滑板、雪板、跳床、平衡木","risks":"球缝消失，拍面网密错误，器材悬空","tests":"核轮廓、曲面标线、接触点与实际占屏尺寸，网格和受力形变分测","fields":["C11","F03","E07"]},"O60":{"id":"O60","name":"道路机动载具","scope":"载人载货、路面接触、带舱或外露框架的车辆","examples":"公交车、摩托、货车、房车、电动平衡车","risks":"轮轴错位，透窗无舱，车头尾、门侧和灯位镜像","tests":"沿侧视标轮心、轴距、轮地关系与舱位，核转向及开门状态","fields":["F03","E03","I04"]},"O61":{"id":"O61","name":"非机动轮架与推行器具","scope":"细架、轮组、把手与悬挂或载物部分","examples":"自行车、购物车、婴儿车、马车","risks":"辐条断开，推杆不着架，边转边穿过负载","tests":"查轮心与落点、管件汇接、乘载空间、转向及折叠前后对应","fields":["D09","F03","E07"]},"O62":{"id":"O62","name":"水面交通与浮体","scope":"可见水线、船壳、甲板或浮体附件","examples":"木船、皮筏、浮标、游艇、船桨","risks":"倒影当水下壳，浮体无吃水，桨和绳索漂移","tests":"沿水线分上下半部，核首尾、舷缘、索具和附件，隐藏底面未知","fields":["F09","A08","F03"]},"O63":{"id":"O63","name":"飞行、悬浮与航天载体","scope":"翼面、吊舱、旋翼或轻质包络构成的载体","examples":"客机、滑翔机、直升机、热气球、民用探测器","risks":"机翼因透视被对称化，旋翼虚影当实体，吊索断","tests":"核左右连接、翼面斜度、支架、吊点和实际朝向，虚影与实体分离","fields":["F01","P01","E01"]},"O64":{"id":"O64","name":"轨道载具与编组","scope":"按导轨方向排列、连接的多段载体","examples":"电车、地铁、货车车厢、缆车","risks":"车节重复错序，弯道脱轨，门窗节拍不连续","tests":"查车头尾、节间连接、轮轨对应与站台相对高度，逐段核门窗","fields":["E03","E07","N01"]},"O65":{"id":"O65","name":"建筑体与独立构筑空间","scope":"有可辨围护、开间、屋顶和空间边界的实体","examples":"住宅、店亭、塔楼、筒仓、树屋、鸟舍","risks":"正立面像但体深错，窗洞贴图化，屋顶悬挑无连续性","tests":"核接地、楼层基线、开间节距、屋脊方向与两面相交处","fields":["C02","F07","E03"]},"O66":{"id":"O66","name":"门窗、台阶与建筑局部","scope":"独立孔口、收边、立面突出件及通行构件","examples":"门扇、窗框、楼梯、门廊、烟道口、檐口","risks":"开启侧镜像，洞口封死，踏步数与高差不符","tests":"查孔口内外、框深、剖面收边、踏步序列和开合端点","fields":["D02","F05","E07"]},"O67":{"id":"O67","name":"路面、地坪与连续铺装","scope":"沿场地延续的硬面、边界和嵌入件","examples":"人行道、井盖、砖缝、盲道、路缘、跑道","risks":"地面倾斜被相机补偿，标线跨缝漂浮，铺装无厚度","tests":"核坡折、路缘连续、重复边界、开孔与高差，标线与实体分层","fields":["H02","E02","H09"]},"O68":{"id":"O68","name":"桥梁、杆塔与跨距设施","scope":"以连续跨度、支承或空间网络构成的大尺度设施","examples":"桥、长廊、栈道、旗杆、水塔、管廊","risks":"跨接断裂，远景细杆消失，吊索直穿，支承位置错","tests":"按跨度顺序抽查端点、桥墩、吊索、坡向和遮挡交接","fields":["C04","F03","E02"]},"O69":{"id":"O69","name":"标识、旗帜与图文载体","scope":"传达内容的有形面板、布旗、号码及贴签","examples":"公交站牌、招牌、铭牌、旗帜、包装贴签","risks":"字对而载体变形，载体正确但字反向，图标被纹理压掉","tests":"分实体外框和信息层，按预定视距查字形、顺序、方位、缺口和贴合","fields":["L01","L02","L03"]},"O70":{"id":"O70","name":"成组、堆叠与混合装配","scope":"可数个体聚集，或混合堆中仍有可辨成员","examples":"花束、陈列架满货、砖垛、餐具套组、杂物堆","risks":"单件都对但数错位错，复制品完全一致，遮挡当缺失","tests":"记清总量可否确定、成员类型、邻接、重叠及次序，逐项查增减与分布","fields":["B06","E10","F07"]},"O71":{"id":"O71","name":"附着层、沉积和表面污染","scope":"依附既有表面的薄层、斑块和颗粒","examples":"积灰、盐霜、油漆层、积垢、积雪覆面","risks":"高光误作白斑，连续厚层被做成纯色，清理后原痕消失","tests":"核附着基底、厚薄、边缘起翘及遮蔽顺序，换光区分反射与固态覆盖","fields":["J09","H09","M01"]},"O72":{"id":"O72","name":"受损、缺失与脱落残片","scope":"母体缺失、断边、错开碎片和变形区","examples":"缺角砖、碎瓷片、裂纹、磨穿织物、剥落漆片","risks":"自动修复填错孔，断片仍算整体，裂纹与印纹混淆","tests":"分母体、缺口与离体片，核边界互补、断面厚度和损伤前后关系","fields":["B07","M04","M05"]},"O73":{"id":"O73","name":"束带、缠绕与贴附配件","scope":"随宿主改变形态的带状、系结或贴附件","examples":"围巾、腰带、腕带、背带、鞍具、口罩","risks":"穿带次序错，结扣穿模，贴合无压痕，末端截断","tests":"从锚点追到自由端，核绕行圈数、内外交替、受压及松垂","fields":["D07","F04","H03"]},"O74":{"id":"O74","name":"卷绕、折展与收纳机构","scope":"沿轴、折线或骨架改变占用空间的制品","examples":"卷尺、胶带卷、折伞、百叶帘、翻边、线轴","risks":"收拢展开不守次序，卷芯填平，活动折端无厚度","tests":"标轴、折线、层序和自由端，比收展两端和途中形态，允许遮挡变化","fields":["E07","D06","N08"]},"O75":{"id":"O75","name":"基础形体、型材与坯件","scope":"尚未具备明确功能细节的块、板、杆及异形型材","examples":"立方积块、杆坯、压纸块、磁块、板料、样条","risks":"被强行认成成品，倒角半径趋同，截面、孔和端面错误","tests":"独立记录尺寸比例、剖面族、扫掠路径、端部处理与边角，不依据轮廓推断用途","fields":["C03","C07","J07"]},"C01":{"id":"C01","name":"整体平移","scope":"参照框架中物体多个锚点近似等位移","examples":"桌上杯子挪到右侧","risks":"镜头平移也会让杯子动","tests":"先以固定桌沿配准，比较杯底与桌沿距离，杯身标记间距应保持","fields":["N02","F01"]},"C02":{"id":"C02","name":"整体转向","scope":"局部坐标轴相对环境转动","examples":"展台转动手办，书本翻面","risks":"绕物运镜也会改变正面可见度","tests":"同时看场景与物体方向锚，转动后检查原有左右不对称","fields":["N02","A04"]},"C03":{"id":"C03","name":"滚动与滑移","scope":"质心位移和表面标记转角的关系","examples":"带印花的球滚过地砖","risks":"无纹理球的旋转不可知","tests":"跟踪印花、球心及地面，按已知半径核对位移与转角，证据不足时保留滑移可能","fields":["F03","N02"]},"C04":{"id":"C04","name":"公转与随动","scope":"自身转向和绕外部中心运动可独立变化","examples":"摩天轮转动而座舱大致向下","risks":"把座舱变换完全继承自轮盘","tests":"分别比较轮心到座舱的向量与座椅至地平线夹角，固定连接位置不漂","fields":["F01","N02"]},"C05":{"id":"C05","name":"往复与周期","scope":"同位点反复通过，相位与方向不同","examples":"秋千摆动，缝纫机踏板","risks":"只看峰值和终点会漏反向或停顿","tests":"查极值、越过中点的方向及重复周期，支点不动，未观察全周期不补齐","fields":["N07","N01"]},"C06":{"id":"C06","name":"触碰与反弹","scope":"间隙闭合后速度或形变改变","examples":"弹力球碰地再起","risks":"投影相交不保证三维接触","tests":"用侧视或深度确定近接区，检查接触前中后位置与回弹，分开记录同时与因果","fields":["F03","J04"]},"C07":{"id":"C07","name":"衰减与稳定","scope":"振幅或速度逐步减小，可能再起动","examples":"树枝余摆，桌上硬币停转","risks":"低帧率或重复帧造成假静止","tests":"保持参考点和帧时间，比较相邻极值包络及末段残余运动","fields":["N07","N08"]},"C08":{"id":"C08","name":"群体协同或波动","scope":"个体相位不同而群体形状传播","examples":"人群挥动彩旗，麦浪","risks":"误将传播方向当个体移动方向","tests":"分别跟踪旗根、局部形变峰和群体包络，对比相位延迟与个体净位移","fields":["B06","N07"]},"C09":{"id":"C09","name":"绕轴开合","scope":"某部件相对母体绕稳定轴旋转","examples":"折扇，柜门，箱盖","risks":"门轴漂移或与门框穿插","tests":"检查闭合、半开和极限位，轴上锚点对母体不动，缝隙与遮挡同步","fields":["E07","D09"]},"C10":{"id":"C10","name":"沿轨滑动伸缩","scope":"部件相对导向件位移或嵌套长度变化","examples":"抽屉，拉杆箱，推窗","risks":"整体缩放误充伸缩","tests":"核对各节截面尺寸保持，导向位置及套接区随行程变化","fields":["E07","F05"]},"C11":{"id":"C11","name":"转动和进给联动","scope":"同一相对运动同时改变角度与轴向位置","examples":"旋盖，调高桌脚","risks":"纹理在转而盖体高度没变","tests":"比较盖面标记及相对高度，若结构已知则检查旋向和行程，未知时不臆测内部","fields":["C10","N07"]},"C12":{"id":"C12","name":"多部件接力与限位","scope":"一个部件先动，其他部件滞后或反向响应","examples":"折叠伞骨，百叶窗，折叠桌","risks":"各件同幅度同时间会错过传动关系","tests":"记录驱动件与从动件的启停次序、夹角和相接锚点，检查全行程","fields":["E07","E10"]},"C13":{"id":"C13","name":"锁合、扣合与释放","scope":"局部配合关系切换，整体姿态可以不变","examples":"背包卡扣，搭扣，拉链齿","risks":"闭合外观不证明已锁定","tests":"查配合区、对应边和保持件，未看到锁定证据只记贴合，需交互时实测开合结果","fields":["F05","M07"]},"C14":{"id":"C14","name":"支撑和悬挂转移","scope":"接触集合与承重姿态改变","examples":"鞋跟离地，吊灯落到台面","risks":"接触阴影与真实接触混淆","tests":"比对支点、悬挂方向和离面间隙，侧视检查漂浮或穿插，不据单图认定受力大小","fields":["F03","N01"]},"C15":{"id":"C15","name":"装入、取出与遮藏","scope":"内容物穿过开口，容器身份保持","examples":"彩笔入袋，饼干取出","risks":"不可见误记已消失","tests":"追踪入口前后顺序及剩余可见数，闭口后未透见的内部标未知","fields":["E08","F04"]},"C16":{"id":"C16","name":"穿绕、编织与打结","scope":"上下交叉与穿孔路径改变","examples":"鞋带，编篮，耳机线","risks":"投影交叉误认相黏或穿透","tests":"从可见端逐段记录上下次序、穿孔和回路，核对端点数与遮挡处可行路径","fields":["D07","E06"]},"C17":{"id":"C17","name":"可分件装卸","scope":"原有实例建立或解除附着关系","examples":"更换表带，拼装积木，拆下眼镜腿","risks":"拆件被当破裂，替换件被当原件","tests":"列出拆前后部件标记、接口与去向，能证实复用才沿用实例号","fields":["E01","N04"]},"C18":{"id":"C18","name":"拉伸和压缩","scope":"同一材料上的标距和横截面共同变化","examples":"松紧带，靠垫，弹簧","risks":"将透视缩短或局部折叠当拉伸","tests":"用同排标记量长度与间距，核对两端约束和横向尺寸，不默认体积不变","fields":["N03","J04"]},"C19":{"id":"C19","name":"剪切与斜变","scope":"局部夹角改变，纹理格随载体变斜","examples":"针织网，织带，橡胶垫","risks":"斜拍透视引入同样的梯形","tests":"用边框配准后比较经纬交角及相邻格，跟踪同一材料点","fields":["N03","C04"]},"C20":{"id":"C20","name":"平滑弯曲","scope":"中心线曲率变化，可不伴显著伸长","examples":"书页，树枝，线缆","risks":"旋转刚体造成投影弧度变化","tests":"多视角核对曲率方向、连续性与端点，按材料证据判定弧长是否应保持","fields":["C04","N03"]},"C21":{"id":"C21","name":"扭转与卷绕","scope":"沿长度方向局部截面角渐变","examples":"缎带拧转，毛巾拧卷","risks":"面纹旋转可伪造局部扭转","tests":"比较有向边、正反面和沿程截面，连接点不脱离，图案连续","fields":["C10","N03"]},"C22":{"id":"C22","name":"折叠与翻面","scope":"形变集中在折线，层次和外露面变化","examples":"折纸，翻衣领，翻袋口","risks":"忽略内外表面交换和材料厚度","tests":"核对折线端点、纹理朝向及层叠次序，保持同一边缘对应","fields":["D06","J05"]},"C23":{"id":"C23","name":"局部褶皱与屈曲","scope":"压缩区出现波纹、拱起或凹陷","examples":"袖口堆褶，纸杯压瘪","risks":"画上暗线伪装轮廓凹凸","tests":"从侧面与换光图检查褶峰谷、轮廓及受约束区域，未参与区域不随意改变","fields":["J05","C08"]},"C24":{"id":"C24","name":"贴附与垂坠","scope":"柔性面随支撑与重力改变悬垂形态","examples":"窗帘，搭在椅背的外套","risks":"将悬空部分也粘在支撑体上","tests":"核对固定点、搭接边、垂线和自由边，移动支撑时贴合区与悬垂区分别更新","fields":["F09","J05"]},"C25":{"id":"C25","name":"局部压痕与形状记忆","scope":"接触撤去后局部形状恢复、延迟或残留","examples":"枕面凹痕，地毯脚印，铝罐凹陷","risks":"只看受压瞬间无法判断永久变形","tests":"同一区域记录受压前、最大压痕、撤去及间隔帧，按证据保留残余形变","fields":["J04","N08"]},"C26":{"id":"C26","name":"膨胀、收缩与鼓包","scope":"轮廓、层厚或内部孔隙率改变","examples":"面包烘起，木板受潮，充气垫","risks":"相机推近造成整体放大","tests":"以不变参照物定尺度，比较多轴长度与局部起伏，固定口和缝线位置可追溯","fields":["C03","N03"]},"C27":{"id":"C27","name":"开孔与封口","scope":"穿透路径或开口的连通状态改变","examples":"打孔纸，补丁，镂空陶器","risks":"黑点、盲孔、塞住、贯通外观近似","tests":"用背光、剖面或射线核对穿透与深度，保留其余孔位，区分盖住和填实","fields":["D01","D02"]},"C28":{"id":"C28","name":"裂缝萌生与扩展","scope":"表面连续性沿路径损失，未必完全分件","examples":"瓷面细裂，干泥龟裂","risks":"花纹和拼缝误作裂痕","tests":"核对尖端、分支、增长与跨缝错位，无侧面证据不判贯通","fields":["H09","N09"]},"C29":{"id":"C29","name":"分割、断裂与碎化","scope":"一件变多件，出现新断面或颗粒","examples":"折断饼干，切片面包，碎冰","risks":"记录为原件消失加无关新件","tests":"建立母件到子件的来源关联，检查断边、切片层理与遗漏碎屑，遮挡时只报可见数量","fields":["N04","B07"]},"C30":{"id":"C30","name":"磨削、切屑与耗减","scope":"局部材料被逐渐去除，主体仍可追踪","examples":"削尖铅笔，橡皮磨短，鞋底磨平","risks":"把细节丢失当作合理磨损","tests":"比较基准轮廓到磨耗边界和剩余沟深，保持未磨区尺寸，记录可见残屑","fields":["N05","J07"]},"C31":{"id":"C31","name":"熔接、黏合与桥连","scope":"多个来源形成附着或连续区域","examples":"融接蜡块，胶合纸片，雪团压合","risks":"接触或叠放看似已成一件","tests":"保留各来源标记，检查接缝、桥连及可分性证据，未证实材料连续就记连接候选","fields":["D03","N04"]},"C32":{"id":"C32","name":"剥离、脱皮与分层","scope":"原覆盖层抬起或脱落，底层显露","examples":"果皮，墙漆起皮，撕去保护膜","risks":"露出底色误作整体改色","tests":"核对剥离前缘、翻起边、剩余附着区与底层，能看到的分离片独立追踪","fields":["J02","M06"]},"C33":{"id":"C33","name":"相态跨界与残余固体","scope":"可见固态区出现或消退","examples":"冰块融化，巧克力软化，窗面结霜","risks":"看不到边界就误判完全融化","tests":"分开记录固体轮廓和附着层，核对固相边界推进，未知相态只写可见证据","fields":["J03","N04"]},"C34":{"id":"C34","name":"松散聚集与散开","scope":"离散件形成堆、团簇并重新分布","examples":"米粒，砂堆，散落拼图，落叶","risks":"把整堆按单个刚体移动","tests":"近处看粒径与间隙，远处看覆盖、堆高和边坡，数量难辨时不填精确总数","fields":["J06","N05"]},"C35":{"id":"C35","name":"混合、分选与颗粒细化","scope":"粒径、组分、分布和可辨程度一起改变","examples":"杂粮分拣，揉散面团，坚果碎混合","risks":"只改颜色模拟混合，漏了粗粒残留","tests":"固定窗口记录大小分布、组分占区及结块，跟踪可辨大件，微粒按统计量验收","fields":["J06","H04"]},"C36":{"id":"C36","name":"表层积累与边界迁移","scope":"固体逐层附着，覆盖厚度和轮廓改变","examples":"积雪，灰尘，盐壳，沙丘沉积","risks":"粉色底材与覆粉混淆，阴影被当厚度","tests":"核对遮挡边界、堆积方向和受保护区域，分开记录下层与上层可见部分","fields":["J09","N09"]},"C37":{"id":"C37","name":"缓慢流动与侵蚀退缩","scope":"局部材料运动与整体边界进退可能方向不同","examples":"冰川前缘，海岸岩层，风蚀石块","risks":"把边界速度当成物质运动速度","tests":"用稳定地标配准，分别追踪内部斑纹和外沿，注明日期、尺度与明显遮挡","fields":["N09","M03"]},"C38":{"id":"C38","name":"生长与比例成熟","scope":"同一有机体的不同部位不等比例扩大","examples":"幼苗，幼果，幼龄动物","risks":"不同个体间大小差充当成长过程","tests":"先确认持续跟踪，同尺度查各部位比例及保留标记，单张只记当前形态","fields":["K06","C02"]},"C39":{"id":"C39","name":"新生、分枝与繁衍","scope":"局部新增结构或产生独立个体","examples":"新芽，树枝分叉，蘑菇簇，幼鸟破壳","risks":"新露出区域误判新生","tests":"回查起始附着点是否原来可见，记录父体与新结构关系，身份不清不强接时间线","fields":["E05","N04"]},"C40":{"id":"C40","name":"展收、开放与趋向","scope":"组织保持连续而方向、开口或姿态变化","examples":"花朵开合，叶片卷曲，松果张开","risks":"将同株开合当成生长或风吹","tests":"核对根部及连接点、开放度和重复性，外因只在有对照时确认","fields":["K05","F09"]},"C41":{"id":"C41","name":"季相与群落更替","scope":"群体覆盖、色调和密度随较长时间变化","examples":"林冠返青，落叶季，草地枯黄","risks":"季节差、日照差和换机位混淆","tests":"匹配同地块、采样日期和观察尺度，比较覆盖与颜色轨迹，不能直接推断每株健康","fields":["K06","B06"]},"C42":{"id":"C42","name":"成熟、衰老与腐损","scope":"颜色、皱缩、斑点、塌陷或缺损共同演变","examples":"香蕉表皮，枯花，老化木材","risks":"单一色差被当成确定年龄或内部状态","tests":"同区域比较斑点边界与体积证据，色彩先做照明核对，不作内部或食用结论","fields":["K06","M03"]},"C43":{"id":"C43","name":"脱落、换覆与再生","scope":"附着结构脱离，可能留下痕迹或再出现","examples":"树叶脱落，宠物换毛，角质层脱片","risks":"视角改变露出底层，掉落物与原部位脱节","tests":"核对连接处、留下的底层与脱离物去向，新旧覆盖分期记录","fields":["K04","N04"]},"C44":{"id":"C44","name":"人和动物姿态与步态","scope":"身体节段相对位置、接触时序和重心走向变化","examples":"坐下、跨步、伸展，猫跳上凳子","risks":"单一视角把缩短的肢段当短肢","tests":"按个体比例对齐骨性标记与躯干，核对足端接地、关节顺序和遮挡，保留本来不对称","fields":["K02","F03"]},"C45":{"id":"C45","name":"面部表情与局部开合","scope":"眼睑、视线、口形和皮肤褶痕可独立变化","examples":"眨眼，说话，单侧挑眉，玩偶单眼半开","risks":"镜像或对称化抹去特征，表情被误作长期属性","tests":"左右按主体坐标分别查开度、局部轮廓和纹样，区分画上去、固定造型与真实活动","fields":["K03","C09"]},"C46":{"id":"C46","name":"毛发、羽片和绒面排布","scope":"纤维方向、分束、体积蓬松度改变","examples":"梳头，羽毛蓬起，刷绒布","risks":"高光移动看似毛束改变","tests":"核对根部、轮廓与分束，换光检查方向性反射，细丝不可辨时按密度和走向验收","fields":["H06","I03"]},"C47":{"id":"C47","name":"湿润、干燥与吸附","scope":"同一表面的颜色、反光和边界随附着物变化","examples":"湿石，雨后衣物，纸张水痕","risks":"光源位置改变造成假湿亮","tests":"固定机位和光照比较湿润前缘与反射范围，分开记录附着物、基材和残留痕迹","fields":["M02","G06"]},"C48":{"id":"C48","name":"化学变色与风化外观","scope":"底色、表面粗糙度、斑驳和孔蚀共同变化","examples":"铜绿，锈斑，户外木板灰化","risks":"装饰做旧被判成真实老化过程","tests":"查边缘暴露、色斑与几何损耗是否对应，缺过程只记录外观，不断言化学成因","fields":["M03","M09"]},"C49":{"id":"C49","name":"热加工和表面褐变","scope":"色带、焦斑、收缩、翘曲或结壳同时出现","examples":"面包烤色，陶器烧成，熨痕","risks":"拍摄暖色偏差伪装整体变色","tests":"固定参照色和同件位置，检查颜色分布与形状差，热源与温度无证据时留空","fields":["G05","J03"]},"C50":{"id":"C50","name":"涂覆、印染与重涂","scope":"覆盖色、图案、边缘、局部厚度被添加或改写","examples":"油漆，糖霜，鞋面补色，织物染纹","risks":"把不透明涂层等同裸材变色","tests":"核对遮蔽区、图案与底纹关系，检查是否盖住原细节及新增厚度，保留底件标识","fields":["J02","G04"]},"C51":{"id":"C51","name":"污染、转印与清除","scope":"表面新增痕迹，局部转移或被擦除","examples":"指印，鞋印，桌面杯圈，擦黑板","risks":"镜头污点或反光误归对象","tests":"看痕迹是否随物体坐标移动，擦除后检查局部残留和保护区，关联接触物需另有证据","fields":["M01","M06"]},"C52":{"id":"C52","name":"抛光、擦伤与起毛","scope":"微表面方向、粗糙度和反射形态变化","examples":"扶手磨亮，手机划痕，衣物起球","risks":"把环境亮条当成磨损","tests":"固定位置交替照明，检查高光变化和表面缺陷是否随材质走，远景只验可辨影响","fields":["M03","I02"]},"C53":{"id":"C53","name":"透明度、雾化与透见","scope":"透射量、散射和背景可辨度改变","examples":"起雾眼镜，磨砂玻璃，透明玩具罩","risks":"背景变暗或失焦被判为罩体变浑浊","tests":"同背景标靶、焦点和机位对照，查壳边、背景清晰度和内部遮挡，壳与内件分别检查","fields":["I05","I06"]},"C54":{"id":"C54","name":"刺激响应与滞后色变","scope":"外部条件变化后状态可持续、恢复或记忆","examples":"变色镜片，温变杯，电子调光窗","risks":"光照切换造成表观色变","tests":"用稳定参照、相同读出条件和前后时序核对恢复路径，未知刺激不靠单图指定","fields":["N08","G07"]},"C55":{"id":"C55","name":"发光、熄灭与余辉","scope":"可见亮区开关、渐变或刺激撤除后仍有亮度","examples":"台灯，发光字，夜光钟面","risks":"反射、过曝和后期辉光被当成发光","tests":"锁曝光，比较熄灯前后亮区、附近受光和衰减，核对非发光外壳保持","fields":["I10","N07"]},"C56":{"id":"C56","name":"主动显示与图文刷新","scope":"物理载体保持，显示内容、层级或数值改变","examples":"电子价签，手机时钟，公交站屏，电子纸","risks":"把屏幕内容固定烘进物体，或把换页判成换设备","tests":"分别记录载体号与内容版本，查文字方向、值、图标、可见时点和更新后旧内容残留","fields":["L07","N06"]},"C57":{"id":"C57","name":"实体可读标记的更替","scope":"替换实体标签、翻页或改写导致语义变化","examples":"翻页日历，可换工牌，手写板，翻片车站牌","risks":"语义相同但字形朝向、物理承载页或顺序不同","tests":"分开比对字符串、阅读顺序、朝向和承载页位置，保护未改区与稳定编号","fields":["L01","L09"]},"C58":{"id":"C58","name":"局部同步和延迟响应","scope":"多个区域表观状态有条件联动，依赖顺序","examples":"按钮、灯、门体与提示屏，机械钟指针","risks":"只有界面或截图改变，实际目标未变","tests":"分别读每个部件、可见反馈和实际结果，检查时序、未选中件和复位后是否一致","fields":["N06","N07"]},"C59":{"id":"C59","name":"同位替换和数量变动","scope":"同一位置的实例更换或数量变化，类别可不变","examples":"货架补货，换同色杯子，拼图补片","risks":"外形相同误判实例没换，遮挡导致假减员","tests":"跟踪可区分的标记及出入过程，可见数给下界，未识别的同类允许多个身份假设","fields":["B04","N11"]},"C60":{"id":"C60","name":"遮挡、显露与出入画","scope":"观察范围改变，物体本身可能不变","examples":"手遮住鞋底槽，树后行人，门后包裹","risks":"缺帧被记成无件，刚显露被当成新生","tests":"对局部标可见、部分、遮挡、画外或未知，重现时用锚点复核，不跨缺口硬补轨迹","fields":["A05","F02"]},"C61":{"id":"C61","name":"照明、阴影和色适应","scope":"光色、强度、入射方向及相邻色改变表观","examples":"夕照白墙，投影窗格，局部光斑","risks":"阴影被建成凹缝或印花，自动白平衡造成材质漂移","tests":"对照稳定参照和换光视图，看边界是否跨材质或移动，分开记录物色和所见色","fields":["A06","G06"]},"C62":{"id":"C62","name":"角度依赖与环境反射","scope":"同一表面随观察和照明方向改变颜色、高光或映像","examples":"珠光漆，金属杯，亮片，丝绒","risks":"将环境映像刻进模型，将角变色当成多色图案","tests":"光源和机位分开转动，查标记位置保持及高光或角变色随角变化，单图不定唯一材质","fields":["I03","I08"]},"C63":{"id":"C63","name":"透射、折射与虚像","scope":"观察物通过透明层或镜面形成偏移、重复与畸变","examples":"鱼缸后的杯子，商店橱窗倒影，镜中人","risks":"倒影重复计数，透镜放大误修物体比例","tests":"同时取直视和隔层视角，核对同一标记、界面边界和相对位移，虚像独立于实体数","fields":["I06","I12"]},"C64":{"id":"C64","name":"成像几何与尺度切换","scope":"镜头、视距、裁剪、旋转或像素纵横比改变投影","examples":"手机广角，非等比缩略图，航照与近景","risks":"形体未变却被判比例或尺寸改变","tests":"保留原片与转换记录，按相机重投影并验证留出视角，未知实尺只给相对比例","fields":["A03","A10"]},"C65":{"id":"C65","name":"曝光积分、景深与失焦","scope":"运动轨迹、焦平面和曝光时长改变边缘可辨性","examples":"行走的鞋尖，虚化耳环，转动风扇","risks":"拖影作多件，远侧模糊被判无纹理","tests":"比较静态或短曝光及对焦位置，多重轮廓不直接计数，低可辨区域不给缺件结论","fields":["P01","A07"]},"C66":{"id":"C66","name":"逐行读出与屏幕扫描","scope":"行列对应采样时刻不同，局部错位或出现亮暗带","examples":"移动的直杆拍弯，手机拍 LED 屏","risks":"把偏斜、波浪或条带当实体弯曲或图案","tests":"换拍摄方向、读出方式或刷新条件，检查畸变是否跟随行序，实体外框需另验","fields":["P04","L07"]},"C67":{"id":"C67","name":"时间混叠和频闪","scope":"离散时间采样使周期运动看似停顿、倒转或跳跃","examples":"车轮辐条，旋转玩具，间歇亮灯","risks":"单一帧率断定运动方向或亮灭状态","tests":"不同采样节奏复核并跟踪非重复标记，若多种速度解释同样观测则保留歧义","fields":["N07","P04"]},"C68":{"id":"C68","name":"空间采样与细节切换","scope":"距离、视角、像素位置、压缩或模型细节等级改变可读性","examples":"织物摩尔纹，细字，双点，小槽，远处窗格","risks":"小图不可见被判母版缺失，降级时轮廓跳动","tests":"同时查母版和最终展示端，跨多个尺寸与亚像素偏移检查局部和切换连续性","fields":["H10","P03"]},"C69":{"id":"C69","name":"剪辑、时序缺口与异步","scope":"片段重排、重复、丢帧或多机位不同步造成时间假象","examples":"教学视频先展示成品，延时拍摄，两视角动作错时","risks":"强迫所有画面符合单一前中后顺序","tests":"保留时间戳、片段号和每段可见范围，分开观察顺序与推断顺序，只对有重叠证据的时段做跨机位对应","fields":["N01","A07"]}},"cases":[{"title":"蓝发手办的双点与眼睑","keys":["S15","O58","O02","C68"],"focus":["K03","C09","G08","H10","P11"],"body":["图7蓝发小像额部能分辨两个深色点，画面左、右眼的形态不同。图1右侧两眼都呈闭合线形","造型被简化、贴图漏绘、材质丢失或屏幕占比过小都可能","双点绑定额部，左右眼分别建记录，眼睑和唇的起伏与彩绘分开。禁止以镜像代替另一只眼","在原图标出左右眼与点位。先查源工程无光照底色和斜面，再查网页同尺寸局部。漏一点或镜像一眼都应触发复核","未取得原工程，不能断言在哪一步丢失。单张图不足以确定点是印刷还是微浮雕"]},{"title":"透明罩里的蘑菇","keys":["S21","O43","O58","C63"],"focus":["D05","I05","I06","C01","P06"],"body":["图6和图7可见透明外罩、下沿波动及内部彩色形体，局部重叠","壳厚、环境反射、折射、内件本体偏位都能改变位置感","罩壳、内件、脸分别定位。罩下沿的起伏属于外轮廓约束，透射和透明度分别记录","将同一壳暂设为不透明看轮廓，隐藏壳看内件，再换格纹背景看合成和转角排序","实物折射率、厚度、透明背部构造未知"]},{"title":"鞋底横槽","keys":["S15","O29","O58","C64"],"focus":["C08","D09","A03","P07","P11"],"body":["图6侧前和图7正面能看到鞋底横向分隔。图2渲染侧对应区域较平","横向暗线可能由印刷、几何、遮挡或高光形成","先保留分隔数量、相对间距和外轮廓。是否做实体槽取决于侧视与使用距离","比较完整和漏一槽样本。斜视观察起伏，母版、基础导出、压缩件依次读同位置高度","前批孔槽试块只证明检测机制，不能用试块尺寸替代实物尺寸"]},{"title":"飘带与单脚支撑","keys":["S21","O57","O58","C60"],"focus":["C01","C04","F02","F03","D09","A11"],"body":["图4至图7能看到红色长带在背面分开延伸，腿部有明显弯曲和支撑关系","正面两条带可能重叠，看上去如一块。镜头高度会改变腿的投影长度","先以底座为坐标锁定支撑与悬脚，再按各条带的起点、端点、宽度和遮挡顺序追踪","锁同一母版，正面和背面同时检查带间负空间，侧图留作独立复核","隐藏连接与绝对比例不凭遮挡推断"]},{"title":"橱窗里的镜像与价签","keys":["S15","O43","O69","C62"],"focus":["B01","I12","F02","L09","B04"],"body":["假设镜墙前两只同款杯，画面出现四组相似轮廓","四个实体、两个实体加镜像、橱窗贴图都能成像","实物编号、镜面、映像和价签归属分开","横移相机，看杯口视差和镜框裁边。交换价签应使归属检查失败","没有第二视角时记录可见轮廓数与物理数量区间"]},{"title":"书本从合上到翻页","keys":["S10","O33","C22"],"focus":["D06","E04","L02","N01","N12"],"body":["假设只见封面及翻到中间的一帧，书页层叠且右页有字","中间动作、漏页与误用同一张双面纹理仍不确定","页号、正反面、装订边和字向分开绑定。允许中间帧缺测","查翻页前后及书脊附近，翻面后文字不镜像。若交付连续动画，再核中间全程","两张照片不能证明真实翻页次序和时长"]},{"title":"覆霜食品包装","keys":["S76","O41","O19","O71","C47"],"focus":["J03","J09","I05","L08","N09"],"body":["假设包装表面有白色颗粒与半透明带，遮住部分标签","霜晶、薄膜反光、白色印刷和背景干扰都可能","硬壳、贴签、附着物分层，未读字符单独留空","只换视角观察白带是否移动。再有不同时间证据时，核对白斑是否沿局部前沿改变","不能从外观填写实际温度、成分或食品状态"]},{"title":"树叶上的穿孔与浅斑","keys":["S52","O13","O71","C28"],"focus":["K05","D01","I05","H09","B03"],"body":["假设叶片有一片亮斑，叶脉在亮斑附近局部变淡","虫孔、半透明叶肉、反光和附着物均可能","按整叶、叶脉、孔候选与附着物分层","换明暗背景看透过关系，掠射光查叶面连续性，绕叶柄确认小叶数量","仅有亮区时不直接挖孔，不据此确定病因"]},{"title":"同款双柜只换一扇门的颜色","keys":["S06","O39","C58"],"focus":["E09","P08","G08","P07","N06"],"body":["前批两柜试件点击左门，存在两门同时变色、热点丢失、位置错误和行为正确四类结果","共享材质、批量合并或清理空节点都可能","门、材质可变状态、业务编号与热点分开，左门为目标，右门为保护项","从最终网页点击左门，读左右门中心值及热点世界坐标。只看截图可能漏检","该案例为前批网页交互试件，变更为局部交互响应，不推断真实网站表现"]},{"title":"搬运箱体经过错位门洞","keys":["S45","O41","C01"],"focus":["F10","D09","N12","A03"],"body":["合成方格中两个隔墙均有三格宽的开口，错开一格时点状对象仍能过","局部宽度满足不保证整件可达","以箱体包络、可用姿态和障碍定义路线，区分自由选路和给定路线","比较点状与三格方件的可行路径。已有路线时另验全程扫掠","方格算例只适用于该平面离散模型及固定朝向"]},{"title":"没有确认实体的天空","keys":["S61","C61"],"focus":["B09","A08","A05","P01"],"body":["假设只见均匀雾面和一片亮斑","光源、成像眩光、云雾边缘或远处实体都可能","当前实体列表允许为空，保留成像与环境记录","换机位检查亮斑随镜头还是背景移动。缺乏实物边界就不自动生成模型","无可确认固体不能推出远处没有实体"]}],"purpose":{"单张图片理解":"A01 A05 A09 B01 Q05","文字创作":"Q02 Q04 A09 E10","网页商品展示":"P03 P07 P09 P11","可旋转近看":"A11 C01 D06 P06","互动配置":"E09 N06 P08 P09","场景搭建与漫游":"A03 F01 F03 F10","动态变化":"N01 N06 N11 N12","图文与仪表":"L01 L02 L06 L09","按尺寸核对":"A03 C02 P12","真实性与复原":"B04 M08 A11 P12"},"special":{"辨识重点与层级":"B02 C12 Q01 Q03","色彩、灯光与显示":"G01 G03 I01 P05","纹样、印刷与帧间稳定":"H01 H08 H11","反光、滤镜与内部透光":"I11 I13 G07","图码和可检索文字":"L05 L11 L09","定向回路与合成图案":"D10 Q08 Q09","双目、分视区与焦面":"L10 A12 A11","辅助通道与取层":"P13 A04 P05","材质推断与成像干扰":"J08 N10 P02","随机批量与未见条件":"P14 P15 B04","检测能力与误差界":"P10 P11 P12"}};
+const $=id=>document.getElementById(id), f=d.features,entries=d.entries;
+const usage=$('usage'),scene=$('scene'),change=$('change'),preset=$('preset'),ob=$('object'),domain=$('domain'),search=$('search');
+const text=(el,s)=>{el.textContent=s;return el},make=(tag,s='')=>text(document.createElement(tag),s);
+const fields=['画面证据','其他解释','如何制作','如何检查','未定范围'];
+const cat={S:'场景',O:'物体',C:'变化'};
+const label=k=>cat[k[0]]+' '+k+' · '+entries[k].name;
+const purpose=Object.keys(d.purpose);
+const domains=[...new Set(Object.values(f).map(x=>x.domain))];
+$('numbers').textContent=[86+' 个场景族',75+' 个物体族',69+' 类变化',Object.keys(f).length+' 条特征'].join('　');
+let objects=new Set(),selected=new Set(),current=-1,suggestions=[],tab=0,limit=9,cardRows=[];
+const tabButtons=[...$('tab').children];
+for(const [id,prompt,p] of [['scene','场景待定','S'],['object','选择要加入的物体','O'],['change','静态或未确定','C']]){
+ const el=$(id);el.add(new Option(prompt,''));
+ for(const [k,v] of Object.entries(entries))if(k[0]===p)el.add(new Option(k+' '+v.name,k));
+}
+preset.add(new Option('自由组合','-1'));d.cases.forEach((c,i)=>preset.add(new Option(c.title,i)));
+purpose.forEach((p,i)=>usage.add(new Option(p,i)));
+domain.add(new Option('全部维度',''));domains.forEach(v=>domain.add(new Option(v,v)));
+for(const [title,ids] of Object.entries(d.special))$('special').add(new Option(title,ids));
+$('special').onchange=()=>{const ids=$('special').value;if(!ids)return;for(const id of ids.split(' '))selected.add(id);suggestions=[...new Set([...ids.split(' '),...suggestions])];$('special').value='';switchTab(0);text($('message'),'已加入专项检查，当前共 '+selected.size+' 项')};
+function keys(){return [scene.value,...objects,change.value].filter(Boolean)}
+function dlPair(k,s){const r=make('div');r.append(make('dt',k),make('dd',s));return r}
+function state(){return purpose[Number(usage.value)]}
+function generate(){
+ const c=d.cases[current];$('active').replaceChildren();
+ for(const k of objects){const b=make('button',entries[k].name+'　×');b.className='btn btn-soft';b.setAttribute('aria-label','移除'+entries[k].name);b.onclick=()=>{objects.delete(k);custom()};$('active').append(b)}
+ $('message').textContent='';
+ suggestions=[...new Set([...(c?.focus||[]),...keys().flatMap(k=>entries[k].fields),...d.purpose[state()].split(' '),'A05','A09','P10'])];
+ selected=new Set(c?c.focus:suggestions);
+ text($('subject'),c?c.title:state()+' · '+([...objects].map(k=>entries[k].name).join('、')||'先确认观察对象'));
+ cardRows=c?fields.map((n,i)=>[n,c.body[i]]):[
+ ['先定位',keys().length?keys().map(k=>entries[k].scope).join('。'):'选取可见区域并指定来源。目标不存在时可以不选实体。'],
+ ['防止误判',keys().length?keys().map(k=>entries[k].risks).join('。'):'将推断、设计要求和可见事实分别记录。'],
+ ['先做的检查',keys().length?keys().map(k=>entries[k].tests).join('。'):'选择场景、物体或变化，查看对应的取证与核对办法。'],
+ ['用途约束',d.purpose[state()].split(' ').map(k=>f[k].verify).join('。')]];
+ $('card').replaceChildren(...cardRows.map(x=>dlPair(...x)));switchTab(0);
+}
+function custom(){current=-1;preset.value='-1';generate()}
+function choose(i){
+ current=i;preset.value=String(i);const ks=d.cases[i]?.keys||[];
+ objects=new Set(ks.filter(k=>k[0]==='O'));scene.value=ks.find(k=>k[0]==='S')||'';ob.value='';change.value=ks.find(k=>k[0]==='C')||'';
+ usage.value=String([2,3,3,3,0,6,0,0,4,5,0][i]??0);generate();
+}
+scene.onchange=change.onchange=usage.onchange=custom;
+ob.onchange=()=>{if(ob.value)objects.add(ob.value);ob.value='';custom()};
+preset.onchange=()=>choose(Number(preset.value));
+function describe(){
+ const names=[...selected].map(k=>f[k].name);
+ $('free').replaceChildren(make('strong','检查单 '+names.length+' 项　'),document.createTextNode(names.join('、')||'尚未选择特征'));
+ $('download').disabled=!names.length;$('download').textContent='导出检查单 ('+names.length+')';
+}
+function switchTab(i){
+ tab=i;limit=9;search.value='';domain.value='';domain.hidden=i>1;
+ tabButtons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));render()
+}
+function render(){
+ const candidates=tab===0?[...new Set([...suggestions,...selected])].map(k=>f[k]):tab===1?Object.values(f):Object.values(entries).filter(o=>o.id[0]==='SOC'[tab-2]);
+ const words=search.value.toLowerCase().trim().split(/\s+/);
+ const data=candidates.filter(o=>(!domain.value||domain.value===o.domain)&&words.every(w=>Object.values(o).join(' ').toLowerCase().includes(w)));
+ text($('count'),data.length?'找到 '+data.length+' 项　·　已显示 '+Math.min(data.length,limit)+' 项':'此栏目没有匹配项。可清空搜索或查看全部特征。');
+ $('list').replaceChildren();
+ for(const v of data.slice(0,limit)){
+  const el=make('article'),k=v.id, pair=make('dl');
+  if(tab<=1){
+   el.append(make('small','特征 '+k+'　/　'+v.domain));const line=make('label'),cb=make('input');cb.type='checkbox';cb.checked=selected.has(k);cb.value=k;
+   cb.onchange=()=>{cb.checked?selected.add(k):selected.delete(k);describe();$('message').textContent='已选 '+selected.size+' 条检查项'};
+   const name=make('strong',v.name);line.append(cb,name);el.append(line);
+   pair.append(dlPair('读图',v.observe),dlPair('表达',v.represent),dlPair('验收',v.verify));el.append(pair);
+  }else{
+   el.append(make('small',cat[k[0]]+' '+k+'　/　'+v.scope),make('h3',v.name));
+   pair.append(dlPair('例子',v.examples),dlPair('误判风险',v.risks),dlPair('检查',v.tests));el.append(pair);
+   const use=make('button','加入当前检查单　→');use.onclick=()=>{if(k[0]==='S')scene.value=k;else if(k[0]==='O')objects.add(k);else change.value=k;custom();$('top').scrollIntoView()};el.append(use)
+  }
+  $('list').append(el)
+ }
+ $('more').hidden=limit>=data.length;describe();
+}
+tabButtons.forEach((b,i)=>b.onclick=()=>switchTab(i));
+search.oninput=domain.onchange=()=>{limit=9;render()};$('more').onclick=()=>{limit+=16;render()};
+$('clear').onclick=()=>choose(-1);
+$('browse').onclick=()=>switchTab(1);
+$('edit').onclick=()=>{switchTab(0);$('library').scrollIntoView()};
+$('download').onclick=()=>{
+ const rows=['# '+$('subject').textContent,'','用途　'+state(),...keys().map(k=>'- '+label(k)),'','输入版本 ____　实例与区域 ____　机位与有效时间 ____','目标尺寸与容差 ____　必须保留 ____　允许简化 ____',''];
+ if(current>=0)rows.push('以下为示例证据和检查方法。迁移到其他对象时须替换证据。','');
+ for(const [k,v] of cardRows)rows.push('**'+k+'**　'+v,'');
+ for(const k of selected){
+  const v=f[k];rows.push('## 特征 '+k+'　'+v.name,'','- 读图　'+v.observe,'- 表达　'+v.represent,'- 验收　'+v.verify,'- 证据编号与区域 ____　可信来源 ____　替代解释 ____','- 预期及保护项 ____　观测结果 ____　首次偏离环节 ____','- 判定 ____　可填通过、未通过、未定、不适用。禁止将空值视为通过。','');
+ }
+ rows.push('本次结论 ____　有效范围 ____　仍需补证 ____');
+ const u=URL.createObjectURL(new Blob(['\uFEFF'+rows.join('\n')],{type:'text/markdown;charset=utf-8'})),a=make('a');a.href=u;a.download='检查单-'+$('subject').textContent.slice(0,32)+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000);text($('message'),'已生成 '+selected.size+' 条本地检查项。');
+};choose(0)
+</script></html>

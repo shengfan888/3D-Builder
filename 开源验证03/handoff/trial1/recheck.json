@@ -1,0 +1,13 @@
+{
+  "blender": "4.5.5 LTS",
+  "source_modifiers": 4,
+  "key_count": 2,
+  "fps": 24,
+  "max_x": [
+    0.12,
+    0.32,
+    0.52,
+    0.32,
+    0.12
+  ]
+}

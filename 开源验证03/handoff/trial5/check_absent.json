@@ -1,0 +1,37 @@
+[
+  {
+    "name": "external_absent",
+    "mode": "external",
+    "condition": "absent",
+    "source_sha": "0e883799d48e6f58fdef19fc5af92d591f7cd7ad2275a6b312a8ca70029299f0",
+    "path": "//surface.png",
+    "packed": false,
+    "content_sha": null,
+    "closure": null,
+    "texel": [],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "f46871dc5a1078a5f81638ecfba47b0b3f21abc38b69f13bf4185e796e3f816c"
+  },
+  {
+    "name": "packed_absent",
+    "mode": "packed",
+    "condition": "absent",
+    "source_sha": "f6d36e8f1a21df3becc7e689ff9d11f73cbee8dfc27a8040cce06b7b3b152d64",
+    "path": "//surface.png",
+    "packed": true,
+    "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+    "closure": "ad5359678ac0dd7bb66a4faea064e57d193838c0aea7f4e74e7a589836e83540",
+    "texel": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62"
+  }
+]

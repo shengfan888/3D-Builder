@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "Piece"
+    doc = """Generated from Composed Stage of root layer <USER_HOME>\\AppData\\Local\\Temp\\usd-lab-n3cvdxu8\\master.usda
+"""
+)
+
+def Xform "Piece"
+{
+    custom asset testTexture = @<USER_HOME>/AppData/Local/Temp/usd-lab-n3cvdxu8/red.png@
+}
+

@@ -1,0 +1,139 @@
+[
+ {
+  "evidence": "default.json",
+  "file": "default.glb",
+  "bytes": 42528,
+  "command": [
+   "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+   "-B",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\brief.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\default.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\default.glb"
+  ],
+  "status": "FAIL",
+  "detail": {
+   "failed": [
+    "t=1/24",
+    "t=2/24",
+    "t=3/24",
+    "t=9/24",
+    "t=10/24",
+    "t=11/24",
+    "t=13/24",
+    "t=14/24",
+    "t=15/24",
+    "t=21/24",
+    "t=22/24",
+    "t=23/24",
+    "ids"
+   ],
+   "unknown": []
+  }
+ },
+ {
+  "evidence": "keep.json",
+  "file": "keep.glb",
+  "bytes": 21344,
+  "command": [
+   "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+   "-B",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\brief.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\keep.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep.glb"
+  ],
+  "status": "FAIL",
+  "detail": {
+   "failed": [
+    "t=1/24",
+    "t=2/24",
+    "t=3/24",
+    "t=9/24",
+    "t=10/24",
+    "t=11/24",
+    "t=13/24",
+    "t=14/24",
+    "t=15/24",
+    "t=21/24",
+    "t=22/24",
+    "t=23/24"
+   ],
+   "unknown": []
+  }
+ },
+ {
+  "evidence": "keep24.json",
+  "file": "keep24.glb",
+  "bytes": 21332,
+  "command": [
+   "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+   "-B",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\brief.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\keep24.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep24.glb"
+  ],
+  "status": "PASS",
+  "detail": {
+   "failed": [],
+   "unknown": []
+  }
+ },
+ {
+  "evidence": "keep24_drop.json",
+  "file": "keep24.glb",
+  "bytes": 21332,
+  "command": [
+   "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+   "-B",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\brief.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\keep24_drop.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep24.glb"
+  ],
+  "status": "UNKNOWN",
+  "detail": {
+   "failed": [],
+   "unknown": [
+    "t=3/24"
+   ]
+  }
+ },
+ {
+  "evidence": "keep0.json",
+  "file": "keep0.glb",
+  "bytes": 21332,
+  "command": [
+   "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+   "-B",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\brief.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\keep0.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+  ],
+  "status": "PASS",
+  "detail": {
+   "failed": [],
+   "unknown": []
+  }
+ },
+ {
+  "evidence": "keep120.json",
+  "file": "keep120.glb",
+  "bytes": 21612,
+  "command": [
+   "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+   "-B",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\brief.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\frames1\\keep120.json",
+   ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep120.glb"
+  ],
+  "status": "PASS",
+  "detail": {
+   "failed": [],
+   "unknown": []
+  }
+ }
+]

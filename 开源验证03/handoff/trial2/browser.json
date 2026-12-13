@@ -1,0 +1,413 @@
+{
+  "env": {
+    "browser": "159.0.8154.58",
+    "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "args": [
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--disable-background-networking"
+    ],
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "three": "187"
+  },
+  "expected": {
+    "blender": "4.5.5 LTS",
+    "source_modifiers": 4,
+    "key_count": 2,
+    "fps": 24,
+    "max_x": [
+      0.12,
+      0.32,
+      0.52,
+      0.32,
+      0.12
+    ]
+  },
+  "rows": [
+    {
+      "name": "s0_apply0_morph1_anim1",
+      "static_baked": false,
+      "apply": false,
+      "morph": true,
+      "animation": true,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "0110deb1b5bcd78a5cfb460cc3e19ba8f0d053bc20d6fd583890c00de2d2a2ef",
+      "size": 83176,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395355,
+      "hole": 0.10999999940395355,
+      "slots": [
+        0.10999999940395355,
+        0.10999999940395355,
+        0.10999999940395377
+      ],
+      "shape": false,
+      "targets": 1,
+      "tracks": [
+        "Signal.morphTargetInfluences"
+      ],
+      "max_x": [
+        0.11999999731779099,
+        0.27046294954639905,
+        0.5121296335977519,
+        0.369537021247325,
+        0.12787033719597218
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s0_apply1_morph1_anim1",
+      "static_baked": false,
+      "apply": true,
+      "morph": true,
+      "animation": true,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "d997b8574f6f25117ba3aa4657fa85ef3950d12b2d5a532f0c7d7ac91b16deb9",
+      "size": 96696,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395333,
+      "hole": null,
+      "slots": [
+        0.06999999284744263,
+        0.0699999928474424,
+        0.06999999284744263
+      ],
+      "shape": true,
+      "targets": 1,
+      "tracks": [
+        "Signal.morphTargetInfluences"
+      ],
+      "max_x": [
+        0.11999999731779099,
+        0.27046294954639905,
+        0.5121296335977519,
+        0.369537021247325,
+        0.12787033719597218
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s0_apply0_morph0_anim1",
+      "static_baked": false,
+      "apply": false,
+      "morph": false,
+      "animation": true,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "2fa6c22a48aafd92aba165797d2a0641325da5cab5d4760426cc2efe9d9128c9",
+      "size": 82168,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395355,
+      "hole": 0.10999999940395355,
+      "slots": [
+        0.10999999940395355,
+        0.10999999940395355,
+        0.10999999940395377
+      ],
+      "shape": false,
+      "targets": 0,
+      "tracks": [],
+      "max_x": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s0_apply0_morph1_anim0",
+      "static_baked": false,
+      "apply": false,
+      "morph": true,
+      "animation": false,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "37a2440e06799c2a689dc2b419dbf5b845b642449ad39f720642b8a52241c831",
+      "size": 82524,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395355,
+      "hole": 0.10999999940395355,
+      "slots": [
+        0.10999999940395355,
+        0.10999999940395355,
+        0.10999999940395377
+      ],
+      "shape": false,
+      "targets": 1,
+      "tracks": [],
+      "max_x": [
+        0.11999999731779099,
+        0.11999999731779099,
+        0.11999999731779099,
+        0.11999999731779099,
+        0.11999999731779099
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s1_apply0_morph1_anim1",
+      "static_baked": true,
+      "apply": false,
+      "morph": true,
+      "animation": true,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "0a8a4c81cc01d0bd0df501ba34cde97568a90decb17162d4cc5eec8f1343fa5f",
+      "size": 96700,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395333,
+      "hole": null,
+      "slots": [
+        0.06999999284744263,
+        0.0699999928474424,
+        0.06999999284744263
+      ],
+      "shape": true,
+      "targets": 1,
+      "tracks": [
+        "Signal.morphTargetInfluences"
+      ],
+      "max_x": [
+        0.11999999731779099,
+        0.27046294954639905,
+        0.5121296335977519,
+        0.369537021247325,
+        0.12787033719597218
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s1_apply1_morph1_anim1",
+      "static_baked": true,
+      "apply": true,
+      "morph": true,
+      "animation": true,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "0a8a4c81cc01d0bd0df501ba34cde97568a90decb17162d4cc5eec8f1343fa5f",
+      "size": 96700,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395333,
+      "hole": null,
+      "slots": [
+        0.06999999284744263,
+        0.0699999928474424,
+        0.06999999284744263
+      ],
+      "shape": true,
+      "targets": 1,
+      "tracks": [
+        "Signal.morphTargetInfluences"
+      ],
+      "max_x": [
+        0.11999999731779099,
+        0.27046294954639905,
+        0.5121296335977519,
+        0.369537021247325,
+        0.12787033719597218
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s1_apply0_morph0_anim1",
+      "static_baked": true,
+      "apply": false,
+      "morph": false,
+      "animation": true,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "14d5d27ca247dc58723805605785144bcc0f94806c039d5575ff421093a9b98b",
+      "size": 95692,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395333,
+      "hole": null,
+      "slots": [
+        0.06999999284744263,
+        0.0699999928474424,
+        0.06999999284744263
+      ],
+      "shape": true,
+      "targets": 0,
+      "tracks": [],
+      "max_x": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "s1_apply0_morph1_anim0",
+      "static_baked": true,
+      "apply": false,
+      "morph": true,
+      "animation": false,
+      "reply": [
+        "FINISHED"
+      ],
+      "sha": "aa7d52fae23f5f3133ff94196c4795dd1372da01b020baff50cc4de080f5f7bc",
+      "size": 96048,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999999940395333,
+      "hole": null,
+      "slots": [
+        0.06999999284744263,
+        0.0699999928474424,
+        0.06999999284744263
+      ],
+      "shape": true,
+      "targets": 1,
+      "tracks": [],
+      "max_x": [
+        0.11999999731779099,
+        0.11999999731779099,
+        0.11999999731779099,
+        0.11999999731779099,
+        0.11999999731779099
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "default",
+      "source": "s1_apply0_morph1_anim1",
+      "options": [],
+      "sha": "713b2c1770a683d512ab20044278f5dab0acd6226373e8d3063b6c1bc6d20da5",
+      "size": 42548,
+      "labels": [],
+      "ids": false,
+      "border": 0.11003296125649999,
+      "hole": null,
+      "slots": [
+        0.06999145495149965,
+        0.06999145495149965,
+        0.06999145495150001
+      ],
+      "shape": true,
+      "targets": 1,
+      "tracks": [
+        "mesh_1.morphTargetInfluences"
+      ],
+      "max_x": [
+        0.11997801090999993,
+        0.27096759924076264,
+        0.5101978868119378,
+        0.36901289692152817,
+        0.12978253752454538
+      ],
+      "moves": false,
+      "pass": false
+    },
+    {
+      "name": "keep",
+      "source": "s1_apply0_morph1_anim1",
+      "options": [
+        "-kn",
+        "-ke",
+        "-km",
+        "-vp",
+        "16",
+        "-cc"
+      ],
+      "sha": "1bba54edbf6ebbafe57039f1c95031ac14d34b8855ff60c404c66952ae095653",
+      "size": 21364,
+      "labels": [
+        "sole-A",
+        "dot0",
+        "dot1",
+        "dynamic"
+      ],
+      "ids": true,
+      "border": 0.10999848199380001,
+      "hole": null,
+      "slots": [
+        0.07000763615339999,
+        0.07000763615340035,
+        0.07000763615339999
+      ],
+      "shape": true,
+      "targets": 1,
+      "tracks": [
+        "mesh_3.morphTargetInfluences"
+      ],
+      "max_x": [
+        0.12000917225139995,
+        0.27099185396204317,
+        0.5102111985752594,
+        0.36903266681949687,
+        0.12981325038375835
+      ],
+      "moves": false,
+      "pass": false
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "three": "187",
+  "meshes": [
+    {
+      "src": "plain",
+      "lod": "fine",
+      "linear": 0.03,
+      "angle": 0.35,
+      "n": 228,
+      "name": "Open CASCADE STEP translator 8.0 1",
+      "sourceNames": [],
+      "fields": [
+        "first",
+        "last",
+        "color"
+      ],
+      "intervals": [
+        {
+          "first": 0,
+          "last": 115,
+          "color": null
+        },
+        {
+          "first": 116,
+          "last": 171,
+          "color": null
+        },
+        {
+          "first": 172,
+          "last": 227,
+          "color": null
+        }
+      ],
+      "root": {
+        "name": "",
+        "meshes": [],
+        "children": [
+          {
+            "name": "Open CASCADE STEP translator 8.0 1",
+            "meshes": [
+              0
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "src": "plain",
+      "lod": "coarse",
+      "linear": 0.6,
+      "angle": 1.25,
+      "n": 48,
+      "name": "Open CASCADE STEP translator 8.0 1",
+      "sourceNames": [],
+      "fields": [
+        "first",
+        "last",
+        "color"
+      ],
+      "intervals": [
+        {
+          "first": 0,
+          "last": 25,
+          "color": null
+        },
+        {
+          "first": 26,
+          "last": 36,
+          "color": null
+        },
+        {
+          "first": 37,
+          "last": 47,
+          "color": null
+        }
+      ],
+      "root": {
+        "name": "",
+        "meshes": [],
+        "children": [
+          {
+            "name": "Open CASCADE STEP translator 8.0 1",
+            "meshes": [
+              0
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "src": "xde",
+      "lod": "fine",
+      "linear": 0.03,
+      "angle": 0.35,
+      "n": 228,
+      "name": "Cap-F71",
+      "sourceNames": [],
+      "fields": [
+        "first",
+        "last",
+        "color"
+      ],
+      "intervals": [
+        {
+          "first": 0,
+          "last": 115,
+          "color": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "first": 116,
+          "last": 171,
+          "color": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "first": 172,
+          "last": 227,
+          "color": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "root": {
+        "name": "",
+        "meshes": [],
+        "children": [
+          {
+            "name": "Cap-F71",
+            "meshes": [
+              0
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "src": "xde",
+      "lod": "coarse",
+      "linear": 0.6,
+      "angle": 1.25,
+      "n": 48,
+      "name": "Cap-F71",
+      "sourceNames": [],
+      "fields": [
+        "first",
+        "last",
+        "color"
+      ],
+      "intervals": [
+        {
+          "first": 0,
+          "last": 25,
+          "color": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "first": 26,
+          "last": 36,
+          "color": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "first": 37,
+          "last": 47,
+          "color": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "root": {
+        "name": "",
+        "meshes": [],
+        "children": [
+          {
+            "name": "Cap-F71",
+            "meshes": [
+              0
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "src": "subnames",
+      "lod": "fine",
+      "linear": 0.03,
+      "angle": 0.35,
+      "n": 228,
+      "name": "Cap-F71",
+      "sourceNames": [
+        "zone-side",
+        "zone-top",
+        "zone-bottom"
+      ],
+      "fields": [
+        "first",
+        "last",
+        "color"
+      ],
+      "intervals": [
+        {
+          "first": 0,
+          "last": 115,
+          "color": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "first": 116,
+          "last": 171,
+          "color": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "first": 172,
+          "last": 227,
+          "color": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "root": {
+        "name": "",
+        "meshes": [],
+        "children": [
+          {
+            "name": "Cap-F71",
+            "meshes": [
+              0
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "src": "subnames",
+      "lod": "coarse",
+      "linear": 0.6,
+      "angle": 1.25,
+      "n": 48,
+      "name": "Cap-F71",
+      "sourceNames": [
+        "zone-side",
+        "zone-top",
+        "zone-bottom"
+      ],
+      "fields": [
+        "first",
+        "last",
+        "color"
+      ],
+      "intervals": [
+        {
+          "first": 0,
+          "last": 25,
+          "color": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "first": 26,
+          "last": 36,
+          "color": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "first": 37,
+          "last": 47,
+          "color": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "root": {
+        "name": "",
+        "meshes": [],
+        "children": [
+          {
+            "name": "Cap-F71",
+            "meshes": [
+              0
+            ],
+            "children": []
+          }
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "src": "plain",
+      "lod": "fine",
+      "role": "top",
+      "triangles": 228,
+      "picked": 147,
+      "part_ok": 0,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "absent",
+      "color_ok": 0,
+      "fixed_id": "zone-top",
+      "fixed_ok": 1,
+      "remapped_id": "zone-top",
+      "remapped_ok": 1
+    },
+    {
+      "src": "plain",
+      "lod": "fine",
+      "role": "bottom",
+      "triangles": 228,
+      "picked": 203,
+      "part_ok": 0,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "absent",
+      "color_ok": 0,
+      "fixed_id": "zone-bottom",
+      "fixed_ok": 1,
+      "remapped_id": "zone-bottom",
+      "remapped_ok": 1
+    },
+    {
+      "src": "plain",
+      "lod": "fine",
+      "role": "side",
+      "triangles": 228,
+      "picked": 1,
+      "part_ok": 0,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "absent",
+      "color_ok": 0,
+      "fixed_id": "zone-side",
+      "fixed_ok": 1,
+      "remapped_id": "zone-side",
+      "remapped_ok": 1
+    },
+    {
+      "src": "plain",
+      "lod": "coarse",
+      "role": "top",
+      "triangles": 48,
+      "picked": 36,
+      "part_ok": 0,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "absent",
+      "color_ok": 0,
+      "fixed_id": "zone-side",
+      "fixed_ok": 0,
+      "remapped_id": "zone-top",
+      "remapped_ok": 1
+    },
+    {
+      "src": "plain",
+      "lod": "coarse",
+      "role": "bottom",
+      "triangles": 48,
+      "picked": 47,
+      "part_ok": 0,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "absent",
+      "color_ok": 0,
+      "fixed_id": "zone-side",
+      "fixed_ok": 0,
+      "remapped_id": "zone-bottom",
+      "remapped_ok": 1
+    },
+    {
+      "src": "plain",
+      "lod": "coarse",
+      "role": "side",
+      "triangles": 48,
+      "picked": 0,
+      "part_ok": 0,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "absent",
+      "color_ok": 0,
+      "fixed_id": "zone-side",
+      "fixed_ok": 1,
+      "remapped_id": "zone-side",
+      "remapped_ok": 1
+    },
+    {
+      "src": "xde",
+      "lod": "fine",
+      "role": "top",
+      "triangles": 228,
+      "picked": 147,
+      "part_ok": 1,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "rgb100",
+      "color_ok": 1,
+      "fixed_id": "zone-top",
+      "fixed_ok": 1,
+      "remapped_id": "zone-top",
+      "remapped_ok": 1
+    },
+    {
+      "src": "xde",
+      "lod": "fine",
+      "role": "bottom",
+      "triangles": 228,
+      "picked": 203,
+      "part_ok": 1,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "rgb001",
+      "color_ok": 1,
+      "fixed_id": "zone-bottom",
+      "fixed_ok": 1,
+      "remapped_id": "zone-bottom",
+      "remapped_ok": 1
+    },
+    {
+      "src": "xde",
+      "lod": "fine",
+      "role": "side",
+      "triangles": 228,
+      "picked": 1,
+      "part_ok": 1,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "rgb010",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 1,
+      "remapped_id": "zone-side",
+      "remapped_ok": 1
+    },
+    {
+      "src": "xde",
+      "lod": "coarse",
+      "role": "top",
+      "triangles": 48,
+      "picked": 36,
+      "part_ok": 1,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "rgb100",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 0,
+      "remapped_id": "zone-top",
+      "remapped_ok": 1
+    },
+    {
+      "src": "xde",
+      "lod": "coarse",
+      "role": "bottom",
+      "triangles": 48,
+      "picked": 47,
+      "part_ok": 1,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "rgb001",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 0,
+      "remapped_id": "zone-bottom",
+      "remapped_ok": 1
+    },
+    {
+      "src": "xde",
+      "lod": "coarse",
+      "role": "side",
+      "triangles": 48,
+      "picked": 0,
+      "part_ok": 1,
+      "step_names": 0,
+      "web_names": 0,
+      "color": "rgb010",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 1,
+      "remapped_id": "zone-side",
+      "remapped_ok": 1
+    },
+    {
+      "src": "subnames",
+      "lod": "fine",
+      "role": "top",
+      "triangles": 228,
+      "picked": 147,
+      "part_ok": 1,
+      "step_names": 3,
+      "web_names": 0,
+      "color": "rgb100",
+      "color_ok": 1,
+      "fixed_id": "zone-top",
+      "fixed_ok": 1,
+      "remapped_id": "zone-top",
+      "remapped_ok": 1
+    },
+    {
+      "src": "subnames",
+      "lod": "fine",
+      "role": "bottom",
+      "triangles": 228,
+      "picked": 203,
+      "part_ok": 1,
+      "step_names": 3,
+      "web_names": 0,
+      "color": "rgb001",
+      "color_ok": 1,
+      "fixed_id": "zone-bottom",
+      "fixed_ok": 1,
+      "remapped_id": "zone-bottom",
+      "remapped_ok": 1
+    },
+    {
+      "src": "subnames",
+      "lod": "fine",
+      "role": "side",
+      "triangles": 228,
+      "picked": 1,
+      "part_ok": 1,
+      "step_names": 3,
+      "web_names": 0,
+      "color": "rgb010",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 1,
+      "remapped_id": "zone-side",
+      "remapped_ok": 1
+    },
+    {
+      "src": "subnames",
+      "lod": "coarse",
+      "role": "top",
+      "triangles": 48,
+      "picked": 36,
+      "part_ok": 1,
+      "step_names": 3,
+      "web_names": 0,
+      "color": "rgb100",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 0,
+      "remapped_id": "zone-top",
+      "remapped_ok": 1
+    },
+    {
+      "src": "subnames",
+      "lod": "coarse",
+      "role": "bottom",
+      "triangles": 48,
+      "picked": 47,
+      "part_ok": 1,
+      "step_names": 3,
+      "web_names": 0,
+      "color": "rgb001",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 0,
+      "remapped_id": "zone-bottom",
+      "remapped_ok": 1
+    },
+    {
+      "src": "subnames",
+      "lod": "coarse",
+      "role": "side",
+      "triangles": 48,
+      "picked": 0,
+      "part_ok": 1,
+      "step_names": 3,
+      "web_names": 0,
+      "color": "rgb010",
+      "color_ok": 1,
+      "fixed_id": "zone-side",
+      "fixed_ok": 1,
+      "remapped_id": "zone-side",
+      "remapped_ok": 1
+    }
+  ],
+  "chrome": "159.0.8154.58"
+}

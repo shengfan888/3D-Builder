@@ -1,0 +1,20 @@
+2026-12-12T02:11:42.4074479Z inspect B | Get-ChildItem -Force -LiteralPath . | Select-Object Name,Length,LastWriteTime | elapsed 0.2682892s | success
+
+Name        Length LastWriteTime
+----        ------ -------------
+input.blend 105043 2026/12/11 21:07:31
+
+
+2026-12-12T02:11:54.1255238Z Set-Content -Encoding UTF8 -LiteralPath .\run.ps1 | elapsed 0.1179185s | success, script saved in place
+2026-12-12T02:12:05.5224994Z Set-Content -Encoding UTF8 -LiteralPath .\inspect_scene.py | elapsed 0.1205115s | success, script saved in place
+2026-12-12T02:12:06.4902570Z .\run.ps1 inspect_scene | & './blenderlab/.runtime/blender-4.5.5-windows-x64/blender.exe' --background --factory-startup --disable-autoexec -t 2 --python-exit-code 1 --python inspect_scene.py | results in inspect_scene.log
+exit 0 elapsed 0.9490299s OK
+2026-12-12T02:12:29.1153074Z Set-Content -Encoding UTF8 -LiteralPath .\edit.py | elapsed 0.1668717s | success, script saved in place
+2026-12-12T02:12:30.7249534Z .\run.ps1 edit | & './blenderlab/.runtime/blender-4.5.5-windows-x64/blender.exe' --background --factory-startup --disable-autoexec -t 2 --python-exit-code 1 --python edit.py | results in edit.log
+exit 0 elapsed 1.3836112s OK
+2026-12-12T02:12:39.7362043Z Set-Content -Encoding UTF8 -LiteralPath .\glb_header.ps1 | elapsed 0.2294802s | success, script saved in place
+2026-12-12T02:12:41.2861693Z .\glb_header.ps1 | elapsed 0.4081069s | success, results glb.json
+2026-12-12T02:13:18.2433983Z Set-Content -Encoding UTF8 -LiteralPath .\verify.py | elapsed 0.2406017s | success, script saved in place
+2026-12-12T02:13:20.5147055Z .\run.ps1 verify | & './blenderlab/.runtime/blender-4.5.5-windows-x64/blender.exe' --background --factory-startup --disable-autoexec -t 2 --python-exit-code 1 --python verify.py | results in verify.log
+exit 0 elapsed 1.786015s OK
+2026-12-12T02:13:27.5657904Z Get-Content -LiteralPath .\commands.log, Get-ChildItem -Force -LiteralPath . | Select-Object Name,Length | elapsed 0.2404393s | success, 3 Blender calls, 31/31 checks passed. No failures. Browser runtime action unknown (no app supplied).

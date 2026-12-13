@@ -1,0 +1,133 @@
+prune: Removed types... Node (1), Accessor (3)
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/default.glb -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 2 mesh primitives (1324 triangles, 2604 vertices); 2 draw calls (2 instances, 1324 triangles)
+output: 1 nodes, 1 meshes (2 primitives), 2 materials
+output: JSON 1683 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/names.glb -kn -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2617 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/extras.glb -ke -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 2 mesh primitives (1324 triangles, 2604 vertices); 2 draw calls (2 instances, 1324 triangles)
+output: 1 nodes, 1 meshes (2 primitives), 2 materials
+output: JSON 1683 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/noq.glb -kn -ke -km -noq -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 4 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2352 bytes, buffers 70440 bytes
+output: buffers: vertex 62496 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/safe.glb -kn -ke -km -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2730 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/vp8.glb -kn -ke -km -vp 8 -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2697 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/vp10.glb -kn -ke -km -vp 10 -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2705 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/vp12.glb -kn -ke -km -vp 12 -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2723 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/vp14.glb -kn -ke -km -vp 14 -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2730 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/vp16.glb -kn -ke -km -vp 16 -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2740 bytes, buffers 39192 bytes
+output: buffers: vertex 31248 bytes, index 7944 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/compressed.glb -kn -ke -km -cc -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 3217 bytes, buffers 14572 bytes
+output: buffers: vertex 13216 bytes, index 1352 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/post/pruned.glb -o assets/post/pruned_comp.glb -kn -ke -km -cc -v input: 3 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 6 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 3126 bytes, buffers 14572 bytes
+output: buffers: vertex 13216 bytes, index 1352 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/compressed16.glb -kn -ke -km -vp 16 -cc -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 7 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 3227 bytes, buffers 16248 bytes
+output: buffers: vertex 14893 bytes, index 1352 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i ../blenderlab/out/applied.glb -o assets/post/compressed_noq.glb -kn -ke -km -noq -cc -v input: 4 nodes, 3 meshes (3 primitives), 2 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (1324 triangles, 2606 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 3 mesh primitives (1324 triangles, 2604 vertices); 3 draw calls (3 instances, 1324 triangles)
+output: 4 nodes, 3 meshes (3 primitives), 2 materials
+output: JSON 2862 bytes, buffers 39980 bytes
+output: buffers: vertex 38622 bytes, index 1352 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+warning [.WebGL-0x5fc4003fb400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '159.0.8154.58',
+  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+warning [.WebGL-0x5fc4003fb400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+applied 94704 direct true ids true anchor true open true err 7.152557601752818e-9 strict true 1mm true
+warning [.WebGL-0x5fc4003fb400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+full 81184 direct true ids true anchor true open false err 0.03999999940395377 strict false 1mm false
+warning [.WebGL-0x5fc4003fb400]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+selected 15588 direct false ids false anchor false open true err 7.152557601752818e-9 strict false 1mm false
+pruned 73192 direct true ids false anchor false open true err 7.152557601752818e-9 strict false 1mm false
+default 40940 direct false ids false anchor false open null err null strict false 1mm false
+names 41872 direct false ids false anchor false open true err 0.000032961256499985936 strict false 1mm false
+extras 40940 direct false ids false anchor false open null err null strict false 1mm false
+noq 72856 direct true ids true anchor true open true err 7.152557601752818e-9 strict true 1mm true
+safe 41984 direct false ids true anchor true open true err 0.000032961256499985936 strict false 1mm true
+vp8 41952 direct false ids true anchor true open true err 0.0019607825900003345 strict false 1mm false
+vp10 41960 direct false ids true anchor true open true err 0.0005278629899999887 strict false 1mm true
+vp12 41980 direct false ids true anchor true open true err 0.00012210908799999143 strict false 1mm true
+vp14 41984 direct false ids true anchor true open true err 0.000032961256499985936 strict false 1mm true
+vp16 41996 direct false ids true anchor true open true err 0.000007636153400339407 strict true 1mm true
+compressed 17932 direct false ids true anchor true open true err 0.000032961256499985936 strict false 1mm true
+pruned_comp 17840 direct false ids false anchor false open true err 0.000032961256499985936 strict false 1mm false
+compressed16 19620 direct false ids true anchor true open true err 0.000007636153400339407 strict true 1mm true
+compressed_noq 42984 direct true ids true anchor true open true err 7.152557601752818e-9 strict true 1mm true

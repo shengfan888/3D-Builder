@@ -1,0 +1,25 @@
+{
+  "files": 1,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [
+        "<USER_HOME>/.codex/visualizations/public-demo/实验结果.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "<USER_HOME>/.codex/visualizations/public-demo/实验结果.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

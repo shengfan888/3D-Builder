@@ -1,0 +1,4 @@
+﻿name,status,transmission,ior,alpha,mode
+glass_node,['FINISHED'],0,not_written,1,OPAQUE
+principled_transmission,['FINISHED'],1,1.4600000381469727,1,OPAQUE
+alpha_only,['FINISHED'],0,not_written,0.30000001192092896,BLEND

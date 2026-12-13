@@ -1,0 +1,25 @@
+{
+  "total_rows": 108,
+  "unique_glbs": 46,
+  "plate": {
+    "total": 102,
+    "global_ok": 93,
+    "combined_ok": 16,
+    "false_accept": 77
+  },
+  "unique_plate": {
+    "total": 40,
+    "global_ok": 32,
+    "combined_ok": 9,
+    "false_accept": 23
+  },
+  "endpoint_measurements": 40596,
+  "probe_flips": 0,
+  "files": {
+    "run.py": "f3df0d3f5c17a60ffc82f9cf250a365c45c0fa8fb9904bf69a64f259681ca772",
+    "followup.py": "d3d21f1ebc2c2e8312968ee93cba32c4d21cbde4481e2f39175ea3517b95a1e0",
+    "requirements.txt": "4fee9a6c52011959617e98f714328d0c321b424b1a5bee6be8d48b278bfb32fd",
+    "probes.csv": "d014132c6de8835de8c848686050b34057df58ac83a872c70ddcba3c03649622",
+    "followup_probes.csv": "3ec13eeaf89086cf0955daeda0cdf6347ea808f266cd62aaf4b2e3dc5cd54caf"
+  }
+}

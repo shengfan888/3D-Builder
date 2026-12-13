@@ -1,0 +1,6 @@
+swap_triangles expected_order_only True observed True
+flip_winding expected_order_only False observed False
+duplicate_triangle expected_order_only False observed False
+position_bit expected_order_only False observed False
+json_mesh_name expected_order_only False observed False
+truncated expected_order_only False observed False

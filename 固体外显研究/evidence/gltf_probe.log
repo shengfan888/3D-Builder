@@ -1,0 +1,4 @@
+https://cdn.jsdelivr.net/gh/KhronosGroup/glTF-Sample-Assets@main/Models/model-index.json
+curl: (28) Connection timed out after 7005 milliseconds
+https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/model-index.json
+curl: (28) Connection timed out after 7008 milliseconds

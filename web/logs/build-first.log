@@ -1,0 +1,82 @@
+prune: Removed types... Node (2)
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/pack.glb -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 14 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3314 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/names.glb -kn -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 16 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3426 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/metadata.glb -ke -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 14 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3420 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/protected.glb -kn -ke -km -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 16 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3596 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/prune.glb -o assets/prune_pack.glb -kn -ke -km -v
+input: 8 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 14 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3420 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/leaves.glb -o assets/leaves_pack.glb -kn -ke -km -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 16 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3596 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/compressed.glb -kn -ke -km -cc -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 16 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 4080 bytes, buffers 11444 bytes
+output: buffers: vertex 8421 bytes, index 3017 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/instanced.glb -mi -ke -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 3 draw calls (6 instances, 5832 triangles)
+output: 3 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3388 bytes, buffers 35256 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 192 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/instanced_safe.glb -kn -ke -km -mi -v
+Warning: option -kn disables mesh merge (-mm) and mesh instancing (-mi) optimizations
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (2916 triangles, 1464 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 16 nodes, 3 meshes (3 primitives), 3 materials
+output: JSON 3596 bytes, buffers 35064 bytes
+output: buffers: vertex 17568 bytes, index 17496 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 
+node node_modules/gltfpack/cli.js -i assets/source.glb -o assets/merged.glb -mm -v
+input: 10 nodes, 3 meshes (3 primitives), 3 materials, 0 skins, 0 animations, 0 images
+input: 3 mesh primitives (2916 triangles, 8748 vertices); 6 draw calls (6 instances, 5832 triangles)
+output: 3 mesh primitives (5832 triangles, 2928 vertices); 3 draw calls (3 instances, 5832 triangles)
+output: 1 nodes, 1 meshes (3 primitives), 3 materials
+output: JSON 2189 bytes, buffers 70128 bytes
+output: buffers: vertex 35136 bytes, index 34992 bytes, skin 0 bytes, time 0 bytes, keyframe 0 bytes, instance 0 bytes, image 0 bytes
+ 

@@ -1,0 +1,565 @@
+{
+  "actions": [
+    {
+      "frame_end": 24.0,
+      "frame_start": 0.0,
+      "name": "RibbonAction",
+      "users": 2
+    }
+  ],
+  "blender": {
+    "background": true,
+    "build_hash": "836beaaf597a",
+    "version": "4.5.5 LTS",
+    "version_tuple": [
+      4,
+      5,
+      5
+    ]
+  },
+  "hard_gate_pass": true,
+  "input": ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\fallback5\\plain.glb",
+  "issues": [],
+  "material_details": [
+    {
+      "image_texture_nodes": 0,
+      "images": [],
+      "name": "Blue",
+      "node_count": 2,
+      "use_nodes": true
+    },
+    {
+      "image_texture_nodes": 0,
+      "images": [],
+      "name": "Mint",
+      "node_count": 2,
+      "use_nodes": true
+    },
+    {
+      "image_texture_nodes": 0,
+      "images": [],
+      "name": "Ochre",
+      "node_count": 2,
+      "use_nodes": true
+    }
+  ],
+  "materials": [
+    "Blue",
+    "Mint",
+    "Ochre"
+  ],
+  "meshes": [
+    {
+      "boundary_edges": 396,
+      "connected_components": 69,
+      "data_name": "Mesh_0",
+      "degenerate_faces": 0,
+      "edges": 600,
+      "flat_polygons": 236,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "Ochre"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [],
+      "name": "Mesh_0",
+      "non_manifold_edges": 396,
+      "polygons": 268,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 0.119403,
+      "smooth_polygons": 32,
+      "source_polygons": 268,
+      "source_vertices": 396,
+      "triangles": 268,
+      "uv_layers": 0,
+      "vertex_groups": 0,
+      "vertices": 396,
+      "weighted_vertices": 0,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.8,
+          -0.109998,
+          -0.55
+        ],
+        [
+          0.8,
+          0.11,
+          0.549992
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 1104,
+      "connected_components": 288,
+      "data_name": "Mesh_1",
+      "degenerate_faces": 0,
+      "edges": 1344,
+      "flat_polygons": 208,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "Blue"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [],
+      "name": "Mesh_1",
+      "non_manifold_edges": 1104,
+      "polygons": 528,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 0.606061,
+      "smooth_polygons": 320,
+      "source_polygons": 528,
+      "source_vertices": 1104,
+      "triangles": 528,
+      "uv_layers": 0,
+      "vertex_groups": 0,
+      "vertices": 1104,
+      "weighted_vertices": 0,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.464989,
+          -0.187988,
+          -0.194993
+        ],
+        [
+          -0.315011,
+          -0.03801,
+          -0.04499
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 1104,
+      "connected_components": 288,
+      "data_name": "Mesh_2",
+      "degenerate_faces": 0,
+      "edges": 1344,
+      "flat_polygons": 208,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "Blue"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [],
+      "name": "Mesh_2",
+      "non_manifold_edges": 1104,
+      "polygons": 528,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 0.606061,
+      "smooth_polygons": 320,
+      "source_polygons": 528,
+      "source_vertices": 1104,
+      "triangles": 528,
+      "uv_layers": 0,
+      "vertex_groups": 0,
+      "vertices": 1104,
+      "weighted_vertices": 0,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.464989,
+          -0.187988,
+          0.045007
+        ],
+        [
+          -0.315011,
+          -0.03801,
+          0.19501
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 4,
+      "connected_components": 1,
+      "data_name": "Mesh_3",
+      "degenerate_faces": 0,
+      "edges": 5,
+      "flat_polygons": 2,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "Mint"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [],
+      "name": "Mesh_3",
+      "non_manifold_edges": 4,
+      "polygons": 2,
+      "refinement_modifiers": [],
+      "shape_keys": 2,
+      "smooth_polygon_ratio": 0.0,
+      "smooth_polygons": 0,
+      "source_polygons": 2,
+      "source_vertices": 4,
+      "triangles": 2,
+      "uv_layers": 0,
+      "vertex_groups": 0,
+      "vertices": 4,
+      "weighted_vertices": 0,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.299992,
+          -0.129994,
+          0.479996
+        ],
+        [
+          0.127852,
+          -0.129994,
+          0.629999
+        ]
+      ],
+      "zero_length_edges": 0
+    }
+  ],
+  "objects": [
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.39,
+        -0.22,
+        0.0
+      ],
+      "name": "Hotspot",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform_is_finite": true,
+      "type": "EMPTY"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        1.6,
+        0.219998,
+        1.099992
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.8,
+        0.11,
+        -0.55
+      ],
+      "name": "Mesh_0",
+      "parent": "Sole",
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.4e-05,
+        2.4e-05,
+        2.4e-05
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.149978,
+        0.149978,
+        0.150002
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.8,
+        0.11,
+        -0.55
+      ],
+      "name": "Mesh_1",
+      "parent": "TwinDot_L",
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.4e-05,
+        2.4e-05,
+        2.4e-05
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.149978,
+        0.149978,
+        0.150002
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.8,
+        0.11,
+        -0.55
+      ],
+      "name": "Mesh_2",
+      "parent": "TwinDot_R",
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.4e-05,
+        2.4e-05,
+        2.4e-05
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.427845,
+        0.0,
+        0.150002
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.8,
+        0.11,
+        -0.55
+      ],
+      "name": "Mesh_3",
+      "parent": "Signal",
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        2.4e-05,
+        2.4e-05,
+        2.4e-05
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Signal",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform_is_finite": true,
+      "type": "EMPTY"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Sole",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform_is_finite": true,
+      "type": "EMPTY"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.39,
+        -0.113,
+        -0.12
+      ],
+      "name": "TwinDot_L",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform_is_finite": true,
+      "type": "EMPTY"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hidden_render": false,
+      "location": [
+        -0.39,
+        -0.113,
+        0.12
+      ],
+      "name": "TwinDot_R",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transform_is_finite": true,
+      "type": "EMPTY"
+    }
+  ],
+  "scene": {
+    "bounds": {
+      "dimensions": [
+        1.6,
+        0.297988,
+        1.179999
+      ],
+      "max": [
+        0.8,
+        0.11,
+        0.629999
+      ],
+      "min": [
+        -0.8,
+        -0.187988,
+        -0.55
+      ]
+    },
+    "fps": 24.0,
+    "frame_end": 250,
+    "frame_start": 1,
+    "name": "Scene"
+  },
+  "schema_version": 3,
+  "totals": {
+    "actions": 1,
+    "armatures": 0,
+    "bones": 0,
+    "boundary_edges": 2608,
+    "cameras": 0,
+    "constraints": 0,
+    "degenerate_faces": 0,
+    "edges": 3293,
+    "flat_polygons": 654,
+    "geometry_nodes_modifiers": 0,
+    "images": 0,
+    "invalid_vertices": 0,
+    "isolated_vertices": 0,
+    "lights": 0,
+    "materials": 3,
+    "mesh_objects": 4,
+    "missing_material_faces": 0,
+    "node_materials": 3,
+    "non_manifold_edges": 2608,
+    "objects": 9,
+    "polygons": 1326,
+    "refinement_modifiers": 0,
+    "rigid_body_objects": 0,
+    "shape_keys": 2,
+    "simulation_modifiers": 0,
+    "smooth_polygons": 672,
+    "textured_materials": 0,
+    "triangles": 1326,
+    "uv_mapped_meshes": 0,
+    "vertices": 2608,
+    "weighted_meshes": 0,
+    "wire_edges": 0,
+    "zero_length_edges": 0
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "制作隔离的三维资产候选"
+  short_description: "按本单只读规格生成隔离建模提案，交给独立核验与本地收件流程"
+  default_prompt: "用 $produce-3d-asset 按本单要求制作陶杯模型提案，保留可编辑源并导出网页模型。"

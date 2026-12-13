@@ -1,0 +1,289 @@
+[
+  {
+    "id": "D01",
+    "status": "可交付",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D02",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "眼向"
+    ]
+  },
+  {
+    "id": "D03",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "主图"
+    ]
+  },
+  {
+    "id": "D04",
+    "status": "待证",
+    "missing": [
+      "主图"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D05",
+    "status": "待证",
+    "missing": [
+      "额点"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D06",
+    "status": "待证",
+    "missing": [
+      "神态"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D07",
+    "status": "待证",
+    "missing": [
+      "尺度",
+      "未见面"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D08",
+    "status": "可交付",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D09",
+    "status": "待证",
+    "missing": [
+      "联合"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D10",
+    "status": "待修",
+    "missing": [
+      "规格"
+    ],
+    "fail": [
+      "内件"
+    ]
+  },
+  {
+    "id": "D11",
+    "status": "待证",
+    "missing": [
+      "功能",
+      "身份"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D12",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "保护",
+      "身份"
+    ]
+  },
+  {
+    "id": "D13",
+    "status": "可交付",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D14",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "内嵌键"
+    ]
+  },
+  {
+    "id": "D15",
+    "status": "待证",
+    "missing": [
+      "动作"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D16",
+    "status": "待证",
+    "missing": [
+      "本轮"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D17",
+    "status": "可交付",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D18",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "加载"
+    ]
+  },
+  {
+    "id": "D19",
+    "status": "待证",
+    "missing": [
+      "净距",
+      "房间"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D20",
+    "status": "待证",
+    "missing": [
+      "全程"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D21",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "全程"
+    ]
+  },
+  {
+    "id": "D22",
+    "status": "待证",
+    "missing": [
+      "乙"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D23",
+    "status": "可交付",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D24",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "入口"
+    ]
+  },
+  {
+    "id": "D25",
+    "status": "待证",
+    "missing": [
+      "手机",
+      "自动切换"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D26",
+    "status": "待证",
+    "missing": [
+      "依赖",
+      "可恢复"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D27",
+    "status": "待修",
+    "missing": [
+      "保护"
+    ],
+    "fail": [
+      "基线"
+    ]
+  },
+  {
+    "id": "D28",
+    "status": "可交付",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D29",
+    "status": "待证",
+    "missing": [
+      "移动显示",
+      "选图"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D30",
+    "status": "待修",
+    "missing": [],
+    "fail": [
+      "机位"
+    ]
+  },
+  {
+    "id": "D31",
+    "status": "待证",
+    "missing": [],
+    "fail": []
+  },
+  {
+    "id": "D32",
+    "status": "待证",
+    "missing": [
+      "必需甲"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D33",
+    "status": "待证",
+    "missing": [
+      "身份"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D34",
+    "status": "待证",
+    "missing": [
+      "加载"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D35",
+    "status": "待证",
+    "missing": [
+      "内件"
+    ],
+    "fail": []
+  },
+  {
+    "id": "D36",
+    "status": "待修",
+    "missing": [
+      "性能"
+    ],
+    "fail": [
+      "行为"
+    ]
+  }
+]

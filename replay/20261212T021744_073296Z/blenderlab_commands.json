@@ -1,0 +1,26 @@
+[
+  {
+    "step": "probes",
+    "cwd": ".\\replay\\20261212T021744_073296Z\\blenderlab",
+    "utc": "2026-12-12T02:17:44.226207+00:00",
+    "cmd": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B -S run.py",
+    "seconds": 5.57,
+    "exit": 0
+  },
+  {
+    "step": "materials",
+    "cwd": ".\\replay\\20261212T021744_073296Z\\blenderlab",
+    "utc": "2026-12-12T02:17:49.796758+00:00",
+    "cmd": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B -S -c \"from run import run; run('materials',False,'materials.py',[])\"",
+    "seconds": 2.436,
+    "exit": 0
+  },
+  {
+    "step": "cross",
+    "cwd": ".\\replay\\20261212T021744_073296Z\\blenderlab",
+    "utc": "2026-12-12T02:17:52.233188+00:00",
+    "cmd": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -B -S -c \"from run import run; run('cross',False,'cross.py',[])\"",
+    "seconds": 7.759,
+    "exit": 0
+  }
+]

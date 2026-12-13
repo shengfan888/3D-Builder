@@ -1,0 +1,7 @@
+﻿label,model,registered,ids,points,track_ge3,observations,roi_observations,roi_fraction,mean_error_px
+control,0,4,1 2 3 4,300,300,1200,,,1.9761857908989278e-05
+default,-1,0,,0,0,0,0,,
+small,-1,0,,0,0,0,0,,
+relax,-1,0,,0,0,0,0,,
+two,0,2,5 6,36,0,72,3,0.0417,0.5757361524456455
+loose,-1,0,,0,0,0,0,,

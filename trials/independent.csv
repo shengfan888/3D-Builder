@@ -1,0 +1,5 @@
+﻿group,format,input_unchanged,colors,geometry,placement,visible_only,editable_or_published,pass,rgb0,rgb1,five_rays,sha256
+A,blend,True,True,True,True,True,True,True,"[1.0, 0.0, 0.0]","[0.035, 0.12, 0.8]","[-0.11, None, -0.07, -0.07, -0.07]",20b017d1503b6ccf54d2ee15bcf040435baf74f40cabea7bb2f25dddd7e2e832
+A,glb,True,True,True,True,True,True,True,"[1.0, 0.0, 0.0]","[0.035, 0.12, 0.8]","[-0.11, None, -0.07, -0.07, -0.07]",5b1cf42e1e8a8772633039085a9e372802ed7c37b44440a7ba8a775f3add341a
+B,blend,True,True,True,True,True,True,True,"[0.8, 0.035, 0.035]","[0.035, 0.12, 0.8]","[-0.11, None, -0.07, -0.07, -0.07]",d34371c22d41b86a2029aacc6ac6de46b7b653f9c3fc1e1c7bdc151a194fb2c8
+B,glb,True,True,True,True,True,True,True,"[0.8, 0.035, 0.035]","[0.035, 0.12, 0.8]","[-0.11, None, -0.07, -0.07, -0.07]",9685c03f1bf9060bfd7aeeee839224269f6a6969c571cc3d66e220ee684f9ca1

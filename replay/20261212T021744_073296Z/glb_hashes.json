@@ -1,0 +1,361 @@
+[
+  {
+    "file": "blenderlab/out/applied.glb",
+    "reference": "4c7efe75d2e883212cb4c8a10e99dbd3209e836b1861faeb1b3af8101e8364cb",
+    "replay": "51a9bbf566840db6fb49111ba15a38ec1b2d49cfc88b5959cc617a4f803302cc",
+    "same": false,
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/apply0_sel0_props0.glb",
+    "reference": "54c1817c269846cadcbc8641cb660418174f699dd9736b0253851bae8dce4802",
+    "replay": "038f5182b4303e233caaedeffff22a4be493eb51daa6f9a6b2b408c6d4252e4f",
+    "same": false,
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/apply0_sel1_props0.glb",
+    "reference": "3862b4b65bfc7dd48c6570b6d56e62a7574e59f9e63b7b2b960023d3b5a10f1e",
+    "replay": "3862b4b65bfc7dd48c6570b6d56e62a7574e59f9e63b7b2b960023d3b5a10f1e",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/apply0_sel1_props1.glb",
+    "reference": "84dfe6a7239ad24f9a127c36fbbe6104453ce1c2d0d0b95f5d0d08d75ec6dd5e",
+    "replay": "84dfe6a7239ad24f9a127c36fbbe6104453ce1c2d0d0b95f5d0d08d75ec6dd5e",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/apply1_sel0_props0.glb",
+    "reference": "a95202cf1c6c98419c0c2d3131b7654fbacd9ca077fa5f7d9ae2dd1bf4831ed0",
+    "replay": "bf09fe19b4d05fdc7981b1c11948a2895685152ec16c86264661653437005c36",
+    "same": false,
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/apply1_sel1_props0.glb",
+    "reference": "12ddde6c3d3b586f69d3cd032358bf6ac22ac29aa9c87a6912a18f6b74d1b29f",
+    "replay": "12ddde6c3d3b586f69d3cd032358bf6ac22ac29aa9c87a6912a18f6b74d1b29f",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/full.glb",
+    "reference": "1a10ea395b28bc8961ea5a3bff545b001ecdcc3c795dfe25ae7ed397fe44d89e",
+    "replay": "e85b35009feef4e07d680ac80c2f8f22c5ddb515d6eac12474487311bcc67010",
+    "same": false,
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/materials/alpha_only.glb",
+    "reference": "57cb6449787708a432979a69a795dfcacacced4bd3a63355a16fc8da45d7c9bb",
+    "replay": "57cb6449787708a432979a69a795dfcacacced4bd3a63355a16fc8da45d7c9bb",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/materials/baked_texture.glb",
+    "reference": "212a1cf3e0ee7c1732460980a122f6ec125a202c2c7114ec5bcc323af9189005",
+    "replay": "212a1cf3e0ee7c1732460980a122f6ec125a202c2c7114ec5bcc323af9189005",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/materials/direct_procedural.glb",
+    "reference": "88a9c6aff448cbc06d137fd3a4acc2390e8149a8b34c427a1254839a0b6b5a1d",
+    "replay": "88a9c6aff448cbc06d137fd3a4acc2390e8149a8b34c427a1254839a0b6b5a1d",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/materials/flat.glb",
+    "reference": "b1cb7f838bbf627adf5b87b14dce0c47c4728f3cf4ca1212b8d6f8cd5faf458b",
+    "replay": "b1cb7f838bbf627adf5b87b14dce0c47c4728f3cf4ca1212b8d6f8cd5faf458b",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/materials/glass_node.glb",
+    "reference": "79d0c2b590b32b2b6e06eb0442ed8ddfb97ac2a7d349063623876da5d320c1e2",
+    "replay": "79d0c2b590b32b2b6e06eb0442ed8ddfb97ac2a7d349063623876da5d320c1e2",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/materials/principled_transmission.glb",
+    "reference": "9bbc01404439708f035c9fd4cd22a9f2ffdef154d7160d0af53592dd78e1df45",
+    "replay": "9bbc01404439708f035c9fd4cd22a9f2ffdef154d7160d0af53592dd78e1df45",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "blenderlab/out/selected.glb",
+    "reference": "0fa0e4a5bc69748bcb67820e0ef0a93fc5a810caec329cb0a969300bc2ed06d9",
+    "replay": "0fa0e4a5bc69748bcb67820e0ef0a93fc5a810caec329cb0a969300bc2ed06d9",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/coarse_after_fine.glb",
+    "reference": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "replay": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/coarse_clean.glb",
+    "reference": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "replay": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/coarse_initial.glb",
+    "reference": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "replay": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p005_A0p25.glb",
+    "reference": "1efb839dce7131566ce861fce9cf76e8de4ce7e6f1727be61d19c551bb02befe",
+    "replay": "1efb839dce7131566ce861fce9cf76e8de4ce7e6f1727be61d19c551bb02befe",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p005_A0p7.glb",
+    "reference": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "replay": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p005_A1p5.glb",
+    "reference": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "replay": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p005_A2p5.glb",
+    "reference": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "replay": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p05_A0p25.glb",
+    "reference": "6073e9c4fd17eac6500fc7b8c84fb2f96eb2b61a3f0052809448dc11a38d6fac",
+    "replay": "6073e9c4fd17eac6500fc7b8c84fb2f96eb2b61a3f0052809448dc11a38d6fac",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p05_A0p7.glb",
+    "reference": "59750ba7a7c7334207ef53213c1127ec7eb0c4d8c98032180dcdca9dda70e4e2",
+    "replay": "59750ba7a7c7334207ef53213c1127ec7eb0c4d8c98032180dcdca9dda70e4e2",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p05_A1p5.glb",
+    "reference": "9377a976f20f59244c6548c75d27d59141484ec0ee4eb8ca78c66acc2e221e42",
+    "replay": "9377a976f20f59244c6548c75d27d59141484ec0ee4eb8ca78c66acc2e221e42",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p05_A2p5.glb",
+    "reference": "331653b092d77d7c652a7f38131da704cfd8d8d9ba48a20b75caec4e0b7f4f76",
+    "replay": "331653b092d77d7c652a7f38131da704cfd8d8d9ba48a20b75caec4e0b7f4f76",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p2_A0p25.glb",
+    "reference": "6073e9c4fd17eac6500fc7b8c84fb2f96eb2b61a3f0052809448dc11a38d6fac",
+    "replay": "6073e9c4fd17eac6500fc7b8c84fb2f96eb2b61a3f0052809448dc11a38d6fac",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p2_A0p7.glb",
+    "reference": "eeb1029f005a356237c6fa6c40afa9cc206ceda627748d1dd458f4d84f11f593",
+    "replay": "eeb1029f005a356237c6fa6c40afa9cc206ceda627748d1dd458f4d84f11f593",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p2_A1p5.glb",
+    "reference": "96423593130729e0028517b6899f199a978bcd430af4c2a38b1ce544d4657777",
+    "replay": "96423593130729e0028517b6899f199a978bcd430af4c2a38b1ce544d4657777",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/direct_L0p2_A2p5.glb",
+    "reference": "e2af8bdd7ea69fe60afc413e2001bc55355830e810727d2d3d31fb388cf5a1c1",
+    "replay": "e2af8bdd7ea69fe60afc413e2001bc55355830e810727d2d3d31fb388cf5a1c1",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/fine_after_coarse.glb",
+    "reference": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "replay": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/fresh_coarse.glb",
+    "reference": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "replay": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/fresh_fine.glb",
+    "reference": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "replay": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/reuse_coarse.glb",
+    "reference": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "replay": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p005_A0p25.glb",
+    "reference": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "replay": "7b348c83a9f33073197bd5e2694c5f8734b855009cc9a653aabca57625eb6e75",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p005_A0p7.glb",
+    "reference": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "replay": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p005_A1p5.glb",
+    "reference": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "replay": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p005_A2p5.glb",
+    "reference": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "replay": "041dd1cb4b7cbf3c3363d522c732a88b06d527e489ebb7bc70ecc6cff12d98a7",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p05_A0p25.glb",
+    "reference": "e723beaa992563abca288f9826c7fe35f52ba07e693df31e93af907254f1b0a3",
+    "replay": "e723beaa992563abca288f9826c7fe35f52ba07e693df31e93af907254f1b0a3",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p05_A0p7.glb",
+    "reference": "0964e0ec7e0c0df1844e7de4d00bf2fa7043edb427a1d433372e2cc7647ffa4e",
+    "replay": "0964e0ec7e0c0df1844e7de4d00bf2fa7043edb427a1d433372e2cc7647ffa4e",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p05_A1p5.glb",
+    "reference": "9377a976f20f59244c6548c75d27d59141484ec0ee4eb8ca78c66acc2e221e42",
+    "replay": "9377a976f20f59244c6548c75d27d59141484ec0ee4eb8ca78c66acc2e221e42",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p05_A2p5.glb",
+    "reference": "331653b092d77d7c652a7f38131da704cfd8d8d9ba48a20b75caec4e0b7f4f76",
+    "replay": "331653b092d77d7c652a7f38131da704cfd8d8d9ba48a20b75caec4e0b7f4f76",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p2_A0p25.glb",
+    "reference": "e723beaa992563abca288f9826c7fe35f52ba07e693df31e93af907254f1b0a3",
+    "replay": "e723beaa992563abca288f9826c7fe35f52ba07e693df31e93af907254f1b0a3",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p2_A0p7.glb",
+    "reference": "5081b1d6fc7ad0ce4e55e25dcd3801b84fcc70b8c2d6d4662749e9e5ae2a556c",
+    "replay": "5081b1d6fc7ad0ce4e55e25dcd3801b84fcc70b8c2d6d4662749e9e5ae2a556c",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p2_A1p5.glb",
+    "reference": "96423593130729e0028517b6899f199a978bcd430af4c2a38b1ce544d4657777",
+    "replay": "96423593130729e0028517b6899f199a978bcd430af4c2a38b1ce544d4657777",
+    "same": true,
+    "triangle_order_only": null
+  },
+  {
+    "file": "cad/out/step_L0p2_A2p5.glb",
+    "reference": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "replay": "7267ee7fd1b4b816662810266f78b5e4ac7f95e69b0af869f9cf16d5b10206ee",
+    "same": true,
+    "triangle_order_only": null
+  }
+]

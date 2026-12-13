@@ -1,0 +1,50 @@
+{
+  "shared_solution": [
+    {
+      "singly": [
+        true,
+        true,
+        true
+      ],
+      "pairwise": [
+        true,
+        true,
+        true
+      ],
+      "joint": [
+        "b"
+      ]
+    },
+    {
+      "singly": [
+        true,
+        true,
+        true
+      ],
+      "pairwise": [
+        true,
+        true,
+        true
+      ],
+      "joint": []
+    }
+  ],
+  "mark_projection": [
+    {
+      "count": 9,
+      "components_8": 1,
+      "center": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "count": 9,
+      "components_8": 3,
+      "center": [
+        2.111111111111111,
+        2.0
+      ]
+    }
+  ]
+}

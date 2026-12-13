@@ -1,0 +1,62 @@
+[
+  {
+    "file": "blenderlab/out/applied.glb",
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/apply0_sel0_props0.glb",
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/apply1_sel0_props0.glb",
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  },
+  {
+    "file": "blenderlab/out/full.glb",
+    "triangle_order_only": [
+      {
+        "mesh": "Sphere",
+        "primitive": 0,
+        "triangles": 528
+      },
+      {
+        "mesh": "Sphere.001",
+        "primitive": 0,
+        "triangles": 528
+      }
+    ]
+  }
+]

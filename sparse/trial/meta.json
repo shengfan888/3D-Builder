@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "ref-04.jpg": "f2f86e63efdf1cb7be838cd418dcd312fc81adbc539df6f99df0a9aa2f067581",
+    "ref-05.jpg": "c729096a2c635cc31ce4df9b21d730424fc947175d5202256806889e5b74b2c3",
+    "ref-06.jpg": "f2d4310a17ac090093497accee0944cdc9abfce2b07e9aa17514ad97269852a3",
+    "ref-07.jpg": "7b53a01490a9cda04ed96d79e374daf56790f4cd45b091b6d43614beea86d599"
+  },
+  "unchanged": true,
+  "program_hash": "59c28a8decec6c3892ca35d57c5bdfebc5783ad8ed778a8bc25e4fd5d5d97b38",
+  "pycolmap": "4.2.1",
+  "command": [
+    "test_sfm.py"
+  ],
+  "elapsed": 19.324955900010536
+}

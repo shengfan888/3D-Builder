@@ -1,0 +1,11 @@
+L 1203 families 70 status {'主映射': 1115, '液体': 23, '条件归入': 19, '超范围': 24, '待消歧': 9, '分相待证': 13}
+G 601 families 63 status {'主映射': 540, '待消歧': 26, '超范围': 15, '液体': 8, '条件归入': 4, '分相待证': 8}
+P 24 families 14 status {'主映射': 23, '超范围': 1}
+status total {'主映射': 1678, '液体': 31, '条件归入': 23, '超范围': 40, '待消歧': 35, '分相待证': 21}
+not hit as primary ['O13', 'O20', 'O71', 'O72']
+challenge 12 rows reporting gaps 3
+features validated 153
+strip ordinary {'vertices': 24, 'edges': 48, 'triangles': 24, 'boundary_edges': 24, 'boundary_lengths': [12, 12]} half twist {'vertices': 24, 'edges': 48, 'triangles': 24, 'boundary_edges': 24, 'boundary_lengths': [24]}
+stereo swapped False same unordered image pair True signed disparity [8, 0, -10]
+stereo swapped True same unordered image pair True signed disparity [-8, 0, 10]
+PASS

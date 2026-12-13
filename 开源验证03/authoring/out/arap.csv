@@ -1,0 +1,10 @@
+mode,scale,vertices,triangles,aim_error_mm,protected_max_mm,max_len_change_pct,p95_len_change_pct,opposing_normals
+move_single,0.5,475,864,0.0,0.0,60.769625,0.0,0
+arap_border,0.5,475,864,0.0,1.26533406,14.42284,2.881827,0
+arap_protect,0.5,475,864,0.0,0.0,16.85724,2.602007,0
+move_single,1.0,475,864,0.0,0.0,141.305244,0.0,1
+arap_border,1.0,475,864,0.0,2.31028311,31.006063,6.261574,0
+arap_protect,1.0,475,864,0.0,0.0,35.26868,5.640033,0
+move_single,2.0,475,864,0.0,0.0,315.444756,0.0,3
+arap_border,2.0,475,864,0.0,4.27717733,68.373719,13.521725,0
+arap_protect,2.0,475,864,0.0,0.0,77.169988,13.284563,0

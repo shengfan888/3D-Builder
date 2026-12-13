@@ -1,0 +1,65 @@
+{
+ "buffers": {
+  "plain": {
+   "required": false,
+   "linked": [],
+   "stored": 43596,
+   "browserNoDecoder": true
+  },
+  "compressed": {
+   "required": true,
+   "linked": [],
+   "stored": 21332,
+   "browserNoDecoder": false
+  },
+  "normal": {
+   "required": true,
+   "linked": [],
+   "stored": 22432,
+   "browserNoDecoder": false
+  },
+  "fallback": {
+   "required": false,
+   "linked": [
+    [
+     "fallback.fallback.bin",
+     39384
+    ]
+   ],
+   "stored": 61820,
+   "browserNoDecoder": true
+  }
+ },
+ "cutoffs": {
+  "0.1": 6,
+  "0.5": 6,
+  "0.9": 6
+ },
+ "frameErrors": {
+  "default": [
+   12,
+   12,
+   8
+  ],
+  "keep": [
+   12,
+   12,
+   8
+  ],
+  "keep24": [
+   0,
+   0,
+   0
+  ],
+  "keep0": [
+   0,
+   0,
+   0
+  ],
+  "keep120": [
+   0,
+   0,
+   0
+  ]
+ }
+}

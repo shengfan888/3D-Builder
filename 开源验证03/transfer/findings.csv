@@ -1,0 +1,3 @@
+id,node,tool,problem,method,check,limit,decision,evidence,url,license,refs,round
+T01,采集/参数重建,Python 截面反例与 CGAL Efficient RANSAC 接口,短弧局部残差小但候选半径翻倍,用不同圆心半径的候选对照可见点与异方位留出点的径向和法向误差,out/arc.csv 中错误半径20毫米在真半径10毫米的正负5度弧上通过21/21点而90度留出点差5.857864毫米,已知截面与示例容差的合成反例仅跑标准库未运行 CGAL,尺寸写入参数母版前另量直径或核对异方位截面否则只作造型候选,实跑,https://doc.cgal.org/latest/Shape_detection/index.html,本地仅用 Python 标准库；CGAL Shape Detection 仅参考,R03 R12 M11,1
+T02,母版/重拓扑,Blender 4.5.5 Data Transfer,薄片最近面插值令一侧UV全部取自另一侧,保留旧UV并按已知正反面分别限定源物件再独立读回GLB逐角坐标,out/uv.csv 中下片高度由0.2改为0.6毫米时串面从0/12到12/12且按来源分开后回到0/12,两张平行片且已知对应关系只验UV未测纹理像素,可确定源面时先试按面转移否则重新展开并重烘,实跑,https://github.com/blender/blender/blob/v4.5.5/source/blender/makesrna/intern/rna_modifier.cc#L622-L650,Blender GPL 和 glTF-Blender-IO Apache-2.0,M04 M06 M07,1

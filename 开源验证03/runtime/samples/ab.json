@@ -1,0 +1,29 @@
+{
+  "sha256": "5eb5183e6339a76d6a9ab4bd556bf1d0d00767b01f12e555599100a2ed29f5b0",
+  "tables": {
+    "group_1": [
+      101,
+      202
+    ]
+  },
+  "inventory": {
+    "101": {
+      "id": "door-A",
+      "hotspot": "pick-A",
+      "local": [
+        0,
+        0,
+        0.1
+      ]
+    },
+    "202": {
+      "id": "door-B",
+      "hotspot": "pick-B",
+      "local": [
+        0,
+        0,
+        0.1
+      ]
+    }
+  }
+}

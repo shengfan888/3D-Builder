@@ -1,0 +1,511 @@
+[
+  {
+    "case": "trial3_default",
+    "candidate": "default.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "ids",
+          "timestamps"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial3_default.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial3\\default.glb"
+    ]
+  },
+  {
+    "case": "trial3_keep",
+    "candidate": "keep.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "timestamps"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial3_keep.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial3\\keep.glb"
+    ]
+  },
+  {
+    "case": "trial3_keep24",
+    "candidate": "keep24.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "timestamps"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial3_keep24.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial3\\keep24.glb"
+    ]
+  },
+  {
+    "case": "trial3_keep0",
+    "candidate": "keep0.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "timestamps"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial3_keep0.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial3\\keep0.glb"
+    ]
+  },
+  {
+    "case": "trial4_default",
+    "candidate": "default.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "ids",
+          "maxerr"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial4_default.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\default.glb"
+    ]
+  },
+  {
+    "case": "trial4_keep",
+    "candidate": "keep.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "maxerr"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial4_keep.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep.glb"
+    ]
+  },
+  {
+    "case": "trial4_keep24",
+    "candidate": "keep24.glb",
+    "expected": 0,
+    "exit": 0,
+    "actual": {
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial4_keep24.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep24.glb"
+    ]
+  },
+  {
+    "case": "trial4_keep0",
+    "candidate": "keep0.glb",
+    "expected": 0,
+    "exit": 0,
+    "actual": {
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial4_keep0.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "trial5_default",
+    "candidate": "default.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "ids",
+          "maxerr"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial5_default.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\default.glb"
+    ]
+  },
+  {
+    "case": "trial5_keep",
+    "candidate": "keep.glb",
+    "expected": 1,
+    "exit": 1,
+    "actual": {
+      "status": "FAIL",
+      "detail": {
+        "failed": [
+          "maxerr"
+        ],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial5_keep.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\keep.glb"
+    ]
+  },
+  {
+    "case": "trial5_keep24",
+    "candidate": "keep24.glb",
+    "expected": 0,
+    "exit": 0,
+    "actual": {
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial5_keep24.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\keep24.glb"
+    ]
+  },
+  {
+    "case": "trial5_keep0",
+    "candidate": "keep0.glb",
+    "expected": 0,
+    "exit": 0,
+    "actual": {
+      "status": "PASS",
+      "detail": {
+        "failed": [],
+        "unknown": []
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\trial5_keep0.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial5\\keep0.glb"
+    ]
+  },
+  {
+    "case": "bad_finished",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": [
+        "incomplete process"
+      ]
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\bad_finished.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "bad_exit",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": [
+        "incomplete process"
+      ]
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\bad_exit.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "bad_target",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": [
+        "wrong target or stale brief"
+      ]
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\bad_target.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "bad_brief_sha256",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": [
+        "wrong target or stale brief"
+      ]
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\bad_brief_sha256.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "bad_read",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": {
+        "failed": [],
+        "unknown": [
+          "ids",
+          "shape",
+          "timestamps",
+          "maxerr"
+        ]
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\bad_read.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "bad_artifact_sha256",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": [
+        "missing or different artifact"
+      ]
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\bad_artifact_sha256.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "missing_shapeint",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": {
+        "failed": [],
+        "unknown": [
+          "shape"
+        ]
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\missing_shapeint.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "missing_maxerrstr",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": {
+        "failed": [],
+        "unknown": [
+          "maxerr"
+        ]
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\missing_maxerrstr.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "missing_maxerrNoneType",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": {
+        "failed": [],
+        "unknown": [
+          "maxerr"
+        ]
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\missing_maxerrNoneType.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "missing_timestampsNoneType",
+    "candidate": "keep0.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": {
+        "failed": [],
+        "unknown": [
+          "timestamps"
+        ]
+      }
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\missing_timestampsNoneType.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep0.glb"
+    ]
+  },
+  {
+    "case": "stale_file",
+    "candidate": "keep.glb",
+    "expected": 2,
+    "exit": 2,
+    "actual": {
+      "status": "UNKNOWN",
+      "detail": [
+        "missing or different artifact"
+      ]
+    },
+    "command": [
+      "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\skill\\inspect-3d-handoff\\scripts\\check.py",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\brief.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\gate1\\stale_file.json",
+      ".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\trial4\\keep.glb"
+    ]
+  }
+]

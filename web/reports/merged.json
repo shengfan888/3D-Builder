@@ -1,0 +1,64 @@
+{
+  "name": "merged",
+  "from": "source",
+  "command": [
+    "-mm"
+  ],
+  "file": "assets/merged.glb",
+  "hash": "a8d4005f1715f49b174f3d8fb99045e1bfd9a7039b5991afe964c4cdce8490ea",
+  "bytes": 72380,
+  "gzip": 22214,
+  "nodes": 1,
+  "meshes": 1,
+  "required": [
+    "KHR_mesh_quantization"
+  ],
+  "names": [
+    ""
+  ],
+  "extras": [],
+  "validator": {
+    "uri": "assets/merged.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-12-12T02:07:22.813Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "gltfpack 1.3",
+      "extensionsUsed": [
+        "KHR_mesh_quantization"
+      ],
+      "extensionsRequired": [
+        "KHR_mesh_quantization"
+      ],
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 70128
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 3,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 2928,
+      "totalTriangleCount": 5832,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  }
+}

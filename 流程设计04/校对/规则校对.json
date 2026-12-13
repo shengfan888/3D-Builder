@@ -1,0 +1,12 @@
+{
+  "scenario_rows": 36,
+  "status": {
+    "可交付": 6,
+    "待修": 11,
+    "待证": 19
+  },
+  "prior_checks": 12,
+  "chapters": 15,
+  "references": 74,
+  "missing": []
+}

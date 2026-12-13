@@ -1,0 +1,4 @@
+VAW 620 type groups 42 type tokens 652 type unique 634 outside type 32 outside index 46
+VAW 620 missing [] policy Counter({'按指定观察条件记录': 407, '候选或补证': 128, '限制断言': 85})
+PACO 59 missing [] policy Counter({'按指定观察条件记录': 42, '候选或补证': 13, '来源保留类': 4})
+DTD 47 missing [] policy Counter({'按指定观察条件记录': 47})

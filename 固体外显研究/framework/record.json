@@ -1,0 +1,100 @@
+{
+  "id": "example.chibi.forehead.01",
+  "status": "案例演示，尚无历史工程验收结果",
+  "subject": {
+    "instance": "图7底座上画面左侧小像",
+    "part": "额部",
+    "layer": "可见表面",
+    "views": [
+      "图7原片",
+      "图1左侧为同源裁图，不能算第二个视角"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E01",
+      "where": "图7额部，刘海下方、双眼上方",
+      "kind": "直接可见",
+      "observation": "可见两个深色圆点",
+      "unit": "点",
+      "count": 2
+    },
+    {
+      "id": "E02",
+      "where": "图1右侧渲染截图对应区域",
+      "kind": "直接可见",
+      "observation": "未清楚分辨出相同的两点",
+      "absence_proven": false
+    }
+  ],
+  "routes": [
+    "物体.O58",
+    "物体.O02",
+    "变化.C68"
+  ],
+  "features": [
+    "特征.G08",
+    "特征.C09",
+    "特征.H10",
+    "特征.P11"
+  ],
+  "hypotheses": [
+    "未制作",
+    "导出或烘焙丢失",
+    "投影或采样使其不可见"
+  ],
+  "unknown": [
+    "真实厚度",
+    "是否为印刷",
+    "历史工程的首次损失位置"
+  ],
+  "expectation": {
+    "goal": "在约定近看机位保留两个独立可辨点",
+    "protected": [
+      "左右眼开合差异",
+      "额部轮廓",
+      "其他材质"
+    ],
+    "display_width_px": null,
+    "allowed_position_error": null,
+    "source": "按复刻用途提出的示例目标"
+  },
+  "representation": "先保留额部局部坐标与遮罩。需要侧面凸起时，补证后单独加几何。",
+  "checks": [
+    {
+      "action": "无光照基色和斜视形体分开查",
+      "negative_control": "移除一个点后必须能区分"
+    },
+    {
+      "action": "最终网页移动观察位置并检查点数与局部对比",
+      "negative_control": "与同尺寸漏点版本比较"
+    }
+  ],
+  "stages": [
+    {
+      "stage": "母版重开",
+      "digest": null,
+      "observed": null,
+      "verdict": "未定"
+    },
+    {
+      "stage": "未优化GLB",
+      "digest": null,
+      "observed": null,
+      "verdict": "未定"
+    },
+    {
+      "stage": "优化件",
+      "digest": null,
+      "observed": null,
+      "verdict": "未定"
+    },
+    {
+      "stage": "目标页面",
+      "digest": null,
+      "observed": null,
+      "verdict": "未定"
+    }
+  ],
+  "first_failure": null
+}

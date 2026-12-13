@@ -1,0 +1,77 @@
+{
+  "name": "prune",
+  "from": "source",
+  "command": [
+    "prune",
+    {}
+  ],
+  "file": "assets/prune.glb",
+  "hash": "88dcd00e11366ef5870cdf5ab08bb409309a2afbf0a469d051e0c117f02ee570",
+  "bytes": 212508,
+  "gzip": 24332,
+  "nodes": 8,
+  "meshes": 3,
+  "required": [],
+  "names": [
+    "Unit_A",
+    "Shell_A",
+    "Door_A",
+    "Pull_A",
+    "Unit_B",
+    "Shell_B",
+    "Door_B",
+    "Pull_B"
+  ],
+  "extras": [
+    {
+      "unitId": "A"
+    },
+    {
+      "partId": "door-A"
+    },
+    {
+      "unitId": "B"
+    },
+    {
+      "partId": "door-B"
+    }
+  ],
+  "validator": {
+    "uri": "assets/prune.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-12-12T02:07:22.688Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "glTF-Transform v4.5.1",
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 209952
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 3,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 8748,
+      "totalTriangleCount": 2916,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  }
+}

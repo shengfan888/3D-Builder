@@ -1,0 +1,8 @@
+{
+  "target": "piece/local/4.5.5/exit2-strict",
+  "tests": {
+    "checked": {
+      "eq": true
+    }
+  }
+}

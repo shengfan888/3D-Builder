@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "file": "assets/post/compressed16.glb",
+    "hash": "286267729736441395d3a7fd69e7088c6f4e949a0fc111612c3bb7523aaf6c86",
+    "bytes": 19620,
+    "gzip": 8793,
+    "nodes": 7,
+    "meshes": 3,
+    "required": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "names": [
+      "",
+      "",
+      "",
+      "Sole",
+      "TwinDot_L",
+      "TwinDot_R",
+      "Hotspot"
+    ],
+    "extras": [
+      {
+        "part_id": "sole-A"
+      },
+      {
+        "part_id": "dot0"
+      },
+      {
+        "part_id": "dot1"
+      },
+      {
+        "kind": "action"
+      }
+    ],
+    "validator": {
+      "uri": "assets/post/compressed16.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatedAt": "2026-12-12T02:09:42.501Z",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 2,
+        "numHints": 0,
+        "messages": [
+          {
+            "code": "UNSUPPORTED_EXTENSION",
+            "message": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'.",
+            "severity": 2,
+            "pointer": "/extensionsUsed/1"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/buffers/0"
+          }
+        ],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "gltfpack 1.3",
+        "extensionsUsed": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "extensionsRequired": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression"
+        ],
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 16248
+          },
+          {
+            "pointer": "/buffers/1",
+            "mimeType": "application/gltf-buffer"
+          }
+        ],
+        "animationCount": 0,
+        "materialCount": 2,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 3,
+        "totalVertexCount": 2604,
+        "totalTriangleCount": 1324,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 2
+      }
+    }
+  },
+  "loaded": {
+    "loaded": true,
+    "empty": false,
+    "checks": {
+      "Sole": 0,
+      "TwinDot_L": 0,
+      "TwinDot_R": 0,
+      "Hotspot": 1
+    },
+    "metrics": null,
+    "soleId": "sole-A",
+    "centerBlocked": null,
+    "probes": [],
+    "visibleNodes": [
+      {
+        "name": "Scene",
+        "type": "Group",
+        "mesh": false,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Sole",
+        "type": "Object3D",
+        "mesh": false,
+        "part_id": "sole-A",
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "mesh_0",
+        "type": "Mesh",
+        "mesh": true,
+        "world": [
+          -0.800000012,
+          -0.550000012,
+          -0.109999999
+        ]
+      },
+      {
+        "name": "TwinDot_L",
+        "type": "Object3D",
+        "mesh": false,
+        "part_id": "dot0",
+        "world": [
+          -0.389999986,
+          -0.119999997,
+          0.112999998
+        ]
+      },
+      {
+        "name": "mesh_1",
+        "type": "Mesh",
+        "mesh": true,
+        "world": [
+          -1.189999998,
+          -0.670000009,
+          0.002999999000000003
+        ]
+      },
+      {
+        "name": "TwinDot_R",
+        "type": "Object3D",
+        "mesh": false,
+        "part_id": "dot1",
+        "world": [
+          -0.389999986,
+          0.119999997,
+          0.112999998
+        ]
+      },
+      {
+        "name": "mesh_2",
+        "type": "Mesh",
+        "mesh": true,
+        "world": [
+          -1.189999998,
+          -0.43000001500000007,
+          0.002999999000000003
+        ]
+      },
+      {
+        "name": "Hotspot",
+        "type": "Object3D",
+        "mesh": false,
+        "world": [
+          -0.389999986,
+          0,
+          0.219999999
+        ]
+      }
+    ],
+    "bounds": [
+      [
+        -0.800000012,
+        -0.550000012,
+        -0.109999999
+      ],
+      [
+        0.800000038153,
+        0.5499923929689999,
+        0.1879881790566
+      ]
+    ],
+    "calls": 3,
+    "triangles": 1324
+  },
+  "row": {
+    "tag": "compressed16",
+    "file": "assets/post/compressed16.glb",
+    "input": "../blenderlab/out/applied.glb",
+    "options": [
+      "-kn",
+      "-ke",
+      "-km",
+      "-vp",
+      "16",
+      "-cc"
+    ],
+    "loaded": true,
+    "bytes": 19620,
+    "hash": "286267729736441395d3a7fd69e7088c6f4e949a0fc111612c3bb7523aaf6c86",
+    "errors": 0,
+    "warnings": 0,
+    "parts": [
+      {
+        "name": "Sole",
+        "part": "sole-A",
+        "names": 1,
+        "extras": 1,
+        "meshes": 1,
+        "direct": false,
+        "resolved": true,
+        "strictId": true
+      },
+      {
+        "name": "TwinDot_L",
+        "part": "dot0",
+        "names": 1,
+        "extras": 1,
+        "meshes": 1,
+        "direct": false,
+        "resolved": true,
+        "strictId": true
+      },
+      {
+        "name": "TwinDot_R",
+        "part": "dot1",
+        "names": 1,
+        "extras": 1,
+        "meshes": 1,
+        "direct": false,
+        "resolved": true,
+        "strictId": true
+      }
+    ],
+    "direct": false,
+    "ids": true,
+    "anchor": true,
+    "err": 1.4035668840230443e-8,
+    "holes": [
+      {
+        "x": 0,
+        "sceneZ": null,
+        "soleZ": null
+      },
+      {
+        "x": 0.04,
+        "sceneZ": null,
+        "soleZ": null
+      },
+      {
+        "x": 0.08,
+        "sceneZ": null,
+        "soleZ": null
+      },
+      {
+        "x": 0.12,
+        "sceneZ": 0.10999848199379965,
+        "soleZ": 0.10999848199379965
+      },
+      {
+        "x": 0.15,
+        "sceneZ": 0.10999848199380001,
+        "soleZ": 0.10999848199380001
+      }
+    ],
+    "center": null,
+    "border": 0.10999848199380001,
+    "grooveZ": [
+      0.07000763615339999,
+      0.07000763615340035,
+      0.07000763615339999
+    ],
+    "depth": [
+      0.039990845840400024,
+      0.039990845840399664,
+      0.039990845840400024
+    ],
+    "measured": true,
+    "localOpen": true,
+    "maxErr": 0.000007636153400339407,
+    "strict": true,
+    "scenario1mm": true,
+    "triangles": 1324,
+    "calls": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "duplicate_groups": 27,
+  "would_lose_by_name": 32,
+  "rows_in_duplicate_groups": 59,
+  "distinct_full_rows": 5423,
+  "conflicting_field_group_count": {
+    "video_name": 0,
+    "video_id": 0,
+    "start_time": 0,
+    "duration": 0,
+    "initial_state": 23,
+    "transitioning_state": 24,
+    "end_state": 20,
+    "osc": 1,
+    "is_novel_osc": 1
+  }
+}

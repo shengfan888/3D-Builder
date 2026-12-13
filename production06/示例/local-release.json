@@ -1,0 +1,25 @@
+{
+  "state": "local-accepted",
+  "published": false,
+  "id": "cup-cea65b7cef20437a",
+  "time": "2026-12-12T06:49:34.323134+00:00",
+  "files": {
+    "brief.json": "38564e493204e3d9ce067d9c98d25c05f79824375959d2a45235a335fa6cf3a4",
+    "cup.blend": "7b33c4771651d662f28023bdb96d89f83429336da57afec0e5014f05f1650d68",
+    "cup.glb": "42d1794165cdbe426a8ff8a42eb243145adec751f1bedb5e8cd4986a0fb8a8e0",
+    "desktop.png": "87ab0dd2e89b9cdf1dbe92f6d7335674d4f936d81cf28b7202699176dbc0719d",
+    "inspection-read-decision.json": "aa7a43018b17a88670aadafa8cb228ce3fe6bbf1b3a29c2792545fe751b59e2f",
+    "inspection-read.json": "5a51e418bd1fb4b9195ee8bda38e7fbd573435ba8629bb2db229804fc71c7916",
+    "joint.json": "a98c75b941a63f797fb4741c7f2e5831ee747431982dc2a85c884de4e02b7b44",
+    "order.json": "b78a5750e91e8e1b6ef2b6aadd613e56534c2a252ab63b4422b5ec770dd1fc00",
+    "phone.png": "32aa81965234badc637c267e19c87bcac62a7252aea54720f9e9991bded74249",
+    "product.png": "4f871175034aaa4cfc3061e6177664a8cccf19e03ae65e2b795be0d73c781981",
+    "ready.json": "0665597fb42bd9fd1721074a82102472a3733bb8de28646e018eea0010b5cd69",
+    "review.json": "e782da4e38cdda09b213a1301e97aaa4e887da1d32e3225abaa45ecf67111e90",
+    "rotated.png": "ce9f32567570b4de104437d86c345be277f43d5645ce39dca868959650272676",
+    "sealed.json": "6845dc4fb4c1b320a1f51a7afe75e8c18b62276e8085c5c068b1773a3a3e0bb7",
+    "validation.json": "7045c13091db30f024124b54a46a7a0b2160e8168194137ec7eab41e2383e540",
+    "viewer.html": "aa201a74546a2fb9df0fc9bbebbabe49390211fd351728ef49f40fee2a95b5c5",
+    "web.json": "d98ddc056a0d68415b4ed2a4b6f022c72137ede632516365f768be135e2b0af2"
+  }
+}

@@ -1,0 +1,10 @@
+Blender 4.5.5 LTS (hash 836beaaf597a built 2025-11-18 01:33:26)
+Traceback (most recent call last):
+  File ".\开源验证03\transfer\uv.py", line 43, in <module>
+    mod.layers_uv_select_src = 'ACTIVE'
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "ACTIVE" not found in ('ALL', 'Print')
+
+Error: script failed, file: '.\开源验证03\transfer\uv.py', exiting.
+
+Blender quit

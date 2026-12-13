@@ -1,0 +1,4450 @@
+{
+  "env": {
+    "node": "v24.21.0",
+    "os": [
+      "win32",
+      "x64",
+      "10.0.26300"
+    ],
+    "dependencies": {
+      "@gltf-transform/core": "4.5.1",
+      "@gltf-transform/extensions": "4.5.1",
+      "@gltf-transform/functions": "4.5.1",
+      "gltf-validator": "2.0.0-dev.3.10",
+      "gltfpack": "1.3.0",
+      "meshoptimizer": "1.3.0",
+      "playwright-core": "1.66.0",
+      "three": "0.187.0"
+    },
+    "started": "2026-12-12T02:07:21.281Z",
+    "browser": "159.0.8154.58",
+    "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "args": [
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--disable-background-networking"
+    ],
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "three": "187",
+    "ended": "2026-12-12T02:07:27.468Z"
+  },
+  "rows": [
+    {
+      "key": "source_clone",
+      "name": "source",
+      "from": null,
+      "command": [],
+      "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+      "bytes": 212664,
+      "gzip": 24361,
+      "nodes": 10,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            0,
+            0.4500000035762787
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4500000035762787
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.55,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.6500000000000001,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 314
+    },
+    {
+      "key": "offset_clone",
+      "name": "offset",
+      "from": null,
+      "command": [],
+      "hash": "d7e954192b05ac231bd3a4d1351009d30fa30aacf01d680a4984d065b1e80153",
+      "bytes": 212668,
+      "gzip": 24365,
+      "nodes": 10,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 0.32000000000000006
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": false,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            0,
+            0.4500000035762787
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4500000035762787
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.55,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -0.78,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.6500000000000001,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 173
+    },
+    {
+      "key": "prune_clone",
+      "name": "prune",
+      "from": "source",
+      "command": [
+        "prune",
+        {}
+      ],
+      "hash": "88dcd00e11366ef5870cdf5ab08bb409309a2afbf0a469d051e0c117f02ee570",
+      "bytes": 212508,
+      "gzip": 24332,
+      "nodes": 8,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            0,
+            0.4500000035762787
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4500000035762787
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.55,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.6500000000000001,
+            0,
+            0.48
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 187
+    },
+    {
+      "key": "leaves_clone",
+      "name": "leaves",
+      "from": "source",
+      "command": [
+        "prune",
+        {
+          "keepLeaves": true
+        }
+      ],
+      "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+      "bytes": 212664,
+      "gzip": 24361,
+      "nodes": 10,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            0,
+            0.4500000035762787
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4500000035762787
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.55,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.6500000000000001,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 163
+    },
+    {
+      "key": "extras_clone",
+      "name": "extras",
+      "from": "source",
+      "command": [
+        "prune",
+        {
+          "keepExtras": true
+        }
+      ],
+      "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+      "bytes": 212664,
+      "gzip": 24361,
+      "nodes": 10,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            0,
+            0.4500000035762787
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4500000035762787
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.55,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.6500000000000001,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 141
+    },
+    {
+      "key": "pack_clone",
+      "name": "pack",
+      "from": "source",
+      "command": [],
+      "hash": "e05712b1c5bd5ec9484520814aace204f562b69784e516a408163d6dda36f599",
+      "bytes": 38440,
+      "gzip": 12786,
+      "nodes": 14,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": false,
+      "picked": [
+        {
+          "part": null,
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": null,
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": null,
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 192
+    },
+    {
+      "key": "names_clone",
+      "name": "names",
+      "from": "source",
+      "command": [
+        "-kn"
+      ],
+      "hash": "dade4e7dfeaf6bab5d642bde5b87e5be57c7270accd6b56ca44ccf4ec03f7bcb",
+      "bytes": 38552,
+      "gzip": 12811,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 1,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 1,
+          "err": null
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": false,
+      "mappings": false,
+      "picked": [
+        {
+          "part": null,
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": null,
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": null,
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 189
+    },
+    {
+      "key": "metadata_clone",
+      "name": "metadata",
+      "from": "source",
+      "command": [
+        "-ke"
+      ],
+      "hash": "2cccd540501dfa7f96ec32059bd975fc0ee494e71e49f1c1e8c568d1cfc50f5b",
+      "bytes": 38548,
+      "gzip": 12829,
+      "nodes": 14,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 170
+    },
+    {
+      "key": "protected_clone",
+      "name": "protected",
+      "from": "source",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km"
+      ],
+      "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+      "bytes": 38724,
+      "gzip": 12874,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 125
+    },
+    {
+      "key": "prune_pack_clone",
+      "name": "prune_pack",
+      "from": "prune",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km"
+      ],
+      "hash": "2cccd540501dfa7f96ec32059bd975fc0ee494e71e49f1c1e8c568d1cfc50f5b",
+      "bytes": 38548,
+      "gzip": 12829,
+      "nodes": 14,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 118
+    },
+    {
+      "key": "leaves_pack_clone",
+      "name": "leaves_pack",
+      "from": "leaves",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km"
+      ],
+      "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+      "bytes": 38724,
+      "gzip": 12874,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 134
+    },
+    {
+      "key": "compressed_clone",
+      "name": "compressed",
+      "from": "source",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km",
+        "-cc"
+      ],
+      "hash": "e834de02d60416389a7b9c24baecacec0719d8e828a785ba05b115ed87fc6004",
+      "bytes": 15668,
+      "gzip": 7165,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [
+        "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      ],
+      "required": [
+        "KHR_mesh_quantization",
+        "EXT_meshopt_compression"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 124
+    },
+    {
+      "key": "instanced_clone",
+      "name": "instanced",
+      "from": "source",
+      "command": [
+        "-mi",
+        "-ke"
+      ],
+      "hash": "888702230424960c3d985021ea21fdd68bd5a854052e0c0c60eeb574c417dfb5",
+      "bytes": 38708,
+      "gzip": 12839,
+      "nodes": 3,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [
+        "Cannot validate an extension as it is not supported by the validator: 'EXT_mesh_gpu_instancing'."
+      ],
+      "required": [
+        "KHR_mesh_quantization",
+        "EXT_mesh_gpu_instancing"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": false,
+      "picked": [
+        {
+          "part": null,
+          "instance": 0,
+          "world": [
+            -1.1,
+            0,
+            0.4499480942467921
+          ]
+        },
+        {
+          "part": null,
+          "instance": 1,
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4499480942467921
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 3,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        },
+        {
+          "name": "mesh_1",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        },
+        {
+          "name": "mesh_2",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": null,
+        "instance": 0,
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          242,
+          79,
+          59,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        174
+      ],
+      "Achanged": true,
+      "Bheld": false,
+      "appearanceOK": false,
+      "semanticOK": false,
+      "runMs": 168
+    },
+    {
+      "key": "instanced_safe_clone",
+      "name": "instanced_safe",
+      "from": "source",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km",
+        "-mi"
+      ],
+      "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+      "bytes": 38724,
+      "gzip": 12874,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": true,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": true,
+      "runMs": 153
+    },
+    {
+      "key": "merged_clone",
+      "name": "merged",
+      "from": "source",
+      "command": [
+        "-mm"
+      ],
+      "hash": "a8d4005f1715f49b174f3d8fb99045e1bfd9a7039b5991afe964c4cdce8490ea",
+      "bytes": 72380,
+      "gzip": 22214,
+      "nodes": 1,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "clone",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": false,
+      "picked": [
+        {
+          "part": null,
+          "world": [
+            -1.0999999999999999,
+            0,
+            0.4501190466450001
+          ]
+        },
+        {
+          "part": null,
+          "world": [
+            1.1000000000000003,
+            0,
+            0.4501190466450001
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 3,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "",
+          "xyz": [
+            -1.96000004,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0",
+          "xyz": [
+            -1.96000004,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_1",
+          "xyz": [
+            -1.96000004,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_2",
+          "xyz": [
+            -1.96000004,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": null,
+        "mode": "clone"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          242,
+          79,
+          59,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        174
+      ],
+      "Achanged": true,
+      "Bheld": false,
+      "appearanceOK": false,
+      "semanticOK": false,
+      "runMs": 176
+    },
+    {
+      "key": "source_shared",
+      "name": "source",
+      "from": null,
+      "command": [],
+      "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+      "bytes": 212664,
+      "gzip": 24361,
+      "nodes": 10,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [],
+      "decoder": true,
+      "mode": "shared",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 5.551115123125783e-17
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            0,
+            0.4500000035762787
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4500000035762787
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.55,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.1,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.1,
+            0,
+            0.36
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.6500000000000001,
+            0,
+            0.48
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.1,
+            0,
+            0.45999999999999996
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "shared"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          242,
+          79,
+          59,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        174
+      ],
+      "Achanged": true,
+      "Bheld": false,
+      "appearanceOK": false,
+      "semanticOK": true,
+      "runMs": 118
+    },
+    {
+      "key": "protected_shared",
+      "name": "protected",
+      "from": "source",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km"
+      ],
+      "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+      "bytes": 38724,
+      "gzip": 12874,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [],
+      "required": [
+        "KHR_mesh_quantization"
+      ],
+      "decoder": true,
+      "mode": "shared",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "shared"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          242,
+          79,
+          59,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        174
+      ],
+      "Achanged": true,
+      "Bheld": false,
+      "appearanceOK": false,
+      "semanticOK": true,
+      "runMs": 95
+    },
+    {
+      "key": "compressed_shared",
+      "name": "compressed",
+      "from": "source",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km",
+        "-cc"
+      ],
+      "hash": "e834de02d60416389a7b9c24baecacec0719d8e828a785ba05b115ed87fc6004",
+      "bytes": 15668,
+      "gzip": 7165,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [
+        "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      ],
+      "required": [
+        "KHR_mesh_quantization",
+        "EXT_meshopt_compression"
+      ],
+      "decoder": true,
+      "mode": "shared",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        },
+        {
+          "uid": "B",
+          "count": 1,
+          "named": 1,
+          "err": 2.4999999881369918e-8
+        }
+      ],
+      "namesOK": true,
+      "hotspotOK": true,
+      "mappings": true,
+      "picked": [
+        {
+          "part": "door-A",
+          "world": [
+            -1.1,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        },
+        {
+          "part": "door-B",
+          "world": [
+            1.0999999999999999,
+            2.220446049250313e-16,
+            0.4499480946640005
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 6,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_A",
+          "part": "door-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_A",
+          "xyz": [
+            -0.5500000079999999,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_0",
+          "xyz": [
+            -1.410000022,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_A",
+          "hotspot": "pick-A",
+          "xyz": [
+            -1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_0",
+          "xyz": [
+            -1.9600000340000001,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Unit_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Shell_B",
+          "xyz": [
+            1.10000002,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            -0.300000012
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Door_B",
+          "part": "door-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.360000014
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Pull_B",
+          "xyz": [
+            1.650000032,
+            0,
+            0.480000011
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_2_instance_1",
+          "xyz": [
+            0.7900000179999999,
+            -1.17999995,
+            0.17999999900000002
+          ],
+          "instanced": false
+        },
+        {
+          "name": "Hotspot_B",
+          "hotspot": "pick-B",
+          "xyz": [
+            1.10000002,
+            0,
+            0.460000015
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_1_instance_1",
+          "xyz": [
+            0.24000000599999993,
+            -1.17999995,
+            0.060000002
+          ],
+          "instanced": false
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": "door-A",
+        "mode": "shared"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          242,
+          79,
+          59,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        174
+      ],
+      "Achanged": true,
+      "Bheld": false,
+      "appearanceOK": false,
+      "semanticOK": true,
+      "runMs": 79
+    },
+    {
+      "key": "instanced_shared",
+      "name": "instanced",
+      "from": "source",
+      "command": [
+        "-mi",
+        "-ke"
+      ],
+      "hash": "888702230424960c3d985021ea21fdd68bd5a854052e0c0c60eeb574c417dfb5",
+      "bytes": 38708,
+      "gzip": 12839,
+      "nodes": 3,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [
+        "Cannot validate an extension as it is not supported by the validator: 'EXT_mesh_gpu_instancing'."
+      ],
+      "required": [
+        "KHR_mesh_quantization",
+        "EXT_mesh_gpu_instancing"
+      ],
+      "decoder": true,
+      "mode": "shared",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": false,
+      "picked": [
+        {
+          "part": null,
+          "instance": 0,
+          "world": [
+            -1.1,
+            0,
+            0.4499480942467921
+          ]
+        },
+        {
+          "part": null,
+          "instance": 1,
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4499480942467921
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 3,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        },
+        {
+          "name": "mesh_1",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        },
+        {
+          "name": "mesh_2",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": null,
+        "instance": 0,
+        "mode": "shared"
+      },
+      "after": [
+        [
+          242,
+          79,
+          59,
+          255
+        ],
+        [
+          242,
+          79,
+          59,
+          255
+        ]
+      ],
+      "deltas": [
+        174,
+        174
+      ],
+      "Achanged": true,
+      "Bheld": false,
+      "appearanceOK": false,
+      "semanticOK": false,
+      "runMs": 83
+    },
+    {
+      "key": "compressed_clone_no_decoder",
+      "name": "compressed",
+      "from": "source",
+      "command": [
+        "-kn",
+        "-ke",
+        "-km",
+        "-cc"
+      ],
+      "hash": "e834de02d60416389a7b9c24baecacec0719d8e828a785ba05b115ed87fc6004",
+      "bytes": 15668,
+      "gzip": 7165,
+      "nodes": 16,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [
+        "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      ],
+      "required": [
+        "KHR_mesh_quantization",
+        "EXT_meshopt_compression"
+      ],
+      "decoder": false,
+      "mode": "clone",
+      "loaded": false,
+      "pass": false,
+      "error": "THREE.GLTFLoader: setMeshoptDecoder must be called before loading compressed files",
+      "runMs": 10
+    },
+    {
+      "key": "instanced_instance",
+      "name": "instanced",
+      "from": "source",
+      "command": [
+        "-mi",
+        "-ke"
+      ],
+      "hash": "888702230424960c3d985021ea21fdd68bd5a854052e0c0c60eeb574c417dfb5",
+      "bytes": 38708,
+      "gzip": 12839,
+      "nodes": 3,
+      "errors": 0,
+      "warnings": 0,
+      "unsupported": [
+        "Cannot validate an extension as it is not supported by the validator: 'EXT_mesh_gpu_instancing'."
+      ],
+      "required": [
+        "KHR_mesh_quantization",
+        "EXT_mesh_gpu_instancing"
+      ],
+      "decoder": true,
+      "mode": "instance",
+      "loaded": true,
+      "pass": false,
+      "hotspots": [
+        {
+          "uid": "A",
+          "count": 0,
+          "named": 0,
+          "err": null
+        },
+        {
+          "uid": "B",
+          "count": 0,
+          "named": 0,
+          "err": null
+        }
+      ],
+      "namesOK": false,
+      "hotspotOK": false,
+      "mappings": false,
+      "picked": [
+        {
+          "part": null,
+          "instance": 0,
+          "world": [
+            -1.1,
+            0,
+            0.4499480942467921
+          ]
+        },
+        {
+          "part": null,
+          "instance": 1,
+          "world": [
+            1.0999999999999999,
+            0,
+            0.4499480942467921
+          ]
+        }
+      ],
+      "shared": true,
+      "before": [
+        [
+          68,
+          200,
+          193,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "calls": 3,
+      "triangles": 5832,
+      "metadata": [
+        {
+          "name": "Display",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": false
+        },
+        {
+          "name": "mesh_0",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        },
+        {
+          "name": "mesh_1",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        },
+        {
+          "name": "mesh_2",
+          "xyz": [
+            0,
+            0,
+            0
+          ],
+          "instanced": true
+        }
+      ],
+      "click": {
+        "x": 195,
+        "y": 240,
+        "picked": null,
+        "instance": 0,
+        "mode": "instance"
+      },
+      "after": [
+        [
+          62,
+          61,
+          103,
+          255
+        ],
+        [
+          68,
+          200,
+          193,
+          255
+        ]
+      ],
+      "deltas": [
+        139,
+        0
+      ],
+      "Achanged": true,
+      "Bheld": true,
+      "appearanceOK": true,
+      "semanticOK": false,
+      "runMs": 169
+    }
+  ]
+}

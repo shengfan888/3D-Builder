@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "file": "assets/post/pruned.glb",
+    "hash": "c051abfd28bed72c267019e6770476a62a99966120e50a725240b2560fcf9d46",
+    "bytes": 73192,
+    "gzip": 12764,
+    "nodes": 3,
+    "meshes": 3,
+    "required": [],
+    "names": [
+      "Sole",
+      "TwinDot_L",
+      "TwinDot_R"
+    ],
+    "extras": [
+      {
+        "part_id": "sole-A"
+      },
+      {
+        "part_id": "dot0"
+      },
+      {
+        "part_id": "dot1"
+      }
+    ],
+    "validator": {
+      "uri": "assets/post/pruned.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "validatedAt": "2026-12-12T02:09:41.213Z",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "glTF-Transform v4.5.1",
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 70488
+          }
+        ],
+        "animationCount": 0,
+        "materialCount": 2,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 3,
+        "totalVertexCount": 2606,
+        "totalTriangleCount": 1324,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 2
+      }
+    }
+  },
+  "loaded": {
+    "loaded": true,
+    "empty": false,
+    "checks": {
+      "Sole": 1,
+      "TwinDot_L": 1,
+      "TwinDot_R": 1,
+      "Hotspot": 0
+    },
+    "metrics": {
+      "border_z": 0.10999999940395333,
+      "center_z": null,
+      "groove_z": [
+        0.06999999284744263,
+        0.0699999928474424,
+        0.06999999284744263
+      ],
+      "central_open": true,
+      "grooves": 3,
+      "dots": 2,
+      "hotspot": false,
+      "extras": true,
+      "accepted": false,
+      "scene_center": [],
+      "scene_slot": [
+        {
+          "name": "Sole",
+          "z": 0.0699999928474424
+        },
+        {
+          "name": "Sole",
+          "z": -0.10999999940395355
+        }
+      ]
+    },
+    "soleId": "sole-A",
+    "centerBlocked": false,
+    "probes": [
+      {
+        "x": 0,
+        "y": 0,
+        "hits": []
+      },
+      {
+        "x": 0.0800000011920929,
+        "y": 0,
+        "hits": []
+      },
+      {
+        "x": 0.20000000298023224,
+        "y": 0,
+        "hits": [
+          [
+            0.20000000298023224,
+            0,
+            0.06999999284744263
+          ],
+          [
+            0.20000000298023224,
+            0,
+            -0.10999999940395355
+          ]
+        ]
+      },
+      {
+        "x": 0.3200000047683716,
+        "y": 0,
+        "hits": [
+          [
+            0.3200000047683716,
+            0,
+            0.06999999284744263
+          ],
+          [
+            0.3200000047683716,
+            0,
+            -0.10999999940395355
+          ]
+        ]
+      },
+      {
+        "x": 0.48000000715255736,
+        "y": 0,
+        "hits": [
+          [
+            0.48000000715255736,
+            0,
+            0.06999999284744263
+          ],
+          [
+            0.48000000715255736,
+            0,
+            -0.10999999940395355
+          ]
+        ]
+      },
+      {
+        "x": 0.6400000095367432,
+        "y": 0,
+        "hits": [
+          [
+            0.6400000095367432,
+            0,
+            0.10999999940395333
+          ],
+          [
+            0.6400000095367432,
+            0,
+            -0.10999999940395355
+          ]
+        ]
+      },
+      {
+        "x": 0.9600000143051147,
+        "y": 0,
+        "hits": []
+      }
+    ],
+    "visibleNodes": [
+      {
+        "name": "Scene",
+        "type": "Group",
+        "mesh": false,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Sole",
+        "type": "Mesh",
+        "mesh": true,
+        "part_id": "sole-A",
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "TwinDot_L",
+        "type": "Mesh",
+        "mesh": true,
+        "part_id": "dot0",
+        "world": [
+          -0.38999998569488525,
+          -0.11999999731779099,
+          0.11299999803304672
+        ]
+      },
+      {
+        "name": "TwinDot_R",
+        "type": "Mesh",
+        "mesh": true,
+        "part_id": "dot1",
+        "world": [
+          -0.38999998569488525,
+          0.11999999731779099,
+          0.11299999803304672
+        ]
+      }
+    ],
+    "bounds": [
+      [
+        -0.800000011920929,
+        -0.550000011920929,
+        -0.10999999940395355
+      ],
+      [
+        0.800000011920929,
+        0.550000011920929,
+        0.18800000101327896
+      ]
+    ],
+    "calls": 3,
+    "triangles": 1324
+  },
+  "row": {
+    "tag": "pruned",
+    "file": "assets/post/pruned.glb",
+    "input": "assets/post/pruned.glb",
+    "options": null,
+    "loaded": true,
+    "bytes": 73192,
+    "hash": "c051abfd28bed72c267019e6770476a62a99966120e50a725240b2560fcf9d46",
+    "errors": 0,
+    "warnings": 0,
+    "parts": [
+      {
+        "name": "Sole",
+        "part": "sole-A",
+        "names": 1,
+        "extras": 1,
+        "meshes": 1,
+        "direct": true,
+        "resolved": true,
+        "strictId": true
+      },
+      {
+        "name": "TwinDot_L",
+        "part": "dot0",
+        "names": 1,
+        "extras": 1,
+        "meshes": 1,
+        "direct": true,
+        "resolved": true,
+        "strictId": true
+      },
+      {
+        "name": "TwinDot_R",
+        "part": "dot1",
+        "names": 1,
+        "extras": 1,
+        "meshes": 1,
+        "direct": true,
+        "resolved": true,
+        "strictId": true
+      }
+    ],
+    "direct": true,
+    "ids": false,
+    "anchor": false,
+    "err": null,
+    "holes": [
+      {
+        "x": 0,
+        "sceneZ": null,
+        "soleZ": null
+      },
+      {
+        "x": 0.04,
+        "sceneZ": null,
+        "soleZ": null
+      },
+      {
+        "x": 0.08,
+        "sceneZ": null,
+        "soleZ": null
+      },
+      {
+        "x": 0.12,
+        "sceneZ": 0.10999999940395355,
+        "soleZ": 0.10999999940395355
+      },
+      {
+        "x": 0.15,
+        "sceneZ": 0.10999999940395355,
+        "soleZ": 0.10999999940395355
+      }
+    ],
+    "center": null,
+    "border": 0.10999999940395333,
+    "grooveZ": [
+      0.06999999284744263,
+      0.0699999928474424,
+      0.06999999284744263
+    ],
+    "depth": [
+      0.0400000065565107,
+      0.040000006556510925,
+      0.0400000065565107
+    ],
+    "measured": true,
+    "localOpen": true,
+    "maxErr": 7.152557601752818e-9,
+    "strict": false,
+    "scenario1mm": false,
+    "triangles": 1324,
+    "calls": 3
+  }
+}

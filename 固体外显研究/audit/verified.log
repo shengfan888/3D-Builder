@@ -1,0 +1,12 @@
+PASS 5 frozen hashes and additive IDs, 16 domains and 169 features
+PASS 938 scene rows, 1828 object rows incl. exclusions, 706 attribute entries incl. 4 reserved, timing aggregates
+PASS 230 unique routes + 10 uses + 11 special topics + 11 examples reach all 169 features
+Round 1 cases 38 flagged rows 7
+Round 2 cases 10 flagged rows 2
+Round 3 cases 70 flagged rows 7
+Round 4 cases 45 flagged rows 1
+Round 5 cases 10 flagged rows 0
+Round 6 cases 22 flagged rows 0
+Round 7 cases 17 flagged rows 0
+PASS 212 distinct case titles. Last 3 groups cover 49 no-addition cases. Substantive decisions are manual.
+PASS interactive publication records

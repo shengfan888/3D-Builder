@@ -1,0 +1,5 @@
+id,node,tool,problem,method,check,limit,decision,evidence,url,license,refs,round
+H01,透明罩内件,Three.js WebGLRenderer,内件存在但透射罩内看不见,对同一环形内卡依次隐藏罩和恢复透射罩再改内卡绘制次序,两机位均由 4/4 点可见变为 0/4 且 renderOrder 设为负千仍为 0/4,只测 r187 的 WebGL2 与单层薄罩,先定位绘制队列再决定是否改模型,实跑,https://github.com/mrdoob/three.js/blob/r187/src/renderers/WebGLRenderer.js,MIT,F02 I05 P06 P11,1
+H02,透明罩内件,Three.js Material,关掉罩写深度会让错误颜色看似恢复,加入同罩同色实心内卡作为环上参照并核对留空区域,两机位环上 4/4 可见且留空正确但最大通道差 109/255,同引擎实心参照仅验证相对罩色,只有内件重现不足以接受修改,实跑,https://threejs.org/docs/pages/Material.html,MIT,G06 G08 I05 P05 P11,2
+H03,透明罩内件,Three.js GLTFExporter 与 GLTFLoader,二值镂空卡使用 BLEND 在透射罩内消失,保持罩参数和深度设置只把内卡设为 MASK 并以 0.5 为阈值导出再加载,两机位均恢复 4/4 点且孔内和环外两点正确与实心参照通道差 0,边缘抗锯齿和多层折射未测,二值卡优先按遮罩交付,实跑,https://threejs.org/docs/pages/GLTFExporter.html,MIT,D02 F02 I05 P06 P09,3
+H04,透明罩内件,Three.js Material,把半透明内件也转为硬阈值会丢内容,移走外罩对比 Alpha 为 96/255 的 BLEND 和 MASK,两机位均由 4/4 点可见降到 0/4,只覆盖低于 0.5 的一个中间值,材质转换前先判断是否需要连续透过率,实跑,https://threejs.org/docs/pages/Material.html,MIT,I05 P05 P09 P11,4

@@ -1,0 +1,13 @@
+2026-12-12T02:25:53.184845+00:00 3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+PASS 7 photo hashes
+PASS vision 12 + 72 + 16, 7 replay digests, projection 9 + 4 x 20
+PASS sparse controls and 2 x 2, 36 tracks / 72 observations, 34 right-corner tracks, 3 in ROI
+PASS 102 plates (40 unique hashes) x 398 = 40596 point decisions and Blender per-feature counts, 0 flips reported. 2 shells, 4 spheres, 14 Blender variants.
+PASS 8/8 paired GLBs, only applied accepted, 7 execution controls and 6 materials
+INFO identical PNG ['source_clone', 'offset_clone', 'prune_clone'] 6d9cc4115089cd4ff40133b779692abc359a53923ddc8b149113a6ca48f78260
+PASS web 21 + 42 repeat (40 screenshot pairs), same image for 3 states, 18 post, 48 visibility frame hashes
+PASS CAD 27 + 4, 12 direct/STEP pairs and order-dependent cache effect
+PASS 2 Agent inputs match, 4 output hashes and two GLB colors match web
+PASS texture 60 + 64 + 512 + 448 decisions, unique positions within treatments, 448 raw frame dimensions
+PASS 5 negative controls: empty set, duplicate, blank, unknown, incomplete
+Failures [] exit 0

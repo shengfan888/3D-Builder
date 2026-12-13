@@ -1,0 +1,32 @@
+[
+  {
+    "name": "flat",
+    "status": [
+      "FINISHED"
+    ],
+    "has_texture": false,
+    "matches": 16,
+    "n": 16,
+    "max_delta": 0.0
+  },
+  {
+    "name": "direct_procedural",
+    "status": [
+      "FINISHED"
+    ],
+    "has_texture": false,
+    "matches": 0,
+    "n": 16,
+    "max_delta": 0.8352999999999999
+  },
+  {
+    "name": "baked_texture",
+    "status": [
+      "FINISHED"
+    ],
+    "has_texture": true,
+    "matches": 16,
+    "n": 16,
+    "max_delta": 0.015699999999999936
+  }
+]

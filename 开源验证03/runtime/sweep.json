@@ -1,0 +1,54 @@
+[
+  {
+    "mode": "base",
+    "browser": "159.0.8154.58",
+    "dpr": 2,
+    "canvasCSS": [
+      720,
+      480
+    ],
+    "asset": "compressed",
+    "runtime": 13,
+    "cross": 6,
+    "changed": []
+  },
+  {
+    "mode": "pack",
+    "browser": "159.0.8154.58",
+    "dpr": 2,
+    "canvasCSS": [
+      720,
+      480
+    ],
+    "asset": "protected",
+    "runtime": 13,
+    "cross": 6,
+    "changed": []
+  },
+  {
+    "mode": "scaled",
+    "browser": "159.0.8154.58",
+    "dpr": 1,
+    "canvasCSS": [
+      331.20001220703125,
+      220.8000030517578
+    ],
+    "asset": "compressed",
+    "runtime": 13,
+    "cross": 6,
+    "changed": []
+  },
+  {
+    "mode": "edge",
+    "browser": "158.0.4370.61",
+    "dpr": 2,
+    "canvasCSS": [
+      720,
+      480
+    ],
+    "asset": "compressed",
+    "runtime": 13,
+    "cross": 6,
+    "changed": []
+  }
+]

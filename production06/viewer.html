@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN" data-dir="graphite" data-theme="light"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; connect-src blob: data:; object-src 'none'; base-uri 'none'">
+<title>青瓷直纹杯 · 三维预览</title>
+<style>
+@@CSS@@
+body{overflow:hidden;background:var(--bg)}
+.p-stage{position:fixed;inset:0;background:radial-gradient(ellipse at 51% 48%,var(--surface) 10%,var(--bg-sunken) 97%)}
+.p-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.p-stage canvas:active{cursor:grabbing}
+.p-title{position:absolute;left:var(--sp-10);top:var(--sp-8);pointer-events:none}
+.p-title h1{font-size:var(--fs-3xl);font-weight:var(--fw-semibold);line-height:var(--lh-snug)}
+.p-title p,.p-tip{font-size:var(--fs-md);color:var(--text-2);margin-top:var(--sp-2)}
+.p-controls{position:absolute;bottom:var(--sp-8);left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:var(--sp-2);pointer-events:none}
+.p-controls nav{display:flex;gap:var(--sp-2);pointer-events:auto}
+.p-controls button{min-height:44px;min-width:var(--sp-24);font-size:var(--fs-md)}
+.p-error{position:absolute;left:8%;right:8%;top:45%;text-align:center}
+@media(max-width:640px){.p-title{left:var(--sp-5);top:var(--sp-6)}.p-title h1{font-size:var(--fs-2xl)}.p-controls{bottom:var(--sp-5)}.p-tip{font-size:var(--fs-sm)}}
+@media(max-height:520px){.p-controls{bottom:var(--sp-3)}.p-title{left:var(--sp-4);top:var(--sp-3)}.p-title h1{font-size:var(--fs-lg)}.p-tip,.p-title p{display:none}}
+@media(forced-colors:active){.p-controls button{border:1px solid ButtonText}}
+</style>
+</head><body>
+<div class="p-stage" id="stage"></div>
+<header class="p-title"><h1>青瓷直纹杯</h1><p>哑光青釉　/　32 道棱纹　/　高 96 mm</p></header>
+<div class="p-error" id="status" role="status">正在加载本地模型…</div>
+<div class="p-controls"><nav aria-label="查看模型">
+<button type="button" id="turn" aria-pressed="false" class="btn btn-primary">自动旋转</button>
+<button type="button" id="reset" class="btn">恢复视角</button></nav><p class="p-tip">拖动旋转，滚轮或双指缩放</p></div>
+<!-- @@LICENSE@@ -->
+<script type="module">
+const encoded=@@FILES@@
+const bytes=key=>Uint8Array.from(atob(encoded[key]),c=>c.charCodeAt(0))
+const source=(name,changes={})=>{
+ let text=new TextDecoder().decode(bytes(name))
+ for(const [a,b] of Object.entries(changes))text=text.replaceAll("'"+a+"'","'"+b+"'")
+ return URL.createObjectURL(new Blob([text],{type:'text/javascript'}))
+}
+const status=document.getElementById('status')
+try{
+ const core=source('core'),three=source('module',{'./three.core.js':core})
+ const THREE=await import(three)
+ const utils=source('utils',{three}),rig=source('rig',{three})
+ const {GLTFLoader}=await import(source('loader',{three,'../utils/BufferGeometryUtils.js':utils,'../utils/SkeletonUtils.js':rig}))
+ const {OrbitControls}=await import(source('orbit',{three}))
+ const glb=bytes('model')
+ const item=await new GLTFLoader().parseAsync(glb.buffer,'')
+ const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true})
+ const canvas=renderer.domElement
+ canvas.setAttribute('aria-label','可旋转的青瓷陶杯模型')
+ document.getElementById('stage').appendChild(canvas)
+ renderer.setPixelRatio(Math.min(devicePixelRatio,2))
+ renderer.shadowMap.enabled=true
+ renderer.shadowMap.type=THREE.PCFShadowMap
+ const scene=new THREE.Scene(),group=item.scene
+ scene.add(group)
+ let triangles=0
+ group.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=false;triangles+=(n.geometry.index?.count??n.geometry.attributes.position.count)/3}})
+ const center=new THREE.Vector3(.012,.046,0)
+ const camera=new THREE.OrthographicCamera(-.1,.1,.1,-.1,.002,6)
+ camera.position.set(.152,.232,.44)
+ camera.lookAt(center)
+ const ctrl=new OrbitControls(camera,canvas)
+ ctrl.target.copy(center)
+ ctrl.minZoom=.62
+ ctrl.maxZoom=3
+ ctrl.enablePan=false
+ ctrl.minPolarAngle=.1
+ ctrl.maxPolarAngle=Math.PI*.49
+ ctrl.update()
+ ctrl.saveState()
+ const floor=new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShadowMaterial({opacity:.095}))
+ floor.rotation.x=-Math.PI/2;floor.position.y=-.0001;floor.receiveShadow=true;scene.add(floor)
+ const gradient=document.createElement('canvas')
+ gradient.width=gradient.height=192
+ const ctx=gradient.getContext('2d')
+ const fade=ctx.createRadialGradient(96,96,0,96,96,96)
+ fade.addColorStop(0,'rgba(36,29,19,.43)')
+ fade.addColorStop(.48,'rgba(36,29,19,.25)')
+ fade.addColorStop(.72,'rgba(36,29,19,.036)')
+ fade.addColorStop(1,'rgba(36,29,19,0)')
+ ctx.fillStyle=fade;ctx.fillRect(0,0,192,192)
+ const foot=new THREE.Mesh(new THREE.PlaneGeometry(.138,.127),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(gradient),transparent:true,depthWrite:false}))
+ foot.rotation.x=-Math.PI/2;foot.position.set(.004,-.00004,0);scene.add(foot)
+ const sky=new THREE.HemisphereLight(0xfffaf1,0xfff4e6,1.89)
+ scene.add(sky)
+ function light(color,intensity,pos,shadow=false){
+    const l=new THREE.DirectionalLight(color,intensity)
+    l.position.set(...pos);l.castShadow=shadow
+    if(shadow){
+      Object.assign(l.shadow.camera,{left:-.19,right:.19,top:.19,bottom:-.19,near:.01,far:3})
+      l.shadow.camera.updateProjectionMatrix()
+      l.shadow.mapSize.set(1024,1024)
+      l.shadow.bias=-.00018
+      l.shadow.normalBias=.00017;l.shadow.radius=13
+    }
+    scene.add(l)
+ }
+ light(0xfff4e6,1.75,[-.3,1,.29],true)
+ light(0xfff9f2,1.45,[-.84,.26,.86])
+ light(0xc3eaff,1.19,[.74,.38,.45])
+ light(0xfff5e9,1.36,[.3,.7,-1])
+ const draw=()=>renderer.render(scene,camera)
+ function resize(){
+   const w=innerWidth,h=innerHeight,aspect=w/h
+   const half=Math.max(.097,.083/aspect)
+   camera.left=-half*aspect;camera.right=half*aspect
+   camera.top=half;camera.bottom=-half
+   camera.updateProjectionMatrix()
+   renderer.setSize(w,h)
+   draw()
+ }
+ ctrl.addEventListener('change',draw)
+ window.addEventListener('resize',resize)
+ resize()
+ let spinning=false,last=0,id=0
+ const turn=document.getElementById('turn')
+ function frame(now){
+   if(!spinning)return
+   if(last)ctrl.update(Math.min((now-last)/1000,.08))
+   last=now
+   id=requestAnimationFrame(frame)
+ }
+ function spin(value){
+    spinning=value;last=0;ctrl.autoRotate=value;ctrl.autoRotateSpeed=2.4
+    turn.setAttribute('aria-pressed',String(value))
+    turn.textContent=value?'暂停旋转':'自动旋转'
+    cancelAnimationFrame(id)
+    if(spinning)id=requestAnimationFrame(frame)
+ }
+ turn.onclick=()=>spin(!spinning)
+ document.getElementById('reset').onclick=()=>{spin(false);ctrl.reset();draw()}
+ ctrl.addEventListener('start',()=>spin(false))
+ const inspect=()=>{
+   const gl=renderer.getContext()
+   const size=renderer.getDrawingBufferSize(new THREE.Vector2())
+   const px=new Uint8Array(4);let covered=0
+   for(let y=2;y<20;y+=2)for(let x=2;x<20;x+=2){
+     gl.readPixels(Math.floor(size.x*x/20),Math.floor(size.y*y/20),1,1,gl.RGBA,gl.UNSIGNED_BYTE,px)
+     if(px[3]>200)covered++
+   }
+   const box=group.getObjectByName('Handle')
+   if(!box)throw Error('Handle')
+   const location=new THREE.Box3().setFromObject(box).getCenter(new THREE.Vector3()).project(camera)
+   return {triangles,covered,handleX:location.x,hasVessel:!!group.getObjectByName('Vessel'),zoom:camera.zoom,angle:ctrl.getAzimuthalAngle()}
+ }
+ window.assetRead=inspect
+ status.hidden=true
+}catch(e){
+ status.textContent='预览无法加载，请检查浏览器的 WebGL 支持。'
+ window.assetError=String(e)
+ console.error(e)
+}
+</script></body></html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN" data-dir="graphite" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三维展示资产生产流程 · 设计稿 04</title>
+<style>@@CSS@@
+.p-inner{width:min(1120px,100% - var(--sp-16));margin-inline:auto;overflow-wrap:anywhere}
+.p-bar{background:var(--surface);border-bottom:1px solid var(--line-2)}
+.p-bar .p-inner,.p-actions,.p-heading,.p-tabs,.p-logo{display:flex;align-items:center;gap:var(--sp-3)}
+.p-bar .p-inner,.p-heading{justify-content:space-between}
+.p-bar .p-inner{min-height:var(--sp-16);padding-block:var(--sp-2)}
+.p-logo{font-size:var(--fs-md);font-weight:var(--fw-semibold)}
+.p-logo svg{color:var(--brand-text);width:var(--sp-6);height:var(--sp-6)}
+.p-actions{gap:var(--sp-1)}
+.p-inner .btn{min-height:44px;text-decoration:none;font-size:var(--fs-md)}
+.p-intro{margin:var(--sp-10) 0 var(--sp-6)}
+.p-intro h1{font-weight:var(--fw-semibold);font-size:var(--fs-display-s);line-height:var(--lh-tight);letter-spacing:-.03em}
+.p-intro p{margin-top:var(--sp-3);font-size:var(--fs-lg);color:var(--text-2);line-height:var(--lh-loose)}
+.p-intro strong{color:var(--text)}
+.p-tabs{gap:var(--sp-1);margin-bottom:var(--sp-4)}
+.p-tabs .btn{padding-inline:var(--sp-5)}
+.p-tabs>span{color:var(--text-2);margin-right:var(--sp-3);font-size:var(--fs-sm)}
+.p-case,.p-list{border:1px solid var(--line-2);background:var(--surface);border-radius:var(--r-l)}
+.p-case{padding:var(--sp-6) var(--sp-8) 0}
+.p-inner h2{font-weight:var(--fw-semibold);font-size:var(--fs-2xl);line-height:var(--lh-snug)}
+.p-lede,.p-intro+section>p{color:var(--text-2);margin-top:var(--sp-2);line-height:var(--lh-loose);font-size:var(--fs-md)}
+.p-rule,.p-steps>li{display:grid;grid-template-columns:10rem 1.25fr 1fr;gap:var(--sp-6)}
+.p-rule{color:var(--text-2);margin-top:var(--sp-5);border-bottom:1px solid var(--line-2);padding-bottom:var(--sp-2);font-size:var(--fs-sm)}
+.p-steps{list-style:none;padding:0;margin:0}
+.p-steps>li{padding:var(--sp-4) 0;line-height:var(--lh-loose);position:relative;font-size:var(--fs-md)}
+.p-steps>li+li{border-top:1px solid var(--line)}
+.p-step{font-weight:var(--fw-semibold);display:flex;gap:var(--sp-3);align-items:baseline}
+.p-step b{font-family:var(--font-mono);font-size:var(--fs-sm);color:var(--brand-text);text-align:center}
+.p-stop{color:var(--text-2)}
+.p-stop span,.p-key,.p-print{display:none}
+.p-inner details{scroll-margin-top:var(--sp-3)}
+.p-next,.p-article+.p-article{border-top:1px solid var(--line-2)}
+.p-article{padding-inline:var(--sp-6)}
+.p-inner summary{min-height:var(--sp-12);cursor:pointer;display:flex;align-items:center;gap:var(--sp-3);font-size:var(--fs-lg);padding-block:var(--sp-4);font-weight:var(--fw-medium)}
+.p-inner summary::marker,.p-inner summary::-webkit-details-marker{display:none}
+.p-inner summary:after{content:"";width:var(--sp-2);height:var(--sp-2);border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-left:auto;margin-right:var(--sp-1);flex:none}
+.p-inner details[open]>summary:after{transform:rotate(225deg)}
+.p-inner summary small{font-size:var(--fs-sm);color:var(--text-2);font-weight:var(--fw-regular);padding-left:var(--sp-4)}
+.p-inner summary:hover,.p-inner details[open]>summary,.p-next summary{color:var(--brand-text)}
+.p-next summary{font-size:var(--fs-md)}
+.p-inner :is(button,a,summary):focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.p-section{margin-top:var(--sp-12)}
+.p-heading{margin-bottom:var(--sp-4)}
+.p-section > p{font-size:var(--fs-md);line-height:var(--lh-loose);color:var(--text-2);margin-block:var(--sp-2) var(--sp-4);max-width:72em}
+.p-text{font-size:var(--fs-md);line-height:var(--lh-loose);padding-block:var(--sp-2) var(--sp-6)}
+.p-text>*+*{margin-top:var(--sp-3)}
+.p-text h3,.p-text h4{font-weight:var(--fw-semibold);font-size:var(--fs-xl)}
+.p-text h4{font-size:var(--fs-lg)}
+.p-text *+h3,.p-text *+h4{margin-top:var(--sp-6)}
+.p-text :is(ul,ol){padding-inline-start:var(--sp-6)}
+.p-text li+li{margin-top:var(--sp-2)}
+.p-text blockquote{padding:var(--sp-4);background:var(--bg-sunken);border-radius:var(--r-m)}
+.p-text pre{font:var(--fs-md)/var(--lh-loose) var(--font-mono);white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg-sunken);border-radius:var(--r-m);padding:var(--sp-4)}
+.p-grid{width:100%;font-size:var(--fs-md);line-height:var(--lh-loose)}
+.p-grid th,.p-grid td{border-bottom:1px solid var(--line-2);text-align:left;vertical-align:top;padding:var(--sp-3);font-weight:var(--fw-regular);white-space:normal;overflow-wrap:anywhere}
+.p-grid thead th{background:var(--bg-sunken);font-weight:var(--fw-medium);font-size:var(--fs-sm)}
+.p-grid tbody th{min-width:7em;font-weight:var(--fw-medium)}
+.p-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-4)}
+.p-gallery img{width:100%;object-fit:contain;display:block;border-radius:var(--r-m);background:var(--bg-sunken)}
+.p-gallery figcaption{color:var(--text-2);font-size:var(--fs-sm);margin-top:var(--sp-3)}
+.p-gallery strong{color:var(--text);font-size:var(--fs-md);display:block;margin-bottom:var(--sp-1)}
+.p-last{margin-block:var(--sp-12);padding-top:var(--sp-5);border-top:1px solid var(--line-2);color:var(--text-2);display:flex;justify-content:space-between;align-items:center;gap:var(--sp-5);font-size:var(--fs-sm);line-height:var(--lh-loose)}
+.p-last a{flex-shrink:0}
+.p-evidence .p-grid{margin-bottom:var(--sp-4)}
+@media (max-width:900px){
+ .p-inner{width:calc(100% - var(--sp-10))}
+ .p-rule,.p-steps>li{gap:var(--sp-4);grid-template-columns:9rem 1.25fr 1fr}
+ .p-case,.p-article{padding-inline:var(--sp-5)}
+ .p-inner summary small{padding-left:0}
+}
+@media (max-width:740px){
+ .p-inner{width:calc(100% - var(--sp-8))}
+ .p-bar .p-inner{flex-wrap:wrap;gap:0}
+ .p-actions{width:100%;justify-content:space-between}
+ .p-logo{margin-block:var(--sp-2)}
+ .p-logo svg{width:var(--sp-5);height:var(--sp-5)}
+ .p-inner .btn{padding-inline:var(--sp-2);font-size:var(--fs-sm)}
+ .p-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+ .p-tabs .btn{padding-inline:0}
+ .p-rule,.p-tabs>span,.p-inner summary small{display:none}
+ .p-intro{margin-block:var(--sp-6) var(--sp-4)}
+ .p-intro h1{font-size:var(--fs-3xl)}
+ .p-intro p{font-size:var(--fs-md)}
+ .p-case,.p-article{padding-inline:var(--sp-4)}
+ .p-case{padding-top:var(--sp-4)}
+ .p-inner h2{font-size:var(--fs-xl)}
+ .p-steps{margin-top:var(--sp-4);border-top:1px solid var(--line-2)}
+ .p-steps>li{display:block}
+ .p-step{margin-bottom:var(--sp-1);font-size:var(--fs-lg)}
+ .p-stop{margin-top:var(--sp-2)}
+ .p-stop span{display:inline;font-size:var(--fs-sm);font-weight:var(--fw-semibold);margin-right:var(--sp-2);color:var(--text)}
+ .p-inner summary{font-size:var(--fs-md)}
+ .p-section{margin-top:var(--sp-8)}
+ .p-grid,.p-grid tbody,.p-grid tr,.p-grid th,.p-grid td{display:block}
+ .p-grid thead{display:none}
+ .p-grid tbody th{background:var(--bg-sunken);font-weight:var(--fw-semibold);padding:var(--sp-2);border:0}
+ .p-grid td{padding:var(--sp-2);border:0}
+ .p-grid tr+tr{margin-top:var(--sp-3)}
+ .p-key{display:block;color:var(--text-2);font-size:var(--fs-sm);margin-bottom:var(--sp-1)}
+ .p-gallery{grid-template-columns:1fr}
+ .p-gallery figure{display:grid;grid-template-columns:42% auto;gap:var(--sp-3);align-items:center}
+ .p-gallery figcaption{margin:0}
+ .p-heading{gap:var(--sp-1)}
+ .p-last{margin-block:var(--sp-8)}
+}
+@media (max-width:360px){.p-actions{display:grid;grid-template-columns:1fr 1fr}.p-actions .btn{justify-content:center}}
+@media (forced-colors: active){.p-inner .btn{border:1px solid ButtonText}.p-tabs [aria-pressed=true]{outline:2px solid Highlight;outline-offset:-3px}}
+@media print{
+ .p-bar,.p-tabs,.p-last a,.p-heading .btn{display:none}
+ .p-inner{width:100%}
+ .p-inner .p-case[hidden],.p-print{display:block !important}
+ .p-print{margin-bottom:var(--sp-4);font-weight:var(--fw-semibold)}
+ .p-case+.p-case,.p-section{break-before:page}
+ .p-case,.p-list{border:0;padding:0}
+ .p-grid tr,.p-steps>li,figure{break-inside:avoid}
+ .p-text h3,.p-text h4,.p-inner summary{break-after:avoid}
+}
+</style>
+</head>
+<body id="top">
+<header class="p-bar"><div class="p-inner">
+<div class="p-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 1.8 21 7v10l-9 5.2L3 17V7zM3 7l9 5 9-5m-9 5v10M7.5 4.4l9 5v5"/></svg>三维资产　/　流程设计 04</div>
+<nav class="p-actions" aria-label="章节定位"><a class="btn btn-ghost" href="#doc1">生产规则</a><a class="btn btn-ghost" href="#doc4">ABC 裁决</a><a class="btn btn-ghost" href="#doc5">试点计划</a><a class="btn btn-primary" id="task" href="@@TXT@@" download="任务单.txt">下载任务单</a></nav>
+</div></header>
+<main class="p-inner">
+<div class="p-intro">
+<h1>三维展示资产生产流程</h1>
+<p><strong>一名主责，一张任务单。</strong> 先约定成品怎么用，再决定做到哪一步、检查哪些风险。简单件直接做首版，复杂件先试最容易返工的部分。</p>
+</div>
+<section aria-label="四份委托的流程推演">
+<div class="p-tabs" role="group" aria-label="选择案例"><span>切换推演案例</span>@@BTNS@@</div>
+<div aria-live="polite">@@CASE@@</div>
+</section>
+<section class="p-section" id="manual">
+<div class="p-heading"><h2>执行规则与取舍</h2><button id="expand" type="button" class="btn btn-ghost">展开全部章节</button></div>
+<div class="p-list">@@SECT@@</div>
+</section>
+<section class="p-section">
+<h2>为什么内件可见之后还要查颜色</h2>
+<p>第 03 批试验在透射薄罩后放了一张带镂空的内卡。下图取同一机位。中图的环上四个采样点都能辨出内卡，颜色却仍偏离参照。所以做手办时要先查壳形、再查内件，最后带罩查合成结果。右图的处理仅适合本例的二值镂空。</p>
+<div class="p-gallery">@@SHELL@@</div>
+</section>
+<section class="p-section p-evidence">
+<div class="p-heading"><h2>36 条判定演练</h2><a class="btn btn-soft" href="@@CSV@@" id="csv" download="判定用例.csv">下载用例表</a></div>
+<p>这里用预先设定的条件检查判定逻辑。必需项均有有效证据且全部通过，才能交付。已有明确不符时先修，同时列出未知。只缺证据时先补证。条数不能用于估计真实订单的通过率。</p>
+@@TESTS@@
+</section>
+<section class="p-section">
+<h2>三方评审原稿</h2>
+<p>用同一组委托分别考察维护成本、造型保真与版本复用。初案只供追溯，派工统一使用上方的生产流程和恢复规则。</p>
+<div class="p-list">@@DRAFT@@</div>
+</section>
+</main>
+<footer class="p-inner p-last"><span>设计稿 04　·　2026 年 12 月 11 日<br>可离线阅读。前批原始记录的相对路径保留在配套 Markdown 中。</span><a href="#top" class="btn btn-ghost">返回顶部 ↑</a></footer>
+<script>
+const all=(str)=>Array.from(document.querySelectorAll(str));
+const buttons=all('[data-idx]');
+for(const item of buttons) item.addEventListener('click',()=>{
+ for(const btn of buttons){
+ const active=btn===item;
+ btn.classList.toggle('btn-primary',active);
+ btn.classList.toggle('btn-ghost',!active);
+ btn.setAttribute('aria-pressed',String(active));
+ document.getElementById(btn.getAttribute('aria-controls')).hidden=!active;
+ }
+});
+const chapters=all('#manual details'),exp=document.getElementById('expand');
+function label(){exp.textContent=chapters.every(d=>d.open)?'收起全部章节':'展开全部章节'}
+for(const chapter of chapters) chapter.addEventListener('toggle',label);
+exp.addEventListener('click',()=>{
+ const flag=!chapters.every(d=>d.open);chapters.forEach(d=>d.open=flag);label()
+});
+function jump(){
+ const t=document.getElementById(location.hash.slice(1));
+ if(t && t.tagName==='DETAILS'){t.open=true;t.scrollIntoView()}
+}
+for(const link of all('nav a[href^="#"]'))link.addEventListener('click',()=>{document.getElementById(link.hash.slice(1)).open=true});
+addEventListener('hashchange',jump);jump();
+let before=null;
+addEventListener('beforeprint',()=>{
+ before=all('details:not([open])');before.forEach(d=>d.open=true);
+});
+addEventListener('afterprint',()=>{if(before)before.forEach(d=>d.open=false);before=null});
+</script>
+</body>
+</html>

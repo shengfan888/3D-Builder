@@ -1,0 +1,41 @@
+Verified https://cdn.jsdelivr.net/gh/facebookresearch/VidOSC@59575773c97878ea30a0228f28ab00a3ee2f1ea2/data_files/osc_split.csv
+Verified https://cdn.jsdelivr.net/gh/facebookresearch/VidOSC@59575773c97878ea30a0228f28ab00a3ee2f1ea2/data_files/howtochange_eval.csv
+{
+  "base": "https://cdn.jsdelivr.net/gh/facebookresearch/VidOSC@59575773c97878ea30a0228f28ab00a3ee2f1ea2/data_files/",
+  "category_rows": 409,
+  "clips": 5423,
+  "eval_only_osc": 0,
+  "eval_osc": 409,
+  "flags": {
+    "any_repeated_stage": 1983,
+    "full_inversion": 11,
+    "full_once_disjoint_in_order": 1397,
+    "full_once_only_in_order": 1399,
+    "invalid_span": 0,
+    "max_interval_exceeds_duration_by_gt_0.1s": 0,
+    "missing_before_or_after": 2565,
+    "stage_overlap_gt_0.05s": 2,
+    "stage_start_inversion": 14,
+    "transition_multiple": 554
+  },
+  "max_span_minus_duration_s": 0.04605,
+  "sha256": {
+    "howtochange_eval.csv": "93d97081b12ea0f48ccb4ecc732b970bc06d3733b06d592bd2a23eec1f945358",
+    "osc_split.csv": "e7f775d84ace775861cde8e63adc22e08a9cc1c801547a4960be2f57caa0a25d"
+  },
+  "stage_profile_ITE": {
+    "001": 3,
+    "010": 4,
+    "011": 883,
+    "100": 1,
+    "101": 486,
+    "110": 1674,
+    "111": 2372
+  },
+  "unique_names": 5391,
+  "unique_nouns": 134,
+  "unique_osc": 409,
+  "unique_source_ids": 5259,
+  "unique_verbs": 20
+}
+{'duplicate_groups': 27, 'would_lose_by_name': 32, 'rows_in_duplicate_groups': 59, 'distinct_full_rows': 5423, 'conflicting_field_group_count': {'video_name': 0, 'video_id': 0, 'start_time': 0, 'duration': 0, 'initial_state': 23, 'transitioning_state': 24, 'end_state': 20, 'osc': 1, 'is_novel_osc': 1}}

@@ -1,0 +1,26 @@
+#usda 1.0
+(
+    defaultPrim = "Piece"
+)
+
+def Xform "Piece" (
+    variants = {
+        string finish = "red"
+    }
+    prepend variantSets = "finish"
+)
+{
+    variantSet "finish" = {
+        "green" (
+            prepend references = @./green.usda@
+        ) {
+
+        }
+        "red" (
+            prepend references = @./red.usda@
+        ) {
+
+        }
+    }
+}
+

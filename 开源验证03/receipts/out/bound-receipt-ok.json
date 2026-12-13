@@ -1,0 +1,10 @@
+{
+  "target": "piece/local/4.5.5/exit2-ok",
+  "brief_sha256": "55c509e52f81156a862068c7a522aa2debb7903bef2c1607cacfbd2f049d644c",
+  "artifact_sha256": "364fc4979cb0ebb7082726f049d8194633d95c54b8758fa87fb4b8a3696d3bab",
+  "exit": 0,
+  "finished": true,
+  "read": {
+    "checked": true
+  }
+}

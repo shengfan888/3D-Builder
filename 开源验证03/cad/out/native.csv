@@ -1,0 +1,7 @@
+src,read_subnames,product,names,face_bounds_verified
+plain,0,0,0,
+plain,1,0,0,
+xde,0,1,0,
+xde,1,1,0,
+subnames,0,1,0,
+subnames,1,1,3,zone-bottom zone-side zone-top

@@ -1,0 +1,8 @@
+﻿case,target,protected,observed,ok
+shared,True,False,0.8999999761581421,False
+isolated,True,True,0.03500000014901161,True
+relative_retry,False,True,0.1,False
+set_absolute,True,True,0.05,True
+check_before_retry,True,True,0.05,True
+selection_wrong,False,False,['FINISHED'],False
+explicit_id,True,True,['direct'],True

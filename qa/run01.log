@@ -1,0 +1,10 @@
+2026-12-12T02:16:27.285401+00:00 3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+PASS vision 12 + 72 + 16, 7 replay digests, projection 9 + 4 x 20
+PASS sparse controls and 2 x 2, 36 tracks / 72 observations, 34 right-corner tracks, 3 in ROI
+PASS 102 plates (40 unique hashes) x 398 = 40596 point decisions and Blender per-feature counts, 0 flips reported. 2 shells, 4 spheres, 14 Blender variants.
+PASS 8/8 paired GLBs, only applied accepted, 7 execution controls and 6 materials
+PASS web 21 + 42 repeat (40 screenshot pairs), same image for 3 states, 18 post, 48 visibility frame hashes
+PASS CAD 27 + 4, 12 direct/STEP pairs and order-dependent cache effect
+PASS 2 Agent inputs match, 4 output hashes and two GLB colors match web
+PASS 5 negative controls: empty set, duplicate, blank, unknown, incomplete
+Failures [] exit 0

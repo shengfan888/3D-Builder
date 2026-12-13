@@ -1,0 +1,11 @@
+{
+  "glb": "42d1794165cdbe426a8ff8a42eb243145adec751f1bedb5e8cd4986a0fb8a8e0",
+  "sample_count": 9308,
+  "inside_count": 0,
+  "min_clearance_mm": 0.5409307777881622,
+  "bottom_top_in_wall": [
+    256,
+    179
+  ],
+  "passed": true
+}

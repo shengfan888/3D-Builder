@@ -1,0 +1,11 @@
+Using CPython 3.13.14 interpreter at: <USER_HOME>\AppData\Local\Programs\Python\Python313\python.exe
+Resolved 2 packages in 611ms
+Downloading cadquery-ocp-novtk (45.5MiB)
+ Downloaded cadquery-ocp-novtk
+Prepared 2 packages in 3.03s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 2 packages in 835ms
+ + cadquery-ocp-novtk==8.0.1.1.0
+ + cadquery-ocp-proxy==8.0.1.1.0

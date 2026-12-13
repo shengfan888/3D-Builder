@@ -1,0 +1,8 @@
+{
+  "source": "ee1571ea069461edddc196050ca8a0a0ae51cb0e3df35c189c12cc01633ba178",
+  "blender": "d2af29b6cc3525d364ec74ffc417a3ea4920aace6d2dad2f41f9f39cff80ed55",
+  "scripts": {
+    "blender.py": "15eb3fd00e128fe3d6e98dc7de722cf52ff81f8ee547ee6aad1ac5098b3f57bc",
+    "run.py": "7edd1d96c5e95351081b9161c3059eaa93e5130e0212307e07f83e3e5a1f452a"
+  }
+}

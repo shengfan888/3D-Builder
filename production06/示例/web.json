@@ -1,0 +1,99 @@
+{
+  "browser": "159.0.8154.58",
+  "glb": "42d1794165cdbe426a8ff8a42eb243145adec751f1bedb5e8cd4986a0fb8a8e0",
+  "html": "aa201a74546a2fb9df0fc9bbebbabe49390211fd351728ef49f40fee2a95b5c5",
+  "errors": 0,
+  "warnings": 0,
+  "views": [
+    {
+      "width": 1152,
+      "height": 820,
+      "first": {
+        "triangles": 63804,
+        "covered": 21,
+        "handleX": 0.3298995671591444,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": 0.30805278102377637
+      },
+      "moved": {
+        "triangles": 63804,
+        "covered": 17,
+        "handleX": -0.26180932866544265,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": -2.428351007049831
+      },
+      "zoomed": {
+        "triangles": 63804,
+        "covered": 24,
+        "handleX": -0.2784304893758237,
+        "hasVessel": true,
+        "zoom": 1.063485746650459,
+        "angle": -2.428351007049831
+      },
+      "spun": {
+        "triangles": 63804,
+        "covered": 21,
+        "handleX": 0.336500607804532,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": 0.2372282135864235
+      },
+      "reset": {
+        "triangles": 63804,
+        "covered": 21,
+        "handleX": 0.3298995671591444,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": 0.30805278102377637
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "first": {
+        "triangles": 63804,
+        "covered": 15,
+        "handleX": 0.541644096864993,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": 0.30805278102377637
+      },
+      "moved": {
+        "triangles": 63804,
+        "covered": 18,
+        "handleX": 0.4716770218582255,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": -0.5919911351948164
+      },
+      "zoomed": {
+        "triangles": 63804,
+        "covered": 19,
+        "handleX": 0.5016217897687595,
+        "hasVessel": true,
+        "zoom": 1.063485746650459,
+        "angle": -0.5919911351948164
+      },
+      "spun": {
+        "triangles": 63804,
+        "covered": 15,
+        "handleX": 0.5550496953036579,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": 0.2171727887407308
+      },
+      "reset": {
+        "triangles": 63804,
+        "covered": 15,
+        "handleX": 0.541644096864993,
+        "hasVessel": true,
+        "zoom": 1,
+        "angle": 0.30805278102377637
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "browser": "159.0.8154.58",
+    "width": 1360,
+    "entries": 92,
+    "filter": true,
+    "download": true,
+    "offline": true,
+    "noOverflow": true,
+    "errors": []
+  },
+  {
+    "browser": "159.0.8154.58",
+    "width": 390,
+    "entries": 92,
+    "filter": true,
+    "download": true,
+    "offline": true,
+    "noOverflow": true,
+    "errors": []
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "external_absent",
+    "mode": "external",
+    "condition": "absent",
+    "source_sha": "ad9da3c36058c5b947cae0489c5cca64299e50e55cbc0618159bd89400a8b742",
+    "path": "//surface.png",
+    "packed": false,
+    "content_sha": null,
+    "closure": null,
+    "texel": [],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "f46871dc5a1078a5f81638ecfba47b0b3f21abc38b69f13bf4185e796e3f816c"
+  },
+  {
+    "name": "packed_absent",
+    "mode": "packed",
+    "condition": "absent",
+    "source_sha": "bb7732d339434ec5cc24a35eb78216cd033b822efc90458c105443807269762c",
+    "path": "//surface.png",
+    "packed": true,
+    "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+    "closure": "2e4b9f3d24eab9ed99cdf2f6c182c53e12b8a631c4082d8373ca7a0b65b7880e",
+    "texel": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62"
+  }
+]

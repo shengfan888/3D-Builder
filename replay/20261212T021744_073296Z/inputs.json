@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-12T02:17:44.076206+00:00",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "blender": ".\\blenderlab\\.runtime\\blender-4.5.5-windows-x64\\blender.exe",
+  "blender_sha256": "d2af29b6cc3525d364ec74ffc417a3ea4920aace6d2dad2f41f9f39cff80ed55",
+  "scripts": {
+    "blenderlab/run.py": {
+      "source": "06feeefea246b2b3a9e667936ffa11a9e68e4daf0029de8691fa4b426af7f25a",
+      "staged": "6db2802c9abf6443b911300d11d0ddac3f804de8f6362e98ae00ff040c87aae6",
+      "path_edit": null
+    },
+    "blenderlab/probe.py": {
+      "source": "30e78dd541516bafb17aed0d43e0f39cce38938bda6e7619e1eb273d6cb24ebd",
+      "staged": "cc94896c491dd8ccc7cb5d807a9409538107ddedf49e96621c71323bc3c0f8fa",
+      "path_edit": null
+    },
+    "blenderlab/materials.py": {
+      "source": "71903fa71571bca2670b79bb123c2a4903b58f55fcba11a1121dc87f3bfdd5f0",
+      "staged": "18145300158607ecb78895d94b2334cca8cb4afc5257af8a5b6238eddb6d86ae",
+      "path_edit": null
+    },
+    "blenderlab/cross.py": {
+      "source": "a15a1fef04ab803418a276f12924081d63b85e8947e0d451e62fa8f14303241a",
+      "staged": "452696ab6baeda5dc04d56922f33e685cda9ef11863ffafa92b11ec80f836d72",
+      "path_edit": [
+        "G=D.parent/'geometry'",
+        "G=Path('.\\\\geometry')"
+      ]
+    },
+    "cad/cad_test.py": {
+      "source": "e8c86f7aacfdafb754c5bacecb385bfec138d387c047fe2cb635da114e78f97c",
+      "staged": "13d7c6e1f232e8761140144bfc98fd798a0b19e50006967f09ac7cf1f00a4a40",
+      "path_edit": [
+        "str(D/'.deps')",
+        "'.\\\\cad\\\\.deps'"
+      ]
+    },
+    "cad/repeat.py": {
+      "source": "5edd8a612da8681b7fa1eaa7d4b70e3aab01671d086d61ae481ea0996b5274ec",
+      "staged": "52f8564f1f537dc0816fd1447bd87d35c3bb0ec43a2e727e8be788aff8c399c8",
+      "path_edit": null
+    },
+    "geometry/run.py": {
+      "source": "f3df0d3f5c17a60ffc82f9cf250a365c45c0fa8fb9904bf69a64f259681ca772",
+      "staged": "4e965ad74d222c557e1bc88ff30c0e0237576e43b4d0f70889b20e55d7aa0560",
+      "path_edit": [
+        "str(ROOT / '.deps')",
+        "'.\\\\geometry\\\\.deps'"
+      ]
+    }
+  }
+}

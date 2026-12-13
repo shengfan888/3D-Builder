@@ -1,0 +1,104 @@
+{
+  "sha256": "23be80a1722164ad67fcb598cd2d0335a076c9728a4732dd4a3a02a559a9fff0",
+  "sameBytes": true,
+  "offline": true,
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 920,
+      "errors": [],
+      "extraRequests": [],
+      "switches": [
+        1,
+        2,
+        3,
+        4,
+        1
+      ],
+      "sections": [
+        "doc1",
+        "doc4",
+        "doc5"
+      ],
+      "downloadMatches": [
+        "任务单.txt",
+        "判定用例.csv"
+      ],
+      "expanded": 20,
+      "printCases": 4
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "extraRequests": [],
+      "switches": [
+        1,
+        2,
+        3,
+        4,
+        1
+      ],
+      "sections": [
+        "doc1",
+        "doc4",
+        "doc5"
+      ],
+      "downloadMatches": [
+        "任务单.txt",
+        "判定用例.csv"
+      ],
+      "expanded": 20,
+      "printCases": 4
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "errors": [],
+      "extraRequests": [],
+      "switches": [
+        1,
+        2,
+        3,
+        4,
+        1
+      ],
+      "sections": [
+        "doc1",
+        "doc4",
+        "doc5"
+      ],
+      "downloadMatches": [
+        "任务单.txt",
+        "判定用例.csv"
+      ],
+      "expanded": 20,
+      "printCases": 4
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "errors": [],
+      "extraRequests": [],
+      "switches": [
+        1,
+        2,
+        3,
+        4,
+        1
+      ],
+      "sections": [
+        "doc1",
+        "doc4",
+        "doc5"
+      ],
+      "downloadMatches": [
+        "任务单.txt",
+        "判定用例.csv"
+      ],
+      "expanded": 20,
+      "printCases": 4
+    }
+  ],
+  "browser": "159.0.8154.58"
+}

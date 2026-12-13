@@ -1,0 +1,51 @@
+[
+  {
+    "case": "shared",
+    "target": true,
+    "protected": false,
+    "observed": 0.8999999761581421,
+    "ok": false
+  },
+  {
+    "case": "isolated",
+    "target": true,
+    "protected": true,
+    "observed": 0.03500000014901161,
+    "ok": true
+  },
+  {
+    "case": "relative_retry",
+    "target": false,
+    "protected": true,
+    "observed": 0.1,
+    "ok": false
+  },
+  {
+    "case": "set_absolute",
+    "target": true,
+    "protected": true,
+    "observed": 0.05,
+    "ok": true
+  },
+  {
+    "case": "check_before_retry",
+    "target": true,
+    "protected": true,
+    "observed": 0.05,
+    "ok": true
+  },
+  {
+    "case": "selection_wrong",
+    "target": false,
+    "protected": false,
+    "observed": "['FINISHED']",
+    "ok": false
+  },
+  {
+    "case": "explicit_id",
+    "target": true,
+    "protected": true,
+    "observed": "['direct']",
+    "ok": true
+  }
+]

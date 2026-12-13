@@ -1,0 +1,386 @@
+INPUTS {'ref-04.jpg': 'f2f86e63efdf1cb7be838cd418dcd312fc81adbc539df6f99df0a9aa2f067581', 'ref-05.jpg': 'c729096a2c635cc31ce4df9b21d730424fc947175d5202256806889e5b74b2c3', 'ref-06.jpg': 'f2d4310a17ac090093497accee0944cdc9abfce2b07e9aa17514ad97269852a3', 'ref-07.jpg': '7b53a01490a9cda04ed96d79e374daf56790f4cd45b091b6d43614beea86d599'} 4.2.1 COMMAND ['test_sfm.py']
+TRUTH SyntheticDatasetOptions(feature_type=FeatureExtractorType.SIFT, num_rigs=1, num_cameras_per_rig=1, num_frames_per_rig=4, num_points3D=300, track_length=-1, sensor_from_rig_translation_stddev=0.05, sensor_from_rig_rotation_stddev=5.0, camera_width=1024, camera_height=768, camera_model_id=CameraModelId.SIMPLE_RADIAL, camera_params=[1280.0, 512.0, 384.0, 0.05], camera_has_prior_focal_length=False, num_points2D_without_point3D=10, inlier_match_ratio=1.0, two_view_geometry_has_relative_pose=False, match_config=SyntheticDatasetMatchConfig.EXHAUSTIVE, match_sparsity=0.0, prior_position=False, prior_gravity=False, prior_position_coordinate_system=PosePriorCoordinateSystem.CARTESIAN, prior_gravity_in_world=[0. 1. 0.]) 300
+control images [('camera000001_frame000000.png', 310), ('camera000001_frame000001.png', 310), ('camera000001_frame000002.png', 310), ('camera000001_frame000003.png', 310)]
+PAIR {'group': 'control', 'a': 'camera000001_frame000000.png', 'b': 'camera000001_frame000001.png', 'raw': 300, 'verified': 300, 'inside_both': None, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'control', 'a': 'camera000001_frame000000.png', 'b': 'camera000001_frame000002.png', 'raw': 300, 'verified': 300, 'inside_both': None, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'control', 'a': 'camera000001_frame000000.png', 'b': 'camera000001_frame000003.png', 'raw': 300, 'verified': 300, 'inside_both': None, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'control', 'a': 'camera000001_frame000001.png', 'b': 'camera000001_frame000002.png', 'raw': 300, 'verified': 300, 'inside_both': None, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'control', 'a': 'camera000001_frame000001.png', 'b': 'camera000001_frame000003.png', 'raw': 300, 'verified': 300, 'inside_both': None, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'control', 'a': 'camera000001_frame000002.png', 'b': 'camera000001_frame000003.png', 'raw': 300, 'verified': 300, 'inside_both': None, 'cfg': 'UNCALIBRATED'}
+control IncrementalPipelineOptions(min_num_matches=15, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=2, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=False, num_threads=1, random_seed=4172, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index='-1', ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=7.815, snapshot_path=., snapshot_frames_freq=0, image_path=., image_names=[], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=100, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=16.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=30, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=1.5, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=1.5, ignore_two_view_tracks=True, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1))
+I20261211 21:13:51.362083 37264 incremental_pipeline.cc:353] Loading database
+I20261211 21:13:51.362770 37264 database_cache.cc:82] Loading rigs...
+I20261211 21:13:51.362829 37264 database_cache.cc:92]  1 in 0.000s
+I20261211 21:13:51.362848 37264 database_cache.cc:100] Loading cameras...
+I20261211 21:13:51.362872 37264 database_cache.cc:118]  1 in 0.000s
+I20261211 21:13:51.362882 37264 database_cache.cc:126] Loading frames...
+I20261211 21:13:51.362921 37264 database_cache.cc:136]  4 in 0.000s
+I20261211 21:13:51.362935 37264 database_cache.cc:144] Loading matches...
+I20261211 21:13:51.362986 37264 database_cache.cc:163]  6 in 0.000s
+I20261211 21:13:51.362999 37264 database_cache.cc:171] Loading images...
+I20261211 21:13:51.363108 37264 database_cache.cc:268]  4 in 0.000s (connected 4, loaded 4)
+I20261211 21:13:51.363123 37264 database_cache.cc:282] Loading pose priors...
+I20261211 21:13:51.363138 37264 database_cache.cc:290]  0 in 0.000s
+I20261211 21:13:51.363147 37264 database_cache.cc:298] Building correspondence graph...
+I20261211 21:13:51.363428 37264 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 21:13:51.363443 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 21:13:51.363541 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:13:51.367511 37264 incremental_pipeline.cc:492] Registering initial image pair #1 and #2
+I20261211 21:13:51.368959 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:13:51.372324 37264 incremental_pipeline.cc:620] Registering image #3 (num_reg_frames=2)
+I20261211 21:13:51.372369 37264 incremental_pipeline.cc:623] => Image sees 300 / 300 points
+I20261211 21:13:51.379120 37264 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 21:13:51.382233 37264 incremental_pipeline.cc:620] Registering image #4 (num_reg_frames=3)
+I20261211 21:13:51.382304 37264 incremental_pipeline.cc:623] => Image sees 300 / 300 points
+I20261211 21:13:51.393764 37264 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 21:13:51.398816 37264 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 21:13:51.405743 37264 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 21:13:51.410397 37264 timer.cc:90] Elapsed time: 0.001 [minutes]
+RESULT {'label': 'control', 'model': 0, 'registered': 4, 'ids': '1 2 3 4', 'points': 300, 'track_ge3': 300, 'observations': 1200, 'roi_observations': None, 'roi_fraction': None, 'mean_error_px': 1.9761857908989278e-05}
+EXTRACT FeatureExtractionOptions(type=FeatureExtractorType.SIFT, max_image_size=-1, num_threads=1, use_gpu=False, gpu_index='-1', sift=SiftExtractionOptions(max_num_features=8192, first_octave=-1, num_octaves=4, octave_resolution=3, peak_threshold=0.006666666666666667, edge_threshold=10.0, estimate_affine_shape=False, max_num_orientations=2, upright=False, darkness_adaptivity=False, domain_size_pooling=False, dsp_min_scale=0.16666666666666666, dsp_max_scale=3.0, dsp_num_scales=10, normalization=Normalization.L1_ROOT))
+I20261211 21:13:51.428900 18640 feature_extraction.cc:498] === Feature extraction ===
+I20261211 21:13:51.429558 39704 sift.cc:764] Creating SIFT CPU feature extractor
+I20261211 21:13:53.565409 18224 feature_extraction.cc:270] Processed file [1/4]
+I20261211 21:13:53.565483 18224 feature_extraction.cc:273]   Name:            ref-07.jpg
+I20261211 21:13:53.565493 18224 feature_extraction.cc:282]   Dimensions:      1080 x 1440
+I20261211 21:13:53.565498 18224 feature_extraction.cc:285]   Camera:          #1 - SIMPLE_RADIAL
+I20261211 21:13:53.565506 18224 feature_extraction.cc:289]   Focal Length:    1728.00px
+I20261211 21:13:53.565516 18224 feature_extraction.cc:294]   Features:        13876 (SIFT)
+I20261211 21:13:54.525166 18224 feature_extraction.cc:270] Processed file [2/4]
+I20261211 21:13:54.525264 18224 feature_extraction.cc:273]   Name:            ref-06.jpg
+I20261211 21:13:54.525286 18224 feature_extraction.cc:282]   Dimensions:      1080 x 1440
+I20261211 21:13:54.525299 18224 feature_extraction.cc:285]   Camera:          #2 - SIMPLE_RADIAL
+I20261211 21:13:54.525315 18224 feature_extraction.cc:289]   Focal Length:    1728.00px
+I20261211 21:13:54.525333 18224 feature_extraction.cc:294]   Features:        2841 (SIFT)
+I20261211 21:13:55.528522 18224 feature_extraction.cc:270] Processed file [3/4]
+I20261211 21:13:55.528610 18224 feature_extraction.cc:273]   Name:            ref-05.jpg
+I20261211 21:13:55.528621 18224 feature_extraction.cc:282]   Dimensions:      1080 x 1440
+I20261211 21:13:55.528628 18224 feature_extraction.cc:285]   Camera:          #3 - SIMPLE_RADIAL
+I20261211 21:13:55.528637 18224 feature_extraction.cc:289]   Focal Length:    1728.00px
+I20261211 21:13:55.528648 18224 feature_extraction.cc:294]   Features:        3976 (SIFT)
+I20261211 21:13:56.487134 18224 feature_extraction.cc:270] Processed file [4/4]
+I20261211 21:13:56.487223 18224 feature_extraction.cc:273]   Name:            ref-04.jpg
+I20261211 21:13:56.487234 18224 feature_extraction.cc:282]   Dimensions:      1080 x 1440
+I20261211 21:13:56.487240 18224 feature_extraction.cc:285]   Camera:          #4 - SIMPLE_RADIAL
+I20261211 21:13:56.487248 18224 feature_extraction.cc:289]   Focal Length:    1728.00px
+I20261211 21:13:56.487259 18224 feature_extraction.cc:294]   Features:        1953 (SIFT)
+I20261211 21:13:56.517454 18640 timer.cc:90] Elapsed time: 0.085 [minutes]
+MATCH FeatureMatchingOptions(type=FeatureMatcherType.SIFT_BRUTEFORCE, num_threads=1, use_gpu=False, gpu_index='-1', max_num_matches=32768, guided_matching=False, skip_geometric_verification=False, rig_verification=False, skip_image_pairs_in_same_frame=False, sift=SiftMatchingOptions(max_ratio=0.8, max_distance=0.7, cross_check=True, cpu_brute_force_matcher=False)) TwoViewGeometryOptions(min_num_inliers=15, min_inlier_ratio=0.0, min_E_F_inlier_ratio=0.95, max_H_inlier_ratio=0.8, watermark_min_inlier_ratio=0.7, watermark_border_size=0.1, detect_watermark=True, multiple_ignore_watermark=True, watermark_detection_max_error=4.0, filter_stationary_matches=False, stationary_matches_max_error=4.0, force_H_use=False, use_degensac=False, use_sampson_refinement=True, compute_relative_pose=False, multiple_models=False, ransac=RANSACOptions(max_error=4.0, min_inlier_ratio=0.25, confidence=0.999, dyn_num_trials_multiplier=3.0, min_num_trials=100, max_num_trials=10000, random_seed=4172, num_threads=1))
+I20261211 21:13:56.595513 37968 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 21:13:56.595955  6936 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 21:13:56.596176 37968 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 21:13:56.596202 37968 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 21:14:03.610435 37968 feature_matching.cc:218] in 7.014s
+I20261211 21:14:03.610598 37968 timer.cc:90] Elapsed time: 0.117 [minutes]
+real images [('ref-07.jpg', 13876), ('ref-06.jpg', 2841), ('ref-05.jpg', 3976), ('ref-04.jpg', 1953)]
+PAIR {'group': 'real', 'a': 7, 'b': 6, 'raw': 26, 'verified': 0, 'inside_both': 0, 'cfg': 'DEGENERATE'}
+PAIR {'group': 'real', 'a': 7, 'b': 5, 'raw': 45, 'verified': 26, 'inside_both': 8, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'real', 'a': 7, 'b': 4, 'raw': 25, 'verified': 0, 'inside_both': 0, 'cfg': 'DEGENERATE'}
+PAIR {'group': 'real', 'a': 6, 'b': 5, 'raw': 55, 'verified': 41, 'inside_both': 2, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'real', 'a': 6, 'b': 4, 'raw': 29, 'verified': 16, 'inside_both': 7, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'real', 'a': 5, 'b': 4, 'raw': 39, 'verified': 17, 'inside_both': 6, 'cfg': 'UNCALIBRATED'}
+default IncrementalPipelineOptions(min_num_matches=15, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=10, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=False, num_threads=1, random_seed=4172, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index='-1', ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=7.815, snapshot_path=., snapshot_frames_freq=0, image_path=., image_names=['ref-04.jpg', 'ref-05.jpg', 'ref-06.jpg', 'ref-07.jpg'], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=100, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=16.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=30, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=1.5, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=1.5, ignore_two_view_tracks=True, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1))
+I20261211 21:14:03.662569 37264 incremental_pipeline.cc:353] Loading database
+I20261211 21:14:03.662771 37264 database_cache.cc:82] Loading rigs...
+I20261211 21:14:03.662872 37264 database_cache.cc:92]  4 in 0.000s
+I20261211 21:14:03.662913 37264 database_cache.cc:100] Loading cameras...
+I20261211 21:14:03.662957 37264 database_cache.cc:118]  4 in 0.000s
+I20261211 21:14:03.662979 37264 database_cache.cc:126] Loading frames...
+I20261211 21:14:03.663057 37264 database_cache.cc:136]  4 in 0.000s
+I20261211 21:14:03.663083 37264 database_cache.cc:144] Loading matches...
+I20261211 21:14:03.663135 37264 database_cache.cc:163]  4 in 0.000s
+I20261211 21:14:03.663157 37264 database_cache.cc:171] Loading images...
+I20261211 21:14:03.664757 37264 database_cache.cc:268]  4 in 0.002s (connected 4, loaded 4)
+I20261211 21:14:03.664848 37264 database_cache.cc:282] Loading pose priors...
+I20261211 21:14:03.664893 37264 database_cache.cc:290]  0 in 0.000s
+I20261211 21:14:03.664912 37264 database_cache.cc:298] Building correspondence graph...
+I20261211 21:14:03.665159 37264 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 21:14:03.665194 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 21:14:03.665475 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.666616 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.666673 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.666823 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.667003 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.667732 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.667773 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.667808 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.667977 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.668553 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.668602 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.668642 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.668981 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.670893 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.671315 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.672572 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.673130 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.675560 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.675754 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.675801 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.675974 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.677882 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.678269 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.678903 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.679204 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.680993 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.681062 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.681118 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 21:14:03.681152 37264 sfm.cc:310] Failed to create any sparse model
+RESULT {'label': 'default', 'model': -1, 'registered': 0, 'ids': '', 'points': 0, 'track_ge3': 0, 'observations': 0, 'roi_observations': 0, 'roi_fraction': None, 'mean_error_px': None}
+small IncrementalPipelineOptions(min_num_matches=15, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=2, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=False, num_threads=1, random_seed=4172, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index='-1', ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=7.815, snapshot_path=., snapshot_frames_freq=0, image_path=., image_names=['ref-04.jpg', 'ref-05.jpg', 'ref-06.jpg', 'ref-07.jpg'], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=100, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=16.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=30, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=1.5, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=1.5, ignore_two_view_tracks=True, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1))
+I20261211 21:14:03.693199 37264 incremental_pipeline.cc:353] Loading database
+I20261211 21:14:03.693435 37264 database_cache.cc:82] Loading rigs...
+I20261211 21:14:03.693573 37264 database_cache.cc:92]  4 in 0.000s
+I20261211 21:14:03.693631 37264 database_cache.cc:100] Loading cameras...
+I20261211 21:14:03.693684 37264 database_cache.cc:118]  4 in 0.000s
+I20261211 21:14:03.693709 37264 database_cache.cc:126] Loading frames...
+I20261211 21:14:03.693799 37264 database_cache.cc:136]  4 in 0.000s
+I20261211 21:14:03.693822 37264 database_cache.cc:144] Loading matches...
+I20261211 21:14:03.693881 37264 database_cache.cc:163]  4 in 0.000s
+I20261211 21:14:03.693899 37264 database_cache.cc:171] Loading images...
+I20261211 21:14:03.696491 37264 database_cache.cc:268]  4 in 0.003s (connected 4, loaded 4)
+I20261211 21:14:03.696587 37264 database_cache.cc:282] Loading pose priors...
+I20261211 21:14:03.696622 37264 database_cache.cc:290]  0 in 0.000s
+I20261211 21:14:03.696634 37264 database_cache.cc:298] Building correspondence graph...
+I20261211 21:14:03.696860 37264 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 21:14:03.696881 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 21:14:03.697127 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.698328 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.698382 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.698427 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.698608 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.699356 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.699402 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.699439 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.699572 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.700275 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.700331 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.700377 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.700603 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.702439 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.703032 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.704614 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.705165 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.706949 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.707119 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.707174 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.707423 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.709018 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.709281 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.709993 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.710359 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.712260 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.712330 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.712371 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 21:14:03.712401 37264 sfm.cc:310] Failed to create any sparse model
+RESULT {'label': 'small', 'model': -1, 'registered': 0, 'ids': '', 'points': 0, 'track_ge3': 0, 'observations': 0, 'roi_observations': 0, 'roi_fraction': None, 'mean_error_px': None}
+relax IncrementalPipelineOptions(min_num_matches=8, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=2, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=False, num_threads=1, random_seed=4172, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index='-1', ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=7.815, snapshot_path=., snapshot_frames_freq=0, image_path=., image_names=['ref-04.jpg', 'ref-05.jpg', 'ref-06.jpg', 'ref-07.jpg'], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=8, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=1.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=8, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=0.3, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=1.5, ignore_two_view_tracks=True, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1))
+I20261211 21:14:03.719586 37264 incremental_pipeline.cc:353] Loading database
+I20261211 21:14:03.719770 37264 database_cache.cc:82] Loading rigs...
+I20261211 21:14:03.719845 37264 database_cache.cc:92]  4 in 0.000s
+I20261211 21:14:03.719874 37264 database_cache.cc:100] Loading cameras...
+I20261211 21:14:03.719906 37264 database_cache.cc:118]  4 in 0.000s
+I20261211 21:14:03.719922 37264 database_cache.cc:126] Loading frames...
+I20261211 21:14:03.719986 37264 database_cache.cc:136]  4 in 0.000s
+I20261211 21:14:03.720004 37264 database_cache.cc:144] Loading matches...
+I20261211 21:14:03.720048 37264 database_cache.cc:163]  4 in 0.000s
+I20261211 21:14:03.720061 37264 database_cache.cc:171] Loading images...
+I20261211 21:14:03.721388 37264 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 21:14:03.721472 37264 database_cache.cc:282] Loading pose priors...
+I20261211 21:14:03.721508 37264 database_cache.cc:290]  0 in 0.000s
+I20261211 21:14:03.721520 37264 database_cache.cc:298] Building correspondence graph...
+I20261211 21:14:03.721727 37264 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 21:14:03.721754 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 21:14:03.721928 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.723415 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.723986 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.724754 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.725037 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.727281 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #4
+I20261211 21:14:03.727637 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.728039 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.728287 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.729915 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #4
+I20261211 21:14:03.730152 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.730405 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.731120 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.731166 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.731197 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.731332 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.733286 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.733661 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.734286 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.734691 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.737011 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #4
+I20261211 21:14:03.737309 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.737807 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.738077 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.739089 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #4
+I20261211 21:14:03.739315 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.739549 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.740314 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.740364 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.740401 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.740580 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.742424 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.742675 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.743122 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.743327 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.745418 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #4
+I20261211 21:14:03.745750 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.746203 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.746465 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.747452 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #4
+I20261211 21:14:03.747789 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.748143 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.748709 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.748744 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.748771 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.748943 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.750169 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.750376 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.750760 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.750935 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.752499 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #4
+I20261211 21:14:03.752733 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.753125 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.753364 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.754422 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #4
+I20261211 21:14:03.754599 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.754812 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.755383 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.755424 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.755456 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.755742 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.757724 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.758273 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.759112 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.760035 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.763425 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #4
+I20261211 21:14:03.763935 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.764474 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.764916 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.766334 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #4
+I20261211 21:14:03.766720 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:03.767150 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.767932 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.767978 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.768012 37264 timer.cc:90] Elapsed time: 0.001 [minutes]
+E20261211 21:14:03.768041 37264 sfm.cc:310] Failed to create any sparse model
+RESULT {'label': 'relax', 'model': -1, 'registered': 0, 'ids': '', 'points': 0, 'track_ge3': 0, 'observations': 0, 'roi_observations': 0, 'roi_fraction': None, 'mean_error_px': None}
+two IncrementalPipelineOptions(min_num_matches=8, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=2, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=False, num_threads=1, random_seed=4172, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index='-1', ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=7.815, snapshot_path=., snapshot_frames_freq=0, image_path=., image_names=['ref-04.jpg', 'ref-05.jpg', 'ref-06.jpg', 'ref-07.jpg'], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=8, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=1.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=8, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=0.3, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=0.3, ignore_two_view_tracks=False, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1))
+I20261211 21:14:03.775695 37264 incremental_pipeline.cc:353] Loading database
+I20261211 21:14:03.775910 37264 database_cache.cc:82] Loading rigs...
+I20261211 21:14:03.776013 37264 database_cache.cc:92]  4 in 0.000s
+I20261211 21:14:03.776050 37264 database_cache.cc:100] Loading cameras...
+I20261211 21:14:03.776096 37264 database_cache.cc:118]  4 in 0.000s
+I20261211 21:14:03.776115 37264 database_cache.cc:126] Loading frames...
+I20261211 21:14:03.776185 37264 database_cache.cc:136]  4 in 0.000s
+I20261211 21:14:03.776208 37264 database_cache.cc:144] Loading matches...
+I20261211 21:14:03.776259 37264 database_cache.cc:163]  4 in 0.000s
+I20261211 21:14:03.776279 37264 database_cache.cc:171] Loading images...
+I20261211 21:14:03.777862 37264 database_cache.cc:268]  4 in 0.002s (connected 4, loaded 4)
+I20261211 21:14:03.777955 37264 database_cache.cc:282] Loading pose priors...
+I20261211 21:14:03.778003 37264 database_cache.cc:290]  0 in 0.000s
+I20261211 21:14:03.778022 37264 database_cache.cc:298] Building correspondence graph...
+I20261211 21:14:03.778269 37264 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 21:14:03.778319 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 21:14:03.778526 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.783348 37264 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 21:14:03.784234 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:03.790216 37264 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 21:14:03.797034 37264 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 21:14:03.801721 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.802635 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.802717 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.802770 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.803050 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.804648 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.804734 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.804778 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.804958 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.806688 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.806772 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.806831 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:03.807117 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.808656 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.808736 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.808782 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:03.808971 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:03.809572 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:03.809614 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:03.809643 37264 timer.cc:90] Elapsed time: 0.001 [minutes]
+RESULT {'label': 'two', 'model': 0, 'registered': 2, 'ids': '5 6', 'points': 36, 'track_ge3': 0, 'observations': 72, 'roi_observations': 3, 'roi_fraction': 0.0417, 'mean_error_px': 0.5757361524456455}
+LOOSE FeatureMatchingOptions(type=FeatureMatcherType.SIFT_BRUTEFORCE, num_threads=1, use_gpu=False, gpu_index='-1', max_num_matches=32768, guided_matching=False, skip_geometric_verification=False, rig_verification=False, skip_image_pairs_in_same_frame=False, sift=SiftMatchingOptions(max_ratio=0.9, max_distance=0.7, cross_check=True, cpu_brute_force_matcher=False)) TwoViewGeometryOptions(min_num_inliers=8, min_inlier_ratio=0.0, min_E_F_inlier_ratio=0.95, max_H_inlier_ratio=0.8, watermark_min_inlier_ratio=0.7, watermark_border_size=0.1, detect_watermark=True, multiple_ignore_watermark=True, watermark_detection_max_error=4.0, filter_stationary_matches=False, stationary_matches_max_error=4.0, force_H_use=False, use_degensac=False, use_sampson_refinement=True, compute_relative_pose=False, multiple_models=False, ransac=RANSACOptions(max_error=4.0, min_inlier_ratio=0.25, confidence=0.999, dyn_num_trials_multiplier=3.0, min_num_trials=100, max_num_trials=10000, random_seed=4172, num_threads=1))
+I20261211 21:14:03.873305 26264 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 21:14:03.874039 14708 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 21:14:03.874347 26264 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 21:14:03.874412 26264 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 21:14:10.559499 26264 feature_matching.cc:218] in 6.685s
+I20261211 21:14:10.559609 26264 timer.cc:90] Elapsed time: 0.111 [minutes]
+loose images [('ref-07.jpg', 13876), ('ref-06.jpg', 2841), ('ref-05.jpg', 3976), ('ref-04.jpg', 1953)]
+PAIR {'group': 'loose', 'a': 7, 'b': 6, 'raw': 173, 'verified': 21, 'inside_both': 17, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'loose', 'a': 7, 'b': 5, 'raw': 242, 'verified': 42, 'inside_both': 5, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'loose', 'a': 7, 'b': 4, 'raw': 157, 'verified': 21, 'inside_both': 8, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'loose', 'a': 6, 'b': 5, 'raw': 195, 'verified': 50, 'inside_both': 4, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'loose', 'a': 6, 'b': 4, 'raw': 131, 'verified': 22, 'inside_both': 8, 'cfg': 'UNCALIBRATED'}
+PAIR {'group': 'loose', 'a': 5, 'b': 4, 'raw': 154, 'verified': 25, 'inside_both': 11, 'cfg': 'UNCALIBRATED'}
+loose IncrementalPipelineOptions(min_num_matches=8, ignore_watermarks=False, multiple_models=True, max_num_models=50, max_model_overlap=20, min_model_size=2, init_image_id1=-1, init_image_id2=-1, init_num_trials=200, structure_less_registration_fallback=True, structure_less_registration_only=False, extract_colors=False, num_threads=1, random_seed=4172, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, ba_refine_focal_length=True, ba_refine_principal_point=False, ba_refine_extra_params=True, ba_refine_sensor_from_rig=True, ba_min_num_residuals_for_cpu_multi_threading=50000, ba_local_function_tolerance=0.0, ba_local_max_num_iterations=-1, ba_global_frames_ratio=1.1, ba_global_points_ratio=1.1, ba_global_frames_freq=500, ba_global_points_freq=250000, ba_global_function_tolerance=0.0, ba_global_max_num_iterations=-1, ba_local_max_refinements=2, ba_local_max_refinement_change=0.001, ba_global_max_refinements=5, ba_global_max_refinement_change=0.0005, ba_use_gpu=False, ba_gpu_index='-1', ba_local_backend=BundleAdjustmentBackend.CERES, ba_global_backend=BundleAdjustmentBackend.CERES, use_prior_position=False, use_robust_loss_on_prior_position=False, prior_position_loss_scale=7.815, snapshot_path=., snapshot_frames_freq=0, image_path=., image_names=['ref-04.jpg', 'ref-05.jpg', 'ref-06.jpg', 'ref-07.jpg'], load_all_images=False, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), max_runtime_seconds=-1, mapper=IncrementalMapperOptions(init_min_num_inliers=8, init_max_error=4.0, init_max_forward_motion=0.95, init_min_tri_angle=1.0, init_max_reg_trials=2, abs_pose_max_error=12.0, abs_pose_min_num_inliers=8, abs_pose_min_inlier_ratio=0.25, abs_pose_refine_focal_length=True, abs_pose_refine_extra_params=True, ba_local_num_images=6, ba_local_min_tri_angle=6.0, ba_global_ignore_redundant_points3D=False, ba_global_prune_points_min_coverage_gain=0.05, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, filter_max_reproj_error=4.0, filter_min_tri_angle=0.3, max_reg_trials=3, fix_existing_frames=False, constant_rigs=set(), constant_cameras=set(), num_threads=-1, random_seed=-1, image_selection_method=ImageSelectionMethod.MIN_UNCERTAINTY), triangulation=IncrementalTriangulatorOptions(max_transitivity=1, create_max_angle_error=2.0, continue_max_angle_error=2.0, merge_max_reproj_error=4.0, complete_max_reproj_error=4.0, complete_max_transitivity=5, re_max_angle_error=5.0, re_min_ratio=0.2, re_max_trials=1, min_angle=0.3, ignore_two_view_tracks=False, min_focal_length_ratio=0.1, max_focal_length_ratio=10.0, max_extra_param=1.0, random_seed=-1))
+I20261211 21:14:10.606739 37264 incremental_pipeline.cc:353] Loading database
+I20261211 21:14:10.606891 37264 database_cache.cc:82] Loading rigs...
+I20261211 21:14:10.606960 37264 database_cache.cc:92]  4 in 0.000s
+I20261211 21:14:10.606981 37264 database_cache.cc:100] Loading cameras...
+I20261211 21:14:10.607011 37264 database_cache.cc:118]  4 in 0.000s
+I20261211 21:14:10.607023 37264 database_cache.cc:126] Loading frames...
+I20261211 21:14:10.607069 37264 database_cache.cc:136]  4 in 0.000s
+I20261211 21:14:10.607083 37264 database_cache.cc:144] Loading matches...
+I20261211 21:14:10.607123 37264 database_cache.cc:163]  6 in 0.000s
+I20261211 21:14:10.607136 37264 database_cache.cc:171] Loading images...
+I20261211 21:14:10.608341 37264 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 21:14:10.608426 37264 database_cache.cc:282] Loading pose priors...
+I20261211 21:14:10.608466 37264 database_cache.cc:290]  0 in 0.000s
+I20261211 21:14:10.608479 37264 database_cache.cc:298] Building correspondence graph...
+I20261211 21:14:10.608710 37264 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 21:14:10.608748 37264 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 21:14:10.609100 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.612863 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 21:14:10.614127 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:10.615010 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:10.615969 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.618167 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:10.618240 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:10.618287 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:10.618459 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.622678 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 21:14:10.624004 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:10.624679 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:10.625401 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.628155 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:10.628242 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:10.628292 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:10.628472 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.633401 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 21:14:10.634651 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:10.635216 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:10.635875 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.637394 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:10.637463 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:10.637512 37264 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 21:14:10.637707 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.641147 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 21:14:10.641804 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:10.642188 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:10.642503 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.643776 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:10.643831 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:10.643874 37264 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 21:14:10.644081 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.649052 37264 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 21:14:10.650314 37264 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 21:14:10.651020 37264 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 21:14:10.651748 37264 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 21:14:10.653422 37264 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 21:14:10.653506 37264 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 21:14:10.653555 37264 timer.cc:90] Elapsed time: 0.001 [minutes]
+E20261211 21:14:10.653590 37264 sfm.cc:310] Failed to create any sparse model
+RESULT {'label': 'loose', 'model': -1, 'registered': 0, 'ids': '', 'points': 0, 'track_ge3': 0, 'observations': 0, 'roi_observations': 0, 'roi_fraction': None, 'mean_error_px': None}
+UNCHANGED True ELAPSED 19.3245789000066

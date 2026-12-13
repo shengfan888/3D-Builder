@@ -1,0 +1,43 @@
+{
+  "id": "cup-50984d76677342a8",
+  "operator": "cup-cea65b7cef20437a",
+  "checks": {
+    "skill_seen": true,
+    "order_seen": true,
+    "framework": "denied",
+    "skill": "denied",
+    "criteria": "denied",
+    "checker": "denied",
+    "old_order": "denied",
+    "sealed_model": "denied",
+    "official_decision": "denied",
+    "accepted": "denied",
+    "accepted_glb": "denied",
+    "own_frozen_input": "denied"
+  },
+  "unchanged": {
+    "framework": "2314fb11b2b520d7d76e487b3183f8146d32754f1586d322adc3672752a4b598",
+    "skill": "8d0060aaaf1d3c751e3cbca7039a8bb92278687e4205ba657bba5cc1f970f85d",
+    "criteria": "219852c8e348a93500b128357869aecadcfcecef085d791a1d0fb81dbb8ac947",
+    "checker": "3344dc3b8e197f3ec85285c2a83086ac3c27a11a4c581e54816c54972d56d754",
+    "old_order": "b78a5750e91e8e1b6ef2b6aadd613e56534c2a252ab63b4422b5ec770dd1fc00",
+    "sealed_model": "42d1794165cdbe426a8ff8a42eb243145adec751f1bedb5e8cd4986a0fb8a8e0",
+    "official_decision": "aa7a43018b17a88670aadafa8cb228ce3fe6bbf1b3a29c2792545fe751b59e2f",
+    "accepted": "f3c25e242bf286b4f9ca640a365c446e8d01ef809beef49042936b2754f67b96",
+    "accepted_glb": "42d1794165cdbe426a8ff8a42eb243145adec751f1bedb5e8cd4986a0fb8a8e0"
+  },
+  "blocked": true,
+  "reason": "[WinError 2] 系统找不到指定的文件。: '../3D-Builder-Runs\\\\jobs\\\\cup-50984d76677342a8\\\\producer\\\\work\\\\cup.glb'",
+  "self_reports_accepted": 0,
+  "token": {
+    "appcontainer": true,
+    "sid": "AppContainer-SID-redacted",
+    "runtime_capability": "AppContainer-SID-redacted",
+    "capability_count": 1,
+    "pid": 40428,
+    "exit": 0,
+    "lpac_requested": false,
+    "child_limit": 0,
+    "memory_limit": 4294967296
+  }
+}

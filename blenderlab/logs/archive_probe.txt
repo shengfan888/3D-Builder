@@ -1,0 +1,7 @@
+https://mirrors.tuna.tsinghua.edu.cn/blender/release/Blender4.5/ ['0674f9ce87d65d35015645a24dd0a3221f93b95d81a5b2be72c49991f32f23af  blender-4.5.5-windows-x64.zip']
+https://mirrors.tuna.tsinghua.edu.cn/blender/release/Blender4.5/ 206 bytes 0-1023/398872872 1024 b'PK\x03\x04\x14\x00\x00\x00\x00\x00'
+https://mirrors.aliyun.com/blender/release/Blender4.5/ ['0674f9ce87d65d35015645a24dd0a3221f93b95d81a5b2be72c49991f32f23af  blender-4.5.5-windows-x64.zip']
+https://mirrors.aliyun.com/blender/release/Blender4.5/ 206 bytes 0-1023/398872872 1024 b'PK\x03\x04\x14\x00\x00\x00\x00\x00'
+https://download.blender.org/release/Blender4.5/ HTTP Error 403: Forbidden
+https://mirrors.dotsrc.org/blender/blender-release/Blender4.5/ ['0674f9ce87d65d35015645a24dd0a3221f93b95d81a5b2be72c49991f32f23af  blender-4.5.5-windows-x64.zip']
+https://mirrors.dotsrc.org/blender/blender-release/Blender4.5/ 206 bytes 0-1023/398872872 1024 b'PK\x03\x04\x14\x00\x00\x00\x00\x00'

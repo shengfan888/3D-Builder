@@ -1,0 +1,122 @@
+{
+  "usd": [
+    0,
+    26,
+    11
+  ],
+  "original": {
+    "file": "master",
+    "sha": "1e281ceaf51b3fb442fd968ca402a3121ef45acbbb109d0776e23a99ebb1b7af",
+    "options": [
+      "green",
+      "red"
+    ],
+    "active": "./red.png",
+    "texture_available": true,
+    "used": [
+      "master.usda",
+      "red.usda"
+    ],
+    "layers": [
+      "green.usda",
+      "master.usda",
+      "red.usda"
+    ],
+    "assets": [
+      "green.png",
+      "red.png"
+    ],
+    "missing": []
+  },
+  "flat": {
+    "file": "flat",
+    "sha": "748e106cfb45663d3e2f2f02cdb31466e8718bd5e0426c0b607159c55ef8127d",
+    "options": [],
+    "active": "<USER_HOME>/AppData/Local/Temp/usd-lab-n3cvdxu8/red.png",
+    "texture_available": true,
+    "used": [
+      "flat.usda"
+    ],
+    "layers": [
+      "flat.usda"
+    ],
+    "assets": [
+      "red.png"
+    ],
+    "missing": []
+  },
+  "missingInactive": {
+    "file": "master",
+    "sha": "1e281ceaf51b3fb442fd968ca402a3121ef45acbbb109d0776e23a99ebb1b7af",
+    "options": [
+      "green",
+      "red"
+    ],
+    "active": "./red.png",
+    "texture_available": true,
+    "used": [
+      "master.usda",
+      "red.usda"
+    ],
+    "layers": [
+      "green.usda",
+      "master.usda",
+      "red.usda"
+    ],
+    "assets": [
+      "red.png"
+    ],
+    "missing": [
+      "green.png"
+    ]
+  },
+  "missingActive": {
+    "file": "master",
+    "sha": "492e1acd15e77dd2a953db86f543bc8c11e037bc372e83159766c84ac6552dfe",
+    "options": [
+      "green",
+      "red"
+    ],
+    "active": "./green.png",
+    "texture_available": false,
+    "used": [
+      "green.usda",
+      "master.usda"
+    ],
+    "layers": [
+      "green.usda",
+      "master.usda",
+      "red.usda"
+    ],
+    "assets": [
+      "red.png"
+    ],
+    "missing": [
+      "green.png"
+    ]
+  },
+  "restored": {
+    "file": "master",
+    "sha": "1e281ceaf51b3fb442fd968ca402a3121ef45acbbb109d0776e23a99ebb1b7af",
+    "options": [
+      "green",
+      "red"
+    ],
+    "active": "./red.png",
+    "texture_available": true,
+    "used": [
+      "master.usda",
+      "red.usda"
+    ],
+    "layers": [
+      "green.usda",
+      "master.usda",
+      "red.usda"
+    ],
+    "assets": [
+      "green.png",
+      "red.png"
+    ],
+    "missing": []
+  }
+}

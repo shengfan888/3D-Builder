@@ -1,0 +1,50 @@
+{
+  "asset": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "\u8d44\u4ea7": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "asset_copy": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "\u8d44\u4ea7\u526f\u672c": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "connected": {
+    "flat.usda": {
+      "authored": "<USER_HOME>/AppData/Local/Temp/usd-stage-8tq3j32j/author/red.png",
+      "exists": true,
+      "in_bundle": false,
+      "sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+    },
+    "rel.usda": {
+      "authored": "./red.png",
+      "exists": true,
+      "in_bundle": true,
+      "sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+    }
+  },
+  "isolated": {
+    "flat.usda": {
+      "authored": "<USER_HOME>/AppData/Local/Temp/usd-stage-8tq3j32j/author/red.png",
+      "exists": false,
+      "in_bundle": false,
+      "sha": null
+    },
+    "rel.usda": {
+      "authored": "./red.png",
+      "exists": true,
+      "in_bundle": true,
+      "sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+P 365 entries 69 primary families 78 including optional 78 families not seen earlier
+U 397 entries 68 primary families 76 including optional 1 families not seen earlier
+T 165 entries 46 primary families 61 including optional 4 families not seen earlier
+W 11 entries 8 primary families 11 including optional 1 families not seen earlier
+Scene families 86 observed in references 84 extensions ['S72', 'S80']
+PASS entries, family references, ordinal coverage, consistency of 294 shared labels; 468 distinct normalized labels
+Two rebuilds with same on-disk source snapshots matched. mapping.csv SHA256 92C62FBCD7B232F5298C07C1EC9058DD58DEDC964DEE2C2DBCD80628318B0A43

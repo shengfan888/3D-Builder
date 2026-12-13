@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File ".\开源验证03\handoff\variants.py", line 13, in <module>
+    layer=Usd.Stage.CreateNew(k+'.usda')
+RuntimeError: No mapping for the Unicode character exists in the target multi-byte code page.

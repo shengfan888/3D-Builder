@@ -1,0 +1,42 @@
+[
+  {
+    "name": "external_baseline",
+    "mode": "external",
+    "condition": "baseline",
+    "source_sha": "b40e5244df525d2eee4005adc764dc8254c9e02dab5c2f810cbf7433fd45ca82",
+    "path": "//surface.png",
+    "packed": false,
+    "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+    "closure": "756a57556604232fa68fac6cf708b4a920f5a7bfd2d716f3e0f3be9ac01de0c6",
+    "texel": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62"
+  },
+  {
+    "name": "packed_baseline",
+    "mode": "packed",
+    "condition": "baseline",
+    "source_sha": "b4dd08db90e91ebaa297efef7eca678c31abac0bdd2ee0b7164319ac09ec868a",
+    "path": "//surface.png",
+    "packed": true,
+    "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+    "closure": "b0790c6bb04e89d37404a04025e2907730c32146a23c350c61f23e71f2009974",
+    "texel": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62"
+  }
+]

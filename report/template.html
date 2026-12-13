@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN" data-dir="graphite" data-theme="light">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三维资产在哪一步丢了细节？ · 生产线实验 01</title>
+<style>
+@@STYLE@@
+</style>
+<style>
+@media(forced-colors:active){#tools input,#tools select,#controls button,#csv{border:1px solid ButtonText}}
+body{background:var(--surface);font-size:var(--fs-lg);line-height:var(--lh-loose)}
+main{max-width:1112px;padding:0 var(--sp-8) var(--sp-16);margin:auto}
+header,nav,#tools,#controls,footer{display:flex;align-items:center;gap:var(--sp-3);flex-wrap:wrap}
+header,footer{justify-content:space-between;color:var(--text-2);font-size:var(--fs-sm);padding:var(--sp-5) 0}
+header{border-bottom:1px solid var(--line-2)}
+header strong,#jump,header a:hover,dl a,section a{color:var(--brand-text)}
+header nav{gap:var(--sp-6)}
+h1,h2,h3,dt{font-weight:var(--fw-semibold);line-height:var(--lh-snug)}
+h1{font-size:var(--fs-display-s);margin:var(--sp-8) 0 var(--sp-3);letter-spacing:-.02em}
+h2{font-size:var(--fs-3xl);margin-bottom:var(--sp-3)}
+h3{font-size:var(--fs-xl);margin:var(--sp-5) 0 var(--sp-3)}
+h1+p{max-width:55em;color:var(--text-2);font-size:var(--fs-xl)}
+#controls{margin-top:var(--sp-6);gap:var(--sp-1)}
+#controls button{min-height:var(--sp-10);font-size:var(--fs-md)}
+#controls button[aria-pressed=true]{background:var(--text);color:var(--surface)}
+#compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-4)}
+figure img{width:100%;aspect-ratio:3/2;object-fit:contain;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-m)}
+figcaption{font-size:var(--fs-md);color:var(--text-2);margin-top:var(--sp-2)}
+#explain{margin-top:var(--sp-3);display:flex;justify-content:space-between;gap:var(--sp-6);align-items:baseline}
+#jump,dl a{white-space:nowrap;font-size:var(--fs-md);text-decoration:underline;text-underline-offset:var(--sp-1)}
+section{border-top:1px solid var(--line-2);margin-top:var(--sp-10);padding-top:var(--sp-8)}
+dl>div{display:grid;grid-template-columns:1fr 2.6fr auto;gap:var(--sp-6);border-bottom:1px solid var(--line);padding-block:var(--sp-5);align-items:baseline}
+dd,section>p,li{color:var(--text-2)}
+dd strong,li strong{color:var(--text)}
+#tools{margin:var(--sp-5) 0 var(--sp-4)}
+#tools>*{min-height:var(--sp-10);max-width:100%;font-size:var(--fs-md)}
+#tools select{width:18em}
+#tools input{flex:1;min-width:12em}
+#frame{overflow:auto;max-height:460px;border:1px solid var(--line-2);border-radius:var(--r-m)}
+#hint,#meta,#file{font-size:var(--fs-md);margin-block:var(--sp-3);overflow-wrap:anywhere}
+#grid{white-space:nowrap;font-variant-numeric:tabular-nums}
+#grid th{position:sticky;top:0;z-index:1;color:var(--text);background:var(--bg-sunken)}
+#grid td:first-child{font-weight:var(--fw-semibold)}
+#grid td[data-yes]{color:var(--brand-text);font-weight:var(--fw-semibold)}
+#grid td[data-na]{color:var(--text-3)}
+#grid th,#grid td{height:var(--sp-10)}
+#empty{padding:var(--sp-6)}
+ol{padding-left:var(--sp-5);list-style:decimal}
+li{padding:var(--sp-2) 0 var(--sp-2) var(--sp-2)}
+footer{margin-top:var(--sp-8);border-top:1px solid var(--line-2)}
+@media(max-width:680px){
+main{padding:0 var(--sp-4) var(--sp-8)}
+h1{font-size:var(--fs-3xl);margin-top:var(--sp-6)}
+h1+p,body{font-size:var(--fs-lg)}
+h2{font-size:var(--fs-2xl)}
+header{gap:var(--sp-2);padding:var(--sp-4) 0}
+header nav{gap:var(--sp-4)}
+#controls{display:grid;grid-template-columns:repeat(3,1fr)}
+#compare{gap:var(--sp-2)}
+#compare img{aspect-ratio:3/2}
+figcaption{font-size:var(--fs-sm)}
+#explain{display:block}
+dl>div{grid-template-columns:1fr auto;gap:var(--sp-2)}
+dd{grid-column:1/-1;grid-row:2}
+#tools{gap:var(--sp-2)}
+#tools select{width:100%}
+#tools input{min-width:8em}
+section{margin-top:var(--sp-6);padding-top:var(--sp-6)}
+}
+</style>
+<main id="top">
+<header><strong>三维资产生产线　/　实验 01</strong><nav><a href="#cases">实物与样件</a><a href="#records">数据表</a><a href="#policy">生产决策</a></nav></header>
+<h1>三维资产在哪一步丢了细节？</h1>
+<p>8 份 Blender 导出都能在浏览器打开，只有 1 份同时保住孔、槽、双点、热点和业务标识。</p>
+<nav id="controls" aria-label="对照主题"></nav>
+<article aria-live="polite"><h3 id="title"></h3>
+<div id="compare"><figure><img id="left" alt=""><figcaption id="capA"></figcaption></figure><figure><img id="right" alt=""><figcaption id="capB"></figcaption></figure></div>
+<div id="explain"><p id="why"></p><a id="jump" href="#records">查看对应数据 ↓</a></div></article>
+<section id="cases"><h2>哪些证据会改变生产决策</h2>
+<p>前两项来自所给图片。其余对照使用已知真值的合成数据或自建样件。每一行都能跳到对应记录。</p>
+<dl>
+<div><dt>实拍比例失真</dt><dd>三张对照图的实拍侧都可从图 7 裁出，横向相对纵向放大约 <strong>5.10%、54.27%、33.34%</strong>。局部图只用于看细节，量比例回到原片。</dd><a href="#records" data-file="vision/results/registration.csv">配准</a></div>
+<div><dt>相机对准了背景</dt><dd>四张实拍用 PyCOLMAP 默认设置没有成模。放宽后，36 个点的平均重投影误差仅 <strong>0.576 像素</strong>，其中 34 个点的两端都在右下背景。现有结果不足以重建主体。</dd><a href="#records" data-file="sparse/trial/factorial.csv">轨迹</a></div>
+<div><dt>单视角可以掩盖变形</dt><dd>对 240 mm 宽合成物体使用错误相机参数，拟合宽度变为 <strong>320 mm</strong>，正面误差不到 0.00003 像素，留出的两个角度合并误差达 15.07 像素。重复同源图没有改善。</dd><a href="#records" data-file="projection/cases.csv">投影</a></div>
+<div><dt>同为 182 个三角面</dt><dd>每件查 398 个点。源头调整圆孔分段、Blender 从母版减面、从 16 段模型另行减面，分别有 <strong>0、24、49</strong> 个点不合格。三条路线的起始网格不同，结果不能作为软件排名。</dd><a href="#records" data-file="geometry/followup.csv">减面</a></div>
+<div><dt>同样参数受历史影响</dt><dd>OpenCascade 先细后粗仍沿用旧三角化，得到 <strong>492 面、0 个错点</strong>。清除试件缓存后以同样粗参数重跑，只有 136 面、97 个错点。比较方案要隔离状态。</dd><a href="#records" data-file="cad/out/cache_repeat.csv">缓存</a></div>
+<div><dt>看近处也可能看不见</dt><dd>统一哑光材质且无阴影时，完整板和漏细槽板正看至 1024 像素仍相同。改为 38° 斜视，512 像素就出现 <strong>615 个</strong>差异达到阈值的像素。</dd><a href="#records" data-file="web/visibility/results.csv">视角</a></div>
+<div><dt>小图要在网页复验</dt><dd>只增粗线条，64 像素宽的面积采样 64 种位置全过，WebGL2 却只过 <strong>2 种</strong>。同时放大双点，网页 64 像素全过，32 像素只过 48 种。原图用 128 像素特写全过。两组取样链和位移不同。</dd><a href="#records" data-file="texture/webgl.csv">网页采样</a></div>
+<div><dt>压缩按用途选择</dt><dd>同一板件保留业务节点并压缩，14 位位置精度约 <strong>0.033 mm</strong>，16 位约 <strong>0.00764 mm</strong>，增加 1,688 字节。对本例 0.01 mm 的四点要求，后者通过。</dd><a href="#records" data-file="web/reports/post.csv">量化</a></div>
+</dl></section>
+<section id="records"><h2>逐项数据</h2><p>记录包含对照、失败和重复条件。表头沿用脚本字段，横向滚动可见完整列。下载保留原表全部行。</p>
+<div id="tools"><select id="dataset" class="select" aria-label="选择数据表"></select><input id="filter" type="search" class="input" placeholder="搜索当前表的值" aria-label="搜索当前表的值"><a class="btn btn-primary" id="csv">下载原表 CSV</a></div>
+<p id="hint"></p><p id="meta" aria-live="polite"></p>
+<div id="frame" tabindex="0" role="region" aria-label="可滚动的原始数据"><table id="grid" class="table"></table><p id="empty" hidden>没有匹配的记录，请清空搜索词。</p></div><p id="file"></p></section>
+<section id="policy"><h2>最小生产流程</h2>
+<ol>
+<li><strong>确定可验证的特征。</strong> 先写使用视距和交互要求，再从原片标出左右差别、轮廓、遮挡和未知面。描述创作增加一份经确认的造型基准。</li>
+<li><strong>用灰模验证结构。</strong> 固定相机，在正面、斜面和留出视角分别检查。脸部比例和罩壳轮廓不对时先修形。整体对了，再查槽深和双点。</li>
+<li><strong>保留可编辑母版。</strong> 按业务 ID 找对象，标出不能改的邻件。修改后另存重开，超时先查状态。每次只改一类因素。</li>
+<li><strong>从发布文件复查。</strong> 打开未优化 GLB，复核几何、贴图、热点。压缩后再测同一组样例，最后在页面实际点选并检查相邻对象。</li>
+<li><strong>把结论限定在已测条件。</strong> 两轮离线复跑每轮 176 行均复现。45 个 GLB 中有 4 个仅三角形次序不同。依赖面序或透明混合时，仍需单独做画面测试。</li>
+</ol>
+<p>本批没有原手办工程和原执行日志，未生成完整手办。Chrome 和 Edge 采用软件 WebGL，真机性能、生成模型质量和原项目历史根因均未验证。试件含故意损坏的样本，不能用通过比例估算线上良率。</p></section>
+<footer><span>2026 年 12 月 11 日　·　本机实验　·　离线资料</span><a href="#top">回到顶部 ↑</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const $=s=>document.getElementById(s);
+const select=$('dataset'),search=$('filter');
+const pick=path=>{select.value=path;search.value='';render()};
+function show(i){
+ const [label,title,a,ca,b,cb,why,path]=data.pairs[i];
+ $('title').textContent=title;$('why').textContent=why;
+ for(const [img,caption,p,alt] of [['left','capA',a,ca],['right','capB',b,cb]]){
+  $(img).src=data.images[p];$(img).alt=alt;$(caption).textContent=alt;
+ }
+ $('jump').dataset.file=path;
+ [...$('controls').children].forEach((el,j)=>el.setAttribute('aria-pressed',i===j));
+}
+data.pairs.forEach((pair,i)=>{const b=document.createElement('button');b.className='btn btn-ghost';b.textContent=pair[0];b.onclick=()=>show(i);$('controls').append(b)});
+data.tables.forEach(o=>select.add(new Option(o.title,o.path)));
+function render(){
+ const o=data.tables[select.selectedIndex], [heads,...rows]=o.rows;
+ const q=search.value.toLowerCase().trim();
+ const filtered=rows.filter(row=>!q||row.some(c=>c.toLowerCase().includes(q)));
+ $('hint').textContent=o.hint;$('meta').textContent='已显示 '+filtered.length+' / '+rows.length+' 行　·　'+o.path;
+ const t=$('grid');t.replaceChildren();
+ const hr=t.createTHead().insertRow();
+ heads.forEach(h=>{const th=document.createElement('th');th.scope='col';th.textContent=h;hr.append(th)});
+ const body=t.createTBody();
+ for(const row of filtered){const tr=body.insertRow();for(const val of row){const cell=tr.insertCell();cell.textContent=val||'—';if(!val)cell.dataset.na='';if(val.toLowerCase()==='true')cell.dataset.yes='';}}
+ $('empty').hidden=!!filtered.length;$('frame').scrollTop=0;$('frame').scrollLeft=0;
+ $('file').textContent='原表 SHA-256　'+o.sha;
+ $('csv').download=o.path.replaceAll('/','_');$('csv').href='data:text/csv;base64,'+o.raw;
+}
+select.onchange=()=>pick(select.value);search.oninput=render;
+document.querySelectorAll('a[data-file],#jump').forEach(a=>a.onclick=()=>pick(a.dataset.file));
+show(0);render();
+</script>
+</html>

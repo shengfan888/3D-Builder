@@ -1,0 +1,37 @@
+{
+  "challenges": 12,
+  "possible_gaps": 3,
+  "registry_rows": 153,
+  "registry_sha256": "9f328fe44e7ede8596ea0f3c08e5db1c35d8bf9b498e928a7c4650aa526b0f29",
+  "distance": {
+    "three_pose_minimum": 0.23,
+    "continuous_min": -0.02
+  },
+  "texture": {
+    "seed": 6173,
+    "locations": 400,
+    "marks": 60,
+    "control": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60
+    ],
+    "redraw": [
+      6,
+      8,
+      5,
+      10,
+      9,
+      11,
+      9
+    ]
+  },
+  "strip": {
+    "orientation_dot_after_one_loop": -1.0,
+    "orientation_dot_after_two_loops": 1.0
+  }
+}

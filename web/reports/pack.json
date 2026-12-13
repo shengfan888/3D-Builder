@@ -1,0 +1,75 @@
+{
+  "name": "pack",
+  "from": "source",
+  "command": [],
+  "file": "assets/pack.glb",
+  "hash": "e05712b1c5bd5ec9484520814aace204f562b69784e516a408163d6dda36f599",
+  "bytes": 38440,
+  "gzip": 12786,
+  "nodes": 14,
+  "meshes": 3,
+  "required": [
+    "KHR_mesh_quantization"
+  ],
+  "names": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Unit_A",
+    "Shell_A",
+    "Door_A",
+    "Pull_A",
+    "Unit_B",
+    "Shell_B",
+    "Door_B",
+    "Pull_B"
+  ],
+  "extras": [],
+  "validator": {
+    "uri": "assets/pack.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-12-12T02:07:22.742Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "gltfpack 1.3",
+      "extensionsUsed": [
+        "KHR_mesh_quantization"
+      ],
+      "extensionsRequired": [
+        "KHR_mesh_quantization"
+      ],
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 35064
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 3,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 1464,
+      "totalTriangleCount": 2916,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "probe": {
+    "tag": "reopened",
+    "polygons": 72,
+    "border_y": -0.11,
+    "central_open": true,
+    "grooves": 3,
+    "groove_y": [
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": true,
+    "modifiers": 4,
+    "accepted": true
+  },
+  "saved_state": {
+    "unused": false,
+    "fake_user": true,
+    "modifiers": 4
+  }
+}

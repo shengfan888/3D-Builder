@@ -1,0 +1,76 @@
+{
+  "version": "1",
+  "pip_version": "26.1.2",
+  "install": [
+    {
+      "download_info": {
+        "url": "https://files.pythonhosted.org/packages/02/79/872355c8418b8659e2b0e1436083a5bcdf43edb75d6ba8f531e4b1300113/usd_core-26.11-cp313-none-win_amd64.whl",
+        "archive_info": {
+          "hashes": {
+            "sha256": "9d6dab0d6933b23bd567b90532fea3c5aef8f6d435ccf3551f788f93c366e0b4"
+          },
+          "hash": "sha256=9d6dab0d6933b23bd567b90532fea3c5aef8f6d435ccf3551f788f93c366e0b4"
+        }
+      },
+      "is_direct": false,
+      "is_yanked": false,
+      "requested": true,
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "usd-core",
+        "version": "26.11",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "license",
+          "license-file",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "Pixar's Universal Scene Description",
+        "description": "Universal Scene Description (USD) is a system that scalably encodes and\ninterchanges static and time-sampled 3D geometry, shading and lighting data\nbetween Digital Content Creation applications. Domain-specific schema modules\ndefine the geometry, shading, and lighting encoding atop USD's domain-agnostic\ncore. It provides a low-level data model that supports plugin implementations,\nand a scenegraph built on top of a multi-threaded \"composition engine\" for\ncreating complex scenes out of reusable, modular assets.\n\nThis package provides the core USD libraries. It does not provide any of\nthe optional plugins or imaging features from the full USD distribution.\n",
+        "description_content_type": "text/markdown",
+        "home_page": "https://openusd.org",
+        "author": "Pixar Animation Studios",
+        "author_email": "openusd+usd_pypi@pixar.com",
+        "license": "LicenseRef-TOST-1.0",
+        "license_file": [
+          "LICENSE.txt"
+        ],
+        "classifier": [
+          "Programming Language :: Python :: 3",
+          "Operating System :: POSIX :: Linux",
+          "Operating System :: MacOS :: MacOS X",
+          "Operating System :: Microsoft :: Windows :: Windows 10",
+          "Environment :: Console",
+          "Topic :: Multimedia :: Graphics"
+        ],
+        "requires_python": ">=3.11, <3.15",
+        "project_url": [
+          "Documentation, https://openusd.org",
+          "Developer Docs, https://www.openusd.org/release/apiDocs.html",
+          "Source, https://github.com/PixarAnimationStudios/OpenUSD",
+          "Discussion Group, https://forum.openusd.org"
+        ]
+      }
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.13.14",
+    "os_name": "nt",
+    "platform_machine": "AMD64",
+    "platform_release": "11",
+    "platform_system": "Windows",
+    "platform_version": "10.0.26300",
+    "python_full_version": "3.13.14",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.13",
+    "sys_platform": "win32"
+  }
+}

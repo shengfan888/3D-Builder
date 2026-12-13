@@ -1,0 +1,118 @@
+[
+  {
+    "group": "A",
+    "format": "blend",
+    "input_unchanged": true,
+    "colors": true,
+    "geometry": true,
+    "placement": true,
+    "visible_only": true,
+    "editable_or_published": true,
+    "pass": true,
+    "rgb0": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "rgb1": [
+      0.035,
+      0.12,
+      0.8
+    ],
+    "five_rays": [
+      -0.11,
+      null,
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "sha256": "20b017d1503b6ccf54d2ee15bcf040435baf74f40cabea7bb2f25dddd7e2e832"
+  },
+  {
+    "group": "A",
+    "format": "glb",
+    "input_unchanged": true,
+    "colors": true,
+    "geometry": true,
+    "placement": true,
+    "visible_only": true,
+    "editable_or_published": true,
+    "pass": true,
+    "rgb0": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "rgb1": [
+      0.035,
+      0.12,
+      0.8
+    ],
+    "five_rays": [
+      -0.11,
+      null,
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "sha256": "5b1cf42e1e8a8772633039085a9e372802ed7c37b44440a7ba8a775f3add341a"
+  },
+  {
+    "group": "B",
+    "format": "blend",
+    "input_unchanged": true,
+    "colors": true,
+    "geometry": true,
+    "placement": true,
+    "visible_only": true,
+    "editable_or_published": true,
+    "pass": true,
+    "rgb0": [
+      0.8,
+      0.035,
+      0.035
+    ],
+    "rgb1": [
+      0.035,
+      0.12,
+      0.8
+    ],
+    "five_rays": [
+      -0.11,
+      null,
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "sha256": "d34371c22d41b86a2029aacc6ac6de46b7b653f9c3fc1e1c7bdc151a194fb2c8"
+  },
+  {
+    "group": "B",
+    "format": "glb",
+    "input_unchanged": true,
+    "colors": true,
+    "geometry": true,
+    "placement": true,
+    "visible_only": true,
+    "editable_or_published": true,
+    "pass": true,
+    "rgb0": [
+      0.8,
+      0.035,
+      0.035
+    ],
+    "rgb1": [
+      0.035,
+      0.12,
+      0.8
+    ],
+    "five_rays": [
+      -0.11,
+      null,
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "sha256": "9685c03f1bf9060bfd7aeeee839224269f6a6969c571cc3d66e220ee684f9ca1"
+  }
+]

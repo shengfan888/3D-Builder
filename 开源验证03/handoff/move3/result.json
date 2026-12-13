@@ -1,0 +1,70 @@
+{
+  "cwdasset": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "cwd\u8d44\u4ea7": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "cwd\u5f00\u6e90\u9a8c\u8bc103": {
+    "exit": 1,
+    "result": "Traceback (most recent call last):\r\n  File \".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\relocate.py\", line 9, in <module>\r\n    st=Usd.Stage.CreateNew('t.usda');st.DefinePrim('/Root');st.GetRootLayer().Save()\r\nRuntimeError: No mapping for the Unicode character exists in the target multi-byte code page.\r\n",
+    "wrote": false
+  },
+  "cwd\u8d44\u4ea7\u526f\u672c": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "chdirasset": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "chdir\u8d44\u4ea7": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "chdir\u5f00\u6e90\u9a8c\u8bc103": {
+    "exit": 1,
+    "result": "Traceback (most recent call last):\r\n  File \".\\\u5f00\u6e90\u9a8c\u8bc103\\handoff\\relocate.py\", line 9, in <module>\r\n    st=Usd.Stage.CreateNew('t.usda');st.DefinePrim('/Root');st.GetRootLayer().Save()\r\nRuntimeError: No mapping for the Unicode character exists in the target multi-byte code page.\r\n",
+    "wrote": false
+  },
+  "chdir\u8d44\u4ea7\u526f\u672c": {
+    "exit": 0,
+    "result": "(0, 26, 11)\r\n",
+    "wrote": true
+  },
+  "connected": {
+    "flat.usda": {
+      "authored": "<USER_HOME>/AppData/Local/Temp/usd-stage-yatjdoel/author/red.png",
+      "exists": true,
+      "in_bundle": false,
+      "sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+    },
+    "rel.usda": {
+      "authored": "./red.png",
+      "exists": true,
+      "in_bundle": true,
+      "sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+    }
+  },
+  "isolated": {
+    "flat.usda": {
+      "authored": "<USER_HOME>/AppData/Local/Temp/usd-stage-yatjdoel/author/red.png",
+      "exists": false,
+      "in_bundle": false,
+      "sha": null
+    },
+    "rel.usda": {
+      "authored": "./red.png",
+      "exists": true,
+      "in_bundle": true,
+      "sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2"
+    }
+  }
+}

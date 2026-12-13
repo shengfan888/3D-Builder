@@ -1,0 +1,42 @@
+[
+  {
+    "name": "external_replace",
+    "mode": "external",
+    "condition": "replace",
+    "source_sha": "de0770d8dd1323d788aec6ae3db13338ba3c29ad33255baea6ecd39011f22b2f",
+    "path": "//surface.png",
+    "packed": false,
+    "content_sha": "52c25dc4099a07990037a30db16b354807ce97c2a709d55e2a170e42189c2e29",
+    "closure": "52fba6ea29521496a4e049e4cd37757174b43ff017033e8d67af5d97cd5d5030",
+    "texel": [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "b46cd8713d084b1dabcf153c98f71d2cdb15ad48e5ea5bba5bf06e875b2d67cf"
+  },
+  {
+    "name": "packed_replace",
+    "mode": "packed",
+    "condition": "replace",
+    "source_sha": "b9b4ea8ec87e8a4f03853dfe84b7dfcc0ecc5ad1c5b54509eb75811d4bf16bf6",
+    "path": "//surface.png",
+    "packed": true,
+    "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+    "closure": "2b57f946824195d81c166ce098afa950ec1d478378cb69e3e76fe4a5a54a4c72",
+    "texel": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reply": [
+      "FINISHED"
+    ],
+    "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62"
+  }
+]

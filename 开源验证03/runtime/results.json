@@ -1,0 +1,1474 @@
+{
+  "mode": "base",
+  "node": "v24.21.0",
+  "browser": "159.0.8154.58",
+  "files": {
+    "ab.glb": {
+      "bytes": 212916,
+      "sha256": "5eb5183e6339a76d6a9ab4bd556bf1d0d00767b01f12e555599100a2ed29f5b0"
+    },
+    "ab.json": {
+      "bytes": 423,
+      "sha256": "edd0c52d5630fe53350709d68e0f3a3bf98e9b2e105b1d21654130145d4c76ef"
+    },
+    "ba.glb": {
+      "bytes": 212916,
+      "sha256": "42245cd22603704935b669d687a4101260c8cd3e5b53cead77b4884ee75b7696"
+    },
+    "ba.json": {
+      "bytes": 423,
+      "sha256": "d8d5016c146bdd5d8f102ee9bb61a91a79dab2c118383bbb9cd713015bd5213a"
+    },
+    "compressed.glb": {
+      "bytes": 15668,
+      "sha256": "e834de02d60416389a7b9c24baecacec0719d8e828a785ba05b115ed87fc6004"
+    },
+    "dup.glb": {
+      "bytes": 212916,
+      "sha256": "de193ec5bb27d919f10a4e09667f7a988b79e490c32536b2ce9661460abc4998"
+    },
+    "dup.json": {
+      "bytes": 423,
+      "sha256": "2227bd54481fe506e6252126770970d8463b4b7246ae390f67cb249d68b5fcdd"
+    },
+    "instanced.glb": {
+      "bytes": 38708,
+      "sha256": "888702230424960c3d985021ea21fdd68bd5a854052e0c0c60eeb574c417dfb5"
+    },
+    "offset.glb": {
+      "bytes": 212668,
+      "sha256": "d7e954192b05ac231bd3a4d1351009d30fa30aacf01d680a4984d065b1e80153"
+    },
+    "protected.glb": {
+      "bytes": 38724,
+      "sha256": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe"
+    },
+    "prune.glb": {
+      "bytes": 212508,
+      "sha256": "88dcd00e11366ef5870cdf5ab08bb409309a2afbf0a469d051e0c117f02ee570"
+    },
+    "release.json": {
+      "bytes": 532,
+      "sha256": "3b5f480b786cbb4c23e4d9baddd43887be1ae72fc6bd17b9d459cdfac90019b8"
+    },
+    "source.glb": {
+      "bytes": 212664,
+      "sha256": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b"
+    }
+  },
+  "versions": {
+    "three": "0.187.0",
+    "meshoptimizer": "1.3.0",
+    "playwright-core": "1.66.0",
+    "babylonjs": "9.39.0",
+    "babylonjs-loaders": "9.39.0"
+  },
+  "tests": [
+    {
+      "case": "reference",
+      "requested": "source",
+      "asset": "source",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": null,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": null,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": null,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 6,
+      "error3D": [
+        5.551115123125783e-17,
+        5.551115123125783e-17
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0,
+        0
+      ],
+      "clickXY": [
+        [
+          265,
+          261
+        ],
+        [
+          529,
+          261
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": true
+    },
+    {
+      "case": "compressed_direct",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": null,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": null,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": null,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 6,
+      "error3D": [
+        2.174999990832409e-8,
+        2.175000004495576e-8
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000013358350656744733,
+        0.000002526585149098537
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": true
+    },
+    {
+      "case": "compressed_batch",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": 0,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 1,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 0,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        2.5861277994520254e-8,
+        2.2786035370125103e-8
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000019243124949592853,
+        0.0000026800547714871692
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": true
+    },
+    {
+      "case": "reversed_fixed_slot",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-B",
+          "slot": 1,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 0,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 1,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        2.5861277994520254e-8,
+        2.2786035370125103e-8
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000019243124949592853,
+        0.0000026800547714871692
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": false,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": false
+    },
+    {
+      "case": "reversed_bound_slot",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 0,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        2.5861277994520254e-8,
+        2.2786035370125103e-8
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000019243124949592853,
+        0.0000026800547714871692
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": true
+    },
+    {
+      "case": "multiplied",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              59,
+              63,
+              43
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 0,
+          "rgb": [
+            [
+              59,
+              63,
+              43
+            ],
+            [
+              9,
+              99,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              9,
+              99,
+              197
+            ]
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        2.5861277994520254e-8,
+        2.2786035370125103e-8
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000019243124949592853,
+        0.0000026800547714871692
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": false,
+      "isolation": true,
+      "ok": false
+    },
+    {
+      "case": "stale",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 0,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        0.7116572625956631,
+        0.5238368594988171
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        78.81599085336288,
+        31.422791387000764
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": false,
+      "exact": true,
+      "isolation": true,
+      "ok": false
+    },
+    {
+      "case": "stale_bounds",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": null,
+          "slot": null,
+          "rgb": [
+            [
+              32,
+              32,
+              48
+            ],
+            [
+              32,
+              32,
+              48
+            ]
+          ]
+        },
+        {
+          "id": null,
+          "slot": null,
+          "rgb": [
+            [
+              32,
+              32,
+              48
+            ],
+            [
+              32,
+              32,
+              48
+            ]
+          ]
+        },
+        {
+          "id": null,
+          "slot": null,
+          "rgb": [
+            [
+              32,
+              32,
+              48
+            ],
+            [
+              32,
+              32,
+              48
+            ]
+          ]
+        }
+      ],
+      "bounds": [
+        {
+          "before": [
+            -0.000011056632502004504,
+            -2.346496330574155e-8,
+            -0.000012238997442182153
+          ],
+          "after": [
+            -0.000011056632502004504,
+            -2.346496330574155e-8,
+            -0.000012238997442182153
+          ]
+        },
+        {
+          "before": [
+            0.5499889850907493,
+            -2.346496330574155e-8,
+            0.47998776517488295
+          ],
+          "after": [
+            0.5499889850907493,
+            -2.346496330574155e-8,
+            0.47998776517488295
+          ]
+        },
+        {
+          "before": [
+            -0.000011056632502004504,
+            -2.346496330574155e-8,
+            0.35998777530767256
+          ],
+          "after": [
+            -0.000011056632502004504,
+            -2.346496330574155e-8,
+            0.35998777530767256
+          ]
+        }
+      ],
+      "calls": 0,
+      "error3D": [
+        2.9725607579741127e-8,
+        2.1713809551275525e-7
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000031097276731982696,
+        0.00002599790977691592
+      ],
+      "clickXY": [
+        [
+          265,
+          261
+        ],
+        [
+          529,
+          261
+        ]
+      ],
+      "initial": [
+        [
+          32,
+          32,
+          48
+        ],
+        [
+          32,
+          32,
+          48
+        ]
+      ],
+      "identity": false,
+      "hotspots": true,
+      "exact": false,
+      "isolation": false,
+      "ok": false
+    },
+    {
+      "case": "fresh_bounds",
+      "requested": "compressed",
+      "asset": "compressed",
+      "decoderError": null,
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": 0,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 1,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 0,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "bounds": [
+        {
+          "before": [
+            -0.000011056632502004504,
+            -2.346496330574155e-8,
+            -0.000012238997442182153
+          ],
+          "after": [
+            11.999988824158208,
+            -2.346496330574155e-8,
+            -0.000012238997442182153
+          ]
+        },
+        {
+          "before": [
+            0.5499889850907493,
+            -2.346496330574155e-8,
+            0.47998776517488295
+          ],
+          "after": [
+            12.549989014893072,
+            -2.346496330574155e-8,
+            0.47998776517488295
+          ]
+        },
+        {
+          "before": [
+            -0.000011056632502004504,
+            -2.346496330574155e-8,
+            0.35998777530767256
+          ],
+          "after": [
+            11.999988824158208,
+            -2.346496330574155e-8,
+            0.35998777530767256
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        2.9725607579741127e-8,
+        2.1713809551275525e-7
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000031097276731982696,
+        0.00002599790977691592
+      ],
+      "clickXY": [
+        [
+          265,
+          261
+        ],
+        [
+          529,
+          261
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": true
+    },
+    {
+      "case": "no_decoder_fallback",
+      "requested": "compressed",
+      "asset": "protected",
+      "decoderError": "THREE.GLTFLoader: setMeshoptDecoder must be called before loading compressed files",
+      "blocked": null,
+      "steps": [
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              63,
+              209,
+              197
+            ]
+          ]
+        },
+        {
+          "id": "door-B",
+          "slot": 0,
+          "rgb": [
+            [
+              242,
+              79,
+              59
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        },
+        {
+          "id": "door-A",
+          "slot": 1,
+          "rgb": [
+            [
+              63,
+              209,
+              197
+            ],
+            [
+              67,
+              122,
+              255
+            ]
+          ]
+        }
+      ],
+      "calls": 3,
+      "error3D": [
+        2.5861277994520254e-8,
+        2.2786035370125103e-8
+      ],
+      "canvasCSS": [
+        720,
+        480
+      ],
+      "errorPx": [
+        0.0000019243124949592853,
+        0.0000026800547714871692
+      ],
+      "clickXY": [
+        [
+          341.4416120138609,
+          241.8
+        ],
+        [
+          553.8747248818885,
+          241.8
+        ]
+      ],
+      "initial": [
+        [
+          63,
+          209,
+          197
+        ],
+        [
+          63,
+          209,
+          197
+        ]
+      ],
+      "identity": true,
+      "hotspots": true,
+      "exact": true,
+      "isolation": true,
+      "ok": true
+    },
+    {
+      "case": "no_graph",
+      "requested": "instanced",
+      "asset": "instanced",
+      "decoderError": null,
+      "blocked": "NO_SOURCE_GRAPH",
+      "steps": []
+    },
+    {
+      "case": "offset",
+      "requested": "offset",
+      "asset": "offset",
+      "decoderError": null,
+      "blocked": "OFFSET_HOTSPOT",
+      "steps": []
+    },
+    {
+      "case": "pruned",
+      "requested": "prune",
+      "asset": "prune",
+      "decoderError": null,
+      "blocked": "MISSING_ANCHOR_OR_PART",
+      "steps": []
+    }
+  ],
+  "cross": [
+    {
+      "engine": "Three",
+      "version": "187",
+      "file": "ab",
+      "hits": [
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 0,
+          "attribute": 101,
+          "available": [
+            "position",
+            "normal",
+            "_ID"
+          ],
+          "point": [
+            -1.1,
+            0,
+            0.45000001788139343
+          ]
+        },
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 1,
+          "attribute": 202,
+          "available": [
+            "position",
+            "normal",
+            "_ID"
+          ],
+          "point": [
+            1.1,
+            0,
+            0.45000001788139343
+          ]
+        }
+      ],
+      "native": true,
+      "mapped": true,
+      "mappedIds": [
+        "door-A",
+        "door-B"
+      ],
+      "rejected": null,
+      "wrongVersion": "wrong-digest",
+      "alteredTable": {
+        "rejected": "attribute-conflict"
+      },
+      "pairedGuard": "pair-digest"
+    },
+    {
+      "engine": "Babylon",
+      "version": "9.39.0",
+      "file": "ab",
+      "hits": [
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 0,
+          "attribute": null,
+          "available": [
+            "position",
+            "normal",
+            "world0",
+            "world1",
+            "world2",
+            "world3"
+          ],
+          "point": [
+            -1.1,
+            0,
+            0.45000001788139343
+          ]
+        },
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 1,
+          "attribute": null,
+          "available": [
+            "position",
+            "normal",
+            "world0",
+            "world1",
+            "world2",
+            "world3"
+          ],
+          "point": [
+            1.1,
+            0,
+            0.45000001788139343
+          ]
+        }
+      ],
+      "native": false,
+      "mapped": true,
+      "mappedIds": [
+        "door-A",
+        "door-B"
+      ],
+      "rejected": null,
+      "wrongVersion": "wrong-digest",
+      "alteredTable": {
+        "rejected": null,
+        "parts": [
+          "door-B",
+          "door-A"
+        ]
+      },
+      "pairedGuard": "pair-digest"
+    },
+    {
+      "engine": "Three",
+      "version": "187",
+      "file": "ba",
+      "hits": [
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 1,
+          "attribute": 101,
+          "available": [
+            "position",
+            "normal",
+            "_ID"
+          ],
+          "point": [
+            -1.1,
+            0,
+            0.45000001788139343
+          ]
+        },
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 0,
+          "attribute": 202,
+          "available": [
+            "position",
+            "normal",
+            "_ID"
+          ],
+          "point": [
+            1.1,
+            0,
+            0.45000001788139343
+          ]
+        }
+      ],
+      "native": true,
+      "mapped": true,
+      "mappedIds": [
+        "door-A",
+        "door-B"
+      ],
+      "rejected": null,
+      "wrongVersion": "wrong-digest",
+      "alteredTable": {
+        "rejected": "attribute-conflict"
+      },
+      "pairedGuard": "pair-digest"
+    },
+    {
+      "engine": "Babylon",
+      "version": "9.39.0",
+      "file": "ba",
+      "hits": [
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 1,
+          "attribute": null,
+          "available": [
+            "position",
+            "normal",
+            "world0",
+            "world1",
+            "world2",
+            "world3"
+          ],
+          "point": [
+            -1.1,
+            0,
+            0.45000001788139343
+          ]
+        },
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 0,
+          "attribute": null,
+          "available": [
+            "position",
+            "normal",
+            "world0",
+            "world1",
+            "world2",
+            "world3"
+          ],
+          "point": [
+            1.1,
+            0,
+            0.45000001788139343
+          ]
+        }
+      ],
+      "native": false,
+      "mapped": true,
+      "mappedIds": [
+        "door-A",
+        "door-B"
+      ],
+      "rejected": null,
+      "wrongVersion": "wrong-digest",
+      "alteredTable": {
+        "rejected": null,
+        "parts": [
+          "door-B",
+          "door-A"
+        ]
+      },
+      "pairedGuard": "pair-digest"
+    },
+    {
+      "engine": "Three",
+      "version": "187",
+      "file": "dup",
+      "hits": [
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 0,
+          "attribute": 101,
+          "available": [
+            "position",
+            "normal",
+            "_ID"
+          ],
+          "point": [
+            -1.1,
+            0,
+            0.45000001788139343
+          ]
+        },
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 1,
+          "attribute": 101,
+          "available": [
+            "position",
+            "normal",
+            "_ID"
+          ],
+          "point": [
+            1.1,
+            0,
+            0.45000001788139343
+          ]
+        }
+      ],
+      "native": false,
+      "mapped": false,
+      "mappedIds": null,
+      "rejected": "invalid-keys",
+      "wrongVersion": "wrong-digest",
+      "alteredTable": {
+        "rejected": "invalid-keys"
+      },
+      "pairedGuard": "invalid-keys"
+    },
+    {
+      "engine": "Babylon",
+      "version": "9.39.0",
+      "file": "dup",
+      "hits": [
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 0,
+          "attribute": null,
+          "available": [
+            "position",
+            "normal",
+            "world0",
+            "world1",
+            "world2",
+            "world3"
+          ],
+          "point": [
+            -1.1,
+            0,
+            0.45000001788139343
+          ]
+        },
+        {
+          "group": "group_1",
+          "count": 2,
+          "slot": 1,
+          "attribute": null,
+          "available": [
+            "position",
+            "normal",
+            "world0",
+            "world1",
+            "world2",
+            "world3"
+          ],
+          "point": [
+            1.1,
+            0,
+            0.45000001788139343
+          ]
+        }
+      ],
+      "native": false,
+      "mapped": false,
+      "mappedIds": null,
+      "rejected": "invalid-keys",
+      "wrongVersion": "wrong-digest",
+      "alteredTable": {
+        "rejected": "invalid-keys"
+      },
+      "pairedGuard": "invalid-keys"
+    }
+  ],
+  "errors": [],
+  "unhandled": [],
+  "platform": {
+    "three": "187",
+    "context": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "dpr": 2,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+  }
+}

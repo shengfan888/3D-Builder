@@ -1,0 +1,5 @@
+﻿object,mask_diff_from_solid,front_mm,truth_count,recovered_count,extra,lost,mask_disagreement
+完整,0,0,262144,262144,0,0,0
+盲槽,0,16,258048,262144,4096,0,0
+通孔,256,无交点,245760,245760,0,0,0
+完整但顶图误删一格,1,0,262144,262080,0,64,0

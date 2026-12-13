@@ -1,0 +1,32 @@
+[
+  {
+    "name": "glass_node",
+    "status": [
+      "FINISHED"
+    ],
+    "transmission": 0,
+    "ior": "not_written",
+    "alpha": 1,
+    "mode": "OPAQUE"
+  },
+  {
+    "name": "principled_transmission",
+    "status": [
+      "FINISHED"
+    ],
+    "transmission": 1,
+    "ior": 1.4600000381469727,
+    "alpha": 1,
+    "mode": "OPAQUE"
+  },
+  {
+    "name": "alpha_only",
+    "status": [
+      "FINISHED"
+    ],
+    "transmission": 0,
+    "ior": "not_written",
+    "alpha": 0.30000001192092896,
+    "mode": "BLEND"
+  }
+]

@@ -1,0 +1,267 @@
+[
+  {
+    "name": "source",
+    "from": null,
+    "command": [],
+    "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+    "bytes": 212664,
+    "gzip": 24361,
+    "nodes": 10,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": []
+  },
+  {
+    "name": "offset",
+    "from": null,
+    "command": [],
+    "hash": "d7e954192b05ac231bd3a4d1351009d30fa30aacf01d680a4984d065b1e80153",
+    "bytes": 212668,
+    "gzip": 24365,
+    "nodes": 10,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": []
+  },
+  {
+    "name": "prune",
+    "from": "source",
+    "command": [
+      "prune",
+      {}
+    ],
+    "hash": "88dcd00e11366ef5870cdf5ab08bb409309a2afbf0a469d051e0c117f02ee570",
+    "bytes": 212508,
+    "gzip": 24332,
+    "nodes": 8,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": []
+  },
+  {
+    "name": "leaves",
+    "from": "source",
+    "command": [
+      "prune",
+      {
+        "keepLeaves": true
+      }
+    ],
+    "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+    "bytes": 212664,
+    "gzip": 24361,
+    "nodes": 10,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": []
+  },
+  {
+    "name": "extras",
+    "from": "source",
+    "command": [
+      "prune",
+      {
+        "keepExtras": true
+      }
+    ],
+    "hash": "7fd6cdb912254db8db726fbb698b0af992d123653380b18a8d42c574798bda3b",
+    "bytes": 212664,
+    "gzip": 24361,
+    "nodes": 10,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": []
+  },
+  {
+    "name": "pack",
+    "from": "source",
+    "command": [],
+    "hash": "e05712b1c5bd5ec9484520814aace204f562b69784e516a408163d6dda36f599",
+    "bytes": 38440,
+    "gzip": 12786,
+    "nodes": 14,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "names",
+    "from": "source",
+    "command": [
+      "-kn"
+    ],
+    "hash": "dade4e7dfeaf6bab5d642bde5b87e5be57c7270accd6b56ca44ccf4ec03f7bcb",
+    "bytes": 38552,
+    "gzip": 12811,
+    "nodes": 16,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "metadata",
+    "from": "source",
+    "command": [
+      "-ke"
+    ],
+    "hash": "2cccd540501dfa7f96ec32059bd975fc0ee494e71e49f1c1e8c568d1cfc50f5b",
+    "bytes": 38548,
+    "gzip": 12829,
+    "nodes": 14,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "protected",
+    "from": "source",
+    "command": [
+      "-kn",
+      "-ke",
+      "-km"
+    ],
+    "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+    "bytes": 38724,
+    "gzip": 12874,
+    "nodes": 16,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "prune_pack",
+    "from": "prune",
+    "command": [
+      "-kn",
+      "-ke",
+      "-km"
+    ],
+    "hash": "2cccd540501dfa7f96ec32059bd975fc0ee494e71e49f1c1e8c568d1cfc50f5b",
+    "bytes": 38548,
+    "gzip": 12829,
+    "nodes": 14,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "leaves_pack",
+    "from": "leaves",
+    "command": [
+      "-kn",
+      "-ke",
+      "-km"
+    ],
+    "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+    "bytes": 38724,
+    "gzip": 12874,
+    "nodes": 16,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "compressed",
+    "from": "source",
+    "command": [
+      "-kn",
+      "-ke",
+      "-km",
+      "-cc"
+    ],
+    "hash": "e834de02d60416389a7b9c24baecacec0719d8e828a785ba05b115ed87fc6004",
+    "bytes": 15668,
+    "gzip": 7165,
+    "nodes": 16,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [
+      "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+    ],
+    "required": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  {
+    "name": "instanced",
+    "from": "source",
+    "command": [
+      "-mi",
+      "-ke"
+    ],
+    "hash": "888702230424960c3d985021ea21fdd68bd5a854052e0c0c60eeb574c417dfb5",
+    "bytes": 38708,
+    "gzip": 12839,
+    "nodes": 3,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [
+      "Cannot validate an extension as it is not supported by the validator: 'EXT_mesh_gpu_instancing'."
+    ],
+    "required": [
+      "KHR_mesh_quantization",
+      "EXT_mesh_gpu_instancing"
+    ]
+  },
+  {
+    "name": "instanced_safe",
+    "from": "source",
+    "command": [
+      "-kn",
+      "-ke",
+      "-km",
+      "-mi"
+    ],
+    "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+    "bytes": 38724,
+    "gzip": 12874,
+    "nodes": 16,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  },
+  {
+    "name": "merged",
+    "from": "source",
+    "command": [
+      "-mm"
+    ],
+    "hash": "a8d4005f1715f49b174f3d8fb99045e1bfd9a7039b5991afe964c4cdce8490ea",
+    "bytes": 72380,
+    "gzip": 22214,
+    "nodes": 1,
+    "errors": 0,
+    "warnings": 0,
+    "unsupported": [],
+    "required": [
+      "KHR_mesh_quantization"
+    ]
+  }
+]

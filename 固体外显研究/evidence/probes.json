@@ -1,0 +1,95 @@
+{
+ "bounds": [
+  {
+   "delta_mm": 0.8,
+   "bound_mm": 0.1,
+   "threshold_mm": 1,
+   "verdict": "通过"
+  },
+  {
+   "delta_mm": 0.8,
+   "bound_mm": 0.3,
+   "threshold_mm": 1,
+   "verdict": "未定"
+  },
+  {
+   "delta_mm": 1.1,
+   "bound_mm": 0.3,
+   "threshold_mm": 1,
+   "verdict": "未定"
+  },
+  {
+   "delta_mm": 1.4,
+   "bound_mm": 0.3,
+   "threshold_mm": 1,
+   "verdict": "未通过"
+  },
+  {
+   "delta_mm": -1.4,
+   "bound_mm": 0.3,
+   "threshold_mm": 1,
+   "verdict": "未通过"
+  }
+ ],
+ "color_swap": {
+  "same_histogram": true,
+  "wrong_binding": [
+   "L",
+   "R"
+  ]
+ },
+ "prior": {
+  "file": "web/visibility/results.csv",
+  "sha256": "6c6e5ea5ba87f4b921dbceb7cbfc991f92bb39a31ff677dc833989b646271b2e",
+  "pairs": [
+   {
+    "ref": "reference",
+    "candidate": "omit_fine",
+    "width": "128",
+    "tilt": "0",
+    "full_any": "0",
+    "full_over8": "0"
+   },
+   {
+    "ref": "reference",
+    "candidate": "omit_fine",
+    "width": "128",
+    "tilt": "38",
+    "full_any": "0",
+    "full_over8": "0"
+   },
+   {
+    "ref": "reference",
+    "candidate": "omit_fine",
+    "width": "512",
+    "tilt": "0",
+    "full_any": "0",
+    "full_over8": "0"
+   },
+   {
+    "ref": "reference",
+    "candidate": "omit_fine",
+    "width": "512",
+    "tilt": "38",
+    "full_any": "615",
+    "full_over8": "615"
+   },
+   {
+    "ref": "reference",
+    "candidate": "omit_fine",
+    "width": "1024",
+    "tilt": "0",
+    "full_any": "0",
+    "full_over8": "0"
+   },
+   {
+    "ref": "reference",
+    "candidate": "omit_fine",
+    "width": "1024",
+    "tilt": "38",
+    "full_any": "1230",
+    "full_over8": "1230"
+   }
+  ]
+ }
+}

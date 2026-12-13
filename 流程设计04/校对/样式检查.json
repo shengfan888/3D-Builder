@@ -1,0 +1,25 @@
+{
+  "files": 1,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [
+        "工作流程设计.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "工作流程设计.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

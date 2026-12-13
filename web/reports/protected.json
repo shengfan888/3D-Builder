@@ -1,0 +1,100 @@
+{
+  "name": "protected",
+  "from": "source",
+  "command": [
+    "-kn",
+    "-ke",
+    "-km"
+  ],
+  "file": "assets/protected.glb",
+  "hash": "1d7ab08f708c1f22d3ffa9dbf5b18b0e5c639e36256a38f5a51477737265b6fe",
+  "bytes": 38724,
+  "gzip": 12874,
+  "nodes": 16,
+  "meshes": 3,
+  "required": [
+    "KHR_mesh_quantization"
+  ],
+  "names": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Unit_A",
+    "Shell_A",
+    "Door_A",
+    "Pull_A",
+    "Hotspot_A",
+    "Unit_B",
+    "Shell_B",
+    "Door_B",
+    "Pull_B",
+    "Hotspot_B"
+  ],
+  "extras": [
+    {
+      "unitId": "A"
+    },
+    {
+      "partId": "door-A"
+    },
+    {
+      "hotspotId": "pick-A"
+    },
+    {
+      "unitId": "B"
+    },
+    {
+      "partId": "door-B"
+    },
+    {
+      "hotspotId": "pick-B"
+    }
+  ],
+  "validator": {
+    "uri": "assets/protected.glb",
+    "mimeType": "model/gltf-binary",
+    "validatorVersion": "2.0.0-dev.3.10",
+    "validatedAt": "2026-12-12T02:07:22.765Z",
+    "issues": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "messages": [],
+      "truncated": false
+    },
+    "info": {
+      "version": "2.0",
+      "generator": "gltfpack 1.3",
+      "extensionsUsed": [
+        "KHR_mesh_quantization"
+      ],
+      "extensionsRequired": [
+        "KHR_mesh_quantization"
+      ],
+      "resources": [
+        {
+          "pointer": "/buffers/0",
+          "mimeType": "application/gltf-buffer",
+          "storage": "glb",
+          "byteLength": 35064
+        }
+      ],
+      "animationCount": 0,
+      "materialCount": 3,
+      "hasMorphTargets": false,
+      "hasSkins": false,
+      "hasTextures": false,
+      "hasDefaultScene": true,
+      "drawCallCount": 3,
+      "totalVertexCount": 1464,
+      "totalTriangleCount": 2916,
+      "maxUVs": 0,
+      "maxInfluences": 0,
+      "maxAttributes": 2
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "steps": 5,
+  "tables": [
+    {
+      "file": "blenderlab/out/export_jobs.csv",
+      "expected": 8,
+      "reference": 8,
+      "replay": 8,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/roundtrip.csv",
+      "expected": 8,
+      "reference": 8,
+      "replay": 8,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/controls.csv",
+      "expected": 7,
+      "reference": 7,
+      "replay": 7,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/geometry_cross.csv",
+      "expected": 102,
+      "reference": 102,
+      "replay": 102,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/blender_decimation.csv",
+      "expected": 14,
+      "reference": 14,
+      "replay": 14,
+      "same": true
+    },
+    {
+      "file": "cad/out/cad.csv",
+      "expected": 27,
+      "reference": 27,
+      "replay": 27,
+      "same": true
+    },
+    {
+      "file": "cad/out/cache_repeat.csv",
+      "expected": 4,
+      "reference": 4,
+      "replay": 4,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/materials/patterns.csv",
+      "expected": 3,
+      "reference": 3,
+      "replay": 3,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/materials/transparency.csv",
+      "expected": 3,
+      "reference": 3,
+      "replay": 3,
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/before_save.json",
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/reopened.json",
+      "same": true
+    },
+    {
+      "file": "blenderlab/out/materials/samples.json",
+      "same": true
+    },
+    {
+      "file": "cad/out/source.json",
+      "same": true
+    }
+  ],
+  "glbs": 45,
+  "same_glbs": 41,
+  "seconds": 15.959,
+  "finished_utc": "2026-12-12T02:18:00.032095+00:00",
+  "byte_identical": false,
+  "reordered_glbs": 4,
+  "pass": true
+}

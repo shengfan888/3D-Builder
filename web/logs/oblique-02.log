@@ -1,0 +1,54 @@
+warning [.WebGL-0x5af4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '159.0.8154.58',
+  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+warning [.WebGL-0x5af4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x5af4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x5af4003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+../blenderlab/out/applied.glb 4c7efe75d2e883212cb4c8a10e99dbd3209e836b1861faeb1b3af8101e8364cb {
+  camera: [ 1.35, 2.85, 4.25 ],
+  light: [ 2, 4, 5 ],
+  intensity: 2,
+  shadow: false
+} {
+  camera: [ 1.35, 2.85, 4.25 ],
+  light: [ 1.6, 4.8, 2.5 ],
+  intensity: 3.2,
+  shadow: true
+}
+warning [.WebGL-0x6afc003d6e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '159.0.8154.58',
+  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+warning [.WebGL-0x6afc003d6e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x6afc003d6e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x6afc003d6e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+../blenderlab/out/full.glb 1a10ea395b28bc8961ea5a3bff545b001ecdcc3c795dfe25ae7ed397fe44d89e {
+  camera: [ 1.35, 2.85, 4.25 ],
+  light: [ 2, 4, 5 ],
+  intensity: 2,
+  shadow: false
+} {
+  camera: [ 1.35, 2.85, 4.25 ],
+  light: [ 1.6, 4.8, 2.5 ],
+  intensity: 3.2,
+  shadow: true
+}

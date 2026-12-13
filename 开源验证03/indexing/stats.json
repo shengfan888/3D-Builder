@@ -1,0 +1,96 @@
+{
+  "total": 92,
+  "counts": {
+    "实跑": 63,
+    "文档": 17,
+    "源码": 12
+  },
+  "unique_urls": 85,
+  "unique_direct": 39,
+  "old": 74,
+  "intersection": [
+    "academysoftwarefoundation/materialx",
+    "academysoftwarefoundation/opencolorio",
+    "babylonjs/babylon.js",
+    "cadquery/cadquery",
+    "colmap/colmap",
+    "donmccurdy/gltf-transform",
+    "facebookresearch/map-anything",
+    "facebookresearch/sam2",
+    "facebookresearch/vggt",
+    "ifbars/blender-agent-studio",
+    "isl-org/open3d",
+    "jpcy/xatlas",
+    "mikedh/trimesh",
+    "qwenlm/blenderworld",
+    "zeux/meshoptimizer"
+  ],
+  "delta": [
+    "aaddrick/scripting-blender-scenes",
+    "agentskills/agentskills",
+    "alicevision/alicevision",
+    "blender/blender",
+    "bytedance-seed/depth-anything-3",
+    "cdcseacave/openmvs",
+    "cvg/lightglue",
+    "dcc-mcp/dcc-mcp-blender",
+    "elalish/manifold",
+    "khronosgroup/gltf",
+    "khronosgroup/gltf-blender-io",
+    "kovacsv/occt-import-js",
+    "libigl/libigl",
+    "libigl/libigl-python-bindings",
+    "microsoft/playwright",
+    "mmikk/mikktspace",
+    "modelcontextprotocol/python-sdk",
+    "mrdoob/three.js",
+    "mworchel/xatlas-python",
+    "open-cascade-sas/occt",
+    "opencv/opencv",
+    "snakemake/snakemake",
+    "spotify/luigi",
+    "treeverse/dvc.org"
+  ],
+  "feature_refs": 80,
+  "by_group": {
+    "capture": {
+      "实跑": 5,
+      "文档": 5,
+      "源码": 6
+    },
+    "perception": {
+      "实跑": 4
+    },
+    "authoring": {
+      "实跑": 11,
+      "文档": 4,
+      "源码": 1
+    },
+    "transfer": {
+      "实跑": 2
+    },
+    "cad": {
+      "实跑": 5
+    },
+    "handoff": {
+      "实跑": 15,
+      "文档": 7
+    },
+    "receipts": {
+      "实跑": 2,
+      "源码": 2
+    },
+    "runtime": {
+      "实跑": 13,
+      "源码": 1,
+      "文档": 1
+    },
+    "shell": {
+      "实跑": 4
+    },
+    "picking": {
+      "实跑": 2,
+      "源码": 2
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "simulated_tolerance": {
+  "0.005": {
+   "self_hides_edit": true,
+   "card_sees_edit": true,
+   "same_chart_would_pass": true,
+   "nearby_blocks": true
+  },
+  "0.01": {
+   "self_hides_edit": true,
+   "card_sees_edit": true,
+   "same_chart_would_pass": true,
+   "nearby_blocks": true
+  },
+  "0.02": {
+   "self_hides_edit": true,
+   "card_sees_edit": true,
+   "same_chart_would_pass": true,
+   "nearby_blocks": true
+  }
+ },
+ "linear_control_min_error": 0.25229372,
+ "mask_check": {
+  "views/blend-glass-0.png": [
+   0,
+   2,
+   130
+  ],
+  "views/blend-noDepth-0.png": [
+   4,
+   2,
+   109
+  ],
+  "views/mask-glass-0.png": [
+   4,
+   2,
+   0
+  ],
+  "views/blend-glass-28.png": [
+   0,
+   2,
+   130
+  ],
+  "views/blend-noDepth-28.png": [
+   4,
+   2,
+   109
+  ],
+  "views/mask-glass-28.png": [
+   4,
+   2,
+   0
+  ]
+ }
+}

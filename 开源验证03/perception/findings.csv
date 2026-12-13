@@ -1,0 +1,5 @@
+id,node,tool,problem,method,check,limit,decision,evidence,url,license,refs,round
+V01,颜色基准,OpenCV 5.1.0 CCM,用被测物拟合颜色会消掉真实改色,在独立色卡上拟合校正矩阵并冻结后再读物体留出色块,改色物体对原色误差用独立卡为0.049388而自身拟合只剩0.001177,合成线性RGB受控色偏且差值不代表人眼阈值,只用独立标件拟合,实跑,https://github.com/opencv/opencv/blob/5.x/doc/tutorials/photo/ccm/color_correction_model.markdown,OpenCV 主体 Apache-2.0,G01 G06 G08 P11,1
+V02,颜色留出,OpenCV 5.1.0 CCM,同卡留出仍会共享错误照明,物旁放同参考颜色的独立标件同时检查同卡及物旁留出差,图卡独受色光时同卡差0.001649而物旁达0.064534,局部光照以通道缩放模拟未测相机光谱或高光,两处不一致时停用全局矩阵,实跑,https://github.com/opencv/opencv/blob/5.1.0/modules/photo/include/opencv2/photo/ccm.hpp,OpenCV 主体 Apache-2.0,A06 G06 G07 P15,2
+V03,独立复算,NumPy 2.5.5,同一校准模型可能混入算法误差,用满秩未饱和线性独立卡直接最小二乘解3乘3矩阵,正确图卡带相机偏色时独立解对真值误差八位小数为零而图卡独受色光仍错0.054115,未模拟非线性曲线裁切噪声或光谱,只作最简校验器并检查输入矩阵秩,实跑,https://numpy.org/doc/stable/reference/generated/numpy.linalg.lstsq.html,NumPy 主体 BSD-3-Clause,G01 P05 P11,2
+V04,通道与输出,OpenCV 5.1.0 correctImage,指定线性输出仍得到编码值,对同一RGB浮点输入扫setRGB和islinear并用矩阵及显式编码交叉检查,setRGB关闭时两种输出相对线性矩阵均偏0.252294而对编码矩阵只差约一亿分之一,结论限定5.1.0本机版本和指定RGB与恒等线性化,线性验收直接读取矩阵并明确转换顺序,实跑,https://github.com/opencv/opencv/blob/5.1.0/modules/photo/src/ccm/ccm.cpp#L270-L312,OpenCV 主体 Apache-2.0,G01 G08 P05 P09,3

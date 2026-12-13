@@ -1,0 +1,19 @@
+{
+  "id": "cup-77d1a65c1789464f",
+  "fixture": "cup-6fb34b9bb5994f86",
+  "glb": "d5d0096b3c8a2d9277b8170767ff9cc8907f439b52acbbad0940e86ae63f9c37",
+  "supplied": {
+    "status": "PASS"
+  },
+  "independent": {
+    "status": "FAIL",
+    "detail": {
+      "failed": [
+        "handle_open"
+      ],
+      "unknown": []
+    }
+  },
+  "frozen_rules_unchanged": true,
+  "admitted": false
+}

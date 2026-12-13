@@ -1,0 +1,20 @@
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip --disable-pip-version-check install --only-binary=:all: opencv-python-headless numpy --report logs/install.json
+Collecting opencv-python-headless
+  Downloading opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl.metadata (21 kB)
+Collecting numpy
+  Using cached numpy-2.5.5-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Downloading opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl (47.8 MB)
+   ---------------------------------------- 47.8/47.8 MB 12.6 MB/s  0:00:04
+Using cached numpy-2.5.5-cp313-cp313-win_amd64.whl (12.6 MB)
+Installing collected packages: numpy, opencv-python-headless
+
+Successfully installed numpy-2.5.5 opencv-python-headless-5.1.0.95
+.\.venv\Scripts\python.exe -m pip --disable-pip-version-check install --only-binary=:all: pycolmap --report logs/install-colmap.json
+Collecting pycolmap
+  Downloading pycolmap-4.2.1-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Requirement already satisfied: numpy in .\.venv\Lib\site-packages (from pycolmap) (2.5.5)
+Downloading pycolmap-4.2.1-cp313-cp313-win_amd64.whl (24.0 MB)
+   ---------------------------------------- 24.0/24.0 MB 8.4 MB/s  0:00:03
+Installing collected packages: pycolmap
+Successfully installed pycolmap-4.2.1

@@ -1,0 +1,26 @@
+3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)] 2.5.5 5.1.0 494a2b90d78110767643f4e63981eeb64d9ab2c0eb18b596d40a9cb8f295953a
+{'case': 'letterbox', 'views': 1, 'noise_px': 0.0, 'width_mm': np.float64(240.0), 'width_delta_pct': np.float64(0.0), 'front_rms_px': np.float64(2.842170943040401e-14), 'train_rms_px': np.float64(2.842170943040401e-14), 'hold45_px': np.float64(3.906190334738976e-14), 'hold115_px': np.float64(2.5945352296482636e-14), 'hold_rms_px': np.float64(3.315866100213801e-14)}
+{'case': 'stretch_frozen', 'views': 1, 'noise_px': 0.0, 'width_mm': 240.0, 'width_delta_pct': 0.0, 'front_rms_px': np.float64(23.134706818898866), 'train_rms_px': np.float64(23.134706818898866), 'hold45_px': np.float64(3.906190334738976e-14), 'hold115_px': np.float64(2.5945352296482636e-14), 'hold_rms_px': np.float64(3.315866100213801e-14)}
+{'case': 'stretch_free', 'views': 1, 'noise_px': 0.0, 'width_mm': np.float64(320.0001), 'width_delta_pct': np.float64(33.333375), 'front_rms_px': np.float64(2.8918383501185747e-05), 'train_rms_px': np.float64(2.8918383501185747e-05), 'hold45_px': np.float64(17.808291582536544), 'hold115_px': np.float64(11.701665060177023), 'hold_rms_px': np.float64(15.067584648330495)}
+{'case': 'repeat_front', 'views': 4, 'noise_px': 0.0, 'width_mm': np.float64(320.0001), 'width_delta_pct': np.float64(33.333375), 'front_rms_px': np.float64(2.8918383501185747e-05), 'train_rms_px': np.float64(2.8918383501185747e-05), 'hold45_px': np.float64(17.808291582536544), 'hold115_px': np.float64(11.701665060177023), 'hold_rms_px': np.float64(15.067584648330495)}
+{'case': 'stretch_fixed_K', 'views': 1, 'noise_px': 0.0, 'width_mm': np.float64(240.0), 'width_delta_pct': np.float64(0.0), 'front_rms_px': np.float64(0.0), 'train_rms_px': np.float64(0.0), 'hold45_px': np.float64(3.906190334738976e-14), 'hold115_px': np.float64(2.5945352296482636e-14), 'hold_rms_px': np.float64(3.315866100213801e-14)}
+{'case': 'wrong_plus_real', 'views': 2, 'noise_px': 0.0, 'width_mm': np.float64(301.26150000000007), 'width_delta_pct': np.float64(25.52562500000002), 'front_rms_px': np.float64(5.418871296574182), 'train_rms_px': np.float64(7.837517950643064), 'hold45_px': np.float64(13.561290000244298), 'hold115_px': np.float64(8.882421477661188), 'hold_rms_px': np.float64(11.463114711489691)}
+{'case': 'fixed_plus_real', 'views': 2, 'noise_px': 0.0, 'width_mm': np.float64(240.0), 'width_delta_pct': np.float64(0.0), 'front_rms_px': np.float64(0.0), 'train_rms_px': np.float64(2.958225308398898e-14), 'hold45_px': np.float64(3.906190334738976e-14), 'hold115_px': np.float64(2.5945352296482636e-14), 'hold_rms_px': np.float64(3.315866100213801e-14)}
+{'case': 'crop_wrong_center', 'views': 1, 'noise_px': 0.0, 'width_mm': np.float64(240.0), 'width_delta_pct': np.float64(0.0), 'front_rms_px': np.float64(49.17090377222873), 'train_rms_px': np.float64(49.17090377222873), 'hold45_px': np.float64(3.906190334738976e-14), 'hold115_px': np.float64(2.5945352296482636e-14), 'hold_rms_px': np.float64(3.315866100213801e-14)}
+{'case': 'crop_fixed_K', 'views': 1, 'noise_px': 0.0, 'width_mm': np.float64(240.0), 'width_delta_pct': np.float64(0.0), 'front_rms_px': np.float64(5.44234301148855e-14), 'train_rms_px': np.float64(5.44234301148855e-14), 'hold45_px': np.float64(3.906190334738976e-14), 'hold115_px': np.float64(2.5945352296482636e-14), 'hold_rms_px': np.float64(3.315866100213801e-14)}
+stretch_free {'width_delta_pct': [32.8841, 33.2536, 33.568], 'train_rms_px': [0.6563, 0.8171, 1.0216], 'hold_rms_px': [14.8588, 15.0305, 15.1767]}
+stretch_fixed_K {'width_delta_pct': [-0.3369, -0.0599, 0.176], 'train_rms_px': [0.6563, 0.8171, 1.0216], 'hold_rms_px': [0.0018, 0.0418, 0.1483]}
+wrong_plus_real {'width_delta_pct': [25.2246, 25.4923, 25.7745], 'train_rms_px': [7.6366, 7.8608, 7.9918], 'hold_rms_px': [11.3251, 11.4478, 11.5772]}
+fixed_plus_real {'width_delta_pct': [-0.271, -0.0481, 0.1961], 'train_rms_px': [0.6935, 0.8228, 0.929], 'hold_rms_px': [0.0081, 0.0408, 0.1193]}
+PASS
+
+Algorithm : SHA256
+Hash      : 34579325F729CC407F3A86102B66E65832D1B0E3CDEA869CE844F2D37482EC7E
+Path      : .\projection\cases.csv
+
+Algorithm : SHA256
+Hash      : F32D7B6515D7F564A33F05558BF8B92014F5F7260F13DB8F914A2B217448B929
+Path      : .\projection\noise.csv
+
+
+repeat numeric files SHA256 matched

@@ -1,0 +1,200 @@
+{
+  "utc": "2026-12-12T03:02:33.253925+00:00",
+  "framework": "4215a3173ab6ea6f39f68f8edbb1a4e9bf98de1e19ae0cac08f9d6a0f6d0a47d",
+  "pairs": [
+    {
+      "case": "温室苗盘每行都有两株苗但品种越过分区",
+      "ids": "E10 F07 G08",
+      "weak": [
+        [
+          2,
+          2
+        ],
+        [
+          "A",
+          "A",
+          "B",
+          "B"
+        ]
+      ],
+      "positive": [
+        [
+          "A",
+          "A"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "negative": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "resolved": true
+    },
+    {
+      "case": "多张邮票齿孔数量一样却有一处双距异常",
+      "ids": "H02 E03 D09",
+      "weak": [
+        5,
+        0,
+        16
+      ],
+      "positive": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "negative": [
+        4,
+        2,
+        8,
+        2
+      ],
+      "resolved": true
+    },
+    {
+      "case": "皮革包缝线上一小段浮在包外",
+      "ids": "F05 E02 P12",
+      "weak": 4,
+      "positive": 1,
+      "negative": 4,
+      "resolved": true
+    },
+    {
+      "case": "双排演出座位数量和排号相同但轮椅位发生互换",
+      "ids": "L09 F01 E10",
+      "weak": [
+        "A",
+        "B"
+      ],
+      "positive": {
+        "1": "A",
+        "2": "B"
+      },
+      "negative": {
+        "1": "B",
+        "2": "A"
+      },
+      "resolved": true
+    },
+    {
+      "case": "玩具列车走过一圈回到同站但中途车厢掉队",
+      "ids": "F01 N02 N11",
+      "weak": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "positive": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "negative": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "resolved": true
+    },
+    {
+      "case": "方珠手串的花色总数不变而环形相邻关系错",
+      "ids": "E03 H02 E10",
+      "weak": [
+        "A",
+        "A",
+        "A",
+        "B",
+        "B",
+        "B"
+      ],
+      "positive": [
+        "AB",
+        "AB",
+        "AB",
+        "BA",
+        "BA",
+        "BA"
+      ],
+      "negative": [
+        "AA",
+        "AB",
+        "AB",
+        "BA",
+        "BA",
+        "BB"
+      ],
+      "resolved": true
+    },
+    {
+      "case": "标签价目数字相同但小数点位移",
+      "ids": "L01 L06 L09",
+      "weak": "1250",
+      "positive": 12.5,
+      "negative": 125.0,
+      "resolved": true
+    },
+    {
+      "case": "同一地板木纹在旋转拼片上仍按世界方向铺设",
+      "ids": "H03 A04 H08",
+      "weak": [
+        0,
+        0,
+        90,
+        90
+      ],
+      "positive": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative": [
+        0,
+        90,
+        90,
+        0
+      ],
+      "resolved": true
+    },
+    {
+      "case": "纺织机样带首末行针数正确但交替穿越少了一次",
+      "ids": "D07 H07 E06",
+      "weak": [
+        "1",
+        "0",
+        3
+      ],
+      "positive": 0,
+      "negative": 2,
+      "resolved": true
+    },
+    {
+      "case": "橱柜显示温度和指示灯同时对但状态切换晚一拍",
+      "ids": "N07 L07 N06",
+      "weak": [
+        0,
+        1
+      ],
+      "positive": 1,
+      "negative": 2,
+      "resolved": true
+    }
+  ]
+}

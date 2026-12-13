@@ -1,0 +1,27 @@
+INFO Draco mesh compression is available, use library at .\blenderlab\.runtime\blender-4.5.5-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+22:46:19 | INFO: Starting glTF 2.0 export
+22:46:19 | INFO: Extracting primitive: lower_near
+22:46:19 | INFO: Primitives created: 1
+22:46:19 | INFO: Extracting primitive: upper_near
+22:46:19 | INFO: Primitives created: 1
+22:46:19 | INFO: Finished glTF 2.0 export in 0.006249666213989258 s
+
+22:46:19 | INFO: Starting glTF 2.0 export
+22:46:19 | INFO: Extracting primitive: lower_shift
+22:46:19 | INFO: Primitives created: 1
+22:46:19 | INFO: Extracting primitive: upper_shift
+22:46:19 | INFO: Primitives created: 1
+22:46:19 | INFO: Finished glTF 2.0 export in 0.005619525909423828 s
+
+22:46:19 | INFO: Starting glTF 2.0 export
+22:46:19 | INFO: Extracting primitive: lower_split
+22:46:19 | INFO: Primitives created: 1
+22:46:19 | INFO: Extracting primitive: upper_split
+22:46:19 | INFO: Primitives created: 1
+22:46:19 | INFO: Finished glTF 2.0 export in 0.004739046096801758 s
+
+Blender 4.5.5 LTS
+Blender 4.5.5 LTS (hash 836beaaf597a built 2025-11-18 01:33:26)
+
+Blender quit
+Error: Not freed memory blocks: 18, total unfreed memory 0.000069 MB

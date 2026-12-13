@@ -1,0 +1,62 @@
+{
+  "original_ready": true,
+  "denials": [
+    {
+      "name": "invalid_job_id",
+      "reason": "invalid order id"
+    },
+    {
+      "name": "invalid_job_id",
+      "reason": "invalid order id"
+    },
+    {
+      "name": "invalid_job_id",
+      "reason": "invalid order id"
+    },
+    {
+      "name": "invalid_job_id",
+      "reason": "invalid order id"
+    },
+    {
+      "name": "replaced_cup.glb",
+      "reason": "changed order or candidate"
+    },
+    {
+      "name": "replaced_inspection-read-decision.json",
+      "reason": "reviewed file replaced"
+    },
+    {
+      "name": "replaced_brief.json",
+      "reason": "changed order or candidate"
+    },
+    {
+      "name": "replaced_viewer.html",
+      "reason": "reviewed file replaced"
+    },
+    {
+      "name": "replaced_web.json",
+      "reason": "reviewed file replaced"
+    },
+    {
+      "name": "hardlinked_output",
+      "reason": "Unexpected regular file ../3D-Builder-Runs\\tests\\controls-a98fe34b\\allowed.txt"
+    },
+    {
+      "name": "unverified_identity",
+      "reason": "process did not receive the expected AppContainer identity and capability"
+    },
+    {
+      "name": "refused_previous_cup-6fb34b9bb5994f86",
+      "reason": "rejected or incomplete job"
+    },
+    {
+      "name": "refused_previous_cup-522648674e044aa1",
+      "reason": "rejected or incomplete job"
+    },
+    {
+      "name": "duplicate_version",
+      "reason": "version already exists"
+    }
+  ],
+  "protected": true
+}

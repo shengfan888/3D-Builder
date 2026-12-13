@@ -1,0 +1,179 @@
+{
+  "env": {
+    "browser": "159.0.8154.58",
+    "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "args": [
+      "--use-gl=angle",
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--disable-background-networking"
+    ],
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "three": "187"
+  },
+  "rows": [
+    {
+      "name": "external_baseline",
+      "mode": "external",
+      "condition": "baseline",
+      "source_sha": "b40e5244df525d2eee4005adc764dc8254c9e02dab5c2f810cbf7433fd45ca82",
+      "path": "//surface.png",
+      "packed": false,
+      "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+      "closure": "756a57556604232fa68fac6cf708b4a920f5a7bfd2d716f3e0f3be9ac01de0c6",
+      "texel": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "reply": [
+        "FINISHED"
+      ],
+      "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62",
+      "mapCount": 1,
+      "rgba": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "matchesReference": true
+    },
+    {
+      "name": "packed_baseline",
+      "mode": "packed",
+      "condition": "baseline",
+      "source_sha": "b4dd08db90e91ebaa297efef7eca678c31abac0bdd2ee0b7164319ac09ec868a",
+      "path": "//surface.png",
+      "packed": true,
+      "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+      "closure": "b0790c6bb04e89d37404a04025e2907730c32146a23c350c61f23e71f2009974",
+      "texel": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "reply": [
+        "FINISHED"
+      ],
+      "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62",
+      "mapCount": 1,
+      "rgba": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "matchesReference": true
+    },
+    {
+      "name": "external_replace",
+      "mode": "external",
+      "condition": "replace",
+      "source_sha": "b40e5244df525d2eee4005adc764dc8254c9e02dab5c2f810cbf7433fd45ca82",
+      "path": "//surface.png",
+      "packed": false,
+      "content_sha": "52c25dc4099a07990037a30db16b354807ce97c2a709d55e2a170e42189c2e29",
+      "closure": "3d50c981f529455195efa08bd2c2fa748d43b0e174713257c9a0fe057cab31a0",
+      "texel": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reply": [
+        "FINISHED"
+      ],
+      "glb_sha": "b46cd8713d084b1dabcf153c98f71d2cdb15ad48e5ea5bba5bf06e875b2d67cf",
+      "mapCount": 1,
+      "rgba": [
+        0,
+        255,
+        0,
+        255
+      ],
+      "matchesReference": false
+    },
+    {
+      "name": "packed_replace",
+      "mode": "packed",
+      "condition": "replace",
+      "source_sha": "b4dd08db90e91ebaa297efef7eca678c31abac0bdd2ee0b7164319ac09ec868a",
+      "path": "//surface.png",
+      "packed": true,
+      "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+      "closure": "b0790c6bb04e89d37404a04025e2907730c32146a23c350c61f23e71f2009974",
+      "texel": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "reply": [
+        "FINISHED"
+      ],
+      "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62",
+      "mapCount": 1,
+      "rgba": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "matchesReference": true
+    },
+    {
+      "name": "external_absent",
+      "mode": "external",
+      "condition": "absent",
+      "source_sha": "b40e5244df525d2eee4005adc764dc8254c9e02dab5c2f810cbf7433fd45ca82",
+      "path": "//surface.png",
+      "packed": false,
+      "content_sha": null,
+      "closure": null,
+      "texel": [],
+      "reply": [
+        "FINISHED"
+      ],
+      "glb_sha": "f46871dc5a1078a5f81638ecfba47b0b3f21abc38b69f13bf4185e796e3f816c",
+      "mapCount": 0,
+      "rgba": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "matchesReference": false
+    },
+    {
+      "name": "packed_absent",
+      "mode": "packed",
+      "condition": "absent",
+      "source_sha": "b4dd08db90e91ebaa297efef7eca678c31abac0bdd2ee0b7164319ac09ec868a",
+      "path": "//surface.png",
+      "packed": true,
+      "content_sha": "dc70b71f22b24c4ff81e27738790e2171be24c966d3e8632d79ffbe38d05b4b2",
+      "closure": "b0790c6bb04e89d37404a04025e2907730c32146a23c350c61f23e71f2009974",
+      "texel": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "reply": [
+        "FINISHED"
+      ],
+      "glb_sha": "1845288f18af33c365356d0ddedf5ad17cd53edacfdebff992b2c9ece25cfe62",
+      "mapCount": 1,
+      "rgba": [
+        255,
+        0,
+        0,
+        255
+      ],
+      "matchesReference": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "source": "ee1571ea069461edddc196050ca8a0a0ae51cb0e3df35c189c12cc01633ba178",
+  "blender": "d2af29b6cc3525d364ec74ffc417a3ea4920aace6d2dad2f41f9f39cff80ed55",
+  "scripts": {
+    "blender.py": "e7ad27df2356f794d12772a41ce35cb5aadefc771fc8623d1045bf4ef510ddcb",
+    "measure.mjs": "5b4ad2853d770e3538428bca41f05e7074800d4b6fa1d79bae897e419a08d564",
+    "run.py": "7edd1d96c5e95351081b9161c3059eaa93e5130e0212307e07f83e3e5a1f452a",
+    "texcheck.mjs": "6072e38fc846dacd1ee34be5a18c42f96e6874a26d39e754b4aebc8015ff8f20"
+  }
+}

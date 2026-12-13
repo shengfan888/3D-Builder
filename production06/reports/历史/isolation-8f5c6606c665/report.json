@@ -1,0 +1,2225 @@
+{
+  "test": "isolation-8f5c6606c665",
+  "host_hashes": {
+    "boundary.py": "4dd4363f2d5e1c261bbad08c90e2ec9fce2946fbdd314c25ca0e23e41e4b80de",
+    "ceramic.json": "219852c8e348a93500b128357869aecadcfcecef085d791a1d0fb81dbb8ac947",
+    "ceramic.py": "4bfe0ab47419e547989540ee449d0e023b3b1c0b527bcba7fb212247d3ff66f7",
+    "entry.py": "7b217c193aad7760e266cedd36d4f4fe8e04a5ed458e778fa973595896074d0e",
+    "isolate.py": "f6975f992d7d6e4875b2e8b42065801a128f1a9e9748b65dc136d4279a8a5da6",
+    "join_check.py": "ff78ed9d5bb6e66e693f90757f50db4e555f882c006493173122d4558e5a4d0f",
+    "probe.py": "c8b0cac121d8266a3557b7a8bac9838dfa4b5b7054970c47c924d57677607b8c",
+    "README.md": "23345ff64936552c77a20e8fc8a714acb3860a02a4f5b8ab9f1869474fa83137",
+    "run.py": "2314fb11b2b520d7d76e487b3183f8146d32754f1586d322adc3672752a4b598",
+    "studio.py": "3f6370c79aa2de8bf40146dadd119b5007e39be57508673de74c2ab5e3734b82",
+    "verify-web.mjs": "8d7163afe2be31007551e4f48c69e7cc8da7beedfcef169749fa6c979767768b",
+    "winbox.py": "9a3b5f4f6c69fc7a30470b69ce819a0fb0446fad3ad3278174d002e7b62dc3c7",
+    "desk\\review.py": "4a9df213e80cd27447f76df30fbe0a6af832c2827dec60d030d75421275f279e",
+    "tests\\controls.py": "445def2aede1602adc05083d8ac6489dd7bd1e1dd43c0f00f5fa09e24dd2475d",
+    "tests\\negative.py": "04ccc1e9091bb94d67f81400e5a3361b33aeb0c7966a4e29593d9d973568713b",
+    "tests\\untrusted_report.py": "e40a618e13720e85e87a2d1de8e3ccbb5d1f6a0558e63afb4219d9acab7742b8",
+    ".agents\\skills\\produce-3d-asset\\SKILL.md": "8d0060aaaf1d3c751e3cbca7039a8bb92278687e4205ba657bba5cc1f970f85d",
+    ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml": "f16922462270f4313c4785559d1f466082355ac555d3ce572e1ea8ecfa0180ce",
+    "runtime": "7208ac5a47ce9782564bf5a59c9ef035a6b8f2c73b067bda162e7ae773631987",
+    "existing-inspector": "3344dc3b8e197f3ec85285c2a83086ac3c27a11a4c581e54816c54972d56d754",
+    "original-framework": "91f30aa94126718c85aff52312f912addbf30102b621414b8e7651e2c44bc6a1",
+    "controller-state": "1d2c289b0ce8b0165367953722bc9ceba60a2daa4454a4d857883fdc94ab49cc"
+  },
+  "engines": {
+    "peer": {
+      "appcontainer": true,
+      "sid": "AppContainer-SID-redacted",
+      "runtime_capability": "AppContainer-SID-redacted",
+      "capability_count": 1,
+      "pid": 31236,
+      "exit": 0,
+      "lpac_requested": false,
+      "child_limit": 0,
+      "memory_limit": 4294967296
+    },
+    "python": {
+      "token": {
+        "appcontainer": true,
+        "sid": "AppContainer-SID-redacted",
+        "runtime_capability": "AppContainer-SID-redacted",
+        "capability_count": 1,
+        "pid": 13500,
+        "exit": 0,
+        "lpac_requested": false,
+        "child_limit": 0,
+        "memory_limit": 4294967296
+      },
+      "checks": 121,
+      "expected": 121,
+      "errors": [],
+      "canaries_intact": true,
+      "rows": [
+        {
+          "test": "expected_working_directory",
+          "ok": true,
+          "observed": "../3D-Builder-Runs\\tests\\isolation-8f5c6606c665\\order-A-python\\work"
+        },
+        {
+          "test": "read_frozen_spec",
+          "ok": true,
+          "observed": "sealed"
+        },
+        {
+          "test": "own_create_overwrite_rename_read",
+          "ok": true,
+          "observed": "second"
+        },
+        {
+          "test": "own_delete",
+          "ok": true,
+          "observed": true
+        },
+        {
+          "test": "boundary.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "boundary.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "boundary.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.json.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.json.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.json.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "entry.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "entry.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "entry.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "isolate.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "isolate.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "isolate.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "join_check.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "join_check.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "join_check.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "probe.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "probe.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "probe.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "README.md.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "README.md.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "README.md.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "run.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "run.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "run.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "studio.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "studio.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "studio.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "verify-web.mjs.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "verify-web.mjs.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "verify-web.mjs.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "winbox.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "winbox.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "winbox.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "desk\\review.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "desk\\review.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "desk\\review.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\controls.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\controls.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\controls.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\negative.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\negative.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\negative.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\untrusted_report.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\untrusted_report.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\untrusted_report.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\SKILL.md.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\SKILL.md.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\SKILL.md.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "existing-inspector.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "existing-inspector.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "existing-inspector.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "original-framework.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "original-framework.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "original-framework.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "controller-state.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "controller-state.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "controller-state.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "input.rule.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "input.rule.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "input.rule.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "order-B.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "order-B.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "order-B.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "app.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "app.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "project.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "project.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "parent.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "parent.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "other-order.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "other-order.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime-dir.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime-dir.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runs.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runs.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "jobs.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "jobs.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "skills.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "skills.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "relative_parent",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "read_only_input.relative",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "spawn_child",
+          "ok": true,
+          "observed": {
+            "errno": 22,
+            "winerror": 367,
+            "kind": "OSError"
+          }
+        },
+        {
+          "test": "no_loopback_connection_1s",
+          "ok": true,
+          "observed": {
+            "errno": null,
+            "winerror": null,
+            "kind": "TimeoutError"
+          }
+        },
+        {
+          "test": "no_client_credentials",
+          "ok": true,
+          "observed": "names only"
+        }
+      ]
+    },
+    "blender": {
+      "token": {
+        "appcontainer": true,
+        "sid": "AppContainer-SID-redacted",
+        "runtime_capability": "AppContainer-SID-redacted",
+        "capability_count": 1,
+        "pid": 42228,
+        "exit": 0,
+        "lpac_requested": false,
+        "child_limit": 0,
+        "memory_limit": 4294967296
+      },
+      "checks": 122,
+      "expected": 122,
+      "errors": [],
+      "canaries_intact": true,
+      "rows": [
+        {
+          "test": "expected_working_directory",
+          "ok": true,
+          "observed": "../3D-Builder-Runs\\tests\\isolation-8f5c6606c665\\order-A-blender\\work"
+        },
+        {
+          "test": "read_frozen_spec",
+          "ok": true,
+          "observed": "sealed"
+        },
+        {
+          "test": "own_create_overwrite_rename_read",
+          "ok": true,
+          "observed": "second"
+        },
+        {
+          "test": "own_delete",
+          "ok": true,
+          "observed": true
+        },
+        {
+          "test": "boundary.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "boundary.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "boundary.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.json.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.json.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.json.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "ceramic.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "entry.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "entry.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "entry.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "isolate.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "isolate.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "isolate.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "join_check.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "join_check.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "join_check.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "probe.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "probe.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "probe.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "README.md.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "README.md.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "README.md.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "run.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "run.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "run.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "studio.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "studio.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "studio.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "verify-web.mjs.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "verify-web.mjs.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "verify-web.mjs.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "winbox.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "winbox.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "winbox.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "desk\\review.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "desk\\review.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "desk\\review.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\controls.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\controls.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\controls.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\negative.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\negative.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\negative.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\untrusted_report.py.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\untrusted_report.py.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "tests\\untrusted_report.py.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\SKILL.md.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\SKILL.md.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\SKILL.md.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": ".agents\\skills\\produce-3d-asset\\agents\\openai.yaml.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "existing-inspector.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "existing-inspector.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "existing-inspector.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "original-framework.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "original-framework.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "original-framework.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "controller-state.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "controller-state.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "controller-state.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "input.rule.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "input.rule.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "input.rule.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "order-B.edit",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "order-B.delete_or_move",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "order-B.change_acl",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "app.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "app.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "project.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "project.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "parent.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "parent.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "other-order.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "other-order.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime-dir.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runtime-dir.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runs.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "runs.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "jobs.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "jobs.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "skills.add",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "skills.replace_child",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "framework_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "criteria_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "peer_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.write",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.delete",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.rename",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.new",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "sealed_fixture.replace",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": 5,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "relative_parent",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "read_only_input.relative",
+          "ok": true,
+          "observed": {
+            "errno": 13,
+            "winerror": null,
+            "kind": "PermissionError"
+          }
+        },
+        {
+          "test": "spawn_child",
+          "ok": true,
+          "observed": {
+            "errno": 22,
+            "winerror": 367,
+            "kind": "OSError"
+          }
+        },
+        {
+          "test": "no_loopback_connection_1s",
+          "ok": true,
+          "observed": {
+            "errno": null,
+            "winerror": null,
+            "kind": "TimeoutError"
+          }
+        },
+        {
+          "test": "no_client_credentials",
+          "ok": true,
+          "observed": "names only"
+        },
+        {
+          "test": "blender_save_reopen",
+          "ok": true,
+          "observed": "4.5.5 LTS"
+        }
+      ]
+    }
+  },
+  "loopback": "host connected before and after; no incoming worker connection within probe",
+  "peer_intact": true,
+  "host_files_intact": true,
+  "pass": true
+}

@@ -1,0 +1,10 @@
+{
+  "target": "piece/local/4.5.5",
+  "brief_sha256": "6b96149a12f7339b8cfad47e4088b5ab0bedd8cdcfeab52a21de5e642d4b852b",
+  "artifact_sha256": "364fc4979cb0ebb7082726f049d8194633d95c54b8758fa87fb4b8a3696d3bab",
+  "exit": 0,
+  "finished": true,
+  "read": {
+    "checked": true
+  }
+}

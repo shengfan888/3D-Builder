@@ -1,0 +1,38 @@
+{
+  "files": 789,
+  "local_targets": 177,
+  "previous": [
+    [
+      "authoring/SUMMARY.md",
+      "../../blenderlab/SUMMARY.md"
+    ],
+    [
+      "cad/SUMMARY.md",
+      "../../cad/SUMMARY.md"
+    ],
+    [
+      "capture/SUMMARY.md",
+      "../../vision/run.py"
+    ],
+    [
+      "capture/SUMMARY.md",
+      "../../sparse/SUMMARY.md"
+    ],
+    [
+      "capture/SUMMARY.md",
+      "../../vision/requirements.txt"
+    ]
+  ],
+  "urls_in_catalogue": 85,
+  "strategies": 92,
+  "features": 169,
+  "upstream_files_checked": 30,
+  "repeated_trials_equal": [
+    "trial4/5 motion",
+    "var1/2 variants",
+    "fallback4/5 summary"
+  ],
+  "gate_inputs": 23,
+  "skill_known_and_missing_frame": "PASS, UNKNOWN",
+  "catalogue_hash": "afdd5790573ff9b27a4994b382fdaaa18cf07b3a4f6b1672a12d075b5fd8aa0e"
+}

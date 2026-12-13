@@ -1,0 +1,42 @@
+{
+  "plain": {
+    "sha": "2d5eef830bb6c657dbb18c865424c2b24a53516af9b2e6254e0a75faf91a7dc6",
+    "size": 43596,
+    "with": true,
+    "without": true,
+    "bundled": true,
+    "corrupt": true,
+    "inspectExit": 0,
+    "structure": true
+  },
+  "compressed": {
+    "sha": "24b29a67a1b0d8fcece32a68afb83354ccbad74ffb3a12b89d9089d70e933211",
+    "size": 21332,
+    "with": true,
+    "without": false,
+    "bundled": false,
+    "corrupt": false,
+    "inspectExit": 17,
+    "structure": null
+  },
+  "normal": {
+    "sha": "3405fdd397889670ebaa7375d042b9115f37e38bbb304cb0f01829359c0d86f2",
+    "size": 22432,
+    "with": true,
+    "without": false,
+    "bundled": false,
+    "corrupt": false,
+    "inspectExit": 17,
+    "structure": null
+  },
+  "fallback": {
+    "sha": "f312b9f9977e489053267b2c24f0ba0bf6cc083ebc57ad79230cc92935e49d1f",
+    "size": 22436,
+    "with": true,
+    "without": false,
+    "bundled": true,
+    "corrupt": false,
+    "inspectExit": 0,
+    "structure": true
+  }
+}

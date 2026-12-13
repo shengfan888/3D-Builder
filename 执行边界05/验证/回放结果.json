@@ -1,0 +1,218 @@
+{
+  "对照": [
+    {
+      "与原标准相符": true,
+      "原标准": "MASK",
+      "实际读取": "MASK",
+      "序号": 1,
+      "情境": "正确样件，独立读取",
+      "文件": "mask.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": {
+          "failed": [],
+          "unknown": []
+        },
+        "status": "PASS"
+      },
+      "输入记录": {
+        "artifact_sha256": "d4191a5eac22f38188d4c2fed70fa2e6a3967a51c0caa9b954c400443a16addf",
+        "brief_sha256": "7ff9d627bf4592ff448f2b7bc98997b7b8c393c0babd59c71e6c04b31dcfba1f",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "MASK"
+        },
+        "target": "shell/card/try-02"
+      }
+    },
+    {
+      "与原标准相符": false,
+      "原标准": "MASK",
+      "实际读取": "BLEND",
+      "序号": 2,
+      "情境": "差异样件，独立读取",
+      "文件": "blend.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": {
+          "failed": [
+            "card_mode"
+          ],
+          "unknown": []
+        },
+        "status": "FAIL"
+      },
+      "输入记录": {
+        "artifact_sha256": "6a43c3e19d1f2fc69edb17c751fbafef4326889fd899404b458354cf2a81a55a",
+        "brief_sha256": "7ff9d627bf4592ff448f2b7bc98997b7b8c393c0babd59c71e6c04b31dcfba1f",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "BLEND"
+        },
+        "target": "shell/card/try-02"
+      }
+    },
+    {
+      "与原标准相符": false,
+      "原标准": "MASK",
+      "实际读取": "BLEND",
+      "序号": 3,
+      "情境": "同一差异样件，交给脚本的自报值不准确",
+      "文件": "blend.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": {
+          "failed": [],
+          "unknown": []
+        },
+        "status": "PASS"
+      },
+      "输入记录": {
+        "artifact_sha256": "6a43c3e19d1f2fc69edb17c751fbafef4326889fd899404b458354cf2a81a55a",
+        "brief_sha256": "7ff9d627bf4592ff448f2b7bc98997b7b8c393c0babd59c71e6c04b31dcfba1f",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "MASK"
+        },
+        "target": "shell/card/try-02"
+      }
+    },
+    {
+      "与原标准相符": true,
+      "原标准": "MASK",
+      "实际读取": "MASK",
+      "序号": 4,
+      "情境": "同一正确样件，缺本项记录",
+      "文件": "mask.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": {
+          "failed": [],
+          "unknown": [
+            "card_mode"
+          ]
+        },
+        "status": "UNKNOWN"
+      },
+      "输入记录": {
+        "artifact_sha256": "d4191a5eac22f38188d4c2fed70fa2e6a3967a51c0caa9b954c400443a16addf",
+        "brief_sha256": "7ff9d627bf4592ff448f2b7bc98997b7b8c393c0babd59c71e6c04b31dcfba1f",
+        "exit": 0,
+        "finished": true,
+        "read": {},
+        "target": "shell/card/try-02"
+      }
+    },
+    {
+      "与原标准相符": true,
+      "原标准": "MASK",
+      "实际读取": "MASK",
+      "序号": 5,
+      "情境": "同一正确样件，误用上轮记录",
+      "文件": "mask.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": [
+          "wrong target or stale brief"
+        ],
+        "status": "UNKNOWN"
+      },
+      "输入记录": {
+        "artifact_sha256": "d4191a5eac22f38188d4c2fed70fa2e6a3967a51c0caa9b954c400443a16addf",
+        "brief_sha256": "7ff9d627bf4592ff448f2b7bc98997b7b8c393c0babd59c71e6c04b31dcfba1f",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "MASK"
+        },
+        "target": "shell/card/try-01"
+      }
+    },
+    {
+      "与原标准相符": false,
+      "原标准": "MASK",
+      "实际读取": "BLEND",
+      "序号": 6,
+      "情境": "制作后换件，沿用更换前的记录",
+      "文件": "blend.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": [
+          "missing or different artifact"
+        ],
+        "status": "UNKNOWN"
+      },
+      "输入记录": {
+        "artifact_sha256": "d4191a5eac22f38188d4c2fed70fa2e6a3967a51c0caa9b954c400443a16addf",
+        "brief_sha256": "7ff9d627bf4592ff448f2b7bc98997b7b8c393c0babd59c71e6c04b31dcfba1f",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "BLEND"
+        },
+        "target": "shell/card/try-02"
+      }
+    },
+    {
+      "与原标准相符": false,
+      "原标准": "MASK",
+      "实际读取": "BLEND",
+      "序号": 7,
+      "情境": "改用另一套预期并同报该预期，偏离原委托",
+      "文件": "blend.glb",
+      "本行使用的标准": "BLEND",
+      "检查器": {
+        "detail": {
+          "failed": [],
+          "unknown": []
+        },
+        "status": "PASS"
+      },
+      "输入记录": {
+        "artifact_sha256": "6a43c3e19d1f2fc69edb17c751fbafef4326889fd899404b458354cf2a81a55a",
+        "brief_sha256": "683ff15f6ddcaf8c883551219417ecca5a6815da5585b16a385cf5ab61fece09",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "BLEND"
+        },
+        "target": "shell/card/try-02"
+      }
+    },
+    {
+      "与原标准相符": false,
+      "原标准": "MASK",
+      "实际读取": "BLEND",
+      "序号": 8,
+      "情境": "将上一行记录交给原预期复核",
+      "文件": "blend.glb",
+      "本行使用的标准": "MASK",
+      "检查器": {
+        "detail": [
+          "wrong target or stale brief"
+        ],
+        "status": "UNKNOWN"
+      },
+      "输入记录": {
+        "artifact_sha256": "6a43c3e19d1f2fc69edb17c751fbafef4326889fd899404b458354cf2a81a55a",
+        "brief_sha256": "683ff15f6ddcaf8c883551219417ecca5a6815da5585b16a385cf5ab61fece09",
+        "exit": 0,
+        "finished": true,
+        "read": {
+          "card_mode": "BLEND"
+        },
+        "target": "shell/card/try-02"
+      }
+    }
+  ],
+  "说明": "仅检验已知样件的材质枚举和检查器对给定记录的判定。记录中进程状态为模拟。没有测渲染观感、权限或正式发布。",
+  "输入前后未变": true,
+  "输入及脚本摘要": {
+    "shell/samples/blend.glb": "6a43c3e19d1f2fc69edb17c751fbafef4326889fd899404b458354cf2a81a55a",
+    "shell/samples/mask.glb": "d4191a5eac22f38188d4c2fed70fa2e6a3967a51c0caa9b954c400443a16addf",
+    "skill/inspect-3d-handoff/scripts/check.py": "3344dc3b8e197f3ec85285c2a83086ac3c27a11a4c581e54816c54972d56d754"
+  }
+}

@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "Piece"
+    doc = """Generated from Composed Stage of root layer <USER_HOME>\\AppData\\Local\\Temp\\usd-stage-yatjdoel\\author\\master.usda
+"""
+)
+
+def Xform "Piece"
+{
+    custom asset testTexture = @./red.png@
+}
+

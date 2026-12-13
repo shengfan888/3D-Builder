@@ -1,0 +1,17 @@
+{
+  "command": [
+    ".\\blenderlab\\.runtime\\blender-4.5.5-windows-x64\\blender.exe",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "-t",
+    "2",
+    "--python-exit-code",
+    "17",
+    "--python",
+    ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\paths.py",
+    "--",
+    ".\\\u5f00\u6e90\u9a8c\u8bc103\\receipts\\out"
+  ],
+  "exit": 0
+}

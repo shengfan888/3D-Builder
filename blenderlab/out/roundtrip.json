@@ -1,0 +1,194 @@
+[
+  {
+    "tag": "apply0_sel0_props0",
+    "export_apply": false,
+    "use_selection": false,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 81072,
+    "polygons": 12,
+    "border_y": -0.11,
+    "central_open": false,
+    "grooves": 0,
+    "groove_y": [
+      -0.11,
+      -0.11,
+      -0.11
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": false,
+    "modifiers": 0,
+    "accepted": false
+  },
+  {
+    "tag": "full",
+    "export_apply": false,
+    "use_selection": false,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 81184,
+    "polygons": 12,
+    "border_y": -0.11,
+    "central_open": false,
+    "grooves": 0,
+    "groove_y": [
+      -0.11,
+      -0.11,
+      -0.11
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": true,
+    "modifiers": 0,
+    "accepted": false
+  },
+  {
+    "tag": "apply0_sel1_props0",
+    "export_apply": false,
+    "use_selection": true,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 2040,
+    "polygons": 12,
+    "border_y": -0.11,
+    "central_open": false,
+    "grooves": 0,
+    "groove_y": [
+      -0.11,
+      -0.11,
+      -0.11
+    ],
+    "dots": 0,
+    "hotspot": false,
+    "extras": false,
+    "modifiers": 0,
+    "accepted": false
+  },
+  {
+    "tag": "apply0_sel1_props1",
+    "export_apply": false,
+    "use_selection": true,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 2068,
+    "polygons": 12,
+    "border_y": -0.11,
+    "central_open": false,
+    "grooves": 0,
+    "groove_y": [
+      -0.11,
+      -0.11,
+      -0.11
+    ],
+    "dots": 0,
+    "hotspot": false,
+    "extras": true,
+    "modifiers": 0,
+    "accepted": false
+  },
+  {
+    "tag": "apply1_sel0_props0",
+    "export_apply": true,
+    "use_selection": false,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 94592,
+    "polygons": 268,
+    "border_y": -0.11,
+    "central_open": true,
+    "grooves": 3,
+    "groove_y": [
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": false,
+    "modifiers": 0,
+    "accepted": false
+  },
+  {
+    "tag": "applied",
+    "export_apply": true,
+    "use_selection": false,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 94704,
+    "polygons": 268,
+    "border_y": -0.11,
+    "central_open": true,
+    "grooves": 3,
+    "groove_y": [
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": true,
+    "modifiers": 0,
+    "accepted": true
+  },
+  {
+    "tag": "apply1_sel1_props0",
+    "export_apply": true,
+    "use_selection": true,
+    "export_extras": false,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 15556,
+    "polygons": 268,
+    "border_y": -0.11,
+    "central_open": true,
+    "grooves": 3,
+    "groove_y": [
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "dots": 0,
+    "hotspot": false,
+    "extras": false,
+    "modifiers": 0,
+    "accepted": false
+  },
+  {
+    "tag": "selected",
+    "export_apply": true,
+    "use_selection": true,
+    "export_extras": true,
+    "return_code": [
+      "FINISHED"
+    ],
+    "n_bytes": 15588,
+    "polygons": 268,
+    "border_y": -0.11,
+    "central_open": true,
+    "grooves": 3,
+    "groove_y": [
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "dots": 0,
+    "hotspot": false,
+    "extras": true,
+    "modifiers": 0,
+    "accepted": false
+  }
+]

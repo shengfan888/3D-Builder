@@ -1,0 +1,92 @@
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback2\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback2\\plain.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24'
+] 0  
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback2\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback2\\compressed.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24',
+  '-cc'
+] 0  
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback2\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback2\\normal.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24',
+  '-c'
+] 0  
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback2\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback2\\fallback.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24',
+  '-c',
+  '-cf'
+] 0  
+warning [.WebGL-0x3e34003fa800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '159.0.8154.58',
+  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+plain true true true [
+  0.12000917225139995, 0.12785242947458442,
+   0.1498135494277697, 0.18275523190685405,
+  0.22354016790715037, 0.27059970182040016,
+   0.3207965679172974,  0.3694247363431261,
+  0.41648428858214614,  0.4572692347037016,
+  0.49021089718571453,  0.5121720264507977,
+   0.5200152883985999,  0.5121720354266922,
+   0.4902109338372681,  0.4572692347037016,
+   0.4164843192497808,  0.3694248044102971,
+   0.3207965679172974,  0.2705997369759817,
+  0.22354021764854692, 0.18275523190685405,
+  0.14981356644456467, 0.12785245065207884,
+  0.12000917225139995
+]
+compressed undefined undefined undefined undefined
+normal undefined undefined undefined undefined
+error Failed to load resource: the server responded with a status of 404 (Not Found)
+fallback undefined undefined undefined undefined

@@ -1,0 +1,3 @@
+﻿name,fill_holes,faces,watertight,z_mm,solid_task_pass,open_top_task_pass,sha256
+box_open,False,10,False,-5.0,False,True,2fcaed0b14e6c6615e07a01cd3dd4aa77b613800cd50c666cb7bbc21782c0666
+box_repaired,True,12,True,5.0,True,False,92988926f3855016b54685295bf5e5fb1acc992eb7a71dd6d8182f98210513d7

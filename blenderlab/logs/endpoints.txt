@@ -1,0 +1,9 @@
+https://mirrors.aliyun.com/blender/release/Blender4.5/ 200 80177 0.1
+https://mirrors.aliyun.com/pypi/simple/bpy/ 200 54532 0.2
+https://mirrors.huaweicloud.com/repository/pypi/simple/bpy/ 200 57242 0.1
+https://pypi.tuna.tsinghua.edu.cn/simple/bpy/ 200 54530 0.3
+https://mirrors.cloud.tencent.com/pypi/simple/bpy/ 200 54530 0.5
+https://registry.npmjs.org/three/latest 200 4246 0.8
+https://download.blender.org/release/Blender4.5/ <HTTPError 403: 'Forbidden'>
+https://files.pythonhosted.org <HTTPError 404: 'Not Found'>
+https://pypi.org/pypi/bpy/json 200 162133 2.0

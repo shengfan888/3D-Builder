@@ -1,0 +1,13 @@
+{
+  "target": "slot+signal/web187/24fps/v1",
+  "brief_sha256": "6a8a5b2a578e34178388a67dc3c6f8bc0eec5feed89ecbc422d9f5b74764f197",
+  "artifact_sha256": "41228947e49faa122ef14354abb7a9d45140c34f6044812ac4b21b8e1ab67733",
+  "exit": 0,
+  "finished": true,
+  "read": {
+    "shape": true,
+    "ids": false,
+    "maxerr": 2.1989090000062994e-05,
+    "timestamps": 5
+  }
+}

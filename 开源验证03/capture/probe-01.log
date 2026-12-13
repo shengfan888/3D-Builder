@@ -1,0 +1,653 @@
+I20261211 22:25:39.790745 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:25:39.792107 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:25:39.792647 35296 database_cache.cc:92]  1 in 0.001s
+I20261211 22:25:39.792773 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:25:39.793033 35296 database_cache.cc:118]  1 in 0.000s
+I20261211 22:25:39.793089 35296 database_cache.cc:126] Loading frames...
+I20261211 22:25:39.793494 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:25:39.793732 35296 database_cache.cc:144] Loading matches...
+I20261211 22:25:39.794110 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:25:39.794168 35296 database_cache.cc:171] Loading images...
+I20261211 22:25:39.794467 35296 database_cache.cc:268]  4 in 0.000s (connected 4, loaded 4)
+I20261211 22:25:39.794510 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:25:39.794547 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:25:39.794565 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:25:39.795979 35296 database_cache.cc:327]  in 0.001s (ignored 0)
+I20261211 22:25:39.796086 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:25:39.797166 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:39.815028 35296 incremental_pipeline.cc:492] Registering initial image pair #1 and #2
+I20261211 22:25:39.818150 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:39.831341 35296 incremental_pipeline.cc:620] Registering image #3 (num_reg_frames=2)
+I20261211 22:25:39.831451 35296 incremental_pipeline.cc:623] => Image sees 300 / 300 points
+I20261211 22:25:39.848401 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:25:39.853034 35296 incremental_pipeline.cc:620] Registering image #4 (num_reg_frames=3)
+I20261211 22:25:39.853134 35296 incremental_pipeline.cc:623] => Image sees 300 / 300 points
+I20261211 22:25:39.861196 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:25:39.865838 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:25:39.870147 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:25:39.875689 35296 timer.cc:90] Elapsed time: 0.001 [minutes]
+I20261211 22:25:40.056309 47168 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:25:40.057964 38376 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:25:40.058330 47168 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:25:40.058414 47168 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:25:47.780951 47168 feature_matching.cc:218] in 7.723s
+I20261211 22:25:47.781063 47168 timer.cc:90] Elapsed time: 0.129 [minutes]
+I20261211 22:25:47.864506 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:25:47.864636 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:25:47.864681 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:25:47.864702 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:25:47.864725 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:25:47.864741 35296 database_cache.cc:126] Loading frames...
+I20261211 22:25:47.864777 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:25:47.864786 35296 database_cache.cc:144] Loading matches...
+I20261211 22:25:47.864814 35296 database_cache.cc:163]  4 in 0.000s
+I20261211 22:25:47.864824 35296 database_cache.cc:171] Loading images...
+I20261211 22:25:47.866115 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:25:47.866190 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:25:47.866225 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:25:47.866240 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:25:47.866443 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:25:47.866477 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:25:47.866806 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:47.868787 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 22:25:47.871174 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:47.877292 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:25:47.882735 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:25:47.887435 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:47.888098 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:47.888138 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:47.888166 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:25:47.888290 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:47.888671 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:47.888702 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:47.888726 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:25:47.888826 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:47.889352 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:47.889399 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:47.889435 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:25:47.889610 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:47.890195 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:47.890239 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:47.890280 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:25:47.890460 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:47.892063 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:47.892139 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:47.892189 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:25:48.025679 48064 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:25:48.026620 29552 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:25:48.026902 48064 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:25:48.026945 48064 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:25:53.195561 48064 feature_matching.cc:218] in 5.169s
+I20261211 22:25:53.195646 48064 timer.cc:90] Elapsed time: 0.086 [minutes]
+I20261211 22:25:53.267051 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:25:53.267177 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:25:53.267221 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:25:53.267239 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:25:53.267259 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:25:53.267269 35296 database_cache.cc:126] Loading frames...
+I20261211 22:25:53.267303 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:25:53.267314 35296 database_cache.cc:144] Loading matches...
+I20261211 22:25:53.267340 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:25:53.267350 35296 database_cache.cc:171] Loading images...
+I20261211 22:25:53.268470 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:25:53.268533 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:25:53.268564 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:25:53.268578 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:25:53.268830 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:25:53.268862 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:25:53.269128 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:53.270591 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 22:25:53.270897 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:53.274285 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:25:53.278028 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:25:53.281277 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:53.282002 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:53.282048 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:53.282073 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:25:53.282178 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:53.282713 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:53.282747 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:53.282768 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:25:53.282853 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:53.283286 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:53.283331 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:53.283364 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:25:53.283499 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:53.283944 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:53.283974 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:53.283997 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:25:53.284070 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:53.285046 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:53.285108 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:53.285148 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:25:53.383442 26704 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:25:53.383971 30708 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:25:53.384169 26704 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:25:53.384213 26704 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:25:57.994646 26704 feature_matching.cc:218] in 4.610s
+I20261211 22:25:57.994724 26704 timer.cc:90] Elapsed time: 0.077 [minutes]
+I20261211 22:25:58.035807 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:25:58.035914 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:25:58.035950 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:25:58.035965 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:25:58.035982 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:25:58.035989 35296 database_cache.cc:126] Loading frames...
+I20261211 22:25:58.036017 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:25:58.036024 35296 database_cache.cc:144] Loading matches...
+I20261211 22:25:58.036046 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:25:58.036053 35296 database_cache.cc:171] Loading images...
+I20261211 22:25:58.036843 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:25:58.036868 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:25:58.036884 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:25:58.036891 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:25:58.037023 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:25:58.037034 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:25:58.037160 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.039535 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:25:58.039904 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:58.040736 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:25:58.041008 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.041730 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:58.041747 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:58.041760 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:25:58.041809 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.044104 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:25:58.044520 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:58.044839 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:25:58.045057 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.046009 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:58.046045 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:58.046065 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:25:58.046166 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.048464 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:25:58.048834 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:58.049101 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:25:58.049260 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.049935 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:58.049965 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:58.049982 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:25:58.050047 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.052610 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:25:58.053743 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:58.054353 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:25:58.054674 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.055566 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:58.055596 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:58.055614 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:25:58.055695 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.057780 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:25:58.058142 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:25:58.058395 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:25:58.058543 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:25:58.059187 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:25:58.059214 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:25:58.059229 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 22:25:58.059243 35296 sfm.cc:310] Failed to create any sparse model
+I20261211 22:25:58.133958 47800 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:25:58.134282 39648 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:25:58.134412 47800 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:25:58.134439 47800 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:02.358801 47800 feature_matching.cc:218] in 4.224s
+I20261211 22:26:02.358881 47800 timer.cc:90] Elapsed time: 0.070 [minutes]
+I20261211 22:26:02.414825 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:02.414978 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:02.415038 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:02.415060 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:02.415090 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:02.415103 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:02.415153 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:02.415168 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:02.415205 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:26:02.415217 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:02.416148 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:02.416188 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:02.416207 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:02.416216 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:02.416369 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:02.416384 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:02.416646 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.420130 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:26:02.421071 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:02.421748 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:02.422312 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.424490 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:02.424563 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:02.424604 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:02.424757 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.428919 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:26:02.429672 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:02.430426 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:02.430799 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.432505 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:02.432561 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:02.432600 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:02.432740 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.435757 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:26:02.436939 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:02.437742 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:02.438065 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.439187 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:02.439238 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:02.439265 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:02.439386 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.442252 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:26:02.442889 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:02.443333 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:02.443686 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.444758 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:02.444823 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:02.444868 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:02.445072 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.449064 35296 incremental_pipeline.cc:492] Registering initial image pair #2 and #1
+I20261211 22:26:02.449543 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:02.449976 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:02.450455 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:02.451720 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:02.451785 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:02.451826 35296 timer.cc:90] Elapsed time: 0.001 [minutes]
+E20261211 22:26:02.451860 35296 sfm.cc:310] Failed to create any sparse model
+I20261211 22:26:02.533858 14884 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:02.534296 47708 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:02.534519 14884 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:02.534566 14884 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:05.023284 14884 feature_matching.cc:218] in 2.489s
+I20261211 22:26:05.023452 14884 timer.cc:90] Elapsed time: 0.041 [minutes]
+I20261211 22:26:05.097392 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:05.097516 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:05.097559 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:05.097576 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:05.097594 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:05.097603 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:05.097634 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:05.097645 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:05.097665 35296 database_cache.cc:163]  1 in 0.000s
+I20261211 22:26:05.097673 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:05.098050 35296 database_cache.cc:268]  4 in 0.000s (connected 2, loaded 2)
+I20261211 22:26:05.098080 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:05.098095 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:05.098103 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:05.098153 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:05.098165 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:05.098316 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.099352 35296 incremental_pipeline.cc:492] Registering initial image pair #1 and #3
+I20261211 22:26:05.099668 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:05.099787 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.100437 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:05.100492 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:05.100511 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:05.100573 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.101707 35296 incremental_pipeline.cc:492] Registering initial image pair #1 and #3
+I20261211 22:26:05.102121 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:05.102244 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.102614 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:05.102659 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:05.102689 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:05.102765 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.103922 35296 incremental_pipeline.cc:492] Registering initial image pair #1 and #3
+I20261211 22:26:05.104586 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:05.104936 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.105568 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:05.105607 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:05.105629 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:05.105690 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.106684 35296 incremental_pipeline.cc:492] Registering initial image pair #1 and #3
+I20261211 22:26:05.107377 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:05.107689 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.108286 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:05.108317 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:05.108336 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:05.108384 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.109668 35296 incremental_pipeline.cc:492] Registering initial image pair #1 and #3
+I20261211 22:26:05.109976 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:05.110109 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:05.110697 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:05.110730 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:05.110750 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 22:26:05.110773 35296 sfm.cc:310] Failed to create any sparse model
+I20261211 22:26:05.185984 28512 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:05.186397 42960 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:05.186552 28512 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:05.186574 28512 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:06.972532 28512 feature_matching.cc:218] in 1.786s
+I20261211 22:26:06.972642 28512 timer.cc:90] Elapsed time: 0.030 [minutes]
+I20261211 22:26:07.064916 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:07.065062 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:07.065131 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:07.065151 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:07.065174 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:07.065186 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:07.065231 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:07.065245 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:07.065277 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:26:07.065289 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:07.065843 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:07.065881 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:07.065928 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:07.065940 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:07.066097 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:07.066121 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:07.066354 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:07.067712 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:07.067798 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:07.067842 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:07.067971 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:07.069149 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:07.069203 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:07.069236 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:07.069327 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:07.070398 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:07.070447 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:07.070479 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:07.070556 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:07.071448 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:07.071500 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:07.071535 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:07.071620 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:07.072727 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:07.072767 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:07.072791 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 22:26:07.072810 35296 sfm.cc:310] Failed to create any sparse model
+I20261211 22:26:07.146681 17196 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:07.147033 46228 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:07.147264 17196 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:07.147297 17196 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:08.738590 17196 feature_matching.cc:218] in 1.591s
+I20261211 22:26:08.738674 17196 timer.cc:90] Elapsed time: 0.027 [minutes]
+I20261211 22:26:08.769246 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:08.769408 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:08.769476 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:08.769504 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:08.769534 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:08.769547 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:08.769599 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:08.769620 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:08.769664 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:26:08.769682 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:08.770258 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:08.770323 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:08.770352 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:08.770364 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:08.770508 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:08.770537 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:08.770702 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.771857 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:08.772138 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:08.772275 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.774566 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:08.774658 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:08.774710 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:08.774886 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.775897 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:08.776302 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:08.776494 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.778112 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:08.778165 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:08.778189 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:08.778259 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.779150 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:08.779411 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:08.779508 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.781032 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:08.781062 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:08.781079 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:08.781124 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.781957 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:08.782220 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:08.782303 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.783663 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:08.783693 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:08.783709 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:08.783751 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.784534 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:08.784920 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:08.785073 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:08.786671 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:08.786726 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:08.786753 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 22:26:08.786778 35296 sfm.cc:310] Failed to create any sparse model
+I20261211 22:26:08.860125  4020 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:08.860696 29648 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:08.860991  4020 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:08.861025  4020 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:10.634117  4020 feature_matching.cc:218] in 1.773s
+I20261211 22:26:10.634252  4020 timer.cc:90] Elapsed time: 0.030 [minutes]
+I20261211 22:26:10.728444 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:10.728617 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:10.728690 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:10.728720 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:10.728800 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:10.728844 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:10.728918 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:10.728942 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:10.728987 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:26:10.729003 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:10.729712 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:10.729772 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:10.729802 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:10.729816 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:10.730003 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:10.730035 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:10.730241 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.732070 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:10.732625 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:10.732868 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.735120 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:10.735206 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:10.735257 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:10.735414 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.737552 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:10.738129 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:10.738410 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.741262 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:10.741351 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:10.741396 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:10.741509 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.742778 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:10.743322 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:10.743567 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.746598 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:10.746690 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:10.746736 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:10.746852 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.748353 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:10.748890 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:10.749120 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.751676 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:10.751753 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:10.751792 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:10.751943 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.754349 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #1
+I20261211 22:26:10.754918 35296 incremental_pipeline.cc:791] Discarding reconstruction due to bad initial pair
+I20261211 22:26:10.755166 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:10.757711 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:10.757786 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:10.757824 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+E20261211 22:26:10.757849 35296 sfm.cc:310] Failed to create any sparse model
+I20261211 22:26:10.856815 36088 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:10.857261 34192 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:10.857539 36088 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:10.857604 36088 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:12.599366 36088 feature_matching.cc:218] in 1.742s
+I20261211 22:26:12.599454 36088 timer.cc:90] Elapsed time: 0.029 [minutes]
+I20261211 22:26:12.680346 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:12.680557 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:12.680636 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:12.680661 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:12.680691 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:12.680700 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:12.680740 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:12.680750 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:12.680796 35296 database_cache.cc:163]  3 in 0.000s
+I20261211 22:26:12.680810 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:12.681814 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:12.681937 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:12.682066 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:12.682121 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:12.682376 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:12.682471 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:12.682767 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:12.684596 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 22:26:12.685242 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:12.691561 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:26:12.695733 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:26:12.698723 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:12.699552 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:12.699616 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:12.699657 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:12.699746 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:12.700266 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:12.700327 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:12.700366 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:12.700481 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:12.700854 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:12.700888 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:12.700917 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:12.701039 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:12.701401 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:12.701432 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:12.701454 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:12.701513 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:12.701843 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:12.701869 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:12.701891 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:12.797260 13984 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:12.797681 25396 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:12.797894 13984 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:12.797928 13984 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:14.521263 13984 feature_matching.cc:218] in 1.723s
+I20261211 22:26:14.521366 13984 timer.cc:90] Elapsed time: 0.029 [minutes]
+I20261211 22:26:14.608528 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:14.608641 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:14.608693 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:14.608711 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:14.608732 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:14.608744 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:14.608784 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:14.608797 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:14.608831 35296 database_cache.cc:163]  5 in 0.000s
+I20261211 22:26:14.608844 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:14.609584 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:14.609654 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:14.609679 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:14.609691 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:14.609829 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:14.609845 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:14.610043 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:14.611613 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 22:26:14.612151 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:14.616895 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:26:14.621575 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:26:14.624116 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:14.624886 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:14.624962 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:14.625014 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:14.625146 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:14.625616 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:14.625656 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:14.625684 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:14.625756 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:14.626138 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:14.626191 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:14.626254 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:14.626318 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:14.626792 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:14.626828 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:14.626862 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:14.626917 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:14.627381 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:14.627412 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:14.627434 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:14.699842 37708 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:14.700223 39120 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:14.700484 37708 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:14.700513 37708 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:16.710062 37708 feature_matching.cc:218] in 2.010s
+I20261211 22:26:16.710169 37708 timer.cc:90] Elapsed time: 0.034 [minutes]
+I20261211 22:26:16.771581 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:16.771718 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:16.771788 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:16.771809 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:16.771837 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:16.771849 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:16.771892 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:16.771907 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:16.771943 35296 database_cache.cc:163]  5 in 0.000s
+I20261211 22:26:16.771955 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:16.772630 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:16.772695 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:16.772719 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:16.772731 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:16.772893 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:16.772913 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:16.773143 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:16.775489 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 22:26:16.775938 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:16.782168 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:26:16.789232 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:26:16.792208 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:16.793870 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:16.793946 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:16.794038 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:16.794151 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:16.795332 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:16.795399 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:16.795437 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:16.795542 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:16.796340 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:16.796387 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:16.796466 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:16.796576 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:16.797791 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:16.797831 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:16.797867 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:16.797970 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:16.798772 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:16.798819 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:16.798854 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:16.904475 11096 feature_matching.cc:196] === Feature matching & geometric verification ===
+I20261211 22:26:16.905057 31448 sift.cc:1685] Creating SIFT CPU feature matcher
+I20261211 22:26:16.905320 11096 pairing.cc:181] Generating exhaustive image pairs...
+I20261211 22:26:16.905360 11096 pairing.cc:214] Processing block [1/1, 1/1]
+I20261211 22:26:18.685495 11096 feature_matching.cc:218] in 1.780s
+I20261211 22:26:18.685595 11096 timer.cc:90] Elapsed time: 0.030 [minutes]
+I20261211 22:26:18.773081 35296 incremental_pipeline.cc:353] Loading database
+I20261211 22:26:18.773199 35296 database_cache.cc:82] Loading rigs...
+I20261211 22:26:18.773238 35296 database_cache.cc:92]  4 in 0.000s
+I20261211 22:26:18.773252 35296 database_cache.cc:100] Loading cameras...
+I20261211 22:26:18.773268 35296 database_cache.cc:118]  4 in 0.000s
+I20261211 22:26:18.773276 35296 database_cache.cc:126] Loading frames...
+I20261211 22:26:18.773305 35296 database_cache.cc:136]  4 in 0.000s
+I20261211 22:26:18.773313 35296 database_cache.cc:144] Loading matches...
+I20261211 22:26:18.773340 35296 database_cache.cc:163]  6 in 0.000s
+I20261211 22:26:18.773349 35296 database_cache.cc:171] Loading images...
+I20261211 22:26:18.773896 35296 database_cache.cc:268]  4 in 0.001s (connected 4, loaded 4)
+I20261211 22:26:18.773952 35296 database_cache.cc:282] Loading pose priors...
+I20261211 22:26:18.773974 35296 database_cache.cc:290]  0 in 0.000s
+I20261211 22:26:18.773984 35296 database_cache.cc:298] Building correspondence graph...
+I20261211 22:26:18.774155 35296 database_cache.cc:327]  in 0.000s (ignored 0)
+I20261211 22:26:18.774199 35296 timer.cc:90] Elapsed time: 0.000 [minutes]
+I20261211 22:26:18.774383 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:18.775620 35296 incremental_pipeline.cc:492] Registering initial image pair #3 and #2
+I20261211 22:26:18.775869 35296 incremental_pipeline.cc:510] Global bundle adjustment
+I20261211 22:26:18.779464 35296 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261211 22:26:18.783709 35296 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261211 22:26:18.786716 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:18.788520 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:18.788590 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:18.788624 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:18.788718 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:18.789724 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:18.789831 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:18.789893 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:18.789982 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:18.790913 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:18.790984 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:18.791012 35296 incremental_pipeline.cc:429] => Relaxing the initialization constraints.
+I20261211 22:26:18.791085 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:18.791809 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:18.791832 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:18.791853 35296 incremental_pipeline.cc:442] => Relaxing the initialization constraints.
+I20261211 22:26:18.791907 35296 incremental_pipeline.cc:465] Finding good initial image pair
+I20261211 22:26:18.792546 35296 incremental_pipeline.cc:472] => No good initial image pair found.
+I20261211 22:26:18.792576 35296 incremental_pipeline.cc:800] Discarding reconstruction due to no initial pair
+I20261211 22:26:18.792599 35296 timer.cc:90] Elapsed time: 0.000 [minutes]

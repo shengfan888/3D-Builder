@@ -1,0 +1,13 @@
+mode,face,side,vertices,tangent_w,min_alignment,bad_corners,bad_if_raw_plus_v
+use_w,0,left,8,1.0,1.0,0,3
+force_positive,0,left,8,1.0,1.0,0,3
+force_negative,0,left,8,1.0,-1.0,3,0
+use_w,1,left,8,1.0,1.0,0,3
+force_positive,1,left,8,1.0,1.0,0,3
+force_negative,1,left,8,1.0,-1.0,3,0
+use_w,2,right,8,-1.0,1.0,0,3
+force_positive,2,right,8,-1.0,-1.0,3,0
+force_negative,2,right,8,-1.0,1.0,0,3
+use_w,3,right,8,-1.0,1.0,0,3
+force_positive,3,right,8,-1.0,-1.0,3,0
+force_negative,3,right,8,-1.0,1.0,0,3

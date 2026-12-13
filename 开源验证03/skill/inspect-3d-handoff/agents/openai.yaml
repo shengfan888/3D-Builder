@@ -1,0 +1,4 @@
+interface:
+  display_name: "核对三维资产交付"
+  short_description: "逐层定位三维展示资产丢失的形体、配色、动画和交互，并核对发布证据"
+  default_prompt: "使用 $inspect-3d-handoff，按本次要求检查源文件到网页实物的差异，列出第一处分歧和最小修复。"

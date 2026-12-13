@@ -1,0 +1,136 @@
+{
+  "time": "2026-12-12T03:03:51.013803+00:00",
+  "sha": "3c8c8bedfe28d3141243f71c9c3bfa5ac59585ab1e51f5faa9c8b25afc545d8c",
+  "cases": [
+    {
+      "case": "音乐盒五颗灯珠按相同节拍沿相反方向追逐",
+      "indistinguishable": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "wrong": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "case": "同色的地铁导视凸点换成平面油墨",
+      "indistinguishable": [
+        40,
+        180,
+        40
+      ],
+      "expected": 1,
+      "wrong": 0
+    },
+    {
+      "case": "冰淇淋筒顶装饰被替换，别的同款实例仍保留",
+      "indistinguishable": [
+        1,
+        2
+      ],
+      "expected": {
+        "a": 1,
+        "b": 2
+      },
+      "wrong": {
+        "a": 2,
+        "b": 1
+      }
+    },
+    {
+      "case": "红色土样在偏红棚灯下与另一干燥色样的成像相同",
+      "indistinguishable": 0.3,
+      "expected": 0.6,
+      "wrong": 0.3
+    },
+    {
+      "case": "布艺靠垫回弹曲线同一压入量有两个厚度",
+      "indistinguishable": [
+        [
+          0,
+          10
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "expected": 1,
+      "wrong": 0
+    },
+    {
+      "case": "曲面招牌同一单词能复制但反面笔画镜像错误",
+      "indistinguishable": "abc",
+      "expected": 1,
+      "wrong": -1
+    },
+    {
+      "case": "植物延时记录新叶在旧叶脱落时顶替同一位置",
+      "indistinguishable": [
+        2,
+        2
+      ],
+      "expected": 1,
+      "wrong": 2
+    },
+    {
+      "case": "竖向岩芯样本上下倒放仍显示相同比例的三种岩层",
+      "indistinguishable": [
+        "a",
+        "a",
+        "b",
+        "b",
+        "c",
+        "c",
+        "c"
+      ],
+      "expected": 2,
+      "wrong": 3
+    },
+    {
+      "case": "藤编罩灯透过方孔看背景生成的深度图错取罩面",
+      "indistinguishable": [
+        0,
+        1
+      ],
+      "expected": [
+        6
+      ],
+      "wrong": [
+        2
+      ]
+    },
+    {
+      "case": "不规则梯田地形只在已知航线下吻合",
+      "indistinguishable": [
+        2,
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "wrong": [
+        3,
+        1
+      ]
+    }
+  ]
+}

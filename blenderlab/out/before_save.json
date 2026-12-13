@@ -1,0 +1,42 @@
+{
+  "version": "4.5.5 LTS",
+  "raw_mesh": {
+    "tag": "raw",
+    "polygons": 6,
+    "border_y": -0.11,
+    "central_open": false,
+    "grooves": 0,
+    "groove_y": [
+      -0.11,
+      -0.11,
+      -0.11
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": true,
+    "modifiers": 4,
+    "accepted": false
+  },
+  "evaluated": {
+    "tag": "evaluated",
+    "polygons": 72,
+    "border_y": -0.11,
+    "central_open": true,
+    "grooves": 3,
+    "groove_y": [
+      -0.07,
+      -0.07,
+      -0.07
+    ],
+    "dots": 2,
+    "hotspot": true,
+    "extras": true,
+    "modifiers": 4,
+    "accepted": true
+  },
+  "saved_state": {
+    "unused": true,
+    "fake_user": true,
+    "modifiers": 4
+  }
+}

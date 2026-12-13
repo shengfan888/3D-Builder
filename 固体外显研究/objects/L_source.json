@@ -1,0 +1,7 @@
+{
+  "dataset": "L",
+  "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/main/detectron2/data/datasets/lvis_v1_categories.py",
+  "rows": 1203,
+  "sha256": "2fd8d25a76e465710bb87af0f9d7591ff3292e2eeb14bf921a6277c4fe67fc6a",
+  "names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d"
+}

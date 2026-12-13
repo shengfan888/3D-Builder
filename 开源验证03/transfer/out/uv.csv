@@ -1,0 +1,7 @@
+case,side,height_mm,corners,wrong_island,wrong_uv,max_uv_error
+near,bottom,0.2,12,0,0,9.1e-08
+near,top,0.8,12,0,0,4.9e-08
+shift,bottom,0.6,12,12,12,0.83000002
+shift,top,0.8,12,0,0,4.9e-08
+split,bottom,0.6,12,0,0,9.1e-08
+split,top,0.8,12,0,0,4.9e-08

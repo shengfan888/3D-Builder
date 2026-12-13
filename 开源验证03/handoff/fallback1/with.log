@@ -1,0 +1,57 @@
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback1\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback1\\plain.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24'
+] 0  
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback1\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback1\\compressed.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24',
+  '-cc'
+] 0  
+[
+  'node_modules/gltfpack/cli.js',
+  '-i',
+  '.\\开源验证03\\handoff\\fallback1\\s1_apply0_morph1_anim1_zero.glb',
+  '-o',
+  '.\\开源验证03\\handoff\\fallback1\\fallback.glb',
+  '-kn',
+  '-ke',
+  '-km',
+  '-vp',
+  '16',
+  '-af',
+  '24',
+  '-cc',
+  '-cf'
+] 1  Option -cf can not be used together with -cc
+
+./%E5%BC%80%E6%BA%90%E9%AA%8C%E8%AF%8103/handoff/fallback1/with.mjs:13
+ console.log(cmd,p.status,p.stdout,p.stderr);if(p.status!==0)throw Error('pack');
+                                                                   ^
+
+Error: pack
+    at ./%E5%BC%80%E6%BA%90%E9%AA%8C%E8%AF%8103/handoff/fallback1/with.mjs:13:68
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.21.0

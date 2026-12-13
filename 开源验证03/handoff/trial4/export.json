@@ -1,0 +1,158 @@
+[
+  {
+    "name": "s0_apply0_morph1_anim1",
+    "static_baked": false,
+    "apply": false,
+    "morph": true,
+    "animation": true,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "0110deb1b5bcd78a5cfb460cc3e19ba8f0d053bc20d6fd583890c00de2d2a2ef",
+    "size": 83176
+  },
+  {
+    "name": "s0_apply1_morph1_anim1",
+    "static_baked": false,
+    "apply": true,
+    "morph": true,
+    "animation": true,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "d997b8574f6f25117ba3aa4657fa85ef3950d12b2d5a532f0c7d7ac91b16deb9",
+    "size": 96696
+  },
+  {
+    "name": "s0_apply0_morph0_anim1",
+    "static_baked": false,
+    "apply": false,
+    "morph": false,
+    "animation": true,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "2fa6c22a48aafd92aba165797d2a0641325da5cab5d4760426cc2efe9d9128c9",
+    "size": 82168
+  },
+  {
+    "name": "s0_apply0_morph1_anim0",
+    "static_baked": false,
+    "apply": false,
+    "morph": true,
+    "animation": false,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "37a2440e06799c2a689dc2b419dbf5b845b642449ad39f720642b8a52241c831",
+    "size": 82524
+  },
+  {
+    "name": "s0_apply0_morph1_anim1_zero",
+    "static_baked": false,
+    "apply": false,
+    "morph": true,
+    "animation": true,
+    "zero": true,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "c7712ea7fc5cee8bd178620a368a211d5119bda01efd9b6eac1cb526d4095b0d",
+    "size": 83140
+  },
+  {
+    "name": "s0_apply1_morph1_anim1_zero",
+    "static_baked": false,
+    "apply": true,
+    "morph": true,
+    "animation": true,
+    "zero": true,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "4b0ce54d54dbe2634058eff3bfc71afc9a18919d55af7004c053de103c0b4130",
+    "size": 96660
+  },
+  {
+    "name": "s1_apply0_morph1_anim1",
+    "static_baked": true,
+    "apply": false,
+    "morph": true,
+    "animation": true,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "0a8a4c81cc01d0bd0df501ba34cde97568a90decb17162d4cc5eec8f1343fa5f",
+    "size": 96700
+  },
+  {
+    "name": "s1_apply1_morph1_anim1",
+    "static_baked": true,
+    "apply": true,
+    "morph": true,
+    "animation": true,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "0a8a4c81cc01d0bd0df501ba34cde97568a90decb17162d4cc5eec8f1343fa5f",
+    "size": 96700
+  },
+  {
+    "name": "s1_apply0_morph0_anim1",
+    "static_baked": true,
+    "apply": false,
+    "morph": false,
+    "animation": true,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "14d5d27ca247dc58723805605785144bcc0f94806c039d5575ff421093a9b98b",
+    "size": 95692
+  },
+  {
+    "name": "s1_apply0_morph1_anim0",
+    "static_baked": true,
+    "apply": false,
+    "morph": true,
+    "animation": false,
+    "zero": false,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "aa7d52fae23f5f3133ff94196c4795dd1372da01b020baff50cc4de080f5f7bc",
+    "size": 96048
+  },
+  {
+    "name": "s1_apply0_morph1_anim1_zero",
+    "static_baked": true,
+    "apply": false,
+    "morph": true,
+    "animation": true,
+    "zero": true,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "4ac326c748174d9e123e7d0850299097c43c5df2fba1fb69a7c7f9541eb92194",
+    "size": 96664
+  },
+  {
+    "name": "s1_apply1_morph1_anim1_zero",
+    "static_baked": true,
+    "apply": true,
+    "morph": true,
+    "animation": true,
+    "zero": true,
+    "reply": [
+      "FINISHED"
+    ],
+    "sha": "4ac326c748174d9e123e7d0850299097c43c5df2fba1fb69a7c7f9541eb92194",
+    "size": 96664
+  }
+]

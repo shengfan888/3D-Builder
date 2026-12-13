@@ -1,0 +1,75 @@
+warning [.WebGL-0xe8c003f9000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '159.0.8154.58',
+  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+warning [.WebGL-0xe8c003f9000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0xe8c003f9000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0xe8c003f9000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+Chrome source_clone function same screenshot true
+Chrome offset_clone function same screenshot true
+Chrome prune_clone function same screenshot true
+Chrome leaves_clone function same screenshot true
+Chrome extras_clone function same screenshot true
+Chrome pack_clone function same screenshot true
+Chrome names_clone function same screenshot true
+Chrome metadata_clone function same screenshot true
+Chrome protected_clone function same screenshot true
+Chrome prune_pack_clone function same screenshot true
+Chrome leaves_pack_clone function same screenshot true
+Chrome compressed_clone function same screenshot true
+Chrome instanced_clone function same screenshot true
+Chrome instanced_safe_clone function same screenshot true
+Chrome merged_clone function same screenshot true
+Chrome source_shared function same screenshot true
+Chrome protected_shared function same screenshot true
+Chrome compressed_shared function same screenshot true
+Chrome instanced_shared function same screenshot true
+Chrome compressed_clone_no_decoder function same screenshot null
+Chrome instanced_instance function same screenshot true
+warning [.WebGL-0x30fc002c8200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+{
+  browser: '158.0.4370.61',
+  executablePath: 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+  args: [
+    '--use-gl=angle',
+    '--use-angle=swiftshader',
+    '--enable-unsafe-swiftshader',
+    '--disable-background-networking'
+  ],
+  gpu: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  three: '187'
+}
+warning [.WebGL-0x30fc002c8200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x30fc002c8200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+warning [.WebGL-0x30fc002c8200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+Edge source_clone function same screenshot true
+Edge offset_clone function same screenshot true
+Edge prune_clone function same screenshot true
+Edge leaves_clone function same screenshot true
+Edge extras_clone function same screenshot true
+Edge pack_clone function same screenshot true
+Edge names_clone function same screenshot true
+Edge metadata_clone function same screenshot true
+Edge protected_clone function same screenshot true
+Edge prune_pack_clone function same screenshot true
+Edge leaves_pack_clone function same screenshot true
+Edge compressed_clone function same screenshot true
+Edge instanced_clone function same screenshot true
+Edge instanced_safe_clone function same screenshot true
+Edge merged_clone function same screenshot true
+Edge source_shared function same screenshot true
+Edge protected_shared function same screenshot true
+Edge compressed_shared function same screenshot true
+Edge instanced_shared function same screenshot true
+Edge compressed_clone_no_decoder function same screenshot null
+Edge instanced_instance function same screenshot true
+REPEAT 42 different 0 different screenshots 0 incomparable 2
