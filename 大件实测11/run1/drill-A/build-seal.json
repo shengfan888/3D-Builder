@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-3782532553-3483555389-2732398487-3547126728-492327168-2580413127-1461251682",
+  "appcontainer": true,
+  "job": "detail11-build-drill-a-40888424b",
+  "input": {
+    "evidence.npz": "591420fc6f4a3b577bd40667ef5f3ac83f722330ed89599e8e989cd52c8f62ba",
+    "job.json": "2167aa6c3c8f1f507e445854281c01d8435d58f8ccd281549c41ec86ce3ca929",
+    "produce.py": "d7037696252289d0fd7b74e884a78d01c352d29bcecc93c88fd4c2f57219e56d"
+  },
+  "outputs": {
+    "model.blend": "d5a4e596efef75ab79416f4928382a50a1b2bae6c1fe95cf500c6635aa1a35f0",
+    "model.glb": "b2c708e2a2fbf5c52cc1b66f13ca1cecf2aa38d055acd312793dbc0bfaa162d2",
+    "report.json": "fce5c1405e0de78da6418184c7a912769299fbb7a2187955215fb122e9cfb8a6"
+  }
+}

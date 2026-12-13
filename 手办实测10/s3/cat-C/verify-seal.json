@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-1812679208-2447767462-858933652-885962524-1855322988-427978613-1559236605",
+  "appcontainer": true,
+  "job": "lm10-verify-cat-c-72b96a1d1",
+  "input": {
+    "cameras.json": "7510eac7983f20c82230f0ea14d67e1c6f926b0ceaa98a7e98710f704a3228c4",
+    "model.glb": "a4dbe487214b69c5b95f8b93a9f7cf015f50a83d3e5b4517e59ef1f27c12ad1a",
+    "report.json": "8366ae7ae52c8b050fe3d0099b51aa42528b7a5fabdcccec5cac6d17a6bdc457",
+    "verify.py": "6b241df352d26882c85d3f1f7ae4fa6c7c27c64977727068b13863e605780e4f"
+  },
+  "outputs": {
+    "observed.npz": "a3408fcf24288738ac756ec360e6c0790f4c4799c3a4807a6c239d37269e1cc8",
+    "verify.json": "c957067dd8c2c59e3e8375c0b8eed74caf183482ed8aa027d6367ea6d9195aac"
+  }
+}

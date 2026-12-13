@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src data: blob:; connect-src blob: data:; object-src 'none'; base-uri 'none'">
+<title>绯色三重奏 · 手办组像 07</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#252227;font-family:Arial,"Microsoft YaHei",sans-serif;font-synthesis:none}
+body{margin:0;overflow:hidden;background:radial-gradient(ellipse at 52% 42%,#fdfbf9 10%,#eeeae6 64%,#dad7d5);height:100dvh}
+#stage{position:absolute;inset:34px 0 84px}
+canvas{display:block;cursor:grab;outline:none;touch-action:none}
+canvas:active{cursor:grabbing}
+header{position:absolute;top:34px;left:4%;display:flex;flex-direction:column;gap:9px;pointer-events:none}
+small{font:600 10px/1.4 Arial;letter-spacing:2.4px;display:flex;align-items:center;gap:10px;color:#823044}
+small::before{content:"";width:26px;height:3px;background:#9c2339;transform:skew(-32deg)}
+h1{margin:0;font:600 30px/1.2 "Songti SC",SimSun,serif;letter-spacing:3px}
+nav{display:flex;align-items:center;gap:3px}
+#choice{position:absolute;right:4%;top:34px;padding:4px;background:rgba(255,255,255,.55);border-radius:30px;border:1px solid #ffffff90}
+button{border:none;background:none;color:#464145;font-weight:500;line-height:1.1;font-family:inherit;font-size:14px;min-height:40px;padding:0 18px;border-radius:24px;cursor:pointer;white-space:nowrap;transition:background-color .18s,color .18s}
+button:hover{background:#0000000b}
+button:focus-visible{outline:2px solid #9c2339;outline-offset:2px}
+button[aria-pressed=true]{background:#302d30;color:white}
+#choice [aria-pressed=true]{background:#852138}
+footer{position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:0;right:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 4%;gap:25px;pointer-events:none}
+footer nav{pointer-events:auto}
+.foot{font-size:12px;letter-spacing:.45px;color:#635d5d}
+#tools,#lens{background:#ffffffa6;padding:5px;border-radius:30px;box-shadow:0 2px 20px #221b2410,0 0 0 1px #ffffff66}
+#tools button{min-height:40px;padding:0 15px}
+#lens{justify-self:end}
+#lens button{font:400 21px/1 Arial;padding:0;min-width:40px}
+#lens #reset{font-weight:500;line-height:1;font-family:inherit;font-size:13px;padding:0 9px}
+i{height:19px;border-right:1px solid #d6cfcf;margin:0 4px}
+#status{position:absolute;inset:46% 12% auto;text-align:center;font-size:15px;color:#81213a;pointer-events:none}
+@media(max-width:940px){footer{grid-template-columns:1fr auto}.foot{display:none}#tools{justify-self:start}#stage{top:92px}}
+@media(max-width:680px){
+header{left:0;right:0;align-items:center;top:max(19px,env(safe-area-inset-top));gap:6px}
+h1{font-size:23px;letter-spacing:2px}
+small{font-size:9px;letter-spacing:1.9px}
+#choice{top:max(86px,calc(64px + env(safe-area-inset-top)));right:auto;left:50%;transform:translateX(-50%);padding:3px}
+button,#tools button{padding:0 14px;font-size:13px;min-height:38px}
+#stage{inset:135px 0 132px}
+footer{grid-template-columns:auto;gap:9px;justify-items:center;bottom:max(16px,env(safe-area-inset-bottom))}
+#tools,#lens{justify-self:center;padding:3px}
+#lens{background:transparent;box-shadow:none}
+#lens button{min-height:36px}#tools{order:1}
+}
+@media(max-width:355px){#choice button,#tools button{padding:0 10px}}
+@media(max-height:540px){header{display:none}#choice{top:10px;right:auto;left:50%;transform:translateX(-50%)}#stage{inset:48px 0 57px}footer{grid-template-columns:auto;bottom:8px}#lens,.foot{display:none}#tools{justify-self:center}button,#tools button{min-height:32px;padding:0 12px}}
+</style></head>
+<body>
+<div id="stage"></div>
+<header><small>FIGURE STUDY &nbsp; / &nbsp; 07</small><h1>绯色三重奏</h1></header>
+<nav id="choice" aria-label="选择展示对象">
+<button data-part="ALL" aria-pressed="true">整组</button><button data-part="HERO">主角</button><button data-part="BLUE">蓝发</button><button data-part="DOME">玻璃罩</button><button data-part="PLINTH">底座</button>
+</nav>
+<div id="status" role="status">正在加载本地模型…</div>
+<footer>
+<div class="foot">拖动旋转　·　滚轮或双指缩放</div>
+<nav id="tools" aria-label="视角"><button data-view="front" aria-pressed="true">正面</button><button data-view="side">侧面</button><button data-view="back">背面</button><i></i><button aria-pressed="false" id="turn">自动旋转</button></nav>
+<nav id="lens" aria-label="缩放"><button id="out" aria-label="缩小">−</button><button id="reset">复位</button><button id="in" aria-label="放大">+</button></nav>
+</footer>
+<!-- @@LICENSE@@ -->
+<script type="module">
+const encoded=@@FILES@@
+const bytes=key=>{
+ const source=atob(encoded[key]),data=new Uint8Array(source.length)
+ for(let i=0;i<source.length;i++) data[i]=source.charCodeAt(i)
+ return data
+}
+const moduleURL=(name,changes={})=>{
+ let code=new TextDecoder().decode(bytes(name))
+ for(const [a,b] of Object.entries(changes))code=code.replaceAll("'"+a+"'","'"+b+"'")
+ return URL.createObjectURL(new Blob([code],{type:'text/javascript'}))
+}
+const $=id=>document.getElementById(id)
+const status=$('status')
+try{
+ const core=moduleURL('core'),three=moduleURL('module',{'./three.core.js':core})
+ const T=await import(three)
+ const utils=moduleURL('utils',{three}),rig=moduleURL('rig',{three})
+ const {GLTFLoader}=await import(moduleURL('loader',{three,'../utils/BufferGeometryUtils.js':utils,'../utils/SkeletonUtils.js':rig}))
+ const {OrbitControls}=await import(moduleURL('orbit',{three}))
+ const {RoomEnvironment}=await import(moduleURL('room',{three}))
+ const {MeshoptDecoder}=await import(moduleURL('decoder'))
+ await MeshoptDecoder.ready
+ const item=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(bytes('model').buffer,'')
+ const scene=new T.Scene(),group=item.scene,stage=$('stage')
+ scene.add(group)
+ const renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true,powerPreference:'high-performance'})
+ renderer.setPixelRatio(Math.min(devicePixelRatio,1.6))
+ const canvas=renderer.domElement;stage.append(canvas)
+ canvas.setAttribute('aria-label','可旋转的三维手办组像')
+ renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.01
+ const env=new RoomEnvironment(),pm=new T.PMREMGenerator(renderer)
+ scene.environment=pm.fromScene(env,.035).texture
+ scene.environmentIntensity=.48
+ pm.dispose();env.dispose()
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFShadowMap;renderer.shadowMap.autoUpdate=false
+ const nodes=Object.fromEntries(['HERO','REGALIA','DOME','BLUE','PLINTH'].map(n=>[n,group.getObjectByName(n)]))
+ let triangles=0
+ group.traverse(n=>{
+   if(!n.isMesh)return
+   n.castShadow=!n.material.transparent;n.receiveShadow=!n.material.transparent
+   if(n.material.transparent)n.material.depthWrite=false
+   triangles+=(n.geometry.index?.count??n.geometry.attributes.position.count)/3
+ })
+ const floor=new T.Mesh(new T.PlaneGeometry(6,6),new T.ShadowMaterial({opacity:.078,depthWrite:false}))
+ floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor)
+ const paper=document.createElement('canvas');paper.width=paper.height=256
+ const ctx=paper.getContext('2d'),fade=ctx.createRadialGradient(128,128,0,128,128,128)
+ fade.addColorStop(0,'rgba(37,24,32,.52)');fade.addColorStop(.43,'rgba(32,21,31,.32)')
+ fade.addColorStop(.74,'rgba(32,21,31,.045)');fade.addColorStop(1,'rgba(32,21,31,0)')
+ ctx.fillStyle=fade;ctx.fillRect(0,0,256,256)
+ const foot=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({map:new T.CanvasTexture(paper),transparent:true,depthWrite:false,toneMapped:false}))
+ foot.rotation.x=-Math.PI/2;scene.add(foot)
+ scene.add(new T.HemisphereLight(0xfff9f6,0xdecfd0,.67))
+ function light(color,intensity,position,cast=false){
+   const l=new T.DirectionalLight(color,intensity);l.position.set(...position);l.castShadow=cast
+   l.target.position.y=.37;scene.add(l,l.target)
+   if(!cast)return
+   Object.assign(l.shadow.camera,{left:-.82,right:.82,top:.82,bottom:-.82,near:.02,far:5})
+   l.shadow.camera.updateProjectionMatrix()
+   l.shadow.bias=-.0001;l.shadow.normalBias=.00068;l.shadow.radius=3;l.shadow.mapSize.set(1536,1536)
+ }
+ light(0xffede2,1.66,[-.92,2.91,1.05],true)
+ light(0xd9eaff,.86,[1.8,1.1,1])
+ light(0xfff9eb,2.16,[.63,1.5,-1.9])
+ const cfg={
+   ALL:[[0,.368,-.012],1.338,1.124,.143,.986],
+   HERO:[[-.016,.48,-.049],1.178,1.132,.084,.27],
+   BLUE:[[-.191,.163,.073],.399,.416,.07,.363],
+   DOME:[[.222,.195,.052],.466,.325,.08,.331],
+   PLINTH:[[0,-.043,.035],.742,.848,.76,.986]
+ }
+ let part='ALL',face='front',last=0,tick=0,spinning=false,base=1
+ const camera=new T.PerspectiveCamera(33,1,.004,20)
+ const controls=new OrbitControls(camera,canvas)
+ controls.enablePan=false;controls.minPolarAngle=.11;controls.maxPolarAngle=Math.PI*.542
+ controls.zoomSpeed=1.05;controls.autoRotateSpeed=2.1
+ const draw=()=>renderer.render(scene,camera)
+ const pressed=(query,attr,value)=>document.querySelectorAll(query).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[attr]===value)))
+ function fit(){
+   const w=stage.clientWidth,h=stage.clientHeight
+   renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()
+   base=Math.max(cfg[part][1],cfg[part][2]/camera.aspect)/(2*Math.tan(camera.fov*Math.PI/360))
+   controls.minDistance=base*.31;controls.maxDistance=base*2.6
+ }
+ function pose(view){
+   spin(false);face=view
+   const [center,hh,ww,lift,footprint]=cfg[part]
+   const az={front:0,side:Math.PI*.421,back:Math.PI+.17}[view]
+   const a=view==='side'&&part!=='PLINTH'?.08:lift
+   for(const [k,n] of Object.entries(nodes))n.visible=part==='ALL'||part===k||(k==='REGALIA'&&part==='HERO')
+   fit()
+   const y=(part==='ALL'||part==='PLINTH')?-.0782:-.0002
+   floor.position.y=y;foot.position.set(center[0],y+.0001,center[2])
+   foot.scale.set(footprint,footprint*.92,1)
+   controls.target.set(...center)
+   camera.position.set(Math.sin(az)*Math.cos(a),Math.sin(a),Math.cos(az)*Math.cos(a)).multiplyScalar(base).add(controls.target)
+   renderer.shadowMap.needsUpdate=true
+   controls.update();draw()
+   pressed('[data-view]','view',view);pressed('[data-part]','part',part)
+ }
+ function timing(now){
+    if(!spinning)return
+    if(last)controls.update(Math.min(.1,(now-last)/1000))
+    last=now;tick=requestAnimationFrame(timing)
+ }
+ function spin(value){
+    spinning=value;last=0;controls.autoRotate=value
+    $('turn').setAttribute('aria-pressed',String(value));$('turn').textContent=value?'暂停旋转':'自动旋转'
+    cancelAnimationFrame(tick)
+    if(value){pressed('[data-view]','view','');tick=requestAnimationFrame(timing)}
+ }
+ function zoom(s){spin(false);camera.position.sub(controls.target).multiplyScalar(s).add(controls.target);controls.update();draw()}
+ $('turn').onclick=()=>spin(!spinning);$('reset').onclick=()=>pose('front')
+ $('in').onclick=()=>zoom(.81);$('out').onclick=()=>zoom(1/.81)
+ document.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>{part=b.dataset.part;pose('front')})
+ document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>pose(b.dataset.view))
+ controls.addEventListener('change',draw)
+ controls.addEventListener('start',()=>{spin(false);pressed('[data-view]','view','')})
+ window.addEventListener('resize',()=>{const prev=base;fit();camera.position.sub(controls.target).multiplyScalar(base/prev).add(controls.target);controls.update();draw()})
+ pose('front')
+ window.assetRead=()=>{
+    const gl=renderer.getContext(),size=renderer.getDrawingBufferSize(new T.Vector2())
+    const pix=new Uint8Array(4*size.x*size.y)
+    gl.readPixels(0,0,size.x,size.y,gl.RGBA,gl.UNSIGNED_BYTE,pix)
+    let covered=0
+    for(let i=3;i<pix.length;i+=64)if(pix[i]>210)covered++
+    return {triangles,part,visible:Object.keys(nodes).filter(k=>nodes[k].visible),face,covered:covered*16/(size.x*size.y),angle:controls.getAzimuthalAngle(),zoom:base/controls.getDistance(),spinning}
+ }
+ status.hidden=true
+}catch(e){status.textContent='暂时无法加载模型，请用支持 WebGL 2 的浏览器打开。';window.assetError=String(e);console.error(e)}
+</script></body></html>

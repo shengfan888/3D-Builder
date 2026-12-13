@@ -1,0 +1,220 @@
+{
+  "unit": "0.001 scene unit",
+  "objects": 636,
+  "contact": {
+    "BLUE_black seated body and rump": {
+      "minZ": 0.0,
+      "gap": -0.045,
+      "sampled": 293,
+      "intersectingTrianglePairs": 96
+    },
+    "BLUE_left boot front inset": {
+      "minZ": 4.6409,
+      "gap": 4.6409,
+      "sampled": 30,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left boot rim": {
+      "minZ": 1.3196,
+      "gap": 1.3196,
+      "sampled": 114,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left braced mitten palm": {
+      "minZ": 0.8,
+      "gap": 0.755,
+      "sampled": 538,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left individual fingertip 0": {
+      "minZ": 0.0,
+      "gap": 0.0,
+      "sampled": 318,
+      "intersectingTrianglePairs": 28
+    },
+    "BLUE_left individual fingertip 1": {
+      "minZ": 0.0,
+      "gap": -0.045,
+      "sampled": 318,
+      "intersectingTrianglePairs": 56
+    },
+    "BLUE_left individual fingertip 2": {
+      "minZ": 0.0,
+      "gap": -0.045,
+      "sampled": 318,
+      "intersectingTrianglePairs": 56
+    },
+    "BLUE_left individual fingertip 3": {
+      "minZ": 0.0,
+      "gap": -0.045,
+      "sampled": 318,
+      "intersectingTrianglePairs": 56
+    },
+    "BLUE_left large oval boot sole": {
+      "minZ": -0.0,
+      "gap": -0.0,
+      "sampled": 493,
+      "intersectingTrianglePairs": 6
+    },
+    "BLUE_left little fingernail 0": {
+      "minZ": 4.25,
+      "gap": 4.25,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left little fingernail 1": {
+      "minZ": 4.25,
+      "gap": 4.25,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left little fingernail 2": {
+      "minZ": 4.25,
+      "gap": 4.205,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left little fingernail 3": {
+      "minZ": 4.25,
+      "gap": 4.205,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left thumb": {
+      "minZ": 4.8,
+      "gap": 4.755,
+      "sampled": 146,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right boot front inset": {
+      "minZ": 4.6409,
+      "gap": 4.6409,
+      "sampled": 26,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right boot rim": {
+      "minZ": 1.3196,
+      "gap": 1.3196,
+      "sampled": 114,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right braced mitten palm": {
+      "minZ": 0.8,
+      "gap": 0.7959,
+      "sampled": 538,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right individual fingertip 0": {
+      "minZ": 0.0,
+      "gap": 0.0,
+      "sampled": 318,
+      "intersectingTrianglePairs": 28
+    },
+    "BLUE_right individual fingertip 1": {
+      "minZ": 0.0,
+      "gap": 0.0,
+      "sampled": 318,
+      "intersectingTrianglePairs": 28
+    },
+    "BLUE_right individual fingertip 2": {
+      "minZ": 0.0,
+      "gap": 0.0,
+      "sampled": 318,
+      "intersectingTrianglePairs": 28
+    },
+    "BLUE_right individual fingertip 3": {
+      "minZ": 0.0,
+      "gap": -0.045,
+      "sampled": 318,
+      "intersectingTrianglePairs": 56
+    },
+    "BLUE_right large oval boot sole": {
+      "minZ": -0.0,
+      "gap": 0.0,
+      "sampled": 485,
+      "intersectingTrianglePairs": 6
+    },
+    "BLUE_right little fingernail 0": {
+      "minZ": 4.25,
+      "gap": 4.25,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right little fingernail 1": {
+      "minZ": 4.25,
+      "gap": 4.25,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right little fingernail 2": {
+      "minZ": 4.25,
+      "gap": 4.25,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right little fingernail 3": {
+      "minZ": 4.25,
+      "gap": 4.25,
+      "sampled": 83,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right thumb": {
+      "minZ": 4.8,
+      "gap": 4.755,
+      "sampled": 146,
+      "intersectingTrianglePairs": 0
+    },
+    "DOME07_LeafSaucer": {
+      "minZ": 0.0,
+      "gap": -0.0262,
+      "sampled": 2881,
+      "intersectingTrianglePairs": 415
+    },
+    "HERO supporting red outsole": {
+      "minZ": 0.0,
+      "gap": -0.045,
+      "sampled": 976,
+      "intersectingTrianglePairs": 104
+    },
+    "HERO supporting shoe vamp": {
+      "minZ": 3.856,
+      "gap": 3.811,
+      "sampled": 103,
+      "intersectingTrianglePairs": 0
+    },
+    "HERO supporting stiletto heel": {
+      "minZ": 0.0,
+      "gap": 0.0,
+      "sampled": 120,
+      "intersectingTrianglePairs": 4
+    }
+  },
+  "intersections": {
+    "HERO/DOME": [],
+    "REGALIA/BLUE": [],
+    "REGALIA/DOME": [],
+    "HERO/BLUE": []
+  },
+  "shells": {
+    "TransparentWavyHelmet": {
+      "names": [
+        "DOME07_TransparentWavyHelmet"
+      ],
+      "weldedVertices": 9410,
+      "triangles": 18816,
+      "degenerate": 0,
+      "unmatchedDirectedEdges": 0,
+      "volume": 301752.591
+    },
+    "LeafSaucer": {
+      "names": [
+        "DOME07_LeafSaucer"
+      ],
+      "weldedVertices": 7106,
+      "triangles": 14208,
+      "degenerate": 0,
+      "unmatchedDirectedEdges": 0,
+      "volume": 305250.608
+    }
+  }
+}

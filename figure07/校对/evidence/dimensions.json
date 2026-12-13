@@ -1,0 +1,339 @@
+{
+  "clearances": {
+    "BLUE_black seated body and rump": 2.0577,
+    "BLUE_left blue forearm": 12.0382,
+    "BLUE_left blue seated leg": 8.0587,
+    "BLUE_left boot front inset": 4.6409,
+    "BLUE_left boot rim": 1.3196,
+    "BLUE_left braced mitten palm": 3.5577,
+    "BLUE_left individual fingertip 0": 2.7577,
+    "BLUE_left individual fingertip 1": 2.7577,
+    "BLUE_left individual fingertip 2": 2.7577,
+    "BLUE_left individual fingertip 3": 2.7577,
+    "BLUE_left large oval boot sole": -0.0,
+    "BLUE_left little fingernail 0": 7.0077,
+    "BLUE_left little fingernail 1": 7.0077,
+    "BLUE_left little fingernail 2": 7.0077,
+    "BLUE_left little fingernail 3": 7.0077,
+    "BLUE_left thumb": 7.5577,
+    "BLUE_right blue forearm": 12.0382,
+    "BLUE_right blue seated leg": 8.0587,
+    "BLUE_right boot front inset": 4.6409,
+    "BLUE_right boot rim": 1.3196,
+    "BLUE_right braced mitten palm": 3.5577,
+    "BLUE_right individual fingertip 0": 2.7577,
+    "BLUE_right individual fingertip 1": 2.7577,
+    "BLUE_right individual fingertip 2": 2.7577,
+    "BLUE_right individual fingertip 3": 2.7577,
+    "BLUE_right large oval boot sole": -0.0,
+    "BLUE_right little fingernail 0": 7.0077,
+    "BLUE_right little fingernail 1": 7.0077,
+    "BLUE_right little fingernail 2": 7.0077,
+    "BLUE_right little fingernail 3": 7.0077,
+    "BLUE_right thumb": 7.5577,
+    "HERO supporting red outsole": 0.4291,
+    "HERO supporting shoe vamp": 4.2851,
+    "HERO supporting stiletto heel": 0.0,
+    "DOME07_LeafSaucer": 0.0001,
+    "DOME07_LeafStem": 7.2367,
+    "DOME07_SaucerRoundLip": 9.3026,
+    "DOME07_SaucerVein-1": 8.1203,
+    "DOME07_SaucerVein1": 8.1203,
+    "DOME07_SeatedCreamBreeches": 6.1315,
+    "REGALIA-DOME": [
+      [
+        0.0,
+        "Lacquer | tracery.035",
+        "DOME07_CrownLeafLeft"
+      ],
+      [
+        0.0,
+        "Lacquer | tracery.035",
+        "DOME07_CrownLeafRear"
+      ],
+      [
+        0.0,
+        "Lacquer | tracery.035",
+        "DOME07_CrownLeafRight"
+      ]
+    ],
+    "REGALIA-BLUE": [
+      [
+        0.0,
+        "Noir | front sleeve",
+        "BLUE_complete round rear helmet"
+      ],
+      [
+        0.0,
+        "Noir | front sleeve",
+        "BLUE_continuous organic blue hair underlayer"
+      ],
+      [
+        0.0,
+        "Noir | front sleeve",
+        "BLUE_left curved teal horn"
+      ]
+    ],
+    "HERO-DOME": [
+      [
+        0.0,
+        "HERO raised boot calf",
+        "DOME07_LowerRimFineReflection"
+      ],
+      [
+        0.0,
+        "HERO raised boot calf",
+        "DOME07_SecondRolledGlassLip"
+      ],
+      [
+        0.0,
+        "HERO raised boot calf",
+        "DOME07_ThickWavyGlassLip"
+      ]
+    ],
+    "HERO-BLUE": [
+      [
+        27.586450875554952,
+        "HERO supporting outer calf wing",
+        "BLUE_complete round rear helmet"
+      ],
+      [
+        35.62658950206993,
+        "HERO calf red diagonal",
+        "BLUE_complete round rear helmet"
+      ],
+      [
+        41.17241190903704,
+        "HERO supporting upper boot blade",
+        "BLUE_complete round rear helmet"
+      ]
+    ],
+    "BLUE": [
+      [
+        -361.6195,
+        -166.7339,
+        -0.0
+      ],
+      [
+        -39.5799,
+        20.014,
+        328.1578
+      ]
+    ],
+    "HERO": [
+      [
+        -200.0,
+        -125.0,
+        0.0
+      ],
+      [
+        282.7881,
+        147.5991,
+        936.3998
+      ]
+    ],
+    "DOME": [
+      [
+        109.248,
+        -144.5995,
+        0.0001
+      ],
+      [
+        332.4962,
+        42.4299,
+        394.8351
+      ]
+    ],
+    "REGALIA": [
+      [
+        -495.8871,
+        -88.3629,
+        50.9424
+      ],
+      [
+        420.2544,
+        380.6011,
+        780.6046
+      ]
+    ]
+  },
+  "thighScan": {
+    "photo": {
+      "135": {
+        "validRows": 27,
+        "rowRange": [
+          625,
+          651
+        ],
+        "median": [
+          638.0,
+          462.0,
+          525.0,
+          533.0,
+          566.0,
+          7.0
+        ],
+        "gapRange": [
+          6,
+          10
+        ]
+      },
+      "150": {
+        "validRows": 27,
+        "rowRange": [
+          625,
+          651
+        ],
+        "median": [
+          638.0,
+          462.0,
+          525.0,
+          533.0,
+          567.0,
+          7.0
+        ],
+        "gapRange": [
+          5,
+          10
+        ]
+      },
+      "165": {
+        "validRows": 27,
+        "rowRange": [
+          625,
+          651
+        ],
+        "median": [
+          638.0,
+          462.0,
+          525.0,
+          533.0,
+          570.0,
+          7.0
+        ],
+        "gapRange": [
+          5,
+          10
+        ]
+      }
+    },
+    "render": {
+      "135": {
+        "validRows": 28,
+        "rowRange": [
+          647,
+          674
+        ],
+        "median": [
+          660.5,
+          481.5,
+          529.0,
+          573.0,
+          593.0,
+          43.0
+        ],
+        "gapRange": [
+          40,
+          46
+        ]
+      },
+      "150": {
+        "validRows": 28,
+        "rowRange": [
+          647,
+          674
+        ],
+        "median": [
+          660.5,
+          481.0,
+          529.0,
+          573.0,
+          629.0,
+          42.5
+        ],
+        "gapRange": [
+          40,
+          46
+        ]
+      },
+      "165": {
+        "validRows": 28,
+        "rowRange": [
+          647,
+          674
+        ],
+        "median": [
+          660.5,
+          481.0,
+          530.0,
+          573.0,
+          629.0,
+          42.0
+        ],
+        "gapRange": [
+          39,
+          45
+        ]
+      }
+    },
+    "fitted": {
+      "135": {
+        "validRows": 27,
+        "rowRange": [
+          634,
+          660
+        ],
+        "median": [
+          647.0,
+          472.0,
+          518.0,
+          567.0,
+          623.0,
+          48.0
+        ],
+        "gapRange": [
+          44,
+          51
+        ]
+      },
+      "150": {
+        "validRows": 27,
+        "rowRange": [
+          634,
+          660
+        ],
+        "median": [
+          647.0,
+          471.0,
+          519.0,
+          567.0,
+          623.0,
+          47.0
+        ],
+        "gapRange": [
+          44,
+          50
+        ]
+      },
+      "165": {
+        "validRows": 27,
+        "rowRange": [
+          634,
+          660
+        ],
+        "median": [
+          647.0,
+          471.0,
+          519.0,
+          566.0,
+          623.0,
+          46.0
+        ],
+        "gapRange": [
+          44,
+          50
+        ]
+      }
+    }
+  }
+}

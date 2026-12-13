@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-3868037901-4073840449-3667385088-55119931-966721567-3630664326-1269929563",
+  "appcontainer": true,
+  "job": "lm10-build-duck-c-3cc5d90c4",
+  "input": {
+    "evidence.npz": "07938663411a67092ddb5a1706d8bdad49e64bf6731970bb10d9f77cd91ca586",
+    "job.json": "bc098db9620d63ecb84d0f1a77c0f020b463106dafbee4518a759477856654bd",
+    "produce.py": "29909023e29ecc3e4eff3c087ec93e00e4af99d3668f6a36c83f33cf40061743"
+  },
+  "outputs": {
+    "model.blend": "f588e3e17e968c68f2c8f23d9eca2a243c5bbb85ef92c168bb56f165e05a8dbd",
+    "model.glb": "56c9fb8ac7bae8104abafccbdd86c355740012cd2e48130424e6053438e4508f",
+    "report.json": "ff40186177480f5481c1a4d502dbf91fbc99e865ec1e8e9d97bb195d58b138f4"
+  }
+}

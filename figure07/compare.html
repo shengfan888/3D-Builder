@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>绯色三重奏 · 四向实拍对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#292427;background:#f3f0ec;font:14px/1.62 "Microsoft YaHei",sans-serif}
+main{max-width:1460px;margin:auto;padding:22px 4%}
+header,footer,figcaption,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+strong{color:#82283b;letter-spacing:.18em;font:600 11px/1.4 Arial;letter-spacing:.2em}
+strong:before{content:'';display:inline-block;width:25px;background:#922438;height:3px;margin-right:11px;vertical-align:middle;transform:skew(-29deg)}
+h1{font:600 26px/1.35 "Songti SC",SimSun,serif;letter-spacing:.065em;margin:5px 0}
+nav{justify-content:flex-start;gap:4px;background:#fff9;padding:4px;border-radius:24px}
+button{border:0;background:transparent;color:inherit;border-radius:30px;padding:10px 19px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#86243d;color:white}
+button:hover:not([aria-pressed=true]){background:#302d3012}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0}
+figure{margin:0}
+figcaption{padding:7px 1px 10px;font-weight:600;letter-spacing:.05em}
+span{font-weight:400;font-size:12px;color:#716c6a;letter-spacing:0}
+.pane{overflow:hidden;display:grid;place-items:center;height:clamp(340px,calc(100dvh - 245px),1000px);cursor:zoom-in;background:#e3e0dc;border-radius:5px}
+.pane img{object-fit:contain;width:100%;height:100%;max-height:clamp(340px,calc(100dvh - 245px),1000px);transform-origin:var(--x,50%) var(--y,50%);user-select:none}
+.zoom .pane{cursor:zoom-out}.zoom img{transform:scale(2.35)}
+footer{font-size:13px}p{margin:4px 0;font-size:12px;color:#726b6c}
+@media(max-width:780px){main{padding:15px 10px}nav{width:100%;flex-wrap:nowrap;justify-content:space-between}button{padding:7px 10px;font-size:13px}section{gap:6px}.pane,.pane img{height:66vw;max-height:69vw}span{display:none}footer{gap:2px}h1{font-size:21px}}
+</style></head><body>
+<main>
+<header><div><strong>FIGURE STUDY &nbsp; / &nbsp; 07</strong><h1>绯色三重奏 · 原片对照</h1></div>
+<nav aria-label="对应视角"><button>正面</button><button>侧前</button><button>左后</button><button>右后</button></nav>
+</header>
+<section>
+<figure><figcaption>实拍原片 <span id="tag"></span></figcaption><div class="pane"><img draggable="false" id="photo" alt="实拍"></div></figure>
+<figure><figcaption>三维模型 <span id="kind"></span></figcaption><div class="pane"><img draggable="false" id="render" alt="模型渲染"></div></figure>
+</section>
+<footer><b id="note"></b><span>点击局部放大 · 再次点击还原 · 方向键换图</span></footer>
+<p>各图按原始宽高比显示。拍摄距离、焦距、光线和取景经过目测匹配，无法按像素配准。对照页内嵌了原片，仅供本地复核。</p>
+</main>
+<script>
+const shots=@@SHOTS@@
+const $=id=>document.getElementById(id)
+const tabs=[...document.querySelectorAll('button')]
+let index=0
+function show(i){
+ index=(i+shots.length)%shots.length
+ const x=shots[index]
+ document.body.classList.remove('zoom')
+ $('photo').src=x.photo;$('render').src=x.render
+ $('tag').textContent='原片 '+x.ref
+ $('kind').textContent=x.source+' · Cycles'
+ $('note').textContent=x.note
+ tabs.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===index)))
+}
+tabs.forEach((b,k)=>b.onclick=()=>show(k))
+function point(e){
+ const box=e.currentTarget.getBoundingClientRect()
+ document.body.style.setProperty('--x',(e.clientX-box.left)*100/box.width+'%')
+ document.body.style.setProperty('--y',(e.clientY-box.top)*100/box.height+'%')
+}
+document.querySelectorAll('.pane').forEach(p=>{
+ p.onclick=e=>{point(e);document.body.classList.toggle('zoom')}
+ p.onpointermove=e=>{if(document.body.classList.contains('zoom')&&e.pointerType==='mouse')point(e)}
+})
+window.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1);if(e.key==='Escape')document.body.classList.remove('zoom')})
+show(0)
+</script></body></html>

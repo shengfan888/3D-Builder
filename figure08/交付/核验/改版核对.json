@@ -1,0 +1,329 @@
+{
+  "detailSupport": {
+    "calf red diagonal": {
+      "checkedAgainst": [
+        "HERO supporting long boot",
+        "HERO supporting outer calf wing"
+      ],
+      "nearest": 0.0048,
+      "median": 0.7833,
+      "p95": 2.1399,
+      "maxDistance": 2.212,
+      "trianglePairs": 350
+    },
+    "left stocking red trace": {
+      "checkedAgainst": [
+        "HERO left thigh high stocking",
+        "HERO left soft kneecap",
+        "HERO supporting long boot",
+        "HERO supporting upper boot blade"
+      ],
+      "nearest": 0.0013,
+      "median": 0.8632,
+      "p95": 1.7981,
+      "maxDistance": 1.8631,
+      "trianglePairs": 350
+    },
+    "raised boot shin scarlet": {
+      "checkedAgainst": [
+        "HERO raised boot calf",
+        "HERO right curved stocking"
+      ],
+      "nearest": 0.0,
+      "median": 0.935,
+      "p95": 2.2651,
+      "maxDistance": 2.3803,
+      "trianglePairs": 500
+    },
+    "raised scarlet heel counter": {
+      "checkedAgainst": [
+        "HERO raised shoe vamp",
+        "HERO raised stiletto heel",
+        "HERO raised boot ankle blade"
+      ],
+      "nearest": 0.0084,
+      "median": 3.3902,
+      "p95": 17.9371,
+      "maxDistance": 20.5593,
+      "trianglePairs": 770
+    }
+  },
+  "filesRechecked": {
+    "release07": 14,
+    "framework": 21
+  },
+  "glbSHA": "2fe222b4f42dfc938287a225833078cd32df1cfee30f199b838c5e8835e5d0e9",
+  "webSHA": "6be93ba7ae22bd180bebe8a2438df11076f25d95d2bc98773cb3503b02b8a2cd",
+  "contacts": {
+    "HERO supporting red outsole": {
+      "oldMinZ": 0.4291,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.045
+    },
+    "HERO supporting stiletto heel": {
+      "oldMinZ": 0.0,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": 0.0
+    },
+    "BLUE_black seated body and rump": {
+      "oldMinZ": 2.0577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.045
+    },
+    "DOME07_LeafSaucer": {
+      "oldMinZ": 0.0001,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.0262
+    },
+    "BLUE_left large oval boot sole": {
+      "oldMinZ": -0.0,
+      "newMinZ": -0.0,
+      "newGapToPrintedSurface": -0.0
+    },
+    "BLUE_left individual fingertip 0": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": 0.0
+    },
+    "BLUE_left individual fingertip 1": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.045
+    },
+    "BLUE_left individual fingertip 2": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.045
+    },
+    "BLUE_left individual fingertip 3": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.045
+    },
+    "BLUE_right large oval boot sole": {
+      "oldMinZ": -0.0,
+      "newMinZ": -0.0,
+      "newGapToPrintedSurface": 0.0
+    },
+    "BLUE_right individual fingertip 0": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": 0.0
+    },
+    "BLUE_right individual fingertip 1": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": 0.0
+    },
+    "BLUE_right individual fingertip 2": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": 0.0
+    },
+    "BLUE_right individual fingertip 3": {
+      "oldMinZ": 2.7577,
+      "newMinZ": 0.0,
+      "newGapToPrintedSurface": -0.045
+    }
+  },
+  "units": "0.001 scene unit, nominal plinth Z=0, no physical measurement",
+  "trimPixels": {
+    "oldChanged": 0,
+    "full": {
+      "changed": 16934,
+      "strong": 16934,
+      "red": 16772
+    },
+    "compressedAtSameScreenPositions": {
+      "sampled": 16772,
+      "matched": 16694,
+      "ratio": 0.9953493918435488
+    }
+  },
+  "legGapMedianPixels": {
+    "photo": {
+      "135": 7.0,
+      "150": 7.0,
+      "165": 7.0
+    },
+    "v1": {
+      "135": 43.0,
+      "150": 42.5,
+      "165": 42.0
+    },
+    "v2": {
+      "135": 8.0,
+      "150": 8.0,
+      "165": 7.0
+    }
+  },
+  "longTailFit": {
+    "camera": "Same estimated camera per reference in both releases. 1080 x 1440 px. Markers used for fit, not an independent accuracy test.",
+    "meanDistancePixels": {
+      "v1": 98.05,
+      "v2": 18.02
+    },
+    "markers": [
+      {
+        "photo": 7,
+        "side": "L",
+        "marked": [
+          107,
+          951
+        ],
+        "v1": {
+          "projectedXY": [
+            134.99,
+            908.62
+          ],
+          "errorPixels": 50.79
+        },
+        "v2": {
+          "projectedXY": [
+            108.56,
+            947.42
+          ],
+          "errorPixels": 3.9
+        }
+      },
+      {
+        "photo": 4,
+        "side": "L",
+        "marked": [
+          729,
+          1233
+        ],
+        "v1": {
+          "projectedXY": [
+            549.02,
+            1343.18
+          ],
+          "errorPixels": 211.03
+        },
+        "v2": {
+          "projectedXY": [
+            724.42,
+            1240.48
+          ],
+          "errorPixels": 8.77
+        }
+      },
+      {
+        "photo": 7,
+        "side": "R",
+        "marked": [
+          862,
+          842
+        ],
+        "v1": {
+          "projectedXY": [
+            804.81,
+            828.45
+          ],
+          "errorPixels": 58.77
+        },
+        "v2": {
+          "projectedXY": [
+            871.35,
+            851.16
+          ],
+          "errorPixels": 13.09
+        }
+      },
+      {
+        "photo": 6,
+        "side": "R",
+        "marked": [
+          1018,
+          1004
+        ],
+        "v1": {
+          "projectedXY": [
+            1049.56,
+            978.68
+          ],
+          "errorPixels": 40.46
+        },
+        "v2": {
+          "projectedXY": [
+            1007.03,
+            1008.09
+          ],
+          "errorPixels": 11.7
+        }
+      },
+      {
+        "photo": 4,
+        "side": "R",
+        "marked": [
+          185,
+          866
+        ],
+        "v1": {
+          "projectedXY": [
+            70.23,
+            899.78
+          ],
+          "errorPixels": 119.64
+        },
+        "v2": {
+          "projectedXY": [
+            163.64,
+            871.22
+          ],
+          "errorPixels": 21.98
+        }
+      },
+      {
+        "photo": 5,
+        "side": "R",
+        "marked": [
+          77,
+          1112
+        ],
+        "v1": {
+          "projectedXY": [
+            184.26,
+            1120.9
+          ],
+          "errorPixels": 107.62
+        },
+        "v2": {
+          "projectedXY": [
+            105.79,
+            1072.73
+          ],
+          "errorPixels": 48.7
+        }
+      }
+    ]
+  },
+  "surfaces": {
+    "TransparentWavyHelmet": {
+      "names": [
+        "DOME07_TransparentWavyHelmet"
+      ],
+      "weldedVertices": 9410,
+      "triangles": 18816,
+      "degenerate": 0,
+      "unmatchedDirectedEdges": 0,
+      "volume": 301752.591
+    },
+    "LeafSaucer": {
+      "names": [
+        "DOME07_LeafSaucer"
+      ],
+      "weldedVertices": 7106,
+      "triangles": 14208,
+      "degenerate": 0,
+      "unmatchedDirectedEdges": 0,
+      "volume": 305250.608
+    }
+  },
+  "crossGroupIntersections": {
+    "HERO/DOME": [],
+    "REGALIA/BLUE": [],
+    "REGALIA/DOME": [],
+    "HERO/BLUE": []
+  }
+}

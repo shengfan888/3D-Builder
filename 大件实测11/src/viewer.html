@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>细节与尺度 · 三维重建对照</title>
+<style>
+/*STYLE*/
+header h1{font-size:23px}header{padding-block:14px}.objects button{font-size:17px;gap:4px}.objects{gap:22px}.objects button.on:after{bottom:-1px}.objects button.on{font-weight:700}.tools{padding-top:10px}.shot{aspect-ratio:1.07}.lower{padding-top:16px}#choices{font-size:13px}#choices button{font-size:13px;padding:6px 11px}#summary table td:first-child span{display:inline-block;color:var(--green);font:600 14px Consolas;width:20px}.hint{font-size:13px}#finding{padding-top:8px;font-size:14px}#take{color:var(--green)}#metrics tr.active{background:#ecf2ec}#guide{font-size:13px;color:#495951}#diag{line-height:1.65}.brief{font:500 13px/1.5 'Microsoft YaHei',sans-serif}.lower{grid-template-columns:minmax(490px,1.18fr) minmax(360px,1fr)}.measure small{letter-spacing:0}#metrics tr:hover{background:#e4ebe5}td,th{padding-block:5px}header em{font-size:14px}h3{font-size:15px}.legend{font-size:13px;color:#4f625d;font-weight:400}details{margin-top:10px}.feature{width:100%}#toolsNote{font-size:13px;margin-top:-2px;color:var(--sub)}.lower td{line-height:1.45}.slim p{margin-bottom:8px}#shots{gap:8px}.swatch{margin-left:2px}.shot canvas{width:auto}
+@media(max-width:1100px){header{justify-content:center}.lower{grid-template-columns:1fr;gap:14px}.tools{gap:8px}.objects{gap:15px}h3{font-size:14px}}
+@media(max-width:980px){.objects{justify-content:space-evenly}#toolsNote{display:none}.navline{gap:9px}.lower{padding:12px 0}.shot{aspect-ratio:1.1}#choices{justify-content:center}}
+@media(max-width:650px){#choices button{font-size:12px;padding:5px 7px}.objects button{font-size:15px}.tools .seg{margin:auto}header h1{font-size:20px}.tools{padding-top:1px;gap:7px}#metrics td:first-child span{width:13px;font-size:12px}h3{font-size:13px}td,th{padding-left:3px}#shots{gap:6px}#summary table{font-size:11px}#summary th{font-size:11px}.measure small{font-size:11px}.objects{gap:6px}.objects button{padding-block:7px;font-size:14px}#choices{flex-wrap:wrap}.measure .frame{font-size:14px}}
+</style></head><body>
+<div class="wrap">
+<header><h1><em>实拍研究　/　11</em>尺度与细节 · 三维重建</h1><nav id="choices" class="seg"></nav></header>
+<main>
+<section class="row tools"><div id="objects" class="objects"></div><span id="toolsNote"></span><div class="seg" id="modes"><button data-m="clay">灰模</button><button data-m="color">原色</button><button data-m="edge">轮廓偏差</button><button data-m="z">深度误差</button></div></section>
+<div id="cards"></div>
+<section class="row navline"><div class="hint" id="hint"></div><div class="shots" id="shots"></div></section>
+<div class="lower">
+<section id="summary"><div class="row"><h2 id="tabletitle"></h2><span class="legend">绿色数值为当前组最优</span></div>
+<table><thead><tr><th>版本</th><th>轮廓 ↑</th><th>细边 ↑</th><th>5 mm 内 ↑</th><th id="lasthead"></th></tr></thead><tbody id="metrics"></tbody></table><div class="muted" id="caption"></div></section>
+<section class="slim"><h2 id="take"></h2><p id="finding"></p><p id="guide"></p><div class="muted" id="diag"></div></section></div>
+<details><summary>拍摄条件、模型尺度和指标说明</summary>
+<p>带翼雕像和盘龙是深色树脂实物，使用 3DLF-Scan 的 PRO 相机原片。两者每件 32 张建模，6 张主测、另 6 张复测。电钻是 LINEMOD 桌面实拍，32 张建模，6 张主测。数字为不同角度等权平均。照片原始文件可以点开，模型直接从 GLB 的顶点、三角形、法线和颜色绘制。模型旋转时数值仍指原始机位。</p>
+<p>雕像与龙的 1749 × 1155 原片按标定网格 583 × 385 处理。A 根据照片顺序、等步转台假设和近似焦距拟合转轴，K 补真实镜头内参。B 使用数据集位姿，经矩阵方向、旋转符号校正。C 沿用 B 并加入光场稀疏测量。这里的位姿本身也经过深度配准。电钻 A 与 K 用照片方格定位，B 和 C 使用数据集标定。A、K 下载时只含相对尺度。评测时用建模相机做一次坐标对齐，统一采用建模轮廓确定的中心，未用留验照片微调相机。</p>
+<p>轮廓是模型投影与可见掩膜的交并比。细边是参考掩膜用 19 × 19 椭圆开运算去掉的区域中，模型能覆盖的比例。5 mm 内以有效参考深度为分母，模型缺失也扣分。相机误差指各版本共同命中处的平均绝对深度差。扫描点距为模型与另一台扫描仪的点云刚性配准后，双向最近点距离的均值。原坐标下雕像举手方向与实拍相反，故两件均试用局部 X 轴反向的扫描坐标。原轴与换轴的两套结果见报告与图 07。尚未消除设备误差及底面缺测。每批的评测像素与机位不同，请在同一批里比较。</p>
+<p>高密网格、宽容差与薄边保护属于本轮探索。新增的 12 张复测照片未参加建模。外壳颜色使用实拍融合顶点色，局部光影会留在模型上。本次没有针对面孔、刻字与衣纹做手工雕刻、单独贴图或生成式补画。</p>
+</details>
+</main>
+<footer class="row"><span>采集素材　<a target="_blank" href="https://data.mendeley.com/datasets/ngvgpsvd8b/1">3DLF-Scan · Vodianyk 等</a>　<a target="_blank" href="https://huggingface.co/datasets/bop-benchmark/lm">LINEMOD · Hinterstoisser 等</a>　<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　局部显示、重建与评测为本次制作。</span><a id="csv" download>下载当前批次 CSV ↓</a></footer>
+</div>
+<dialog id="full"><img id="big" alt="采集原片"><div class="row"><b id="originaltitle"></b><a id="save" download>保存原片 ↓</a><button id="close">关闭 ×</button></div></dialog>
+<script>
+/*BUNDLE*/
+const $=id=>document.getElementById(id),labels={A:'仅彩照',K:'增加内参',B:'给定位姿',C:'再加深度',L:'低分辨率',R:'校正转轴',T:'校正＋深度',P:'宽容差',H:'密网格',J:'密网＋深度',W:'薄边保护',O:'遮挡判断',V:'支撑平面',S:'结构光建面'}
+const groups=[
+ ['主对照','ABCW','ABCV','看轮廓和突出部位','照片、给定位姿、加入深度依次对照。第四列模型展示针对本件问题的补强方案。'],
+ ['分辨率与内参','LBAK','LBAK','分清镜头与像素的影响','L 把建模输入宽高各缩至 1/4，再映射到原计算网格。L 和 B 共用机位。A 和 K 使用相同的自估位姿流程，K 额外获得镜头内参。'],
+ ['位姿与深度','BCRT','BCOV','分开检查位姿与深度','B、C 采用公开的相机轨迹。R、T 用训练照片的轮廓重估转轴和等步转角，复用标定距离。比较 B 和 R、C 和 T 可看出转轴对几何的影响。'],
+ ['细节保护','TPHJW',null,'同一批观测，改变融合规则','T 到 P 仅放宽深度容差。P 到 J 提高网格采样密度。H 与 J 比较高密条件下加深度的影响。W 在 J 基础上放宽轮廓边界并保护多视角都贴边的部位。'],
+ ['新角度复测','CHJW',null,'在另外六个角度检验薄边','这批视角不参与建模或初次比较。注意同时观察轮廓与近距离命中率，细边覆盖增加时也可能带来多余体积。'],
+ ['结构光另测','CHWS',null,'同一实物，换成独立结构光点云','S 只用另一台设备的点云和法线建面，按 W 的刚性变换对齐，由建模彩照上色。衣褶和龙首的起伏更清晰。S 同时改变了采集设备与算法，故另列结果。']
+]
+const words=[['翅尖和举起的手最容易消失','C 组两翼损失明显。主对照中 W 的轮廓最接近照片，换轴复核时 H 的扫描点距最小。衣褶与脸部仍有可见损失。'],['角、下颌和尾巴要分开看','W 恢复了更多尖角和尾部。J 在新视角的 5 mm 内命中率更高。嘴部的空隙与鳞片仍需要单独复核。'],['电钻底座被前景挡住','C 直接用深度修剪，底座继续缩小。O 识别前景遮挡，但有部分网格穿过桌面。V 增加对实测支撑平面的约束，压住了多余高度。']]
+const nums=[0,2,4],mem=new Map()
+function media(name){if(!mem.has(name))mem.set(name,URL.createObjectURL(new Blob([bytes(MEDIA[name])],{type:'image/png'})));return mem.get(name)}
+function getGLB(key){if(!mem.has(key))mem.set(key,URL.createObjectURL(new Blob([bytes(MODELS[key])],{type:'model/gltf-binary'})));return mem.get(key)}
+let which=0,group=0,index=0,mode='clay',yaw=0,pitch=0,zoom=1,pointer=null,af=0
+const bonus=()=>group===4,direct=()=>group===5,item=()=>direct()?DIRECT[which]:bonus()?BONUS[which]:ITEMS[which],act=()=>groups[group][which===2?2:1],shot=()=>item().shots[index],original=f=>'rgb/'+f.tag+'.png'
+function pic(f,name=original(f)){
+ const factor=100/f.crop[2],width=which===2||name.startsWith('views/')?640:583
+ return '<span class="slice"><img alt="" draggable="false" src="'+media(name)+'" style="width:'+width*factor+'%;left:'+(50-f.crop[0]*factor)+'%;top:'+(50-f.crop[1]*factor)+'%"></span>'
+}
+function stop(){cancelAnimationFrame(af);af=0;pointer=null}
+function reset(){stop();yaw=pitch=0;zoom=1;if($('zoom'))$('zoom').value=100}
+function sync(){if($('pos'))$('pos').textContent=yaw||pitch||zoom!==1?'自由视角 · 分数对应原机位':'拖动模型可联动旋转'}
+function paint(n=520){
+ if(!['clay','color'].includes(mode))return
+ for(const a of act())renderGLB($('c'+a),item(),a,index,shot().crop,mode,yaw,pitch,n,zoom)
+}
+function queue(){if(!af)af=requestAnimationFrame(()=>{af=0;paint(230)})}
+function toggle(id,key,value){document.querySelectorAll('#'+id+' [data-'+key+']').forEach(x=>x.classList.toggle('on',x.dataset[key]==value))}
+function render(){
+ const obj=item(),f=shot(),arms=act(),key=ITEMS[which].k
+ $('choices').innerHTML=groups.map((g,i)=>which===2&&!g[2]?'':'<button data-i="'+i+'">'+(which===2&&i===2?'遮挡与桌面':g[0])+'</button>').join('')
+ toggle('choices','i',group);toggle('objects','o',which);toggle('modes','m',mode)
+ $('toolsNote').textContent=direct()?'结构光点云另测　·　32 张彩照着色':which===2?'640 × 480 实拍　·　32 张建模':'1749 × 1155 实拍　·　32 张建模'
+ const live=mode==='color'||mode==='clay'
+ let html='<article><h3>留验实拍<a id="raw" download="'+f.tag+'.png" href="'+media(original(f))+'">PNG ↓</a></h3><button class="shot" id="original" aria-label="查看整张原片">'+pic(f)+'</button><div class="measure"><div><span class="frame">#'+String(f.frame).padStart(3,'0')+'</span><small>原始帧号</small></div><div><span class="frame">'+f.native.join('×')+'</span><small>主体约占像素</small></div></div></article>'
+ for(const a of arms){
+  const m=f.values[a],tag=key+'-'+a
+  html+='<article><h3><span><b>'+a+'</b>'+labels[a]+'</span><a id="link'+a+'" download="'+tag+'.glb" href="'+getGLB(tag)+'">GLB ↓</a></h3><div class="shot '+(live?'glb':'')+'">'+(live?'<canvas id="c'+a+'"></canvas>':pic(f,'views/'+(direct()?'direct-':'')+f.tag+'-'+a+'-'+mode+'.png'))+'</div><div class="measure"><div><span>'+m.iou.toFixed(1)+'<i>%</i></span><small>轮廓 IoU ↑</small></div><div><span>'+m.hit5.toFixed(1)+'<i>%</i></span><small>5 mm 内 ↑</small></div></div></article>'
+ }
+ $('cards').innerHTML=html;$('cards').style.setProperty('--cnt',arms.length+1);$('cards').classList.add('many')
+ $('original').onclick=()=>{$('big').src=$('save').href=media(original(f));$('save').download=f.tag+'.png';$('originaltitle').textContent=ITEMS[which].name+'　#'+f.frame+'　'+(which===2?'640 × 480':'1749 × 1155');$('full').showModal()}
+ $('shots').innerHTML='<span id="page">0'+(index+1)+' / 06</span><button class="arrow" data-v="-1" aria-label="上一个机位">‹</button>'+obj.shots.map((t,i)=>'<button class="thumb '+(i===index?'cur':'')+'" data-j="'+i+'" aria-label="机位 '+(i+1)+'" title="原片 #'+t.frame+'">'+pic(t)+'</button>').join('')+'<button class="arrow" data-v="1" aria-label="下一个机位">›</button>'
+ const sw=(bg,t)=>'<span><i class="swatch" style="background:'+bg+'"></i>'+t+'</span>'
+ $('hint').innerHTML=live?'<span id="pos"></span><button id="home">回原机位</button><input id="zoom" aria-label="模型缩放" type="range" min="65" max="230" value="'+zoom*100+'">':mode==='edge'?sw('#d8552a','模型多出')+sw('#2a73d2','模型缺失')+sw('#808a8a','重合'):sw('#147063','0 mm')+' 至 '+sw('#e25925','≥10 mm')+sw('#c7c8c2','未评分')
+ if(live){
+  sync();$('home').onclick=()=>{reset();sync();paint()}
+  $('zoom').oninput=e=>{zoom=e.target.value/100;sync();queue()};$('zoom').onchange=()=>{stop();paint()}
+  for(const c of document.querySelectorAll('.glb canvas')){
+   c.onpointerdown=e=>{pointer=[e.clientX,e.clientY,yaw,pitch,e.pointerId];c.setPointerCapture(e.pointerId)}
+   c.onpointermove=e=>{if(!pointer||e.pointerId!==pointer[4])return;yaw=pointer[2]+(e.clientX-pointer[0])*4/c.clientWidth;pitch=pointer[3]-(e.clientY-pointer[1])*4/c.clientWidth;sync();queue()}
+   c.onpointerup=c.onpointercancel=()=>{stop();paint()}
+  }
+  paint()
+ }
+ const scan=direct()?null:ITEMS[which].scan
+ const field=(a,q)=>q==='last'?(scan?scan.scores[a].geometry_mean:obj.stats[a].mae):obj.stats[a][q]
+ $('tabletitle').textContent=ITEMS[which].name+' · '+(direct()?'结构光另测':bonus()?'复测':'主测')+'六视角均值'
+ $('lasthead').textContent=scan?'换轴点距 ↓':'相机误差 ↓'
+ $('metrics').innerHTML=[...arms].map(a=>'<tr><td><span>'+a+'</span>'+labels[a]+'</td>'+['iou','thin_recall','hit5','last'].map(q=>{
+ const top=(q==='last'?Math.min:Math.max)(...[...arms].map(b=>field(b,q))),v=field(a,q)
+ return '<td class="'+(v==top?'win':'')+'">'+v.toFixed(q==='last'?2:1)+(q==='last'?' mm':'%')+'</td>'}).join('')+'</tr>').join('')
+ $('caption').textContent=scan?'换轴点距使用局部 X 轴反向的独立扫描，整件配准。原轴结果见图 07。前面三列按六个实拍机位平均。':'相机误差仅统计各模型共同命中、参考深度有效的像素。'
+ $('take').textContent=group===0||which===2&&group===2?words[which][0]:groups[group][3]
+ $('finding').textContent=group===0||which===2&&group===2?words[which][1]:groups[group][4]
+ $('guide').textContent=direct()?'S 的输入包含独立扫描数据，故这里不以同一份扫描评分。最后一列是各版本在共同区域与光场相机的深度差。':group===0?(which===2?'A 通过画面方格自估机位。B 给定标定机位，C 加入实测深度。V 用深度判断遮挡和桌面。':'A 假设等步转台。B 使用校正方向的公开位姿，C 加入实测深度。W 用影像重估转轴，加密网格并保护薄边。'):'当前机位的数值在每个模型下方，整件结果见表格。'
+ $('diag').textContent='当前角度有效参考深度 '+f.valid.toLocaleString()+' 像素，其中 '+f.common.toLocaleString()+' 像素被本批全部版本共同覆盖。'
+ $('csv').href='data:text/csv;base64,'+(direct()?SCSV:bonus()?EXTRA:CSV);$('csv').download=direct()?'direct.csv':bonus()?'bonus.csv':'center.csv'
+}
+function choose(j){index=(j+6)%6;reset();render()}
+$('objects').innerHTML=ITEMS.map((it,i)=>'<button data-o="'+i+'"><canvas class="objPic" id="obj'+i+'"></canvas>'+it.name+'</button>').join('')
+ITEMS.forEach((it,i)=>renderGLB($('obj'+i),it,i===2?'V':'W',nums[i],it.shots[nums[i]].crop,'color',0,0,110,1.1))
+$('objects').onclick=e=>{const n=e.target.closest('[data-o]');if(n){which=+n.dataset.o;if(which===2&&group>2)group=0;choose(bonus()?0:nums[which])}}
+$('choices').onclick=e=>{const n=e.target.dataset.i;if(n!=null){const b=bonus();group=+n;choose(b!==bonus()?bonus()?0:nums[which]:index)}}
+$('modes').onclick=e=>{if(e.target.dataset.m){mode=e.target.dataset.m;if(['edge','z'].includes(mode))reset();render()}}
+$('shots').onclick=e=>{const el=e.target.closest('button');if(el)choose(el.dataset.j!=null?+el.dataset.j:index+Number(el.dataset.v))}
+$('close').onclick=()=>$('full').close();$('full').onclick=e=>{if(e.target===$('full'))$('full').close()}
+window.onkeydown=e=>{if($('full').open||e.target.tagName==='INPUT')return;if(['ArrowLeft','ArrowRight'].includes(e.key))choose(index+(e.key==='ArrowLeft'?-1:1))}
+render()
+</script></body></html>

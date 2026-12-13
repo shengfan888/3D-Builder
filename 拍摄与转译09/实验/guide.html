@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; img-src data: blob:; connect-src blob: data:; object-src 'none'; base-uri 'none'">
+<title>绯色三重奏 · 补拍机位</title>
+<link rel="stylesheet" href="theme.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:var(--fs-lg)/1.66 Arial,"Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1520px;margin:auto;padding:26px 4vw}
+header,.row,nav,.actions,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin-bottom:21px;flex-wrap:wrap}
+small{font:600 var(--fs-2xs)/1.5 Arial,sans-serif;letter-spacing:2.3px;display:flex;align-items:center;gap:10px;color:var(--brand)}
+small:before{content:"";width:27px;height:3px;background:var(--brand);transform:skew(-32deg)}
+h1{font:600 var(--fs-4xl)/1.24 "Songti SC",SimSun,serif;margin:6px 0 0;letter-spacing:.04em}
+button,select{font:inherit;cursor:pointer;color:inherit;min-height:44px;padding:6px 18px;border:1px solid transparent;background:transparent;border-radius:var(--r-full);transition:background-color var(--t-fast),color var(--t-fast),transform var(--t-fast)}
+button:hover:not(:disabled){background-color:var(--fill-3)}
+button:active:not(:disabled){transform:scale(.97)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+button:disabled{opacity:.48;cursor:default}
+nav{font-size:var(--fs-md);padding:4px;gap:2px;border-radius:var(--r-full);background:var(--surface)}
+nav button[aria-pressed=true],#done{background:var(--brand);color:var(--surface)}
+#done:hover:not(:disabled),nav button[aria-pressed=true]:hover{background:var(--brand-press)}
+.view{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(400px,1fr);overflow:hidden;border-radius:var(--r-xl);background:var(--surface);min-height:595px}
+article{min-width:0;position:relative;background:radial-gradient(ellipse at 54% 46%,var(--surface-2),var(--bg-sunken));display:flex;flex-direction:column}
+article.dark{background:radial-gradient(ellipse at 54% 46%,var(--text-3),var(--text))}
+article.dark .bar,article.dark #status{color:var(--surface)}
+.bar{padding:16px 23px;color:var(--text-2);font-size:var(--fs-sm);line-height:1.45;z-index:1}
+#stage{position:absolute;inset:43px 0 42px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#stage canvas{display:block}
+#status{position:absolute;max-width:78%;color:var(--brand);background:var(--bg);padding:12px;text-align:center;border-radius:var(--r-s)}
+article .bar:last-child{margin-top:auto}
+#dial{position:absolute;bottom:53px;left:18px;background:var(--overlay);backdrop-filter:blur(4px);width:126px;aspect-ratio:1;border-radius:50%;font:var(--fs-xs) Arial,"Microsoft YaHei",sans-serif;line-height:1}
+#dial svg{display:block;height:100%;width:100%}
+aside{padding:26px clamp(26px,3.3vw,56px) 30px;display:flex;flex-direction:column;min-width:0}
+#jump{max-width:100%;width:100%;color:var(--text-2);background:var(--bg);border:1px solid var(--bg);padding:6px 14px;border-radius:var(--r-m);font-size:var(--fs-md)}
+label{font-size:var(--fs-sm);color:var(--text-3)}
+#step{font-variant-numeric:tabular-nums;color:var(--brand);font-weight:600}
+progress{width:100%;border:0;display:block;height:4px;accent-color:var(--brand);border-radius:var(--r-xs);overflow:hidden;margin:10px 0 21px;background:var(--fill-2)}
+progress::-webkit-progress-bar{background:var(--fill-2)}progress::-webkit-progress-value{background:var(--brand)}
+h2{font-size:var(--fs-3xl);line-height:1.4;margin:18px 0 8px;font-weight:600}
+#angles{font-size:var(--fs-lg);color:var(--brand);font-weight:600;margin:0 0 13px;font-variant-numeric:tabular-nums}
+p{margin:0 0 12px}
+#how,#check{max-width:36em}
+#check{color:var(--text-2)} #check b{color:var(--text)}
+#file{font:var(--fs-sm)/1.45 Consolas,monospace;color:var(--text-3);word-break:break-all}
+.actions{margin-top:auto;padding-top:20px;gap:8px}
+.actions button{border-color:var(--line);padding:8px 14px;font-size:var(--fs-md);white-space:nowrap}
+#done{flex:1;border:1px solid var(--brand);font-weight:600}
+#done[aria-pressed=true]{background:var(--surface);color:var(--brand)}
+.notes{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:16px 0 8px}
+#info{font-size:var(--fs-md);color:var(--text-2);max-width:60em}
+#export{font-size:var(--fs-md);white-space:nowrap;border:1px solid var(--line)}
+details{border-top:1px solid var(--line);padding:9px 0}
+summary{min-height:44px;line-height:44px;cursor:pointer;font-weight:600}
+details p{font-size:var(--fs-md);max-width:64em}
+#feedback{color:var(--text-3);font-size:var(--fs-sm);min-height:1.3em}
+@media(max-width:1020px){main{padding:20px 3vw}.view{grid-template-columns:1fr 1fr;min-height:560px}aside{padding:24px}h2{font-size:var(--fs-2xl)}#dial{width:101px}.actions button{padding:7px 11px}button{padding:5px 13px}}
+@media(max-width:800px){main{padding:16px 3vw}.view{display:block}header{margin-bottom:12px;gap:14px}h1{font-size:var(--fs-2xl)}nav{width:100%;justify-content:space-evenly;font-size:var(--fs-sm);gap:0}nav button{min-height:44px;padding:6px 9px}article{height:clamp(282px,42dvh,485px)}#dial{width:90px;bottom:32px;left:9px}.bar{padding:9px 13px;font-size:var(--fs-xs)}#stage{inset:30px 5px}aside{padding:16px 18px}progress{margin:5px 0 12px}h2{margin-top:12px;font-size:var(--fs-2xl)}#angles{margin-bottom:8px}body{font-size:var(--fs-md)}p{margin-bottom:8px}.actions{padding-top:14px}.notes{display:block}.notes button{margin-top:8px}#feedback{margin-bottom:6px}}
+@media(max-width:420px){nav button{font-size:var(--fs-xs);padding:4px 8px}article{height:clamp(253px,36dvh,350px)}#dial{width:79px}#angles{font-size:var(--fs-md)}.actions button{padding:6px 9px}.view{border-radius:var(--r-l)}aside{padding:13px 14px}h1{font-size:var(--fs-2xl)}}
+@media(max-width:359px){nav{display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:var(--r-xl)}.actions button{font-size:var(--fs-sm);padding:6px 8px}#dial{width:67px}.bar{font-size:var(--fs-2xs)}}
+@media(prefers-reduced-motion:reduce){button,select{transition:none}}
+</style></head>
+<body><main>
+<header><div><small>FIGURE STUDY　/　09</small><h1>绯色三重奏 · 拍摄机位</h1></div>
+<nav aria-label="拍摄方案"><button data-plan="short">只补 4 张</button><button data-plan="main">补拍 16 张</button><button data-plan="more">专项近照</button><button data-plan="scan">连续扫描</button></nav>
+</header>
+<div class="view">
+<article id="preview">
+<div class="bar"><span id="kind"></span><span>第二版模型示意</span></div>
+<div id="stage"><div id="status" role="status">正在载入本地模型…</div></div>
+<div id="dial" aria-label="俯视示意图">
+<svg viewBox="0 0 120 120" role="img" aria-label="下方为正面，红点为摄影者的位置">
+<circle cx="60" cy="60" r="34" fill="none" stroke="var(--line-2)" stroke-width="1.1" stroke-dasharray="2 4"/>
+<path d="M60 40V80M40 60H80" stroke="var(--line)"/>
+<g fill="var(--text)" text-anchor="middle"><text x="60" y="19">背</text><text x="60" y="110">前</text><text x="14" y="64">蓝</text><text x="106" y="64">罩</text></g>
+<path d="M52 51L68 51 71 65 60 69 49 65Z" fill="var(--text-2)"/>
+<g id="pointer"><path d="M60 60L52 94H68Z" fill="var(--brand)" opacity=".25"/><circle cx="60" cy="94" r="6" fill="var(--brand)" stroke="var(--surface)" stroke-width="1.6"/></g>
+</svg></div>
+<div class="bar"><span>红点表示拍摄位置</span><span id="direction"></span></div>
+</article>
+<aside>
+<div class="row"><label for="jump">选择机位</label><span id="step"></span></div><progress id="bar" aria-label="已拍数量"></progress>
+<select id="jump"></select>
+<div aria-live="polite"><h2 id="title"></h2><p id="angles"></p><p id="how"></p><p id="check"></p></div>
+<div id="file"></div>
+<div class="actions"><button id="prev">上一张</button><button id="done">已拍，下一张</button><button id="next">下一张</button></div>
+</aside></div>
+<div class="notes"><div id="info"></div><button id="export">导出拍摄清单</button></div>
+<div id="feedback" role="status"></div>
+<details><summary>怎样找到方向和高度</summary><p>以原片 7 的组像正面为 0°。面向手办，往自己右手的透明罩一侧走到 90°，正背 180°，蓝发一侧 270°。从上往下看，红点指摄影者位置。相机固定时，可让整组从正面开始顺时针转动对应角度，前提是每件都与底座同步移动。</p><p>俯角从水平线向下量。全景对准整组中心，5° 接近平视，40° 能看到头顶和肩背。局部照改对准部件本身。示意图只提示方向和取景范围，实际以拍到目标部件为准。可以微移，保留具体方位记录。</p></details>
+<details><summary>开拍前先检查什么</summary><p>先确认三件小像、底座、飘带不会相对移动。优先固定物体绕拍。擦净镜头，使用同一主摄、原始比例和最高稳定画质。关美颜、人像虚化和自动微距切换。用大面积柔光，不要让黑袖一片死黑或透明罩高光变成整片白色。</p><p>另量底座两端之间的真实长度，再量一条不同方向的长度作核验。先保留原片，再按清单记录文件名。近照如果要接入自动建图，需要加中景连接。质检图单独保管到模型冻结后。</p></details>
+<details><summary>怎么看拍摄进度</summary><p>四张方案复用十六张方案的勾选记录。已拍可撤销，清单按当前方案导出 UTF-8 CSV。进度只存在本机浏览器中，浏览器禁用本地存储或更换文件位置时可能丢失。页面不上传照片，也不自动判断实拍质量。</p></details>
+</main>
+<!-- @@LICENSE@@ -->
+<script>
+@@CONTROL@@
+</script>
+<script type="module">
+@@RENDER@@
+</script>
+</body></html>

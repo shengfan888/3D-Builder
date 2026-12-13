@@ -1,0 +1,47 @@
+{
+  "_id": "679cad0ad2fe18813c60310a",
+  "id": "bop-benchmark/lm",
+  "author": "bop-benchmark",
+  "sha": "750b2f78ed1093f789086b17ab43fe8517d51aed",
+  "lastModified": "2025-02-05T10:19:06.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "license:cc-by-4.0",
+    "region:us"
+  ],
+  "downloads": 6716,
+  "likes": 0,
+  "cardData": {
+    "license": "cc-by-4.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "lm_base.zip"
+    },
+    {
+      "rfilename": "lm_models.zip"
+    },
+    {
+      "rfilename": "lm_test_all.zip"
+    },
+    {
+      "rfilename": "lm_test_bop19.zip"
+    },
+    {
+      "rfilename": "lm_train.zip"
+    },
+    {
+      "rfilename": "lm_train_pbr.zip"
+    }
+  ],
+  "createdAt": "2025-01-31T10:59:22.000Z",
+  "usedStorage": 34649432133
+}

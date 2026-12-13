@@ -1,0 +1,44 @@
+{
+  "files": 2,
+  "errors": 1,
+  "warnings": 1,
+  "findings": [
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 10,
+      "id": "own-palette",
+      "sev": "error",
+      "msg": "页面自己定义了 14 个颜色变量（第 10、11、12、13… 行）。不要抄方向文件的值，也不要另起颜色：引入 tokens/base.css 和方向文件；要单个 HTML 文件就照常引用，写完运行 node scripts/inline.mjs 打包",
+      "text": "--text:#242123;"
+    },
+    {
+      "file": "采集与画质13/cache/field.html",
+      "line": 0,
+      "id": "focus-ring",
+      "sev": "warn",
+      "msg": "用 Tab 聚焦的前 6 个元素里有 6 个看不出焦点",
+      "text": ""
+    }
+  ],
+  "coverage": {
+    "static": {
+      "checked": [
+        "采集与画质13/cache/field.html",
+        "采集与画质13/结果/手机采样手册.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "采集与画质13/cache/field.html",
+        "采集与画质13/结果/手机采样手册.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

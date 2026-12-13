@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-1412056015-912314165-3953297253-2372615191-3815750537-3284035323-1915691239",
+  "appcontainer": true,
+  "job": "detail11-verify-lucy-k-0c1bbe8bc",
+  "input": {
+    "cameras.json": "f9acd8d4f50c5e5642e6fe90460bd892ff628065e6ae55f362cf993baf554570",
+    "model.glb": "a919cafa07c9a0774cd0a632d605bcc9d060d7e4d49a9f8b8a09ad4b32fa3b6f",
+    "report.json": "af17028189c83ddb1c32f7f023caebbf435a8bd2476a2935eaad93436de49877",
+    "verify.py": "aca5797910a859973569271f0a7a0c07929d5788e6a7c892d4233ef8b106f3f4"
+  },
+  "outputs": {
+    "observed.npz": "cedf722d00e67c5f08dcca456b5104282a4e1f4c6d3b9bf933882933e1479eac",
+    "verify.json": "a157bc215865194982d8e93cd1e804f0de4b8e87b4541e33e13886881465fe73"
+  }
+}

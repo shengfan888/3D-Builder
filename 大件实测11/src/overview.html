@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh"><meta charset="UTF-8">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:30px 42px 26px;background:#f8f8f4;width:1520px;color:#24322f;font:18px/1.5 'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+header,aside,footer{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+header{padding-bottom:15px;border-bottom:2px solid #24322f}header strong{font-size:34px}header span{color:#507066;font:600 17px Consolas;letter-spacing:.8px}main{display:grid;gap:16px 12px;grid-template-columns:repeat(5,1fr);margin:15px 0}h2{font-size:22px;margin:0}h2 i{font:700 21px Consolas;color:#007161;padding-right:10px}small{font-size:16px;color:#52645e}
+.pic{display:flex;align-items:center;justify-content:center;height:260px;overflow:hidden;position:relative;background:#e4e6e0}canvas{height:260px;width:260px;flex:none}.pic img{position:absolute}
+aside{padding-top:8px;font-weight:600;font-size:17px}aside span{font-weight:400;color:#51645d;font-size:16px}footer{padding-top:12px;border-top:1px solid #b5bfb6;font-size:16px;color:#455b54}footer b{font-size:14px;font-weight:400}h2 em{font-style:normal}
+</style>
+<header><strong id="title"></strong><span id="sub"></span></header><main id="main"></main><footer><div id="info"></div><b id="credits">Vodianyk 等 · Hinterstoisser 等　CC BY 4.0</b></footer>
+<script src="overview.js"></script><script>
+const $=id=>document.getElementById(id)
+const plans={
+ direct:['同一实物　换成独立结构光点云建模','08',[['实拍','未参加建模'],['C','原始深度','光场深度修剪轮廓'],['H','加密轮廓','校正转轴，不用实测深度'],['W','保护薄边','加密轮廓和光场深度'],['S','结构光实测','另一台设备的点云直接建面']],'下方为当张轮廓 IoU ↑ 和 5 mm 内命中率 ↑。S 换了采集设备、几何输入和建面方法，不能据此分摊三者贡献。'],
+ zoom:['同一局部　羽毛、衣褶与龙首','09',[['实拍','原片局部'],['C','原始深度','光场深度修剪轮廓'],['H','加密轮廓','校正转轴，不用实测深度'],['W','保护薄边','加密轮廓和光场深度'],['S','结构光实测','另一台设备的点云直接建面']],'同排使用相同机位和裁切。S 独立从点云和法线建面，仅复用 W 的对齐坐标。所有模型均以灰模显示。'],
+ shape:['从实拍到灰模　同角度看造型','01',[['实拍','未参加建模'],['A','仅彩照','按场景自估机位'],['B','给定位姿','内参 + 数据集位姿'],['C','再加深度','保留原深度修剪规则'],['','轮廓优先','雕像和龙用 W，电钻用 V']],'画面为同一留验角度。每张模型下方为该机位的轮廓 IoU ↑ 和 5 mm 内命中率 ↑。'],
+ color:['原片与模型　保留真实顶点色','02',[['实拍','未参加建模'],['A','仅彩照','按场景自估机位'],['B','给定位姿','内参 + 数据集位姿'],['C','再加深度','保留原深度修剪规则'],['','轮廓优先','雕像和龙用 W，电钻用 V']],'同排同机位、同倍率。下方为轮廓 IoU ↑ 和 5 mm 内命中率 ↑。原片暗部保留原始亮度。'],
+ lens:['同一批照片　分辨率和镜头标定','03',[['实拍','未参加建模'],['L','低分辨率','B 的输入宽高各缩至 1/4'],['B','基准分辨率','相同位姿、相同网格'],['A','仅彩照','按场景自估机位'],['K','增加内参','仍由影像恢复机位']],'L 与 B 为输入分辨率对照。A 与 K 为镜头标定对照。下方为轮廓 IoU ↑ 和 5 mm 内命中率 ↑。'],
+ fix:['薄边修复　哪些部位能保住？','04',[['实拍','每件首选观察角度'],['C','初始深度版','原位姿与原容差'],['H','高密度轮廓','修正转轴，无深度'],['J','宽容差深度','修正转轴，3.45 mm'],['W','保护薄边','多视角边缘限制修剪']],'各模型下方为当张轮廓 IoU ↑ 和整件模型与独立扫描的双向点距 ↓。扫描按局部 X 反向配准，原轴对照见图 07。'],
+ extra:['新机位复核　薄边是否仍能保留','05',[['实拍','每件另留 6 张照片'],['C','初始深度版','原位姿与原容差'],['H','高密度轮廓','修正转轴，无深度'],['J','宽容差深度','修正转轴，3.45 mm'],['W','保护薄边','多视角边缘限制修剪']],'蓝色为模型缺失，橙色为模型多出，灰色为轮廓重合。下方为当张轮廓 IoU ↑ 和细窄区域召回率 ↑。'],
+ detail:['局部放大　翼尖、龙首和字样','06',[['实拍','相同原片局部'],['A','仅彩照','自估机位'],['B','给定位姿','包含内参'],['C','再加深度','默认容差'],['','轮廓优先','雕像和龙用 W，电钻用 V']],'局部严格按同一位置放大，前两行显示灰模，末行显示模型顶点色。未做针对性雕刻或纹理重绘。']
+}
+function draw(mode){
+ const [title,n,heads,note]=plans[mode];$('title').textContent=title;$('sub').textContent='实物重建对照　/　11　　'+n;$('info').textContent=note
+ const grid=$('main');grid.innerHTML=heads.map(h=>'<div><h2>'+(h.length===2?h[0]:'<i>'+h[0]+'</i>'+h[1])+'</h2><small>'+h.at(-1)+'</small></div>').join('')
+ const direct=mode==='direct'||mode==='zoom',bonus=mode==='extra',fix=mode==='fix',detail=mode==='detail'
+ for(const [i,it] of (direct?DIRECT:bonus?BONUS:fix?ITEMS.slice(0,2):ITEMS).entries()){
+  const j=bonus?[0,1][i]:[0,2,4][i], f=it.shots[j],c=mode==='zoom'?[[279,102,145],[217,179,123]][i]:detail?[[279,74,206],[217,179,123],[301,139,109]][i]:f.crop
+  const scale=260/c[2],width=i===2?640:583
+  const picture=(url,wt)=>'<img src="../交付/'+url+'" style="width:'+wt*scale+'px;left:calc(50% - '+c[0]*scale+'px);top:calc(50% - '+c[1]*scale+'px)">'
+  function card(h,caption){let d=document.createElement('div');d.innerHTML='<div class="pic">'+h+'</div><aside>'+caption+'</aside>';grid.append(d);return d}
+  card(picture('rgb/'+f.tag+'.png',width),ITEMS[i].name+'  #'+f.frame+'<span>'+f.native.join(' × ')+' px</span>')
+  for(const head of heads.slice(1)){
+   let a=head[0]||(i<2?'W':'V');const m=f.values[a]
+   const right=fix?ITEMS[i].scan.scores[a].geometry_mean.toFixed(2)+' mm':(bonus?m.thin_recall:m.hit5).toFixed(1)+'%'
+   const lab=mode==='zoom'?a+'　'+head[1]:detail?a+'　'+(head[0]?head[1]:i<2?'薄边保护':'遮挡处理'):a+'　'+m.iou.toFixed(1)+'%<span>'+right+'</span>'
+   if(bonus){card(picture('views/'+f.tag+'-'+a+'-edge.png',640),lab);continue}
+   const el=card('<canvas></canvas>',lab)
+   renderGLB(el.querySelector('canvas'),it,a,j,c,(mode==='color'||(detail&&i===2))?'color':'clay',0,0,610)
+  }
+ }
+}
+</script></html>

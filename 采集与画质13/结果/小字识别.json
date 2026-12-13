@@ -1,0 +1,347 @@
+{
+ "url": "https://huggingface.co/SWHL/RapidOCR/resolve/1cfba2e90fc938db55889873735088de210cc173/PP-OCRv3/en_PP-OCRv3_rec_infer.onnx",
+ "sha": "ef7abd8bd3629ae57ea2c28b425c1bd258a871b93fd2fe7c433946ade9b5d9ea",
+ "scores": {
+  "scaled_2": 10,
+  "scaled_4": 0,
+  "source": 8,
+  "source_red": 2,
+  "general": 1,
+  "general_red": 3,
+  "wdn": 5,
+  "wdn_red": 4
+ },
+ "vote3": {
+  "source": {
+   "correct": 280,
+   "wrong": 14,
+   "undecided": 266
+  },
+  "scaled_2": {
+   "correct": 390,
+   "wrong": 14,
+   "undecided": 156
+  },
+  "scaled_4": {
+   "correct": 0,
+   "wrong": 0,
+   "undecided": 560
+  },
+  "general": {
+   "correct": 0,
+   "wrong": 14,
+   "undecided": 546
+  },
+  "wdn": {
+   "correct": 120,
+   "wrong": 14,
+   "undecided": 426
+  }
+ },
+ "rows": [
+  {
+   "file": 933,
+   "idx": 4,
+   "halfResolutionBox": [
+    168,
+    58,
+    30,
+    9,
+    -9
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "",
+   "source": "BOSCH",
+   "source_red": "BOSCH",
+   "general": "BOSCP",
+   "general_red": "BOSCP",
+   "wdn": "BOSCP",
+   "wdn_red": "BOSCK"
+  },
+  {
+   "file": 944,
+   "idx": 5,
+   "halfResolutionBox": [
+    166,
+    80,
+    28,
+    9,
+    10
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "-",
+   "source": "BOSCP",
+   "source_red": "noseH",
+   "general": "BDSTP",
+   "general_red": "Bosc",
+   "wdn": "BDSTP",
+   "wdn_red": "BOSCY"
+  },
+  {
+   "file": 897,
+   "idx": 6,
+   "halfResolutionBox": [
+    200,
+    91,
+    27,
+    9,
+    31
+   ],
+   "scaled_2": "BOscs",
+   "scaled_4": "",
+   "source": "BOsc",
+   "source_red": "DOSC",
+   "general": "BosC",
+   "general_red": "Bosn",
+   "wdn": "Bosc",
+   "wdn_red": "BOsC"
+  },
+  {
+   "file": 891,
+   "idx": 7,
+   "halfResolutionBox": [
+    153,
+    73,
+    29,
+    10,
+    22
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "1",
+   "source": "BOSCH",
+   "source_red": "BOCCH",
+   "general": "BOSCM",
+   "general_red": "BOSCW",
+   "wdn": "BOSCM",
+   "wdn_red": "BOSCW"
+  },
+  {
+   "file": 591,
+   "idx": 12,
+   "halfResolutionBox": [
+    162,
+    87,
+    26,
+    10,
+    -17
+   ],
+   "scaled_2": "BDSCH",
+   "scaled_4": "7",
+   "source": "BDSCH",
+   "source_red": "ROSCH",
+   "general": "AOSCN",
+   "general_red": "BOSCH",
+   "wdn": "BOOCH",
+   "wdn_red": "BOSCH"
+  },
+  {
+   "file": 418,
+   "idx": 13,
+   "halfResolutionBox": [
+    217,
+    49,
+    31,
+    10,
+    1
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "400T",
+   "source": "BOSCH",
+   "source_red": "SOSCH",
+   "general": "BOSCH",
+   "general_red": "BOSCH",
+   "wdn": "BOSCH",
+   "wdn_red": "DOSCH"
+  },
+  {
+   "file": 420,
+   "idx": 14,
+   "halfResolutionBox": [
+    161,
+    54,
+    33,
+    10,
+    -6
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "BOTEN",
+   "source": "BOSCH",
+   "source_red": "AOSCH",
+   "general": "aOSCH",
+   "general_red": "AOSCH",
+   "wdn": "AOSCH",
+   "wdn_red": "AOSCH"
+  },
+  {
+   "file": 422,
+   "idx": 15,
+   "halfResolutionBox": [
+    175,
+    47,
+    33,
+    10,
+    6
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "Sa",
+   "source": "BOSCH",
+   "source_red": "ROSCH",
+   "general": "OOSCH",
+   "general_red": "aoSCN",
+   "wdn": "BOSCH",
+   "wdn_red": "BOSCN"
+  },
+  {
+   "file": 394,
+   "idx": 16,
+   "halfResolutionBox": [
+    135,
+    85,
+    27,
+    10,
+    -19
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "",
+   "source": "BOSCH",
+   "source_red": "DOSXH",
+   "general": "ESN",
+   "general_red": "CNCN",
+   "wdn": "DOSCN",
+   "wdn_red": "BOSCN"
+  },
+  {
+   "file": 392,
+   "idx": 17,
+   "halfResolutionBox": [
+    122,
+    86,
+    25,
+    9,
+    -21
+   ],
+   "scaled_2": "POSCH",
+   "scaled_4": "",
+   "source": "30SCH",
+   "source_red": "KMC",
+   "general": "",
+   "general_red": "RECN",
+   "wdn": "AXN",
+   "wdn_red": "OSCH"
+  },
+  {
+   "file": 989,
+   "idx": 22,
+   "halfResolutionBox": [
+    199,
+    80,
+    32,
+    10,
+    17
+   ],
+   "scaled_2": "ROSCH",
+   "scaled_4": "",
+   "source": "ROSCH",
+   "source_red": "ansry",
+   "general": "BOSN",
+   "general_red": "Bnerw",
+   "wdn": "BOSCH",
+   "wdn_red": "EnSCH"
+  },
+  {
+   "file": 753,
+   "idx": 23,
+   "halfResolutionBox": [
+    158,
+    82,
+    34,
+    10,
+    -13
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "",
+   "source": "BOSCH",
+   "source_red": "BOSCH",
+   "general": "DOSCP",
+   "general_red": "BOSCH",
+   "wdn": "BOSCH",
+   "wdn_red": "BOSCH"
+  },
+  {
+   "file": 411,
+   "idx": 27,
+   "halfResolutionBox": [
+    175,
+    117,
+    31,
+    10,
+    -34
+   ],
+   "scaled_2": "ROSCH",
+   "scaled_4": "PN",
+   "source": "ROSCH",
+   "source_red": "noech",
+   "general": "noscM",
+   "general_red": "noscH",
+   "wdn": "AoscM",
+   "wdn_red": "noscu"
+  },
+  {
+   "file": 377,
+   "idx": 28,
+   "halfResolutionBox": [
+    184,
+    98,
+    34,
+    10,
+    -15
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "MN",
+   "source": "BOSCH",
+   "source_red": "noscu",
+   "general": "AOSCH",
+   "general_red": "nOSCH",
+   "wdn": "BOSCH",
+   "wdn_red": "BOSCH"
+  },
+  {
+   "file": 372,
+   "idx": 29,
+   "halfResolutionBox": [
+    149,
+    98,
+    32,
+    10,
+    -3
+   ],
+   "scaled_2": "BOSCH",
+   "scaled_4": "",
+   "source": "SOSCH",
+   "source_red": "ROCCH",
+   "general": "MOSCM",
+   "general_red": "COSCM",
+   "wdn": "BOSCM",
+   "wdn_red": "BOSCH"
+  },
+  {
+   "file": 230,
+   "idx": 30,
+   "halfResolutionBox": [
+    99,
+    111,
+    28,
+    10,
+    -6
+   ],
+   "scaled_2": "SOMCK",
+   "scaled_4": "",
+   "source": "MORCH",
+   "source_red": "VNM",
+   "general": "RONCH",
+   "general_red": "ROSCH",
+   "wdn": "MONCH",
+   "wdn_red": "NONCH"
+  }
+ ]
+}

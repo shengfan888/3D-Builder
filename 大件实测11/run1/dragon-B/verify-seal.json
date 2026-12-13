@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-2938529684-2392834183-2420597098-492581138-3269375061-2097308283-245004529",
+  "appcontainer": true,
+  "job": "detail11-verify-dragon-b-fb08f6eff",
+  "input": {
+    "cameras.json": "4903c778367539a80b3b544d07b323a50f06041c616f0d84183fd1f2ab122382",
+    "model.glb": "df18e05954390b48e2e9c7576e39aadbd5c99442396d809258ef4a2ac92ca9ca",
+    "report.json": "d2aa688cb49f6751d20f843ee2defa13724f1529da58c3cbead83a00e41e1c03",
+    "verify.py": "aca5797910a859973569271f0a7a0c07929d5788e6a7c892d4233ef8b106f3f4"
+  },
+  "outputs": {
+    "observed.npz": "5ca7b9eb086e22b5f248c9c5cdfe2f81e316bdee910683b440e976c8a3303443",
+    "verify.json": "c64d6cfa428d4f2ab3401e24db098c817f569d45b53535f8bd0cdf6c6f31eaa2"
+  }
+}

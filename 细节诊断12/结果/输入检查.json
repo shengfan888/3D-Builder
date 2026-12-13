@@ -1,0 +1,48 @@
+{
+ "lucy": {
+  "foreground": 622338,
+  "raw_unique_percent": 20.95163721321854,
+  "inlier_percent": 16.544707216978555,
+  "inlier_and_used_percent": 16.541332844852796,
+  "used_after_propagation_percent": 62.52872233416568,
+  "arm": "W",
+  "edge_step_mm": 0.6865292065304003,
+  "low_vertex_fraction": 0.07350214305255798,
+  "textures": 0,
+  "attributes": [
+   "POSITION",
+   "NORMAL",
+   "COLOR_0"
+  ],
+  "color_roughness": 0.7799999713897705
+ },
+ "dragon": {
+  "foreground": 1114424,
+  "raw_unique_percent": 15.000933217518647,
+  "inlier_percent": 11.478126817082188,
+  "inlier_and_used_percent": 11.464936146385936,
+  "used_after_propagation_percent": 49.483858926225565,
+  "arm": "W",
+  "edge_step_mm": 0.47615310643018394,
+  "low_vertex_fraction": 0.19532010408597025,
+  "textures": 0,
+  "attributes": [
+   "POSITION",
+   "NORMAL",
+   "COLOR_0"
+  ],
+  "color_roughness": 0.7799999713897705
+ },
+ "drill": {
+  "arm": "V",
+  "edge_step_mm": 2.5912956763686448,
+  "low_vertex_fraction": 0.11138399306558798,
+  "textures": 0,
+  "attributes": [
+   "POSITION",
+   "NORMAL",
+   "COLOR_0"
+  ],
+  "color_roughness": 0.7799999713897705
+ }
+}

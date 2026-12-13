@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:">
+<title>绯色三重奏 · 细节校对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3f0;color:#28262a;font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;font-size:14px;line-height:1.7}
+main{max-width:1560px;margin:auto;padding:23px 3vw 42px}
+header,.bar,nav,.switch,figcaption,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:17px;border-bottom:1px solid #d7d2cb}
+h1{font:600 27px/1.4 "Songti SC",SimSun,serif;letter-spacing:2px;margin:4px 0 0}small{font:600 10px/1.2 Arial,sans-serif;letter-spacing:.19em;color:#88233b}
+small:before{display:inline-block;content:"";width:25px;background:#88233b;transform:skew(-27deg);height:3px;margin:0 10px 3px 0}
+button{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer;padding:7px 15px;border-radius:20px}
+button:hover{background:#e5dedb}button[aria-pressed=true]{background:#81253c;color:#fff}
+button:focus-visible{outline:2px solid #a45b67;outline-offset:3px}
+nav,.switch{border:1px solid #ded8d2;border-radius:30px;display:inline-flex;background:#fff9;gap:2px;padding:3px}
+.bar{margin-top:17px;min-height:38px}.bar h2{display:inline;font-size:19px;margin:0;font-weight:600}#flag{font-size:12px;color:#83243b;font-weight:500;padding-right:10px}
+.switch button{font-size:13px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:180px 1fr;gap:26px}
+aside{display:flex;flex-direction:column;gap:3px;margin-top:19px}
+aside button{width:100%;text-align:left;border-radius:5px;white-space:nowrap;padding:7px 10px}
+aside button[aria-pressed=true]{background:#eae1df;color:#822238;font-weight:600}
+aside button span{font:500 11px Arial;padding-right:12px;letter-spacing:1px;opacity:.76}
+section{min-width:0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+figure{margin:0}figcaption{padding:10px 0 7px;font-weight:600;font-size:13px}
+figcaption span,.foot{color:#716b6a;font-size:12px;font-weight:400}
+.pane{position:relative;overflow:hidden;background:#e7e4e0;height:clamp(344px,calc(100vh - 374px),780px);border-radius:5px;cursor:zoom-in}
+.pane img{position:absolute;max-width:none;user-select:none}
+.magnified .pane{cursor:zoom-out}
+#explain{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:12px}
+p{margin:0}#explain b{font-size:12px;color:#822238;padding-right:10px}
+#action{margin:11px 0 0;border-top:1px solid #d8d4ce;padding:9px 0;font-weight:500}
+#action:before{content:"建议复核";color:#822238;font-size:12px;font-weight:600;margin-right:10px}
+details{margin:18px 0 0;padding:13px 0;border-top:1px solid #d8d4ce;font-size:13px;color:#635f5e}
+summary{cursor:pointer;font-weight:600}
+details p{max-width:1000px;margin:9px 0}
+@media(min-width:1500px){main{padding:28px 45px 42px}}
+@media(max-width:1000px){.grid{display:block}aside{flex-direction:row;overflow:auto;scrollbar-width:thin;gap:4px;margin:10px 0 0}aside button{width:auto;font-size:13px}.bar{margin-top:10px}#explain{gap:12px}.pane{height:clamp(280px,55vw,65vh)}}
+@media(max-width:680px){main{padding:13px 12px}h1{font-size:22px}header{gap:8px;padding-bottom:10px}nav{width:100%;justify-content:space-between}nav button{padding:5px 12px;font-size:13px}.bar h2{font-size:16px}.bar{gap:6px}.switch button{padding:4px 11px}.switch{gap:2px}.pair{gap:5px}.pane{height:61vw;max-height:360px}.foot{gap:5px}.foot span:last-child,figcaption span{display:none}#explain{display:block}#explain p{margin:0 0 8px}#action{margin-top:3px}.grid{font-size:13px}aside button{padding:5px 9px}}
+</style></head><body>
+<main>
+<header><div><small>FIGURE STUDY &nbsp; / &nbsp; 07</small><h1>绯色三重奏 · 细节校对</h1></div>
+<nav aria-label="核对方式"><button>原片对照</button><button>可见性实验</button><button>压缩对照</button></nav></header>
+<div class="grid"><aside aria-label="选择部位"></aside>
+<section>
+<div class="bar"><div><span id="flag"></span><h2 id="title"></h2></div><div class="switch"></div></div>
+<div class="pair">
+<figure><figcaption><b id="left"></b><span id="leftNote"></span></figcaption><div class="pane"><img alt="左侧证据" draggable="false"></div></figure>
+<figure><figcaption><b id="right"></b><span id="rightNote"></span></figcaption><div class="pane"><img alt="右侧证据" draggable="false"></div></figure>
+</div>
+<div id="explain"><p><b>看到的差异</b><span id="finding"></span></p><p><b>原因与证据</b><span id="why"></span></p></div>
+<p id="action"></p><div class="foot"><span>点图同步放大，再点还原。方向键可以切换项目。</span><span id="count"></span></div>
+</section></div>
+<details><summary>检查方法、可信范围与原片隐私</summary>
+<p>页面包含用户的四张实拍原片，仅供本地复核。所有对照均使用原始文件显示，局部采用等比例视窗。正面原片和交付正面图均为 1080 × 1440。切换机位时显示完整 GLB 的网页渲染，灯光也跟着换成网页灯光，只适合判断形体和遮挡。</p>
+<p>用每张原片中 8 至 10 个手选点和底座范围，估计固定三维装配的相机朝向、距离、比例和画面偏移。飘带端点、膝盖及袖口不参与拟合。四张图的拟合点残差中位数约 15 至 31 像素。两组距离触及搜索范围下限。实物零件是否在拍摄之间移动、手机镜头数据和实体尺寸均未确定。重估视角只作为诊断假设。</p>
+<p>腿间留白测量采用最高耳尖至支撑鞋底高度的 53.3% 至 56.0% 区段，逐行取两条深色腿之间的亮背景宽度。对三个 RGB 通道的均值分别用 135、150、165 作阈值。对照图是投影，像素不能换算成实物毫米。</p>
+<p>可见性实验在完整 GLB 的局部相机下进行。用射线奇偶法逐点检查红线与靴筒的内外关系，再通过切换零件可见性读取同机位网页渲染的像素差。剖视图只临时隐藏靴筒。</p>
+<p>压缩实验在同一个浏览器、相机、灯光及 640 × 768 画布上对比完整和轻量 GLB。遮罩取 WebGL 透明度通道 ≥ 205，交并比为两张遮罩相交面积除以合并面积。颜色差取合并区域内各像素 RGB 三通道绝对差的均值。遮罩主要代表不透明轮廓，对透明层内部、极细纹理和未测机位的判断有限。所有百分比仅用来比较两个导出版本。</p>
+</details>
+</main>
+<script>
+const images=@@IMAGES@@, stats=@@STATS@@
+const rows=[
+['正面姿态','两腿之间的留白明显变宽',7,[528,630,299,344],'原片两腿在膝盖上方几乎贴合。相同相对高度处，原片亮缝中位数约 7 像素，交付图约 42 至 43 像素，重估机位仍有 46 至 48 像素。','模型把抬起腿的大腿一路向画面右侧展开，膝部另加近圆形护片。三种阈值的读数方向一致，换机位未消除偏差。','先调骨盆、髋、膝和脚尖，再校大腿内侧曲线。正面留白与侧面的折腿角度须同时成立。'],
+['侧前重心','抬腿缺少向前折出的幅度',6,[500,613,590,835],'实拍膝尖向画面左侧探出，靴子再向后折。模型膝尖更靠躯干正下方，远侧的手和宽袖也露得更多。','正面的横向间距和侧面的屈膝轮廓同时有差异。腿部是按独立管状截面制作，当前深度和转体没能同时符合两张图。','把肩、腰、髋三条轴和弯膝、脚跟的位置放进同一套姿态里，联动检查脚与透明罩的遮挡。优先切换重估机位复核。'],
+['主角脸与耳','侧脸的识别特征变了',7,[465,221,210,230],'原片正面主要读到一只尖耳、一只上挑的眼睛，面颊被短发切出尖角。模型两耳分开，远眼仍露，侧发更粗圆，嘴角也偏平。','定稿使用固定头部旋转和分层发束。耳朵的前后错位、发尾落点和眼线角度都会改变露出的脸面，单转头无法同时控制。','用两耳尖、近眼外角、鼻尖和下巴定轮廓，保留侧前机位的双耳可见性，再微调刘海。'],
+['肩甲与手势','胸腰的扭转和手势都偏规整',7,[548,420,598,352],'照片的肩线、胸甲和腰线有错位，腹甲边缘交叠。模型胸甲接近左右并列，腹部变成两块规则浅色镶片。垂手手指过于等长，伸手指尖偏厚。','躯干、胸甲和手指分别用独立曲面与管线构造，缺少在同一姿态下对掌面方向、关节及甲片搭接的联合检查。','先定胸腔相对骨盆的转角，再压薄甲片、补腰带扣和手套各指的分离轮廓。'],
+['袖片与印花','褶皱过于规整，袖口图形被拉弯',7,[292,642,349,485],'画面左侧实拍袖片有折角、内衬翻边，文字沿斜向下落。模型袖片鼓起，图形更横向，笔画在沟槽里显得破碎。','脚本沿参数曲面铺图案，褶皱改变了沿面间距。红色线条用带厚度的曲线表示，和实物平面印刷的受光不同。','先校两层袖片的形状、开口和折线，再用展平后的纹理坐标或贴花贴合标志。'],
+['蓝发表情','眼神、下巴和耳机之间的距离变了',7,[313,939,389,376],'实拍眼睑更厚，嘴唇上翘，脸颊柔软，耳机下托贴着下巴。模型眉眼和唇形边界更硬，脸下方出现一条明显的空隙，耳机两侧也更对称。','头脸由连续曲面加独立眼皮、眼线、唇部和托架构成。眼影渐变已修正，脸部体积和托架的贴合仍需单独检查。','先调整脸的仰俯、颊部和下巴，贴合耳机。保留一眼半睁、一眼闭合以及额头两点。'],
+['透明罩','罩内更清楚，罩壁却变轻了',7,[746,831,278,315],'实物罩缘像一圈起伏的厚透明树脂，有亮边、暗边和折射，遮住部分眉眼。模型罩体很淡，像一层薄膜，蘑菇、头壳与下缘分层过于分明。','脚本明确使用单层外壳、两道独立边条和局部高光。罩体 Alpha 为 0.105，透射权重为 0.20。这是为保留内景可读性做的简化，现场反射环境也不同。','分开测试厚边截面、透明度、折射和环境反光。以能读出罩壁厚度且保留蘑菇轮廓为准，避免只叠白色高光。'],
+['黄鞋与叶舟','鞋底变窄，叶座的体块感不足',7,[741,992,270,258],'实拍黄鞋底宽而扁，中央有一条粗横带，两侧有深浅不等的槽。模型更像两个竖圆角牌，横纹等距。实拍叶舟前端有明显卷翘。','鞋面和鞋底用对称轮廓与分离的线条构造。叶座曲面与圆边独立制作，侧面厚度和卷边起伏不足。','先改鞋底宽高比、朝外角度与中央横带，再补底座前沿卷曲和后侧果篮的篮口。'],
+['左后飘带','分叉的负形、宽度和末端位置不同',4,[536,735,1018,1220],'原片画面右侧的长带沿人物外侧垂下，末端接近底座右边。模型的几股飘带更靠中间，分叉还形成明显的三角突角。','两侧各按两条独立空间曲线加三角形小片制作。正面可以对到近似端点，深度变化、扭面和分叉连接处缺少多角度约束。','在背部固定点、分叉处、转折和末端分别设点。用同一条带的两侧边界控制宽度和收尖。'],
+['右后遮挡','重估机位仍无法解释整束飘带',5,[540,746,1080,1440],'实拍可见的红带主要斜向画面左下，右侧黑袖外保留了空白。模型右侧仍有大幅外伸的红带，左侧红带遮住更多小像和背篮。','重估机位时，手、头、两只小像及底座大致对上，右侧长带端点仍投影到画面右边界之外。该端点未参与拟合。真实拍摄时部件是否移动未知。','先复核四张照片中的飘带是否属于同一固定姿态，再修深度轨迹和前后层次。不能仅凭一张照片删掉其中一股。'],
+['底座与接地','底座更亮，局部接地点有微小间距',7,[542,1141,795,418],'原片底座更黑，前端标志、细字和层次不同。模型支撑鞋与两只小像的整体高度正确，但蓝发小像的手指和坐部没有同时压住台面。','底座标志是近似绘制的几何。完整 GLB 射线抽测中，鞋跟接触台面，主角前掌最小间距约 0.00011 场景单位，蓝发指尖约 0.00276。没有实物尺度。','分开检查鞋跟、前掌、手掌、臀部与鞋底。先确定哪些点应接触，再微调姿态。最后核对贴图细字与黑色表面粗糙度。'],
+['正面全景','整体布局接近，姿态和质感仍有区别',7,[540,720,1080,1440],'主要角色、两只小像和八边底座的位置关系已经建立。原片的体态更斜、层叠更紧，材质明暗和新旧程度更丰富。','四张照片没有精确镜头和实物尺度。本次用代码按部位近似造型，模型没有通过相机标定和多视角几何求解获得。','先看腿间留白和背后飘带，再看表情、罩体和细字。可切换到另外两组实验检查局部可见性与网页压缩。']
+]
+const tests=['ALL-front','ALL-side','ALL-back','HERO-front','BLUE-front','DOME-front','PLINTH-front']
+const names=['整组正面','整组侧面','整组背面','主角','蓝发小像','透明罩小像','底座']
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s)),set=(s,t)=>$(s).textContent=t
+const nav=$$('nav button'),panes=$$('.pane'),imgs=$$('.pane img')
+let mode=0,idx=0,opt=0,zoom=1,framing=[],pivot=[.5,.5],version=0
+function fit(){
+ imgs.forEach((im,j)=>{
+   if(!im.naturalWidth||!framing[j])return
+   const p=panes[j],w=p.clientWidth,h=p.clientHeight,W=im.naturalWidth,H=im.naturalHeight
+   const [x,y,s,t]=framing[j]
+   const sc=Math.min(w/s,h/t),q=zoom*sc
+   const left=(w*.5-x*sc)*zoom+w*pivot[0]*(1-zoom),top=(h*.5-y*sc)*zoom+h*pivot[1]*(1-zoom)
+   Object.assign(im.style,{width:W*q+'px',height:H*q+'px',left:left+'px',top:top+'px'})
+ })
+ document.body.classList.toggle('magnified',zoom>1)
+}
+function toggle(choices){
+ const s=$('.switch');s.replaceChildren()
+ choices.forEach((n,k)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',String(k===opt));b.onclick=()=>{opt=k;display()};s.append(b)})
+ s.hidden=!choices.length;s.style.display=choices.length?'inline-flex':'none'
+}
+function display(){
+ zoom=1;pivot=[.5,.5];version++;const v=version
+ nav.forEach((b,k)=>b.setAttribute('aria-pressed',String(mode===k)))
+ $$('aside button').forEach((b,k)=>b.setAttribute('aria-pressed',String(k===idx)))
+ const count=$$('aside button').length
+ set('#count',String(idx+1).padStart(2,'0')+' / '+count)
+ let pair,titles,notes,r
+ if(mode===0){
+   const [item,title,k,rect,what,why,action]=rows[idx]
+   toggle(['交付成图','重估机位'])
+   const same=k===7||opt
+   framing=[rect,same?rect:({4:[443,507,886,1014],5:[451,489,902,978],6:[420,450,524,741]})[k]]
+   if(k===4&&!opt)framing[0]=[540,720,1080,1440]
+   pair=['p'+k,(opt?'fit-':'r')+k]
+   titles=['实拍原片',opt?'模型 · 重估机位':'模型 · 交付成图']
+   notes=['原片 '+k,opt?'完整 GLB · 网页光照':'Cycles']
+   r=[item,title,what,why,action]
+ }else if(mode===1){
+   toggle(['临时隐藏靴筒','仅关闭红线'])
+   framing=[[540,720,1080,1440],[540,720,1080,1440]]
+   pair=['trim-normal',opt?'trim-without':'trim-cutaway']
+   titles=['完整靴筒与红线',opt?'靴筒保留 · 红线关闭':'隐藏外壳 · 红线保留']
+   notes=['同机位',opt?'像素差为零':'仅作剖视']
+   r=['实测','红色装饰线埋在靴筒里',opt?'左图保留红线，右图关闭红线。两张 1080 × 1440 渲染图的 RGB 不同像素数为零，PNG 文件摘要也相同。':'隐藏黑色小腿外壳后，可见一条由画面左上向右下延伸的细红线。恢复外壳时，这条线完全被包住。','完整 GLB 中，装饰线的 110 个顶点各沿 7 个方向做射线检查，全部位于靴筒内部。两者没有表面交线。脚本单独指定曲线位置，没有根据成品外表面重新贴合。','先确认原件对应位置究竟是印线、镶边还是甲片。要保留的线应贴合最终靴面并测试可见性。此实验确认了实现缺陷，不能证明实物有同样一条红线。']
+ }else{
+   toggle([]);const key=tests[idx],s=stats.views[key]
+   framing=[[320,384,640,768],[320,384,640,768]]
+   pair=['full-'+key,'web-'+key];titles=['完整 GLB','网页 GLB'];notes=['16.09 MB','2.66 MB']
+   r=['控制实验',names[idx]+' · 不透明遮罩交并比 '+s.maskIoU.toFixed(3)+'%','合并遮罩内每通道的平均绝对差为 '+s.meanDiff.toFixed(3)+' / 255。平均通道差达到 12 的像素占 '+s.diff12.toFixed(3)+'%。','只更换模型文件，相机、灯光和画布保持一致。两版在此距离的轮廓非常接近，图案细边和局部高光仍可能变化。','这个百分比只比较两个 GLB。透明罩、放大细节以及与实物的差异还需要独立观察。']
+ }
+ ;['#flag','#title','#finding','#why','#action'].forEach((s,i)=>set(s,r[i]))
+ set('#left',titles[0]);set('#right',titles[1]);set('#leftNote',notes[0]);set('#rightNote',notes[1])
+ imgs.forEach((im,j)=>{im.src=images[pair[j]];im.alt=titles[j]+' · '+r[0]})
+ Promise.all(imgs.map(i=>i.decode())).then(()=>{if(version===v)fit()}).catch(()=>{})
+}
+function select(k){
+ mode=k;idx=0;opt=0
+ const items=k===0?rows.map(r=>r[0]):k===1?['抬腿靴筒']:names
+ const side=$('aside');side.replaceChildren()
+ items.forEach((t,n)=>{const b=document.createElement('button'),num=document.createElement('span');num.textContent=String(n+1).padStart(2,'0');b.append(num,t);b.onclick=()=>{idx=n;display()};side.append(b)})
+ display()
+}
+nav.forEach((b,k)=>b.onclick=()=>select(k))
+panes.forEach(p=>p.onclick=e=>{const box=p.getBoundingClientRect();pivot=[(e.clientX-box.left)/box.width,(e.clientY-box.top)/box.height];zoom=zoom>1?1:2.25;fit()})
+window.addEventListener('resize',fit)
+window.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){zoom=1;fit()}
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){const items=$$('aside button');idx=(idx+(e.key==='ArrowLeft'?-1:1)+items.length)%items.length;items[idx].scrollIntoView({block:'nearest'});display()}
+})
+select(0)
+</script></body></html>

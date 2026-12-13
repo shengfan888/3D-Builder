@@ -1,0 +1,15 @@
+{
+  "attempt": "e01",
+  "mode": "build",
+  "source": "all",
+  "parts": [
+    "plinth",
+    "regalia",
+    "hero",
+    "blue",
+    "dome"
+  ],
+  "view": "wide",
+  "width": 1040,
+  "samples": 11
+}

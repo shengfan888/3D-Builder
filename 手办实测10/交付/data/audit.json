@@ -1,0 +1,197 @@
+[
+ {
+  "key": "cat",
+  "models": {
+   "A": {
+    "approx_mesh_volume_cm3": 224.15535662240418,
+    "edges": 53220,
+    "euler_characteristic": 2,
+    "vertices": 17742
+   },
+   "K": {
+    "approx_mesh_volume_cm3": 236.59882155626593,
+    "edges": 53274,
+    "euler_characteristic": 2,
+    "vertices": 17760
+   },
+   "B": {
+    "approx_mesh_volume_cm3": 236.29786289448478,
+    "edges": 53178,
+    "euler_characteristic": 2,
+    "vertices": 17728
+   },
+   "C": {
+    "approx_mesh_volume_cm3": 216.684810606449,
+    "edges": 50718,
+    "euler_characteristic": 2,
+    "vertices": 16908
+   },
+   "D": {
+    "approx_mesh_volume_cm3": 227.62369282126318,
+    "edges": 51852,
+    "euler_characteristic": 2,
+    "vertices": 17286
+   }
+  },
+  "rgb_and_binary_masks_identical": true,
+  "max_distance_field_spread_px": 9.5367431640625e-07,
+  "pose_baseline": {
+   "photo_count": 32,
+   "mean_colmap_reproj_px": 0.6459228593570279,
+   "median_camera_center_difference_mm": 588.4473612024913,
+   "faces": 0
+  },
+  "camera_corners": {
+   "A": 0.36274629831314087,
+   "K": 0.603313684463501
+  },
+  "same_support_before_and_centered": {
+   "A": [
+    2.7089689485806105,
+    2.8100876665987453
+   ],
+   "K": [
+    2.625492065278069,
+    2.721569686627586
+   ],
+   "B": [
+    2.7006750431279882,
+    2.7006750431279882
+   ],
+   "C": [
+    2.5276397426033124,
+    2.5276397426033124
+   ]
+  }
+ },
+ {
+  "key": "duck",
+  "models": {
+   "A": {
+    "approx_mesh_volume_cm3": 227.66559651460156,
+    "edges": 74280,
+    "euler_characteristic": 2,
+    "vertices": 24762
+   },
+   "K": {
+    "approx_mesh_volume_cm3": 236.43729204206946,
+    "edges": 74742,
+    "euler_characteristic": 2,
+    "vertices": 24916
+   },
+   "B": {
+    "approx_mesh_volume_cm3": 236.1452097761281,
+    "edges": 74466,
+    "euler_characteristic": 2,
+    "vertices": 24824
+   },
+   "C": {
+    "approx_mesh_volume_cm3": 211.29081677025107,
+    "edges": 71190,
+    "euler_characteristic": 2,
+    "vertices": 23732
+   },
+   "D": {
+    "approx_mesh_volume_cm3": 222.80310421136383,
+    "edges": 72912,
+    "euler_characteristic": 2,
+    "vertices": 24306
+   }
+  },
+  "rgb_and_binary_masks_identical": true,
+  "max_distance_field_spread_px": 9.5367431640625e-07,
+  "pose_baseline": {
+   "photo_count": 32,
+   "mean_colmap_reproj_px": 0.7059729544488174,
+   "median_camera_center_difference_mm": 534.2232156754862,
+   "faces": 26268
+  },
+  "camera_corners": {
+   "A": 0.4213932156562805,
+   "K": 0.6025267839431763
+  },
+  "same_support_before_and_centered": {
+   "A": [
+    4.839948001265245,
+    2.9793548924951896
+   ],
+   "K": [
+    3.440079433373208,
+    3.123219214522431
+   ],
+   "B": [
+    3.1021471576462596,
+    3.1021471576462596
+   ],
+   "C": [
+    2.511918696560392,
+    2.511918696560392
+   ]
+  }
+ },
+ {
+  "key": "ape",
+  "models": {
+   "A": {
+    "approx_mesh_volume_cm3": 161.48952867601363,
+    "edges": 67794,
+    "euler_characteristic": 2,
+    "vertices": 22600
+   },
+   "K": {
+    "approx_mesh_volume_cm3": 169.30316395428042,
+    "edges": 67518,
+    "euler_characteristic": 2,
+    "vertices": 22508
+   },
+   "B": {
+    "approx_mesh_volume_cm3": 170.0373715034677,
+    "edges": 67686,
+    "euler_characteristic": 2,
+    "vertices": 22564
+   },
+   "C": {
+    "approx_mesh_volume_cm3": 153.29608614572894,
+    "edges": 67506,
+    "euler_characteristic": 2,
+    "vertices": 22504
+   },
+   "D": {
+    "approx_mesh_volume_cm3": 160.3889238016803,
+    "edges": 68172,
+    "euler_characteristic": 2,
+    "vertices": 22726
+   }
+  },
+  "rgb_and_binary_masks_identical": true,
+  "max_distance_field_spread_px": 9.5367431640625e-07,
+  "pose_baseline": {
+   "photo_count": 32,
+   "mean_colmap_reproj_px": 0.6783089559000076,
+   "median_camera_center_difference_mm": 559.744480166692,
+   "faces": 0
+  },
+  "camera_corners": {
+   "A": 0.3607638478279114,
+   "K": 0.5330952405929565
+  },
+  "same_support_before_and_centered": {
+   "A": [
+    5.100951803269204,
+    4.816781673374403
+   ],
+   "K": [
+    4.528563735611981,
+    4.744410918873218
+   ],
+   "B": [
+    4.720805062722085,
+    4.720805062722085
+   ],
+   "C": [
+    3.389792359468048,
+    3.389792359468048
+   ]
+  }
+ }
+]

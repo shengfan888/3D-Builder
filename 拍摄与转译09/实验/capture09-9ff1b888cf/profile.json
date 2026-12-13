@@ -1,0 +1,1113 @@
+{
+  "photos": {
+    "4": {
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "f2f86e63efdf1cb7be838cd418dcd312fc81adbc539df6f99df0a9aa2f067581",
+      "exifItems": 0,
+      "estimatedYaw": 229.99448746154127,
+      "estimatedElevation": 7.513299586858995
+    },
+    "5": {
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "c729096a2c635cc31ce4df9b21d730424fc947175d5202256806889e5b74b2c3",
+      "exifItems": 0,
+      "estimatedYaw": 156.45149777716273,
+      "estimatedElevation": 2.1830006385013525
+    },
+    "6": {
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "f2d4310a17ac090093497accee0944cdc9abfce2b07e9aa17514ad97269852a3",
+      "exifItems": 0,
+      "estimatedYaw": 54.103556799458225,
+      "estimatedElevation": 2.5006912913143955
+    },
+    "7": {
+      "size": [
+        1080,
+        1440
+      ],
+      "sha256": "7b53a01490a9cda04ed96d79e374daf56790f4cd45b091b6d43614beea86d599",
+      "exifItems": 0,
+      "estimatedYaw": 355.5262076088923,
+      "estimatedElevation": 6.437504103832527
+    }
+  },
+  "gaps": [
+    [
+      6,
+      5,
+      102.3
+    ],
+    [
+      5,
+      4,
+      73.5
+    ],
+    [
+      4,
+      7,
+      125.5
+    ],
+    [
+      7,
+      6,
+      58.6
+    ]
+  ],
+  "materials": {
+    "Figures08-web.glb": {
+      "sha256": "6be93ba7ae22bd180bebe8a2438df11076f25d95d2bc98773cb3503b02b8a2cd",
+      "extensions": [
+        "KHR_mesh_quantization",
+        "EXT_meshopt_compression",
+        "KHR_materials_clearcoat",
+        "KHR_materials_transmission",
+        "KHR_materials_ior",
+        "KHR_materials_specular"
+      ],
+      "dome": [
+        {
+          "name": "DOME07_ClearGlass",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.295699805,
+              0.420033276,
+              0.39312312,
+              0.289999992
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.0520000011
+          },
+          "alphaMode": "BLEND",
+          "extensions": {
+            "KHR_materials_clearcoat": {
+              "clearcoatFactor": 0.75,
+              "clearcoatRoughnessFactor": 0.0549999997
+            },
+            "KHR_materials_transmission": {
+              "transmissionFactor": 0.379999995
+            },
+            "KHR_materials_ior": {
+              "ior": 1.45000005
+            }
+          }
+        },
+        {
+          "name": "DOME07_GlassInnerWall",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.522521555,
+              0.710566461,
+              0.62091589,
+              0.0649999976
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.0250000004
+          },
+          "alphaMode": "BLEND",
+          "extensions": {
+            "KHR_materials_clearcoat": {
+              "clearcoatFactor": 0.400000006,
+              "clearcoatRoughnessFactor": 0.0549999997
+            },
+            "KHR_materials_transmission": {
+              "transmissionFactor": 0.360000014
+            },
+            "KHR_materials_ior": {
+              "ior": 1.45000005
+            }
+          }
+        },
+        {
+          "name": "DOME07_GlassRolledEdge",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.195994183,
+              0.273838431,
+              0.223413989,
+              0.579999983
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.0540000014
+          },
+          "alphaMode": "BLEND",
+          "extensions": {
+            "KHR_materials_clearcoat": {
+              "clearcoatFactor": 0.850000024,
+              "clearcoatRoughnessFactor": 0.0549999997
+            },
+            "KHR_materials_transmission": {
+              "transmissionFactor": 0.319999993
+            },
+            "KHR_materials_ior": {
+              "ior": 1.45000005
+            }
+          }
+        }
+      ]
+    },
+    "Figures08.glb": {
+      "sha256": "2fe222b4f42dfc938287a225833078cd32df1cfee30f199b838c5e8835e5d0e9",
+      "extensions": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_transmission",
+        "KHR_materials_specular",
+        "KHR_materials_ior"
+      ],
+      "dome": [
+        {
+          "alphaMode": "BLEND",
+          "extensions": {
+            "KHR_materials_clearcoat": {
+              "clearcoatFactor": 0.75,
+              "clearcoatRoughnessFactor": 0.054999999701976776
+            },
+            "KHR_materials_transmission": {
+              "transmissionFactor": 0.3799999952316284
+            },
+            "KHR_materials_ior": {
+              "ior": 1.4500000476837158
+            }
+          },
+          "name": "DOME07_ClearGlass",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.295699805021286,
+              0.4200332760810852,
+              0.3931231200695038,
+              0.28999999165534973
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.052000001072883606
+          }
+        },
+        {
+          "alphaMode": "BLEND",
+          "extensions": {
+            "KHR_materials_clearcoat": {
+              "clearcoatFactor": 0.4000000059604645,
+              "clearcoatRoughnessFactor": 0.054999999701976776
+            },
+            "KHR_materials_transmission": {
+              "transmissionFactor": 0.36000001430511475
+            },
+            "KHR_materials_ior": {
+              "ior": 1.4500000476837158
+            }
+          },
+          "name": "DOME07_GlassInnerWall",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.5225215554237366,
+              0.7105664610862732,
+              0.6209158897399902,
+              0.06499999761581421
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.02500000037252903
+          }
+        },
+        {
+          "alphaMode": "BLEND",
+          "extensions": {
+            "KHR_materials_clearcoat": {
+              "clearcoatFactor": 0.8500000238418579,
+              "clearcoatRoughnessFactor": 0.054999999701976776
+            },
+            "KHR_materials_transmission": {
+              "transmissionFactor": 0.3199999928474426
+            },
+            "KHR_materials_ior": {
+              "ior": 1.4500000476837158
+            }
+          },
+          "name": "DOME07_GlassRolledEdge",
+          "pbrMetallicRoughness": {
+            "baseColorFactor": [
+              0.19599418342113495,
+              0.27383843064308167,
+              0.22341398894786835,
+              0.5799999833106995
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.05400000140070915
+          }
+        }
+      ]
+    }
+  },
+  "unchanged": {
+    "production06/reports/SHA256SUMS.txt": 21,
+    "figure07/交付/SHA256SUMS.txt": 14,
+    "figure08/交付/SHA256SUMS.txt": 23
+  },
+  "alternatives": [
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A03",
+        "A04"
+      ],
+      "visible": 85.41,
+      "dual": 55.8,
+      "mean_visible": 79.65,
+      "mean_dual": 56.46
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A03",
+        "A05"
+      ],
+      "visible": 83.45,
+      "dual": 50.79,
+      "mean_visible": 78.98,
+      "mean_dual": 53.2
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A03",
+        "A06"
+      ],
+      "visible": 83.13,
+      "dual": 46.01,
+      "mean_visible": 78.68,
+      "mean_dual": 47.33
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A03",
+        "A07"
+      ],
+      "visible": 82.44,
+      "dual": 46.59,
+      "mean_visible": 78.45,
+      "mean_dual": 48.06
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A03",
+        "A08"
+      ],
+      "visible": 83.82,
+      "dual": 53.9,
+      "mean_visible": 79.63,
+      "mean_dual": 54.81
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A04",
+        "A05"
+      ],
+      "visible": 86.24,
+      "dual": 54.93,
+      "mean_visible": 81.99,
+      "mean_dual": 58.24
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A04",
+        "A06"
+      ],
+      "visible": 86.36,
+      "dual": 53.64,
+      "mean_visible": 82.13,
+      "mean_dual": 56.84
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A04",
+        "A07"
+      ],
+      "visible": 85.52,
+      "dual": 55.76,
+      "mean_visible": 81.74,
+      "mean_dual": 57.71
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A04",
+        "A08"
+      ],
+      "visible": 86.17,
+      "dual": 55.77,
+      "mean_visible": 81.7,
+      "mean_dual": 57.97
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A05",
+        "A06"
+      ],
+      "visible": 81.75,
+      "dual": 50.71,
+      "mean_visible": 79.86,
+      "mean_dual": 54.31
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A05",
+        "A07"
+      ],
+      "visible": 82.13,
+      "dual": 52.92,
+      "mean_visible": 80.12,
+      "mean_dual": 55.67
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A05",
+        "A08"
+      ],
+      "visible": 83.96,
+      "dual": 53.74,
+      "mean_visible": 80.89,
+      "mean_dual": 57.75
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A06",
+        "A07"
+      ],
+      "visible": 81.76,
+      "dual": 48.07,
+      "mean_visible": 79.15,
+      "mean_dual": 50.59
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A06",
+        "A08"
+      ],
+      "visible": 84.24,
+      "dual": 51.89,
+      "mean_visible": 81.47,
+      "mean_dual": 55.63
+    },
+    {
+      "choose": [
+        "A01",
+        "A02",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.29,
+      "dual": 54.75,
+      "mean_visible": 80.3,
+      "mean_dual": 57.7
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "visible": 84.59,
+      "dual": 43.88,
+      "mean_visible": 81.47,
+      "mean_dual": 48.44
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A04",
+        "A06"
+      ],
+      "visible": 85.34,
+      "dual": 51.07,
+      "mean_visible": 81.78,
+      "mean_dual": 52.19
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A04",
+        "A07"
+      ],
+      "visible": 84.51,
+      "dual": 49.52,
+      "mean_visible": 81.27,
+      "mean_dual": 54.59
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A04",
+        "A08"
+      ],
+      "visible": 84.32,
+      "dual": 42.3,
+      "mean_visible": 80.97,
+      "mean_dual": 47.29
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A05",
+        "A06"
+      ],
+      "visible": 82.74,
+      "dual": 46.13,
+      "mean_visible": 80.51,
+      "mean_dual": 48.71
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A05",
+        "A07"
+      ],
+      "visible": 82.68,
+      "dual": 45.17,
+      "mean_visible": 80.6,
+      "mean_dual": 51.68
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A05",
+        "A08"
+      ],
+      "visible": 82.64,
+      "dual": 42.56,
+      "mean_visible": 80.71,
+      "mean_dual": 47.48
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A06",
+        "A07"
+      ],
+      "visible": 82.85,
+      "dual": 44.21,
+      "mean_visible": 79.71,
+      "mean_dual": 47.68
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A06",
+        "A08"
+      ],
+      "visible": 83.52,
+      "dual": 49.19,
+      "mean_visible": 81.45,
+      "mean_dual": 50.54
+    },
+    {
+      "choose": [
+        "A01",
+        "A03",
+        "A07",
+        "A08"
+      ],
+      "visible": 82.63,
+      "dual": 48.06,
+      "mean_visible": 80.19,
+      "mean_dual": 54.07
+    },
+    {
+      "choose": [
+        "A01",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "visible": 85.27,
+      "dual": 49.62,
+      "mean_visible": 83.6,
+      "mean_dual": 53.75
+    },
+    {
+      "choose": [
+        "A01",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "visible": 85.08,
+      "dual": 50.67,
+      "mean_visible": 83.54,
+      "mean_dual": 56.92
+    },
+    {
+      "choose": [
+        "A01",
+        "A04",
+        "A05",
+        "A08"
+      ],
+      "visible": 84.45,
+      "dual": 43.37,
+      "mean_visible": 82.66,
+      "mean_dual": 50.08
+    },
+    {
+      "choose": [
+        "A01",
+        "A04",
+        "A06",
+        "A07"
+      ],
+      "visible": 85.68,
+      "dual": 53.11,
+      "mean_visible": 83.04,
+      "mean_dual": 57.32
+    },
+    {
+      "choose": [
+        "A01",
+        "A04",
+        "A06",
+        "A08"
+      ],
+      "visible": 85.66,
+      "dual": 50.38,
+      "mean_visible": 83.57,
+      "mean_dual": 53.68
+    },
+    {
+      "choose": [
+        "A01",
+        "A04",
+        "A07",
+        "A08"
+      ],
+      "visible": 84.64,
+      "dual": 50.66,
+      "mean_visible": 82.2,
+      "mean_dual": 57.33
+    },
+    {
+      "choose": [
+        "A01",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "visible": 81.66,
+      "dual": 50.35,
+      "mean_visible": 80.88,
+      "mean_dual": 55.04
+    },
+    {
+      "choose": [
+        "A01",
+        "A05",
+        "A06",
+        "A08"
+      ],
+      "visible": 83.11,
+      "dual": 48.21,
+      "mean_visible": 82.23,
+      "mean_dual": 53.26
+    },
+    {
+      "choose": [
+        "A01",
+        "A05",
+        "A07",
+        "A08"
+      ],
+      "visible": 82.55,
+      "dual": 50.2,
+      "mean_visible": 81.54,
+      "mean_dual": 57.39
+    },
+    {
+      "choose": [
+        "A01",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.21,
+      "dual": 52.14,
+      "mean_visible": 81.49,
+      "mean_dual": 57.11
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "visible": 86.01,
+      "dual": 57.8,
+      "mean_visible": 80.19,
+      "mean_dual": 54.85
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A04",
+        "A06"
+      ],
+      "visible": 86.44,
+      "dual": 53.37,
+      "mean_visible": 80.36,
+      "mean_dual": 50.32
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A04",
+        "A07"
+      ],
+      "visible": 85.02,
+      "dual": 53.34,
+      "mean_visible": 79.16,
+      "mean_dual": 50.19
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A04",
+        "A08"
+      ],
+      "visible": 85.49,
+      "dual": 53.17,
+      "mean_visible": 79.18,
+      "mean_dual": 50.1
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A05",
+        "A06"
+      ],
+      "visible": 83.97,
+      "dual": 51.55,
+      "mean_visible": 79.49,
+      "mean_dual": 51.04
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A05",
+        "A07"
+      ],
+      "visible": 83.35,
+      "dual": 52.01,
+      "mean_visible": 79.15,
+      "mean_dual": 50.88
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A05",
+        "A08"
+      ],
+      "visible": 83.97,
+      "dual": 56.43,
+      "mean_visible": 79.51,
+      "mean_dual": 53.98
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A06",
+        "A07"
+      ],
+      "visible": 83.29,
+      "dual": 44.09,
+      "mean_visible": 78.21,
+      "mean_dual": 42.75
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A06",
+        "A08"
+      ],
+      "visible": 84.59,
+      "dual": 51.46,
+      "mean_visible": 80.2,
+      "mean_dual": 48.67
+    },
+    {
+      "choose": [
+        "A02",
+        "A03",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.09,
+      "dual": 51.8,
+      "mean_visible": 78.24,
+      "mean_dual": 49.65
+    },
+    {
+      "choose": [
+        "A02",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "visible": 86.82,
+      "dual": 55.69,
+      "mean_visible": 82.52,
+      "mean_dual": 56.08
+    },
+    {
+      "choose": [
+        "A02",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "visible": 86.09,
+      "dual": 57.76,
+      "mean_visible": 82.07,
+      "mean_dual": 56.13
+    },
+    {
+      "choose": [
+        "A02",
+        "A04",
+        "A05",
+        "A08"
+      ],
+      "visible": 86.05,
+      "dual": 57.93,
+      "mean_visible": 81.41,
+      "mean_dual": 56.6
+    },
+    {
+      "choose": [
+        "A02",
+        "A04",
+        "A06",
+        "A07"
+      ],
+      "visible": 86.44,
+      "dual": 53.25,
+      "mean_visible": 81.51,
+      "mean_dual": 52.4
+    },
+    {
+      "choose": [
+        "A02",
+        "A04",
+        "A06",
+        "A08"
+      ],
+      "visible": 86.96,
+      "dual": 53.34,
+      "mean_visible": 82.26,
+      "mean_dual": 51.82
+    },
+    {
+      "choose": [
+        "A02",
+        "A04",
+        "A07",
+        "A08"
+      ],
+      "visible": 85.36,
+      "dual": 54.68,
+      "mean_visible": 80.22,
+      "mean_dual": 52.93
+    },
+    {
+      "choose": [
+        "A02",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "visible": 82.53,
+      "dual": 53.59,
+      "mean_visible": 79.72,
+      "mean_dual": 54.32
+    },
+    {
+      "choose": [
+        "A02",
+        "A05",
+        "A06",
+        "A08"
+      ],
+      "visible": 84.54,
+      "dual": 54.25,
+      "mean_visible": 81.23,
+      "mean_dual": 55.68
+    },
+    {
+      "choose": [
+        "A02",
+        "A05",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.44,
+      "dual": 57.22,
+      "mean_visible": 80.12,
+      "mean_dual": 56.69
+    },
+    {
+      "choose": [
+        "A02",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.9,
+      "dual": 52.22,
+      "mean_visible": 80.12,
+      "mean_dual": 52.18
+    },
+    {
+      "choose": [
+        "A03",
+        "A04",
+        "A05",
+        "A06"
+      ],
+      "visible": 85.69,
+      "dual": 52.74,
+      "mean_visible": 82.0,
+      "mean_dual": 51.01
+    },
+    {
+      "choose": [
+        "A03",
+        "A04",
+        "A05",
+        "A07"
+      ],
+      "visible": 84.9,
+      "dual": 50.75,
+      "mean_visible": 81.52,
+      "mean_dual": 50.88
+    },
+    {
+      "choose": [
+        "A03",
+        "A04",
+        "A05",
+        "A08"
+      ],
+      "visible": 84.04,
+      "dual": 43.62,
+      "mean_visible": 80.62,
+      "mean_dual": 43.72
+    },
+    {
+      "choose": [
+        "A03",
+        "A04",
+        "A06",
+        "A07"
+      ],
+      "visible": 85.89,
+      "dual": 50.5,
+      "mean_visible": 81.12,
+      "mean_dual": 49.68
+    },
+    {
+      "choose": [
+        "A03",
+        "A04",
+        "A06",
+        "A08"
+      ],
+      "visible": 85.65,
+      "dual": 47.96,
+      "mean_visible": 81.7,
+      "mean_dual": 45.7
+    },
+    {
+      "choose": [
+        "A03",
+        "A04",
+        "A07",
+        "A08"
+      ],
+      "visible": 84.01,
+      "dual": 46.2,
+      "mean_visible": 79.48,
+      "mean_dual": 47.05
+    },
+    {
+      "choose": [
+        "A03",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "visible": 83.51,
+      "dual": 49.34,
+      "mean_visible": 80.11,
+      "mean_dual": 50.9
+    },
+    {
+      "choose": [
+        "A03",
+        "A05",
+        "A06",
+        "A08"
+      ],
+      "visible": 83.73,
+      "dual": 51.17,
+      "mean_visible": 81.05,
+      "mean_dual": 50.14
+    },
+    {
+      "choose": [
+        "A03",
+        "A05",
+        "A07",
+        "A08"
+      ],
+      "visible": 82.62,
+      "dual": 49.69,
+      "mean_visible": 79.95,
+      "mean_dual": 50.86
+    },
+    {
+      "choose": [
+        "A03",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.69,
+      "dual": 49.02,
+      "mean_visible": 80.08,
+      "mean_dual": 48.95
+    },
+    {
+      "choose": [
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "visible": 86.0,
+      "dual": 54.83,
+      "mean_visible": 83.07,
+      "mean_dual": 56.14
+    },
+    {
+      "choose": [
+        "A04",
+        "A05",
+        "A06",
+        "A08"
+      ],
+      "visible": 85.57,
+      "dual": 51.98,
+      "mean_visible": 83.01,
+      "mean_dual": 52.74
+    },
+    {
+      "choose": [
+        "A04",
+        "A05",
+        "A07",
+        "A08"
+      ],
+      "visible": 84.37,
+      "dual": 51.98,
+      "mean_visible": 81.8,
+      "mean_dual": 53.66
+    },
+    {
+      "choose": [
+        "A04",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "visible": 85.74,
+      "dual": 51.61,
+      "mean_visible": 82.09,
+      "mean_dual": 52.21
+    },
+    {
+      "choose": [
+        "A05",
+        "A06",
+        "A07",
+        "A08"
+      ],
+      "visible": 83.41,
+      "dual": 54.11,
+      "mean_visible": 81.06,
+      "mean_dual": 56.5
+    }
+  ],
+  "groups": [
+    "body",
+    "main_face",
+    "main_eyes",
+    "hair",
+    "hand",
+    "sleeves",
+    "ribbons",
+    "lifted_foot",
+    "rear_heel",
+    "blue_expression",
+    "blue_hands",
+    "butterfly",
+    "basket",
+    "canopy",
+    "soles",
+    "saucer"
+  ]
+}

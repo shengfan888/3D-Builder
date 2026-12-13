@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>绯色三重奏 · 四向修订对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#292427;background:#f3f0ec;font:14px/1.62 "Microsoft YaHei",sans-serif}
+main{max-width:1740px;margin:auto;padding:22px 4%}
+header,footer,figcaption,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+strong{color:#82283b;letter-spacing:.18em;font:600 11px/1.4 Arial;letter-spacing:.2em}
+strong:before{content:'';display:inline-block;width:25px;background:#922438;height:3px;margin-right:11px;vertical-align:middle;transform:skew(-29deg)}
+h1{font:600 26px/1.35 "Songti SC",SimSun,serif;letter-spacing:.065em;margin:5px 0}
+nav{justify-content:flex-start;gap:4px;background:#fff9;padding:4px;border-radius:24px}
+button{border:0;background:transparent;color:inherit;border-radius:30px;padding:10px 19px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#86243d;color:white}
+button:hover:not([aria-pressed=true]){background:#302d3012}
+
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.controls .pair button{padding-left:15px;padding-right:15px}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:10px 0}
+figure{margin:0;min-width:0}
+figcaption{padding:6px 1px 9px;font-weight:600;letter-spacing:.04em}
+figcaption em{font-size:11px;font-family:Arial;color:#a33b50;font-weight:bold;font-style:normal;letter-spacing:.1em;margin-right:9px}
+span{font-weight:400;font-size:12px;color:#716c6a;letter-spacing:0}
+.pane{overflow:hidden;display:grid;place-items:center;height:min(68dvh,39vw);cursor:zoom-in;background:#e2dfdc;border-radius:6px;touch-action:pan-y}
+.pane img{object-fit:contain;display:block;width:100%;height:100%;min-width:0;min-height:0;transform-origin:var(--x,50%) var(--y,50%);user-select:none;-webkit-user-drag:none}
+.zoom .pane{cursor:zoom-out}.zoom img{transform:scale(2.7)}
+footer{font-size:13px;margin-top:14px}p{margin:5px 0;font-size:12px;color:#726b6c}
+#swap{background:#292427;color:white;display:flex;align-items:center;gap:7px;padding:6px 14px}
+#swap[aria-pressed=true]{background:#86243d}
+body.swap #old{display:none}
+body.swap section{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1250px;margin:10px auto}
+body.swap .pane{height:min(68dvh,59vw)}
+@media(max-width:1040px){main{padding:14px 15px}button{font-size:13px;padding:8px 14px}header{gap:6px}h1{font-size:22px}section{gap:8px}span{display:none}figcaption{font-size:13px}}
+@media(max-width:730px){main{padding:15px 11px}.controls{width:100%;gap:8px}.controls nav{width:100%;justify-content:space-between;flex-wrap:nowrap}.controls .pair{width:auto}button{padding:6px 12px}section{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pane,body.swap .pane{height:62vw}footer{gap:9px;align-items:start}figcaption{padding-bottom:5px}figcaption em{margin-right:5px}body:not(.swap) #old{display:none}#old{display:none}h1{font-size:21px}}
+</style></head><body>
+<main>
+<header>
+<div><strong>FIGURE STUDY &nbsp; / &nbsp; 08</strong><h1>绯色三重奏 · 修订对照</h1></div>
+<div class="controls">
+<nav aria-label="观察角度" id="tabs"><button>正面</button><button>侧前</button><button>左后</button><button>右后</button></nav>
+<nav class="pair" aria-label="对照方式" id="modes"><button>同机位成图</button><button>匹配原片</button></nav>
+</div>
+</header>
+<section>
+<figure><figcaption><div><em>REF</em>实拍原片</div><span id="tag"></span></figcaption><div class="pane"><img draggable="false" id="photo" alt="实拍原图"></div></figure>
+<figure id="old"><figcaption><div id="previous"><em>01</em>第一版</div><span class="source"></span></figcaption><div class="pane"><img draggable="false" id="before" alt="第一版渲染"></div></figure>
+<figure><figcaption><div id="current"><em>02</em>第二版</div><span class="source"></span></figcaption><div class="pane"><img draggable="false" id="render" alt="第二版渲染"></div></figure>
+</section>
+<footer><b id="note"></b><button id="swap" aria-pressed="false">切换第一版</button><span>点击放大或还原　← → 换视角　空格切换版本</span></footer>
+<p id="explain"></p>
+</main>
+<script>
+const shots=@@SHOTS@@
+const $=id=>document.getElementById(id)
+const tabs=[...document.querySelectorAll('#tabs button')],modes=[...document.querySelectorAll('#modes button')]
+let index=0,mode=0,first=false
+function show(i,reset=true){
+ index=(i+shots.length)%shots.length;const x=shots[index]
+ if(reset){document.body.classList.remove('zoom');first=false}
+ const isMobile=matchMedia('(max-width:730px)').matches
+ document.body.classList.toggle('swap',isMobile)
+ $('photo').src=x.photo
+ const a=mode?x.oldFit:x.old,b=mode?x.fit:x.render
+ $('before').src=first?b:a
+ $('before').alt=first?'第二版渲染':'第一版渲染'
+ $('previous').innerHTML=first?'<em>02</em>第二版':'<em>01</em>第一版'
+ $('render').src=first?a:b
+ $('render').alt=first?'第一版渲染':'第二版渲染'
+ $('tag').textContent='原片 '+x.ref
+ $('current').innerHTML=first?'<em>01</em>第一版':'<em>02</em>第二版'
+ $('swap').setAttribute('aria-pressed',String(first))
+ $('swap').textContent=isMobile?(first?'返回第二版':'切换第一版'):(first?'恢复左右顺序':'交换两版位置')
+ document.querySelectorAll('.source').forEach(p=>p.textContent=mode?'GLB · WebGL':x.source+' · Cycles')
+ $('note').textContent=x.note
+ $('explain').textContent=(mode?'用同一组估算相机投影两版完整 GLB。焦距和距离由照片推算，局部遮挡与透视仍有偏差。':'两版模型使用相同的虚拟相机参数。原片的机位与布光有差异，可选择“匹配原片”核对轮廓。')+' 本页含四张原片，仅供本地复核。'
+ tabs.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===index)))
+ modes.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===mode)))
+}
+tabs.forEach((b,k)=>b.onclick=()=>show(k))
+modes.forEach((b,k)=>b.onclick=()=>{mode=k;show(index)})
+$('swap').onclick=()=>{first=!first;show(index,false)}
+function point(e){
+ const box=e.currentTarget.getBoundingClientRect()
+ document.body.style.setProperty('--x',(e.clientX-box.left)*100/box.width+'%')
+ document.body.style.setProperty('--y',(e.clientY-box.top)*100/box.height+'%')
+}
+document.querySelectorAll('.pane').forEach(p=>{
+ p.onclick=e=>{point(e);document.body.classList.toggle('zoom')}
+ p.onpointermove=e=>{if(document.body.classList.contains('zoom')&&e.pointerType==='mouse')point(e)}
+})
+window.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1);if(e.key==='Escape')document.body.classList.remove('zoom');if(e.code==='Space'){e.preventDefault();if(!e.repeat)$('swap').click()}})
+matchMedia('(max-width:730px)').addEventListener('change',()=>show(index,false))
+show(0)
+</script></body></html>

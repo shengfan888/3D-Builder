@@ -1,0 +1,23 @@
+{
+  "files": 0,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "拍摄与转译09/补拍机位.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

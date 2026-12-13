@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实拍和三维重建 · 桌面摆件</title>
+<style>
+:root{--bg:#f7f7f3;--ink:#222f2c;--sub:#58635f;--mut:#dde0d8;--green:#006b5a;--paper:#fff;--warm:#e9eae4}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-size:15px;line-height:1.6;font-variant-numeric:tabular-nums}button,a,input{font:inherit;color:inherit}button,a{touch-action:manipulation}button{border:0;background:none;cursor:pointer;font-size:14px;color:var(--sub);padding:7px 13px;font-weight:500}button:hover{color:var(--green);background:#e3e8df}button.on{background:var(--ink);color:white}button:focus-visible,a:focus-visible{outline:3px solid #29ac94;outline-offset:2px}button,a,select{border-radius:6px}a{color:var(--green);text-underline-offset:4px}a:hover{color:#003a32}b{font-weight:650}p,h1,h2,h3{margin:0}small{color:var(--sub);font-size:13px}
+.wrap{max-width:1640px;width:94%;margin:0 auto}header{border-bottom:1px solid #c9cec6;padding:17px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}h1{font-size:25px;letter-spacing:.02em;line-height:1.35}header em{font:600 13px Consolas,monospace;color:#4d675f;border-right:1px solid #aebbb6;padding-right:15px;margin-right:14px;letter-spacing:1px;vertical-align:3px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.seg{background:#eaede6;border-radius:8px;display:inline-flex;align-items:center;padding:3px;gap:2px;max-width:100%;flex-wrap:wrap}.seg button{white-space:nowrap}.objects{display:flex;align-items:center;gap:22px}.objects button{display:flex;align-items:center;gap:8px;font-size:19px;letter-spacing:.03em;color:#50605a;font-weight:600;padding:10px 2px 7px;border-radius:0;position:relative;margin-bottom:5px}.objects button.on,.objects button:hover{color:#15342d;background:transparent}.objects .on:after{content:"";position:absolute;inset:auto 0 -3px;height:3px;background:#197560;border-radius:3px}.objPic{height:48px;width:51px;margin:-1px;object-fit:contain}
+.tools{padding:12px 0 9px}.tools .seg button{font-size:14px;padding:6px 13px}.tools label{color:var(--sub);font-size:14px;display:flex;align-items:center;gap:4px}.tools input{accent-color:var(--green);width:16px;height:16px}.tools label[hidden]{display:none}
+#cards{display:grid;grid-template-columns:repeat(var(--cnt,4),minmax(0,1fr));gap:clamp(7px,.93vw,16px)}article{min-width:0;overflow:hidden;border-radius:10px;background:var(--paper);border:1px solid #dce0d8;box-shadow:0 1px 2px #1f453208}h3{font-size:16px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;white-space:nowrap}h3 b{color:var(--green);font:700 16px Consolas;display:inline-block;padding-right:8px}h3 a{font:500 13px Consolas;text-decoration:none;color:#536a63;padding:3px 4px}h3 a:hover{background:#edf3ed}
+.shot{aspect-ratio:1.09;position:relative;overflow:hidden;background:var(--warm);display:flex;align-items:center;justify-content:center;width:100%;padding:0;border-radius:0}canvas,.slice{height:100%;width:auto;aspect-ratio:1;display:block;position:relative;flex:none}.slice img{position:absolute;max-width:none;display:block}.glb canvas{touch-action:none;cursor:grab}.glb canvas:active{cursor:grabbing}
+.measure{padding:11px 14px 13px;display:flex;justify-content:space-between;gap:8px;align-items:center;white-space:nowrap;line-height:1.35}.measure span{display:block;font-weight:650;font-size:clamp(16px,1.55vw,23px)}.measure div:last-child{text-align:right}.measure small{display:block;font-size:12px;margin-top:3px}.measure i{font-size:13px;font-style:normal;color:var(--sub);padding-left:2px}.measure .frame{font-size:clamp(15px,1.33vw,20px);font-family:Consolas,monospace;line-height:1.6}
+.navline{padding:12px 0 15px;border-bottom:1px solid #c9cec6}.swatch{width:11px;height:11px;display:inline-block;margin:0 5px 0 13px;border-radius:2px}.hint{font-size:13px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--sub);flex:1;min-width:245px}.hint button{padding:5px 10px;font-size:13px;border:1px solid #c5ccc3}.hint input{width:90px;accent-color:var(--green);cursor:pointer}.shots{display:flex;align-items:center;gap:7px}.shots button{padding:0;overflow:hidden;outline-offset:2px;position:relative}.thumb{height:49px;width:49px;opacity:.76}.thumb:hover{opacity:1}.thumb.cur{outline:2px solid #036b58;opacity:1}.shots .arrow{font:25px Georgia;padding:4px 7px}#page{font:14px Consolas;color:#53675e;margin-right:3px}.lower{display:grid;grid-template-columns:minmax(420px,1.14fr) minmax(380px,1fr);gap:4%;padding:22px 0 20px}h2{font-size:19px}table{border-collapse:collapse;width:100%;margin:8px 0;font-size:14px}td,th{text-align:right;border-bottom:1px solid var(--mut);padding:7px 0 7px 9px;white-space:nowrap}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:13px;color:var(--sub);font-weight:400}td.win{color:var(--green);font-weight:700}#summary button{font-size:13px;padding:4px 10px}#finding{font-size:15px;line-height:1.9;max-width:54em;padding:8px 0}#diag{display:flex;align-items:center;gap:15px;margin-top:5px}.delta{height:108px;width:108px;overflow:hidden;background:#eeefe9;border-radius:7px;flex:none}.muted{color:var(--sub);font-size:13px}details{border-block:1px solid #ccd3cb;padding:13px 0;line-height:1.9}summary{cursor:pointer;color:#23483f;font-weight:600}details p{margin-top:9px;font-size:14px;max-width:94ch}footer{font-size:13px;color:var(--sub);padding:16px 0 26px}footer a{margin-left:6px}dialog{border:0;padding:18px;border-radius:12px;max-width:95vw;background:#fcfcf9;color:var(--ink)}dialog::backdrop{background:#111c1bb0}dialog img{display:block;width:min(78vw,1050px);max-height:78vh;object-fit:contain}dialog .row{margin-top:10px}
+@media(max-width:1150px){h3{font-size:15px;padding:9px 10px}.measure{padding:10px 9px}.lower{gap:2.5%}.measure small{font-size:11px}.seg button{padding:6px 9px}.tools .seg button{padding:5px 9px}h3 a{font-size:12px}.objects{gap:14px}.objPic{width:40px}.objects button{font-size:17px}.hint input{width:68px}}
+@media(max-width:970px){.lower{grid-template-columns:1fr;gap:18px}header em{display:none}h1{font-size:22px}.navline{flex-direction:column-reverse;align-items:flex-start}#cards.many{grid-template-columns:repeat(3,1fr)}.tools{gap:8px}.objects{width:100%;justify-content:center;gap:12%}.tools .row{margin:auto}.wrap{width:95%}h3 a{padding:0}h3{font-size:14px}}
+@media(max-width:780px){#cards,#cards.many{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding:11px 0;gap:9px;justify-content:center}h1{font-size:20px}.wrap{width:94%}.tools{padding:4px 0 10px}.tools .seg button{padding:6px 8px;font-size:13px}.objects{gap:9%}.objects button{font-size:16px;gap:3px}.objPic{height:34px;width:35px}.tools .row{justify-content:center;gap:7px;flex-wrap:wrap}.tools label{font-size:13px}.measure{padding:7px 9px 8px}.shots{width:100%;justify-content:center;gap:7px}#page{display:none}.thumb{height:min(11vw,50px);width:min(11vw,50px)}.shots .arrow{padding:3px}.hint{min-width:100%}.lower{padding-top:16px}h2{font-size:17px}table,th{font-size:12px}th,td{padding-left:5px}.measure small{font-size:10px}h3{padding:8px 9px}h3 b{padding-right:4px}#finding{font-size:14px}.row footer{gap:5px}h3 a{font-size:11px}#summary button{font-size:12px;padding:4px 8px}.measure i{font-size:11px}}
+@media(max-width:405px){h3{font-size:13px;padding:8px}.tools .seg button{padding:5px 6px}.measure span,.measure .frame{font-size:14px}.tools .row{gap:6px}.measure{padding:7px 6px}h3 b{font-size:13px}.navline{padding-top:10px}.hint{font-size:12px}.measure small{font-size:10px}.objects{gap:5%}td,th{font-size:11px}h1{font-size:18px}}
+</style></head><body>
+<div class="wrap">
+<header><h1><em>LINEMOD　/　10</em>实拍与三维重建</h1><div class="seg" id="batch"><button data-i="0" class="on">照片、机位与深度</button><button data-i="1">深度容差补测</button></div></header>
+<main>
+<div class="row tools"><nav class="objects" id="objects"></nav><div class="row">
+<div class="seg" id="modes"><button data-m="color" class="on">原色</button><button data-m="clay">灰模</button><button data-m="edge">轮廓偏差</button><button data-m="z">深度误差</button></div>
+<label id="showK"><input id="cal" type="checkbox">加入内参组 K</label></div></div>
+<section id="cards"></section>
+<div class="row navline"><div class="hint" id="hint"></div><div class="shots" id="shots"></div></div>
+<div class="lower">
+<section id="summary"><div class="row"><h2 id="stitle"></h2><div class="seg"><button class="on" data-s="0">当前摆件</button><button data-s="1">全部摆件</button></div></div>
+<table><thead><tr><th>输入条件</th><th>轮廓 IoU ↑</th><th>表面误差 ↓</th><th>≤5 mm ↑</th><th>色差 ↓</th></tr></thead><tbody id="metrics"></tbody></table>
+<div class="muted" id="count"></div></section>
+<section><h2 id="take"></h2><p id="finding"></p><div id="diag"></div></section>
+</div>
+<details><summary>实验方法、缩放和评分范围</summary>
+<p>每件用同一批 32 张 640 × 480 的实际彩照、相同的手工框和 SAM 2 分割。A 根据实拍中的方格自估镜头内参与机位，包含人工识别的模板和规则方格假设。K 改为使用已知镜头内参，机位仍由方格估计。B 使用数据集相对于物体的标定位姿和内参。C 按相同机位加入过滤后的深度，至少三个视角支持才向内修剪。D 仅将 C 的容差从 1.45 放宽至 3.45 毫米。为了便于比较，B、C 在两批留验中使用完全相同的成品。</p>
+<p>取景用标注选取近似均匀的视角。主试验与补测各留出每件 6 个不同机位，均未送入建模。只在模型封存后，按 32 个建模机位中心一次性配准 A、K 的方向、平移和比例。没有逐张调大小或移动模型。A、K 下载文件只有相对比例，B、C、D 携带标定尺度。原色使用模型顶点色，灰模按顶点法线着色，两种都直接显示 GLB。上方可点开整张照片。拖动模型时仅改变预览，指标对应还原原机位后的画面。</p>
+<p>轮廓为模型整体投影与 BOP 可见掩膜的交并比，遮挡也可能扣分。表面误差为共同有效区域上，模型与留验深度沿相机 Z 轴的平均绝对差。排除轮廓一圈、缺测点、3 × 3 邻域跳变 ≥26 mm 或离物体中心深度 ≥120 mm 的像素。≤5 mm 以过滤后参考像素为分母，模型未覆盖也算失败。色差是共同区域的 RGB 三通道平均绝对差，范围 0 至 255。先算单张再等权平均，按未舍入数值标记最优。两批视角不同，应在各自表内比较。</p>
+<p>本次为遮挡、反光和低分辨率条件下的桌面实拍。彩色细节由多视角投影融合，底部无可靠颜色时使用中值。这里没有使用官方成品模型，也没有重建光照、材质、透明外壳或不可见细节。这里使用物体相对相机的位姿。手机输出的运动轨迹还需与物体坐标系对齐。</p>
+</details>
+</main>
+<footer class="row"><span>LINEMOD · Hinterstoisser 等，ACCV 2012　<a href="https://huggingface.co/datasets/bop-benchmark/lm" target="_blank" rel="noopener">BOP 数据</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>　局部放大、重建及误差图为本次制作。</span><span><a id="csv" download>逐图数据 CSV ↓</a></span></footer>
+</div>
+<dialog id="full"><img id="big" alt="采集原图"><div class="row"><b id="bigTitle"></b><a download id="save">保存原片 ↓</a><button id="close">关闭 ×</button></div></dialog>
+<script>
+/*BUNDLE*/
+const $=id=>document.getElementById(id),labels={A:'只用照片',K:'已知内参',B:'已知机位',C:'再加深度',D:'放宽容差'}
+let batch=0,which=0,index=0,mode='color',all=false,yaw=0,pitch=0,zoom=1,drag=null,af=0
+const data=()=>batch?SUPP:MAIN,item=()=>data().items[which],shot=()=>item().shots[index]
+const tabs=(el,attr,val)=>document.querySelectorAll('#'+el+' [data-'+attr+']').forEach(x=>x.classList.toggle('on',x.dataset[attr]==val))
+function slice(f,key){const q=100/f.crop[2];return '<span class="slice"><img alt="" draggable="false" src="'+ASSETS[key]+'" style="width:'+640*q+'%;left:'+(50-f.crop[0]*q)+'%;top:'+(50-f.crop[1]*q)+'%"></span>'}
+const rgb=f=>slice(f,'rgb/'+f.tag+'.png')
+const act=()=>batch?'BCD':$('cal').checked?'AKBC':'ABC'
+const modelLink=key=>'data:model/gltf-binary;base64,'+MODELS[key]
+function paint(size=500){
+ if(mode!=='color'&&mode!=='clay')return
+ for(const a of act())renderGLB($('canvas'+a),item(),a,index,shot().crop,mode,yaw,pitch,size,zoom)
+}
+function queue(){if(!af)af=requestAnimationFrame(()=>{af=0;paint(248)})}
+function stopDrag(){drag=null;cancelAnimationFrame(af);af=0}
+function reset(){stopDrag();yaw=pitch=0;zoom=1;if($('zoom'))$('zoom').value=100}
+function sync(){
+ const active=!!(yaw||pitch||zoom!==1)
+ if($('pos'))$('pos').textContent=active?'自由视角 · 数值对应原机位':'拖动模型联动旋转'
+ if($('home'))$('home').textContent=active?'回原机位':'复位'
+}
+function render(){
+ tabs('batch','i',batch);tabs('modes','m',mode);tabs('objects','o',which)
+ $('showK').hidden=!!batch
+ const it=item(),f=shot(),prefix='rgb/'+f.tag+'.png',n=MAIN.items[which].name
+ let html='<article><h3>留验实拍<a id="raw" href="'+ASSETS[prefix]+'" download="'+f.tag+'.png">PNG ↓</a></h3><button class="shot" aria-label="展开原片" id="original" title="查看 640 × 480 原片">'+rgb(f)+'</button><div class="measure"><div><span class="frame">#'+String(f.id).padStart(6,'0')+'</span><small>原始帧号</small></div><div><span class="frame">'+f.bbox[2]+'×'+f.bbox[3]+'</span><small>主体像素</small></div></div></article>'
+ const live=mode==='color'||mode==='clay'
+ for(const a of act()){
+  const m=f.metrics[a],file=it.k+'-'+a
+  html+='<article><h3><span><b>'+a+'</b>'+(batch&&a==='C'?'原容差':labels[a])+'</span><a id="link'+a+'" download="'+file+'.glb" title="保存三维模型">GLB ↓</a></h3><div class="shot '+(live?'glb':'')+'">'+(live?'<canvas aria-label="'+labels[a]+'模型" id="canvas'+a+'"></canvas>':slice(f,'views/'+f.tag+'-'+a+'-'+mode+'.png'))+'</div><div class="measure"><div><span>'+m.iou.toFixed(1)+'<i>%</i></span><small>轮廓 IoU ↑</small></div><div><span>'+m.mae.toFixed(2)+'<i> mm</i></span><small>表面误差 ↓</small></div></div></article>'
+ }
+ $('cards').style.setProperty('--cnt',act().length+1);$('cards').classList.toggle('many',act().length>3)
+ $('cards').innerHTML=html
+ for(const a of act())$('link'+a).href=modelLink(it.k+'-'+a)
+ $('original').onclick=()=>{$('big').src=$('save').href=ASSETS[prefix];$('save').download=f.tag+'.png';$('bigTitle').textContent=n+'　#'+String(f.id).padStart(6,'0')+'　640 × 480';$('full').showModal()}
+ $('shots').innerHTML='<span id="page">0'+(index+1)+' / 06</span><button class="arrow" data-v="-1" aria-label="前一个机位">‹</button>'+it.shots.map((t,i)=>'<button class="thumb '+(i===index?'cur':'')+'" data-j="'+i+'" title="机位 '+(i+1)+' · 帧 '+t.id+'" aria-label="机位 '+(i+1)+'">'+rgb(t)+'</button>').join('')+'<button class="arrow" data-v="1" aria-label="下一个机位">›</button>'
+ const sw=(bg,t)=>'<span><i class="swatch" style="background:'+bg+'"></i>'+t+'</span>'
+ $('hint').innerHTML=live?'<span id="pos"></span><button id="home"></button><input id="zoom" aria-label="缩放模型" type="range" min="65" max="215" value="'+(zoom*100)+'">':mode==='edge'?sw('#da4d1f','模型多出')+sw('#117bd1','模型缺失')+sw('#7a8487','重合'):sw('#1e7179','0 mm')+' → '+sw('#ff9e4b','≥12 mm')+sw('#abb0ae','未评分')
+ if(live){
+  sync()
+  $('home').onclick=()=>{reset();sync();paint()}
+  $('zoom').oninput=e=>{zoom=e.target.value/100;sync();queue()}
+  $('zoom').onchange=()=>{stopDrag();paint()}
+  for(const c of document.querySelectorAll('.glb canvas')){
+   c.onpointerdown=e=>{drag=[e.clientX,e.clientY,yaw,pitch,e.pointerId];c.setPointerCapture(e.pointerId)}
+   c.onpointermove=e=>{if(!drag||e.pointerId!==drag[4])return;yaw=drag[2]+(e.clientX-drag[0])*4/c.clientWidth;pitch=Math.min(2.8,Math.max(-2.8,drag[3]-(e.clientY-drag[1])*4/c.clientWidth));sync();queue()}
+   c.onpointerup=c.onpointercancel=()=>{stopDrag();paint()}
+  }
+  paint()
+ }
+ const findings=[['猫耳与尾巴更依赖轮廓','正面的耳尖和细尾巴在轮廓里已经能读出。深度帮助修整部分腹部曲面，也会削掉薄边。眼珠在三组里都偏糊，局部特写更有价值。'],['黄鸭最能看出标定的影响','切换到已知内参后，轮廓更贴近实拍。深度对头、喙与胸部的前后关系有帮助，但没有找回眼睛的锐度或塑料的高光。'],['棕猴胸腹的凹陷最受益','双臂围出的胸腹凹陷容易被多视角轮廓填平。深度可以削掉多出的体积，背侧部分机位改善较小，甚至略有退步。']]
+ const extraFindings=[['粉猫的轮廓收缩减轻','放宽容差后外缘更完整。相对于不使用深度的 B 组，表面误差只减少了约 0.05 mm，差异很小。'],['黄鸭的外形更完整','放宽容差后，轮廓重合度比原深度版高 1.91 个百分点，平均表面误差与原深度版接近。'],['棕猴仍有取舍','放宽容差后，轮廓几乎回到 B 组水平，胸腹的修剪也稍弱。若优先看表面误差，原容差在补测样本中更好。']]
+ const find=(batch?extraFindings:findings)[which]
+ $('take').textContent=find[0];$('finding').textContent=find[1]
+ $('diag').innerHTML=batch?'<div class="muted">C 与 D 只改变一项参数。深度容差从 1.45 mm 增至 3.45 mm，补测使用另外 18 张留验照片。</div>':'<div class="delta">'+slice(f,'views/'+f.tag+'-gain.png')+'</div><div><b>当前视角的深度误差变化　B → C</b><div class="muted">'+sw('#00766b','变好')+sw('#c93f1b','变差')+sw('#c2c3bf','未评分')+'</div><div class="muted">颜色越深差异越大，4 mm 封顶。共同区域中有 '+(100*f.changed/f.common).toFixed(1)+'% 的像素，模型表面移动了至少 2 mm。</div></div>'
+ const csvname=batch?'extra.csv':'per_view.csv';$('csv').href=ASSETS[csvname];$('csv').download=csvname
+ summarize()
+}
+function summarize(){
+ tabs('summary','s',+all)
+ const table=all?data().overall:item().stats,list=batch?'BCD':'AKBC',rows=Object.values(table)
+ $('stitle').textContent=all?'18 个机位均值':MAIN.items[which].name+' · 6 个机位均值'
+ $('metrics').innerHTML=[...list].map(a=>'<tr><td>'+a+'　'+(batch&&a==='C'?'原容差':labels[a])+'</td>'+['iou','mae','within5','rgb'].map(q=>{const hi=q==='iou'||q==='within5',best=(hi?Math.max:Math.min)(...rows.map(r=>r[q]));return '<td class="'+(table[a][q]===best?'win':'')+'">'+table[a][q].toFixed(2)+(hi?'%':q==='mae'?' mm':'')+'</td>'}).join('')+'</tr>').join('')
+ $('count').textContent='每件用同一批 32 张彩照建模。'+(batch?'补测另用一批机位。':'K 仅提供内参，机位仍由照片估计。')+'绿色为本表最优。'
+}
+function change(i){index=(i+6)%6;reset();render()}
+$('objects').innerHTML=MAIN.items.map((it,i)=>'<button data-o="'+i+'"><canvas class="objPic" id="obj'+i+'"></canvas>'+it.name+'</button>').join('')
+MAIN.items.forEach((it,i)=>renderGLB($('obj'+i),it,'B',0,it.shots[0].crop,'color',0,0,128,1.17))
+$('objects').onclick=e=>{const n=e.target.closest('[data-o]');if(n){which=+n.dataset.o;change(0)}}
+$('shots').onclick=e=>{const n=e.target.closest('button');if(!n)return;change(n.dataset.j!=null?+n.dataset.j:index+Number(n.dataset.v))}
+$('modes').onclick=e=>{const m=e.target.dataset.m;if(m){mode=m;if(['z','edge'].includes(m))reset();render()}}
+$('batch').onclick=e=>{const n=e.target.dataset.i;if(n!=null){batch=+n;change(0)}}
+$('cal').onchange=render
+$('summary').onclick=e=>{if(e.target.dataset.s!=null){all=!!+e.target.dataset.s;summarize()}}
+$('close').onclick=()=>$('full').close()
+$('full').onclick=e=>{if(e.target===$('full'))$('full').close()}
+window.onkeydown=e=>{if($('full').open||e.target.tagName==='INPUT')return;if(['ArrowLeft','ArrowRight'].includes(e.key))change(index+(e.key==='ArrowLeft'?-1:1))}
+render()
+</script></body></html>

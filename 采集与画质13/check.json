@@ -1,0 +1,114 @@
+{
+  "files": 1,
+  "errors": 4,
+  "warnings": 7,
+  "findings": [
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 33,
+      "id": "raw-color",
+      "sev": "error",
+      "msg": "颜色写了字面值，改成 var(--…)（如 --text、--brand、--line、--fill-2）",
+      "text": "main{padding:30px 0 32px}.switch{display:flex;background:var(--fill-2);border-radius:var(--r-m);padding:4px;ga"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 33,
+      "id": "raw-shadow",
+      "sev": "warn",
+      "msg": "阴影手写了，改用 --shadow-1 / --shadow-2 / --shadow-3（或方向给的 --ctl-shadow 等）",
+      "text": "main{padding:30px 0 32px}.switch{display:flex;background:var(--fill-2);border-radius:var(--r-m);padding:4px;ga"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 33,
+      "id": "raw-font-size",
+      "sev": "warn",
+      "msg": "字号写了字面值，改用 --fs-2xs … --fs-4xl 或 --fs-display-*",
+      "text": "main{padding:30px 0 32px}.switch{display:flex;background:var(--fill-2);border-radius:var(--r-m);padding:4px;ga"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 34,
+      "id": "raw-font-size",
+      "sev": "warn",
+      "msg": "字号写了字面值，改用 --fs-2xs … --fs-4xl 或 --fs-display-*",
+      "text": "#intro{max-width:53em;margin:10px 0 20px;line-height:1.65;color:var(--text-2)}.bench{display:grid;grid-templat"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 36,
+      "id": "raw-font-size",
+      "sev": "warn",
+      "msg": "字号写了字面值，改用 --fs-2xs … --fs-4xl 或 --fs-display-*",
+      "text": ".controls{display:grid;grid-template-columns:auto 1fr auto;gap:9px;margin-top:19px}.row{gap:10px;flex-wrap:wra"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 37,
+      "id": "raw-font-size",
+      "sev": "warn",
+      "msg": "字号写了字面值，改用 --fs-2xs … --fs-4xl 或 --fs-display-*",
+      "text": "#subject{border-color:var(--brand);max-width:100%;min-width:235px;font-weight:600}.topic{display:grid;grid-tem"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 39,
+      "id": "raw-font-size",
+      "sev": "warn",
+      "msg": "字号写了字面值，改用 --fs-2xs … --fs-4xl 或 --fs-display-*",
+      "text": "@media(max-width:610px){.head{gap:4px;font-size:14px}.head b{letter-spacing:0}.head b i{font-size:13px}nav{gap"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 40,
+      "id": "raw-font-size",
+      "sev": "warn",
+      "msg": "字号写了字面值，改用 --fs-2xs … --fs-4xl 或 --fs-display-*",
+      "text": "@media(max-width:355px){.slots{grid-template-columns:repeat(5,minmax(0,1fr))}.head b i{display:none}.controls "
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 9,
+      "id": "own-palette",
+      "sev": "error",
+      "msg": "页面自己定义了 14 个颜色变量（第 9、10、11、12… 行）。不要抄方向文件的值，也不要另起颜色：引入 tokens/base.css 和方向文件；要单个 HTML 文件就照常引用，写完运行 node scripts/inline.mjs 打包",
+      "text": "--text:#242123;"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 33,
+      "id": "class-collision",
+      "sev": "error",
+      "msg": "页面样式重新定义了 ui.css 已有的组件类 .switch，两套样式会叠在一起（评测里两个官网首页的顶栏就是这样坏的）。给页面自己的类加前缀（如 p-switch）；确实是有意改它，就在这一行写注释 taste-ignore: class-collision",
+      "text": "main{padding:30px 0 32px}.switch{display:flex;background:var(--fill-2);border-radius:var(--r-m);padding:4px;ga"
+    },
+    {
+      "file": "采集与画质13/结果/手机采样手册.html",
+      "line": 36,
+      "id": "class-collision",
+      "sev": "error",
+      "msg": "页面样式重新定义了 ui.css 已有的组件类 .row，两套样式会叠在一起（评测里两个官网首页的顶栏就是这样坏的）。给页面自己的类加前缀（如 p-row）；确实是有意改它，就在这一行写注释 taste-ignore: class-collision",
+      "text": ".controls{display:grid;grid-template-columns:auto 1fr auto;gap:9px;margin-top:19px}.row{gap:10px;flex-wrap:wra"
+    }
+  ],
+  "coverage": {
+    "static": {
+      "checked": [
+        "采集与画质13/结果/手机采样手册.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [
+        "采集与画质13/结果/手机采样手册.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "hash": "dfbaa300bc2f5514d47ddeff00e54d326d20d7cdf459fa4bc6ab108f0bf28d41",
+ "source": "S rendered on 32 training cameras, positive control only",
+ "S": "caa87fec7f930adaac8bcfdf56b8b0fc5cb3adf349aa93e7fc8391ef6bd32c5d",
+ "check_iou": 1.0,
+ "check_mae_mm": 1.635757871554233e-05
+}

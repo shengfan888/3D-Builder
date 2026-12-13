@@ -1,0 +1,527 @@
+{
+  "browser": "159.0.8154.58",
+  "glb": "6be93ba7ae22bd180bebe8a2438df11076f25d95d2bc98773cb3503b02b8a2cd",
+  "html": "f0e1554864ac1cc46e789bb277f30af3d6f7f730390857cddb1fab74bdbd4a08",
+  "views": [
+    {
+      "width": 1220,
+      "height": 900,
+      "first": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.1659133788939667,
+        "angle": 0,
+        "zoom": 1,
+        "spinning": false
+      },
+      "moved": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.15940631420066245,
+        "angle": -2.6466511532422454,
+        "zoom": 1,
+        "spinning": false
+      },
+      "zoomed": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.18712842228837365,
+        "angle": -2.6466511532422454,
+        "zoom": 1.0783166230325087,
+        "spinning": false
+      },
+      "side": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "side",
+        "covered": 0.11843528573225441,
+        "angle": 1.3226105071613028,
+        "zoom": 0.9999999999999998,
+        "spinning": false
+      },
+      "back": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "back",
+        "covered": 0.166148169888055,
+        "angle": -2.9715926535897936,
+        "zoom": 1.0000000000000002,
+        "spinning": false
+      },
+      "parts": [
+        {
+          "triangles": 564554,
+          "part": "HERO",
+          "visible": [
+            "HERO",
+            "REGALIA"
+          ],
+          "face": "front",
+          "covered": 0.11380654899165653,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "BLUE",
+          "visible": [
+            "BLUE"
+          ],
+          "face": "front",
+          "covered": 0.222061968051654,
+          "angle": 0,
+          "zoom": 0.9999999999999999,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "DOME",
+          "visible": [
+            "DOME"
+          ],
+          "face": "front",
+          "covered": 0.1459729151817534,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "PLINTH",
+          "visible": [
+            "PLINTH"
+          ],
+          "face": "front",
+          "covered": 0.2940924908808855,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "ALL",
+          "visible": [
+            "HERO",
+            "REGALIA",
+            "DOME",
+            "BLUE",
+            "PLINTH"
+          ],
+          "face": "front",
+          "covered": 0.1659133788939667,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        }
+      ],
+      "macro": [
+        {
+          "triangles": 564554,
+          "part": "HERO",
+          "visible": [
+            "HERO",
+            "REGALIA"
+          ],
+          "face": "面部",
+          "covered": 0.29286822355456793,
+          "angle": 1.01,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "HERO",
+          "visible": [
+            "HERO",
+            "REGALIA"
+          ],
+          "face": "靴面",
+          "covered": 0.38321244392268666,
+          "angle": 1.38,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "BLUE",
+          "visible": [
+            "BLUE"
+          ],
+          "face": "面部",
+          "covered": 0.517328413902981,
+          "angle": 0.020000000000000004,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "BLUE",
+          "visible": [
+            "BLUE"
+          ],
+          "face": "蝴蝶",
+          "covered": 0.45125151985241707,
+          "angle": -0.7500000000000001,
+          "zoom": 0.9999999999999998,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "DOME",
+          "visible": [
+            "DOME"
+          ],
+          "face": "罩沿",
+          "covered": 0.19286403085824494,
+          "angle": 0.17999999999999994,
+          "zoom": 0.9999999999999998,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "DOME",
+          "visible": [
+            "DOME"
+          ],
+          "face": "背篮",
+          "covered": 0.32917697371179405,
+          "angle": 2.9,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "PLINTH",
+          "visible": [
+            "PLINTH"
+          ],
+          "face": "印字",
+          "covered": 0.8752672843905915,
+          "angle": -0.24000000000000002,
+          "zoom": 1.0000000000000002,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "PLINTH",
+          "visible": [
+            "PLINTH"
+          ],
+          "face": "台面",
+          "covered": 0.5304263972160497,
+          "angle": 0.04000000000000001,
+          "zoom": 1,
+          "spinning": false
+        }
+      ],
+      "spun": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.16618171145863905,
+        "angle": -0.054992825418855515,
+        "zoom": 1,
+        "spinning": false
+      },
+      "reset": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.1659133788939667,
+        "angle": 0,
+        "zoom": 1,
+        "spinning": false
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "first": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.22041505577034173,
+        "angle": 0,
+        "zoom": 1,
+        "spinning": false
+      },
+      "moved": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.17810958538861485,
+        "angle": -1.1466541282855638,
+        "zoom": 1.0000000000000002,
+        "spinning": false
+      },
+      "zoomed": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.20974981113629293,
+        "angle": -1.1466541282855638,
+        "zoom": 1.0783166230325087,
+        "spinning": false
+      },
+      "side": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "side",
+        "covered": 0.1537928276229836,
+        "angle": 1.3226105071613028,
+        "zoom": 0.9999999999999999,
+        "spinning": false
+      },
+      "back": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "back",
+        "covered": 0.22020175087766075,
+        "angle": -2.9715926535897936,
+        "zoom": 1,
+        "spinning": false
+      },
+      "parts": [
+        {
+          "triangles": 564554,
+          "part": "HERO",
+          "visible": [
+            "HERO",
+            "REGALIA"
+          ],
+          "face": "front",
+          "covered": 0.11966404479402747,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "BLUE",
+          "visible": [
+            "BLUE"
+          ],
+          "face": "front",
+          "covered": 0.21181175843220904,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "DOME",
+          "visible": [
+            "DOME"
+          ],
+          "face": "front",
+          "covered": 0.31540683464426966,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "PLINTH",
+          "visible": [
+            "PLINTH"
+          ],
+          "face": "front",
+          "covered": 0.2304403857263476,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "ALL",
+          "visible": [
+            "HERO",
+            "REGALIA",
+            "DOME",
+            "BLUE",
+            "PLINTH"
+          ],
+          "face": "front",
+          "covered": 0.22041505577034173,
+          "angle": 0,
+          "zoom": 1,
+          "spinning": false
+        }
+      ],
+      "macro": [
+        {
+          "triangles": 564554,
+          "part": "HERO",
+          "visible": [
+            "HERO",
+            "REGALIA"
+          ],
+          "face": "面部",
+          "covered": 0.4581078078478425,
+          "angle": 1.01,
+          "zoom": 1,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "HERO",
+          "visible": [
+            "HERO",
+            "REGALIA"
+          ],
+          "face": "靴面",
+          "covered": 0.46365373505754787,
+          "angle": 1.38,
+          "zoom": 1.0000000000000002,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "DOME",
+          "visible": [
+            "DOME"
+          ],
+          "face": "罩沿",
+          "covered": 0.3606985735235302,
+          "angle": 0.17999999999999994,
+          "zoom": 0.9999999999999997,
+          "spinning": false
+        },
+        {
+          "triangles": 564554,
+          "part": "DOME",
+          "visible": [
+            "DOME"
+          ],
+          "face": "背篮",
+          "covered": 0.477163044927343,
+          "angle": 2.9,
+          "zoom": 1,
+          "spinning": false
+        }
+      ],
+      "spun": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.2196329378305115,
+        "angle": -0.05317459725466147,
+        "zoom": 1.0000000000000002,
+        "spinning": false
+      },
+      "reset": {
+        "triangles": 564554,
+        "part": "ALL",
+        "visible": [
+          "HERO",
+          "REGALIA",
+          "DOME",
+          "BLUE",
+          "PLINTH"
+        ],
+        "face": "front",
+        "covered": 0.22041505577034173,
+        "angle": 0,
+        "zoom": 1,
+        "spinning": false
+      },
+      "errors": []
+    }
+  ]
+}

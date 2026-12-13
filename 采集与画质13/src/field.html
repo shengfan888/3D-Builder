@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>物体采样手册 · 13</title><link rel="stylesheet" href="figure.css"><style>
+[hidden]{display:none!important}
+body{line-height:1.62}button,select{font:inherit;min-height:44px;color:inherit;cursor:pointer;border:1px solid var(--line-2);border-radius:var(--r-s);background:var(--surface);padding:8px 13px}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:3px}button:disabled{opacity:.45;cursor:default}button:hover:not(:disabled){background:var(--fill-2)}button.major{background:var(--brand);color:var(--surface);font-weight:650;border-color:var(--brand)}button.major:hover:not(:disabled){background:var(--brand-press)}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.4}h1{font-size:clamp(24px,3vw,35px)}h2{font-size:clamp(20px,2.5vw,25px)}h3{font-size:var(--fs-xl)}small,.muted{color:var(--text-2);font-size:var(--fs-md)}strong{color:var(--brand)}
+header{border-bottom:1px solid var(--line);background:var(--surface)}
+.head,main{max-width:1040px;width:92%;margin:auto}.head,.line,.field-row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}.head{min-height:64px;font-weight:650}.head b{letter-spacing:.04em}.head b i{font:700 16px Consolas,monospace;color:var(--brand)}nav{gap:18px}nav button{border:0;border-radius:0;background:none;padding:8px 2px;border-bottom:3px solid transparent}nav button[aria-pressed=true]{border-color:var(--brand);color:var(--brand)}
+main{padding:30px 0 32px}.field-switch{display:flex;background:var(--fill-2);border-radius:var(--r-m);padding:4px;gap:3px}.field-switch button{flex:1;white-space:nowrap;border:0;background:transparent;min-height:40px;font-size:var(--fs-md)}.field-switch button[aria-pressed=true]{background:var(--surface);font-weight:700;color:var(--brand);border:1px solid var(--line)}
+#intro{max-width:53em;margin:10px 0 20px;line-height:1.65;color:var(--text-2)}.bench{display:grid;grid-template-columns:330px minmax(0,1fr);gap:32px;padding:22px 0;border-block:1px solid var(--line-2)}.dial{display:grid;align-content:center;background:var(--fill-2);border-radius:var(--r-l);min-height:235px}.dial svg{width:100%;max-height:250px;margin:auto;display:block}.action{align-self:center}.metric{font-size:var(--fs-lg);font-weight:700;color:var(--brand);font-variant-numeric:tabular-nums}
+#code{font:bold 18px Consolas,monospace;letter-spacing:.045em;color:var(--brand)}#position{margin:10px 0 8px}#check{margin:10px 0 0}#check::before{content:'核对　';font-weight:650;color:var(--brand)}
+.controls{display:grid;grid-template-columns:auto 1fr auto;gap:9px;margin-top:19px}.field-row{gap:10px;flex-wrap:wrap}.group{padding-top:18px}.slots{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:7px;margin-top:9px}.slot{font:600 15px Consolas,monospace;min-height:46px;padding:3px 1px;position:relative}.slot.done{background:var(--fill-2);border-color:var(--line)}.slot.done::after{content:'✓';position:absolute;top:0;right:2px;font-size:var(--fs-xs);color:var(--brand)}.slot[aria-current=true]{color:var(--brand);border:2px solid var(--brand);text-decoration:underline;text-underline-offset:5px}.tools{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.tools small{flex:1;min-width:166px}
+#subject{border-color:var(--brand);max-width:100%;min-width:235px;font-weight:600}.topic{display:grid;grid-template-columns:230px 1fr;gap:32px;margin-top:22px}.topic img{display:block;width:100%;border-radius:var(--r-s)}.topic figure{margin:0}figcaption{font-size:var(--fs-sm);color:var(--text-3);margin:8px 0}.info{margin-top:16px}.info p,.how p{margin:8px 0 12px}dl{margin:0}dt{font-weight:700;color:var(--brand);font-size:var(--fs-lg)}dd{margin:3px 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line)}.how h2,.info h2{margin-top:22px;padding-top:18px;border-top:1px solid var(--line-2)}.how ul, .info ul{padding-left:20px;margin:10px 0}.how li,.info li{margin:9px 0}.how a{font-weight:600}.how p{max-width:55em}details{margin:16px 0}summary{cursor:pointer;padding:10px 0;color:var(--brand);font-weight:650}.heroLine{padding-top:18px}button:active{transform:translateY(1px)}
+@media(max-width:780px){main{padding-top:18px}.line{align-items:flex-start;flex-direction:column;gap:12px}.field-switch{width:100%}.bench{grid-template-columns:218px minmax(0,1fr);gap:18px}.slots{grid-template-columns:repeat(8,minmax(0,1fr))}.head{min-height:55px}#subject{width:100%}.controls{gap:6px}.controls button{padding-inline:9px}.topic{grid-template-columns:190px 1fr;gap:20px}}
+@media(max-width:610px){.head{gap:4px;font-size:var(--fs-md)}.head b{letter-spacing:0}.head b i{font-size:var(--fs-sm)}nav{gap:10px}.bench{display:block;padding:15px 0}.dial{min-height:0;margin-bottom:13px}.dial svg{height:172px}.slots{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.slot{font-size:var(--fs-md)}.topic{display:flex;flex-direction:column-reverse;gap:4px}.topic figure{display:flex;align-items:center;gap:16px}.topic img{width:38%;max-width:154px}.field-switch button{padding:6px 3px;font-size:var(--fs-md)}.controls{margin-top:14px}.tools small{min-width:100%}#intro{font-size:var(--fs-md);margin:10px 0 14px}.action #check{font-size:var(--fs-md)}.metric{font-size:var(--fs-md)}}
+@media(max-width:355px){.slots{grid-template-columns:repeat(5,minmax(0,1fr))}.head b i{display:none}.controls button{font-size:var(--fs-md);padding:6px}nav{gap:7px}}
+</style></head>
+<body><header><div class="head"><b>物体采样 <i> / 13</i></b><nav aria-label="页签"><button data-tab="plan" aria-pressed="true">机位</button><button data-tab="type">题材</button><button data-tab="app">工具</button></nav></div></header>
+<main>
+<section id="plan"><div class="line"><h1 id="planTitle"></h1><div class="field-switch"><button data-plan="small">手办补拍 16 张</button><button data-plan="large">单件扫描 72 张</button></div></div>
+<p id="intro"></p>
+<div class="bench"><div class="dial" id="dial"></div><div class="action">
+<div class="field-row"><span id="code"></span><span class="metric" id="angle"></span></div>
+<div aria-live="polite"><h2 id="position"></h2><p id="shoot"></p><p id="check"></p></div>
+<div class="controls"><button id="prev">上一张</button><button id="done" class="major">标记已拍</button><button id="next">下一张</button></div></div></div>
+<div class="field-row heroLine"><h3 id="count"></h3><small>选择机位可跳转，也可撤销勾选</small></div>
+<div id="list"></div><div class="tools"><small id="storage"></small><button id="reset">重置本组</button><button id="save">导出记录 CSV</button></div>
+<details><summary>拍前检查和额外留验</summary><p>主摄固定焦段，稳定柔光，关闭人像虚化、美颜和自动换镜。用原文件拍摄并量两条不同方向的长度。试拍放大确认眼线、细缝和亮面边缘可辨。每档距离单独对焦。固定物体时移动手机，转台拍摄时让标记与物体同转。</p><p id="more"></p></details></section>
+<section id="type" hidden><div class="line"><h1>按题材补证据</h1><label for="subject"><span class="muted">选择物体　</span><select id="subject"></select></label></div>
+<div class="topic"><figure><!--IMAGE--><figcaption>原片 7 · 整组只用于记录摆位。蓝发眼妆、手指与罩沿需要分别靠近拍。</figcaption></figure><div><h2 id="examples"></h2><div class="info" id="tips"></div></div></div>
+<div class="info"><h2>同一个部位，留三种证据</h2><ul><li>先拍带相邻结构的中景，能把近照放回整件。</li><li>中间清晰正照，加左右错开约 15° 至 25° 的近照。要自动匹配时再补中间角度，保持表面重叠。</li><li>凹凸难辨时固定相机，单独拍不同方向的光。亮暗变化用于辨别形状，别混入绕拍序列。</li></ul><p>透明、反光、印刷等属性可以叠加。选择相关类型分别检查。机位页的 72 张方案适用于能从四周拍摄的小型静止单件，场景和动态题材另做路线。</p></div></section>
+<section id="app" hidden class="how"><h1>相机与画质处理</h1>
+<h2>先收原片，再收辅助数据</h2>
+<p><a href="https://opencamera.org.uk/help.html" target="_blank" rel="noreferrer">Android · Open Camera</a>　启用支持的 Camera2。用标准照片模式和固定焦段，尽量锁曝光、白平衡、焦点。支持时保留标准照片和 DNG。包围对焦仅给固定机位特写使用。</p>
+<p><a href="https://github.com/Foadsf/parallax" target="_blank" rel="noreferrer">Android · Parallax</a>　用兼容设备另扫一圈，导出含 images 和 sparse 的 COLMAP 工程。先检验标记比例与主体跟踪。项目适合试验，无法保证当前机型效果。</p>
+<p><a href="https://github.com/jc211/NeRFCapture" target="_blank" rel="noreferrer">iOS · NeRFCapture</a>　用自带相机拍高清静帧。用此开源项目的离线模式另收 ARKit 位姿，兼容设备还能记 LiDAR 深度。可能需要自行编译。分别标定照片和轨迹数据。</p>
+<p>原生鸿蒙或第三方相机受限时，先用系统专业模式看是否能保留原片、手动控制、RAW。不要假设能运行 Android 工具。可先拍 5 张试片，在电脑上检查尺寸、元数据和对焦。</p>
+<h2>按退化原因选择</h2>
+<ul><li>太小或压缩严重　先找原文件。<a href="https://github.com/JingyunLiang/SwinIR" target="_blank" rel="noreferrer">SwinIR</a> 试去压缩块，<a href="https://github.com/xinntao/Real-ESRGAN" target="_blank" rel="noreferrer">Real-ESRGAN</a> 供局部放大对照。</li>
+<li>手抖与噪点　<a href="https://github.com/megvii-research/NAFNet" target="_blank" rel="noreferrer">NAFNet</a> 需选去模糊或降噪权重。能重拍时先加光和支撑，短曝光停稳拍。</li>
+<li>近处清楚、远处虚　同机位变焦点，<a href="https://github.com/PetteriAimonen/focus-stack" target="_blank" rel="noreferrer">focus-stack</a> 合成辅助观察图，保留原帧。</li>
+<li>看不清凹凸　同机位多光向，可用 <a href="https://github.com/cnr-isti-vclab/relight" target="_blank" rel="noreferrer">RelightLab</a> 分析，定量法线需要光向标定。</li></ul>
+<h2>交给建模助手时</h2><p>整张原片给位置，原尺寸局部给细节，另一个真实机位给印证。增强图只作提示。保留原始文件名、焦段与曝光、位姿、深度单位和时间戳。照片转发选择文件或压缩包。</p>
+<p>建议分目录保存。整体放 whole，局部放 detail，单独变光放 light，深度和相机文件放 sensor，增强图放 review，留验放 check。</p><p class="muted">本页可离线使用。外部项目链接需网络，不会自动上传照片。</p></section>
+</main>
+<script>
+const data=/*DATA*/,get=id=>document.getElementById(id),key='objectCapture13.v1'
+const zero=()=>({plan:'small',small:{i:0,marks:[]},large:{i:0,marks:[]},type:0})
+let state=zero(),restore=null
+try{const prev=JSON.parse(localStorage.getItem(key));if(prev&&['small','large'].includes(prev.plan)&&[prev.small,prev.large].every(z=>Array.isArray(z.marks)&&Number.isInteger(z.i))&&data.types[prev.type])state=prev}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));get('storage').textContent='勾选保存在本机当前浏览器。更换设备前请导出。'}catch{get('storage').textContent='此环境只能临时记录。离开前请导出。'}}
+function render(){
+ const mode=state.plan,z=state[mode],shots=data[mode],isSmall=mode==='small',q=shots[z.i]
+ document.querySelectorAll('[data-plan]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.plan===mode))
+ get('planTitle').textContent=isSmall?'三件手办补拍':'单件环绕采集'
+ get('intro').textContent=isSmall?'正面为 0°，向透明罩一侧绕行为 90°。先补 8 张整体、6 张特写，最后 2 张留给验收。时间紧先拍 A01、A02、A04、A05。':'每圈 24 张，约每 15° 停一次。按 5°、25°、40° 三种俯角拍摄。数量是起点，未覆盖的底面、遮挡和斜角另补。留验另计。'
+ get('more').textContent=isSmall?'特写要能定位到前后结构。C01、C02 单独存放，不参与拟合或选择参数。':'各圈之间加两三张过渡，变高时平移并保留共同纹理。再留 4 至 6 张不同高度的斜视照片，不参与建模。顶、底和背后存在盲区时补拍。'
+ get('code').textContent=q[0]
+ get('angle').textContent='方位 '+q[1]+'°　俯角 '+q[2]+'°'
+ get('position').textContent=isSmall?q[6]:({'L':'低位圈','M':'中位圈','H':'高位圈'}[q[0][0]]||'绕拍')+' · 第 '+Number(q[0].slice(1))+' 张'
+ get('shoot').textContent=q[3];get('check').textContent=q[4]
+ get('prev').disabled=z.i===0;get('next').disabled=z.i===shots.length-1
+ get('done').textContent=z.marks.includes(z.i)?'撤销已拍':z.marks.length===shots.length-1?'标记已拍':'标记已拍并继续'
+ get('count').textContent=z.marks.length===shots.length?'本组已拍完，检查焦点和漏拍':'已拍 '+z.marks.length+' / '+shots.length
+ get('reset').textContent=restore?'撤销重置':'重置本组';get('reset').disabled=!z.marks.length&&!restore
+ const group=isSmall?['整组定位','专项近照','验收留图']:['低位圈 · 5°','中位圈 · 25°','高位圈 · 40°']
+ const bounds=isSmall?[0,8,14,16]:[0,24,48,72]
+ get('list').innerHTML=group.map((title,a)=>'<section class="group"><h3>'+title+'</h3><div class="slots">'+shots.slice(bounds[a],bounds[a+1]).map((b,j)=>{const i=j+bounds[a],done=z.marks.includes(i);return '<button data-i="'+i+'" class="slot '+(done?'done':'')+'" aria-current="'+(z.i===i)+'" aria-label="'+b[0]+' '+b[6]+(done?' 已拍':' 待拍')+'">'+b[0]+'</button>'}).join('')+'</div></section>').join('')
+ const point=(angle,r)=>[157+r*Math.sin(angle*Math.PI/180),121+r*Math.cos(angle*Math.PI/180)]
+ const [x,y]=point(+q[1],83),[x2,y2]=point(+q[1],34)
+ const marks=Array.from({length:24},(_,a)=>{const p=point(a*15,83);return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="2.1" fill="var(--line-2)"/>'}).join('')
+ get('dial').innerHTML='<svg viewBox="0 0 314 242" role="img" aria-label="俯视机位示意，红点是手机位置"><circle cx="157" cy="121" r="83" stroke="var(--line-2)" stroke-dasharray="1 4" fill="none"/>'+marks+'<path d="M'+x+' '+y+' L'+x2+' '+y2+'" stroke="var(--brand)" stroke-width="2.5"/><circle cx="'+x+'" cy="'+y+'" r="8.5" fill="var(--brand)" stroke="var(--surface)" stroke-width="3"/><circle cx="157" cy="121" r="30" fill="var(--surface)"/><g fill="var(--text)" font-size="15" text-anchor="middle"><text x="157" y="126">物体</text><text x="157" y="21">背面</text><text x="157" y="231">正面</text><text x="34" y="127">'+(isSmall?'蓝发侧':'左侧')+'</text><text x="279" y="127">'+(isSmall?'罩侧':'右侧')+'</text></g></svg>'
+ save()
+}
+function move(i){state[state.plan].i=i;restore=null;render()}
+get('list').onclick=e=>{if(e.target.hasAttribute('data-i')){move(+e.target.dataset.i);get('position').scrollIntoView({block:'center'});get('done').focus({preventScroll:true})}}
+get('prev').onclick=()=>move(state[state.plan].i-1)
+get('next').onclick=()=>move(state[state.plan].i+1)
+get('done').onclick=()=>{const z=state[state.plan];restore=null
+ if(z.marks.includes(z.i))z.marks=z.marks.filter(i=>i!==z.i)
+ else{z.marks.push(z.i);const count=data[state.plan].length;for(let j=1;j<count;j++){let next=(z.i+j)%count;if(!z.marks.includes(next)){z.i=next;break}}}
+ render()}
+get('reset').onclick=()=>{if(restore){state[state.plan]=restore;restore=null}else{restore=state[state.plan];state[state.plan]={i:0,marks:[]}}render()}
+document.querySelectorAll('[data-plan]').forEach(b=>b.onclick=()=>{state.plan=b.dataset.plan;restore=null;render()})
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(c=>{get(c.dataset.tab).hidden=c!==b;c.setAttribute('aria-pressed',c===b)})})
+get('subject').innerHTML=data.types.map((q,i)=>'<option value="'+i+'">'+q[0]+'</option>').join('')
+function topic(){let v=data.types[state.type];get('subject').value=state.type;get('examples').textContent=v[1];get('tips').innerHTML='<dl>'+['整体怎么拍','局部补什么','验收时看哪里','常见损失'].map((h,i)=>'<dt>'+h+'</dt><dd>'+v[i+2]+'</dd>').join('')+'</dl>'}
+get('subject').onchange=e=>{state.type=+e.target.value;topic();save()}
+get('save').onclick=()=>{
+ const all=[['机位','已拍','方位度','俯角度','主题','拍法','验收','建议文件名'],...data[state.plan].map((q,i)=>[q[0],state[state.plan].marks.includes(i)?'是':'否',q[1],q[2],q[6],q[3],q[4],q[5]])]
+ const text=all.map(row=>row.map(x=>'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n')
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\uFEFF',text],{type:'text/csv;charset=utf-8'}));link.download='采样记录-'+data[state.plan].length+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
+}
+render();topic()
+</script></body></html>

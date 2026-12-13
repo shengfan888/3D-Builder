@@ -1,0 +1,20 @@
+/* Shared palette from the Figure Study model viewer. */
+:root{
+ --r-full:999px;--r-xl:16px;--r-l:12px;--r-m:9px;--r-s:8px;--r-xs:4px;
+ --fs-2xs:11px;--fs-xs:12px;--fs-sm:13px;--fs-md:14px;--fs-lg:15px;--fs-xl:18px;--fs-2xl:22px;--fs-3xl:26px;--fs-4xl:29px;
+ --t-fast:150ms;
+ --text:#242123;
+ --text-2:#595455;
+ --text-3:#635c5c;
+ --brand:#852138;
+ --brand-press:#681b2d;
+ --bg:#f5f2ef;
+ --bg-sunken:#e1dcd8;
+ --surface:#ffffff;
+ --surface-2:#f9f7f5;
+ --overlay:#fffdfbd9;
+ --line:#e2dddb;
+ --line-2:#8c7b75;
+ --fill-2:#eee8e5;
+ --fill-3:#e6dede;
+}

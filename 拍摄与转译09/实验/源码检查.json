@@ -1,0 +1,28 @@
+{
+  "files": 1,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [
+        "拍摄与转译09/实验/guide.html"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [],
+      "skipped": [
+        {
+          "file": "拍摄与转译09/实验/guide.html",
+          "reason": "static_only"
+        }
+      ]
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

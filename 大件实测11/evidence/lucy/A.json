@@ -1,0 +1,360 @@
+{
+ "arm": "A",
+ "key": "lucy",
+ "hash": "5cbadb73cbf73d82dd9e85543cb3090e0f4290ba8a51ea8f9fcfff48e1513b3a",
+ "images": [
+  {
+   "frame": 1,
+   "mask_px": 21651,
+   "used_depth": 0,
+   "bbox": [
+    197,
+    18,
+    170,
+    324
+   ]
+  },
+  {
+   "frame": 3,
+   "mask_px": 21512,
+   "used_depth": 0,
+   "bbox": [
+    202,
+    21,
+    166,
+    321
+   ]
+  },
+  {
+   "frame": 5,
+   "mask_px": 21148,
+   "used_depth": 0,
+   "bbox": [
+    208,
+    24,
+    159,
+    318
+   ]
+  },
+  {
+   "frame": 9,
+   "mask_px": 20066,
+   "used_depth": 0,
+   "bbox": [
+    204,
+    18,
+    152,
+    324
+   ]
+  },
+  {
+   "frame": 11,
+   "mask_px": 19427,
+   "used_depth": 0,
+   "bbox": [
+    206,
+    16,
+    143,
+    326
+   ]
+  },
+  {
+   "frame": 13,
+   "mask_px": 18795,
+   "used_depth": 0,
+   "bbox": [
+    210,
+    13,
+    128,
+    328
+   ]
+  },
+  {
+   "frame": 15,
+   "mask_px": 18160,
+   "used_depth": 0,
+   "bbox": [
+    214,
+    11,
+    115,
+    330
+   ]
+  },
+  {
+   "frame": 17,
+   "mask_px": 17387,
+   "used_depth": 0,
+   "bbox": [
+    222,
+    10,
+    105,
+    331
+   ]
+  },
+  {
+   "frame": 19,
+   "mask_px": 17341,
+   "used_depth": 0,
+   "bbox": [
+    232,
+    10,
+    96,
+    331
+   ]
+  },
+  {
+   "frame": 21,
+   "mask_px": 17373,
+   "used_depth": 0,
+   "bbox": [
+    234,
+    10,
+    94,
+    331
+   ]
+  },
+  {
+   "frame": 23,
+   "mask_px": 17226,
+   "used_depth": 0,
+   "bbox": [
+    228,
+    11,
+    99,
+    330
+   ]
+  },
+  {
+   "frame": 27,
+   "mask_px": 17886,
+   "used_depth": 0,
+   "bbox": [
+    222,
+    14,
+    131,
+    327
+   ]
+  },
+  {
+   "frame": 29,
+   "mask_px": 18661,
+   "used_depth": 0,
+   "bbox": [
+    222,
+    17,
+    142,
+    324
+   ]
+  },
+  {
+   "frame": 31,
+   "mask_px": 19303,
+   "used_depth": 0,
+   "bbox": [
+    223,
+    20,
+    151,
+    321
+   ]
+  },
+  {
+   "frame": 33,
+   "mask_px": 19737,
+   "used_depth": 0,
+   "bbox": [
+    218,
+    23,
+    163,
+    318
+   ]
+  },
+  {
+   "frame": 35,
+   "mask_px": 20010,
+   "used_depth": 0,
+   "bbox": [
+    216,
+    26,
+    170,
+    315
+   ]
+  },
+  {
+   "frame": 37,
+   "mask_px": 20207,
+   "used_depth": 0,
+   "bbox": [
+    215,
+    29,
+    173,
+    312
+   ]
+  },
+  {
+   "frame": 39,
+   "mask_px": 19902,
+   "used_depth": 0,
+   "bbox": [
+    218,
+    31,
+    168,
+    310
+   ]
+  },
+  {
+   "frame": 41,
+   "mask_px": 19535,
+   "used_depth": 0,
+   "bbox": [
+    222,
+    27,
+    160,
+    313
+   ]
+  },
+  {
+   "frame": 45,
+   "mask_px": 18778,
+   "used_depth": 0,
+   "bbox": [
+    237,
+    20,
+    142,
+    320
+   ]
+  },
+  {
+   "frame": 47,
+   "mask_px": 18588,
+   "used_depth": 0,
+   "bbox": [
+    246,
+    17,
+    133,
+    323
+   ]
+  },
+  {
+   "frame": 49,
+   "mask_px": 18487,
+   "used_depth": 0,
+   "bbox": [
+    251,
+    14,
+    126,
+    326
+   ]
+  },
+  {
+   "frame": 51,
+   "mask_px": 18216,
+   "used_depth": 0,
+   "bbox": [
+    252,
+    12,
+    120,
+    328
+   ]
+  },
+  {
+   "frame": 53,
+   "mask_px": 17840,
+   "used_depth": 0,
+   "bbox": [
+    251,
+    12,
+    114,
+    328
+   ]
+  },
+  {
+   "frame": 55,
+   "mask_px": 18284,
+   "used_depth": 0,
+   "bbox": [
+    251,
+    12,
+    106,
+    329
+   ]
+  },
+  {
+   "frame": 57,
+   "mask_px": 18825,
+   "used_depth": 0,
+   "bbox": [
+    252,
+    13,
+    93,
+    328
+   ]
+  },
+  {
+   "frame": 59,
+   "mask_px": 18935,
+   "used_depth": 0,
+   "bbox": [
+    242,
+    14,
+    108,
+    328
+   ]
+  },
+  {
+   "frame": 63,
+   "mask_px": 19997,
+   "used_depth": 0,
+   "bbox": [
+    213,
+    12,
+    144,
+    330
+   ]
+  },
+  {
+   "frame": 65,
+   "mask_px": 20545,
+   "used_depth": 0,
+   "bbox": [
+    205,
+    12,
+    154,
+    330
+   ]
+  },
+  {
+   "frame": 67,
+   "mask_px": 20986,
+   "used_depth": 0,
+   "bbox": [
+    199,
+    13,
+    159,
+    330
+   ]
+  },
+  {
+   "frame": 69,
+   "mask_px": 21411,
+   "used_depth": 0,
+   "bbox": [
+    196,
+    14,
+    164,
+    328
+   ]
+  },
+  {
+   "frame": 71,
+   "mask_px": 21564,
+   "used_depth": 0,
+   "bbox": [
+    195,
+    16,
+    169,
+    326
+   ]
+  }
+ ],
+ "depth_pct": 0.0
+}

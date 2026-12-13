@@ -1,0 +1,250 @@
+{
+  "unit": "0.001 scene unit",
+  "objects": 661,
+  "contact": {
+    "BLUE_black seated body and rump": {
+      "minZ": 2.0577,
+      "gap": 1.9014,
+      "sampled": 244,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left boot front inset": {
+      "minZ": 4.6409,
+      "gap": 4.6409,
+      "sampled": 30,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left boot rim": {
+      "minZ": 1.3196,
+      "gap": 1.3196,
+      "sampled": 114,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left braced mitten palm": {
+      "minZ": 3.5577,
+      "gap": 3.5577,
+      "sampled": 342,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left individual fingertip 0": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left individual fingertip 1": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left individual fingertip 2": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left individual fingertip 3": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_left large oval boot sole": {
+      "minZ": -0.0,
+      "gap": -0.0,
+      "sampled": 493,
+      "intersectingTrianglePairs": 6
+    },
+    "BLUE_right boot front inset": {
+      "minZ": 4.6409,
+      "gap": 4.3209,
+      "sampled": 26,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right boot rim": {
+      "minZ": 1.3196,
+      "gap": 0.9996,
+      "sampled": 114,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right braced mitten palm": {
+      "minZ": 3.5577,
+      "gap": 3.401,
+      "sampled": 342,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right individual fingertip 0": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right individual fingertip 1": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right individual fingertip 2": {
+      "minZ": 2.7577,
+      "gap": 2.7577,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right individual fingertip 3": {
+      "minZ": 2.7577,
+      "gap": 2.4968,
+      "sampled": 202,
+      "intersectingTrianglePairs": 0
+    },
+    "BLUE_right large oval boot sole": {
+      "minZ": -0.0,
+      "gap": -0.32,
+      "sampled": 485,
+      "intersectingTrianglePairs": 62
+    },
+    "DOME07_LeafSaucer": {
+      "minZ": 0.0001,
+      "gap": 0.0001,
+      "sampled": 1899,
+      "intersectingTrianglePairs": 0
+    },
+    "HERO supporting red outsole": {
+      "minZ": 0.4291,
+      "gap": 0.1091,
+      "sampled": 952,
+      "intersectingTrianglePairs": 0
+    },
+    "HERO supporting shoe vamp": {
+      "minZ": 4.2851,
+      "gap": 3.9651,
+      "sampled": 74,
+      "intersectingTrianglePairs": 0
+    },
+    "HERO supporting stiletto heel": {
+      "minZ": 0.0,
+      "gap": -0.0,
+      "sampled": 120,
+      "intersectingTrianglePairs": 4
+    }
+  },
+  "intersections": {
+    "HERO/DOME": [],
+    "REGALIA/BLUE": [],
+    "REGALIA/DOME": [],
+    "HERO/BLUE": []
+  },
+  "looseCandidates": {
+    "BLUE_closed right lilac eyelid": [
+      [
+        0.244,
+        "BLUE_sculpted continuous face and cranium"
+      ],
+      [
+        0.673,
+        "BLUE_right closed crescent eyeliner"
+      ]
+    ],
+    "BLUE_left half open almond eye": [
+      [
+        0.695,
+        "BLUE_sculpted continuous face and cranium"
+      ],
+      [
+        0.764,
+        "BLUE_left tapered eyelash 0"
+      ]
+    ],
+    "BLUE_mouth dark separation": [
+      [
+        0.563,
+        "BLUE_rounded lower lavender lip"
+      ],
+      [
+        0.97,
+        "BLUE_lower lip soft gleam"
+      ]
+    ],
+    "BLUE_right upper eyelid subtle crease": [
+      [
+        0.59,
+        "BLUE_sculpted continuous face and cranium"
+      ],
+      [
+        4.061,
+        "BLUE_closed right lilac eyelid"
+      ]
+    ],
+    "BLUE_small restrained eye highlight": [
+      [
+        0.094,
+        "BLUE_left iris dark pupil"
+      ],
+      [
+        0.417,
+        "BLUE_left visible blue iris"
+      ]
+    ],
+    "BLUE_upper cupid bow": [
+      [
+        0.329,
+        "BLUE_sculpted continuous face and cranium"
+      ],
+      [
+        0.879,
+        "BLUE_philtrum"
+      ]
+    ],
+    "DOME07_InteriorSproutLeaf": [
+      [
+        0.181,
+        "DOME07_InteriorSproutLeafMidrib"
+      ],
+      [
+        0.387,
+        "DOME07_InteriorSproutStem"
+      ]
+    ],
+    "DOME07_InteriorSproutLeafMidrib": [
+      [
+        0.191,
+        "DOME07_InteriorSproutLeaf"
+      ],
+      [
+        0.326,
+        "DOME07_InteriorSproutStem"
+      ]
+    ],
+    "HERO delicate closed mouth": [
+      [
+        0.815,
+        "HERO lower lip light"
+      ],
+      [
+        2.616,
+        "HERO sculpted face and jaw"
+      ]
+    ],
+    "HERO eye catchlight 1": [
+      [
+        0.241,
+        "HERO eye pupil 1"
+      ],
+      [
+        0.51,
+        "HERO right eye white"
+      ]
+    ],
+    "HERO raised boot shin scarlet": [
+      [
+        14.725,
+        "HERO raised boot calf"
+      ],
+      [
+        19.532,
+        "HERO raised boot ankle blade"
+      ]
+    ]
+  }
+}

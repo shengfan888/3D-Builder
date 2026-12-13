@@ -1,0 +1,532 @@
+{
+  "software": "4.5.5 LTS",
+  "order": "figures-08",
+  "build": "e01",
+  "groups": {
+    "plinth": {
+      "min": [
+        -0.316889,
+        -0.378189,
+        -0.078
+      ],
+      "max": [
+        0.319959,
+        0.292752,
+        0.00046
+      ],
+      "objects": 11,
+      "vertices": 1790,
+      "triangles": 2620
+    },
+    "regalia": {
+      "min": [
+        -0.482618,
+        -0.077588,
+        0.055973
+      ],
+      "max": [
+        0.462329,
+        0.219787,
+        0.789368
+      ],
+      "objects": 96,
+      "vertices": 107456,
+      "triangles": 148584
+    },
+    "hero": {
+      "min": [
+        -0.2,
+        -0.184478,
+        0.0
+      ],
+      "max": [
+        0.28251,
+        0.143275,
+        0.936495
+      ],
+      "objects": 203,
+      "vertices": 111763,
+      "triangles": 221370
+    },
+    "blue": {
+      "min": [
+        -0.370956,
+        -0.158331,
+        -0.0
+      ],
+      "max": [
+        -0.050005,
+        0.033464,
+        0.325636
+      ],
+      "objects": 133,
+      "vertices": 100020,
+      "triangles": 198654
+    },
+    "dome": {
+      "min": [
+        0.11,
+        -0.145808,
+        0.0
+      ],
+      "max": [
+        0.327718,
+        0.038615,
+        0.3838
+      ],
+      "objects": 194,
+      "vertices": 130338,
+      "triangles": 258744
+    }
+  },
+  "isolatedWorkers": 5,
+  "inputs": {
+    "angles.json": "dc4b1fd81e2fa94f94206943da5fde5ff1cc25b38412c2e362fce48b3a4553c3",
+    "blue.py": "5746a0329c16d06e5ef0d177eac20627a5f136baecc1f6e040071a5c2dcb0c14",
+    "dome.py": "48c0935f7f95de8df7a139e780b300e247ec06cfc2734427891a8a05ec30a9f6",
+    "hero.py": "355ea1f173f22aa89945e24bd63bc7a0079b9f5104ecea88872678812110bd37",
+    "order.json": "e64422dbfc8a63877f4e8fbdee730389578c0c690bbc1fd723cc44709df0f83a",
+    "params.json": "d527deb63e16a664f4c36096c99b69a2e0df691d357f3d5c6be806f5a590d835",
+    "plinth.py": "93aaee7628d34121ae6f9ed0a1438ff6ef154f5fc9f242a698ec65f1d2f36487",
+    "regalia.py": "286d754a2c07cc4bded061d8f5217ea6dc872bd03838f0698109544e79a99a0a",
+    "stage.py": "eaa98f569a68aecc4b8489f91ee3c5d899ef58b8e96a59edc70413d85d4c1fc8"
+  },
+  "roundtrips": [
+    {
+      "id": "e03",
+      "source": "glb",
+      "view": "front",
+      "sourceHash": "2fe222b4f42dfc938287a225833078cd32df1cfee30f199b838c5e8835e5d0e9",
+      "previewHash": "dfbe8d3b9d1371c364ed248849aeff3eb175df0b263e5233db43453a850b6a8e",
+      "width": 1080,
+      "height": 1440,
+      "maxBoundsDifference": 0,
+      "photoDigest": "7b53a01490a9cda04ed96d79e374daf56790f4cd45b091b6d43614beea86d599"
+    },
+    {
+      "id": "e06",
+      "source": "blend",
+      "view": "low",
+      "sourceHash": "66057309c58f13ba56b874ba42d928f09a548e6a52cecfd00ef12ec5cdd2ae93",
+      "previewHash": "aaaabb8110adbe82fe0a43dd47e6c0091d89b7acd363a7384ba6dd93fe81978f",
+      "width": 921,
+      "height": 1074,
+      "maxBoundsDifference": 0,
+      "photoDigest": "f2d4310a17ac090093497accee0944cdc9abfce2b07e9aa17514ad97269852a3"
+    },
+    {
+      "id": "e04",
+      "source": "blend",
+      "view": "reverse",
+      "sourceHash": "66057309c58f13ba56b874ba42d928f09a548e6a52cecfd00ef12ec5cdd2ae93",
+      "previewHash": "ee6875034089d96801e528166140ae267146d92f12562602055f967a984fce2c",
+      "width": 892,
+      "height": 1021,
+      "maxBoundsDifference": 0,
+      "photoDigest": "f2f86e63efdf1cb7be838cd418dcd312fc81adbc539df6f99df0a9aa2f067581"
+    },
+    {
+      "id": "e05",
+      "source": "blend",
+      "view": "back",
+      "sourceHash": "66057309c58f13ba56b874ba42d928f09a548e6a52cecfd00ef12ec5cdd2ae93",
+      "previewHash": "6a713f1bc1cc5c6993920ebd061c0b11097befc5eb56c98a737a49871b8ed1c2",
+      "width": 912,
+      "height": 989,
+      "maxBoundsDifference": 0,
+      "photoDigest": "c729096a2c635cc31ce4df9b21d730424fc947175d5202256806889e5b74b2c3"
+    }
+  ],
+  "pack": {
+    "source": "e01",
+    "original": {
+      "size": 17510280,
+      "sha256": "2fe222b4f42dfc938287a225833078cd32df1cfee30f199b838c5e8835e5d0e9",
+      "triangles": 829972,
+      "draws": 669,
+      "materials": 77,
+      "errors": 0,
+      "warnings": 0,
+      "issues": [
+        "UNUSED_OBJECT"
+      ]
+    },
+    "web": {
+      "size": 2984168,
+      "sha256": "6be93ba7ae22bd180bebe8a2438df11076f25d95d2bc98773cb3503b02b8a2cd",
+      "triangles": 564554,
+      "draws": 77,
+      "materials": 77,
+      "errors": 0,
+      "warnings": 0,
+      "issues": [
+        "UNSUPPORTED_EXTENSION",
+        "UNUSED_OBJECT"
+      ]
+    },
+    "flags": [
+      "-i",
+      "in.glb",
+      "-o",
+      "web.glb",
+      "-kn",
+      "-km",
+      "-cc",
+      "-ce",
+      "ext",
+      "-vp",
+      "16",
+      "-vn",
+      "12",
+      "-vc",
+      "12",
+      "-si",
+      "0.67",
+      "-se",
+      "0.001",
+      "-slb"
+    ],
+    "log": ""
+  },
+  "browser": "159.0.8154.58",
+  "browserViewports": [
+    [
+      1220,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "frameworkDigestsMatched": true,
+  "modelChecks": {
+    "detailSupport": {
+      "calf red diagonal": {
+        "checkedAgainst": [
+          "HERO supporting long boot",
+          "HERO supporting outer calf wing"
+        ],
+        "nearest": 0.0048,
+        "median": 0.7833,
+        "p95": 2.1399,
+        "maxDistance": 2.212,
+        "trianglePairs": 350
+      },
+      "left stocking red trace": {
+        "checkedAgainst": [
+          "HERO left thigh high stocking",
+          "HERO left soft kneecap",
+          "HERO supporting long boot",
+          "HERO supporting upper boot blade"
+        ],
+        "nearest": 0.0013,
+        "median": 0.8632,
+        "p95": 1.7981,
+        "maxDistance": 1.8631,
+        "trianglePairs": 350
+      },
+      "raised boot shin scarlet": {
+        "checkedAgainst": [
+          "HERO raised boot calf",
+          "HERO right curved stocking"
+        ],
+        "nearest": 0.0,
+        "median": 0.935,
+        "p95": 2.2651,
+        "maxDistance": 2.3803,
+        "trianglePairs": 500
+      },
+      "raised scarlet heel counter": {
+        "checkedAgainst": [
+          "HERO raised shoe vamp",
+          "HERO raised stiletto heel",
+          "HERO raised boot ankle blade"
+        ],
+        "nearest": 0.0084,
+        "median": 3.3902,
+        "p95": 17.9371,
+        "maxDistance": 20.5593,
+        "trianglePairs": 770
+      }
+    },
+    "filesRechecked": {
+      "release07": 14,
+      "framework": 21
+    },
+    "glbSHA": "2fe222b4f42dfc938287a225833078cd32df1cfee30f199b838c5e8835e5d0e9",
+    "webSHA": "6be93ba7ae22bd180bebe8a2438df11076f25d95d2bc98773cb3503b02b8a2cd",
+    "contacts": {
+      "HERO supporting red outsole": {
+        "oldMinZ": 0.4291,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.045
+      },
+      "HERO supporting stiletto heel": {
+        "oldMinZ": 0.0,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": 0.0
+      },
+      "BLUE_black seated body and rump": {
+        "oldMinZ": 2.0577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.045
+      },
+      "DOME07_LeafSaucer": {
+        "oldMinZ": 0.0001,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.0262
+      },
+      "BLUE_left large oval boot sole": {
+        "oldMinZ": -0.0,
+        "newMinZ": -0.0,
+        "newGapToPrintedSurface": -0.0
+      },
+      "BLUE_left individual fingertip 0": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": 0.0
+      },
+      "BLUE_left individual fingertip 1": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.045
+      },
+      "BLUE_left individual fingertip 2": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.045
+      },
+      "BLUE_left individual fingertip 3": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.045
+      },
+      "BLUE_right large oval boot sole": {
+        "oldMinZ": -0.0,
+        "newMinZ": -0.0,
+        "newGapToPrintedSurface": 0.0
+      },
+      "BLUE_right individual fingertip 0": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": 0.0
+      },
+      "BLUE_right individual fingertip 1": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": 0.0
+      },
+      "BLUE_right individual fingertip 2": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": 0.0
+      },
+      "BLUE_right individual fingertip 3": {
+        "oldMinZ": 2.7577,
+        "newMinZ": 0.0,
+        "newGapToPrintedSurface": -0.045
+      }
+    },
+    "units": "0.001 scene unit, nominal plinth Z=0, no physical measurement",
+    "trimPixels": {
+      "oldChanged": 0,
+      "full": {
+        "changed": 16934,
+        "strong": 16934,
+        "red": 16772
+      },
+      "compressedAtSameScreenPositions": {
+        "sampled": 16772,
+        "matched": 16694,
+        "ratio": 0.9953493918435488
+      }
+    },
+    "legGapMedianPixels": {
+      "photo": {
+        "135": 7.0,
+        "150": 7.0,
+        "165": 7.0
+      },
+      "v1": {
+        "135": 43.0,
+        "150": 42.5,
+        "165": 42.0
+      },
+      "v2": {
+        "135": 8.0,
+        "150": 8.0,
+        "165": 7.0
+      }
+    },
+    "longTailFit": {
+      "camera": "Same estimated camera per reference in both releases. 1080 x 1440 px. Markers used for fit, not an independent accuracy test.",
+      "meanDistancePixels": {
+        "v1": 98.05,
+        "v2": 18.02
+      },
+      "markers": [
+        {
+          "photo": 7,
+          "side": "L",
+          "marked": [
+            107,
+            951
+          ],
+          "v1": {
+            "projectedXY": [
+              134.99,
+              908.62
+            ],
+            "errorPixels": 50.79
+          },
+          "v2": {
+            "projectedXY": [
+              108.56,
+              947.42
+            ],
+            "errorPixels": 3.9
+          }
+        },
+        {
+          "photo": 4,
+          "side": "L",
+          "marked": [
+            729,
+            1233
+          ],
+          "v1": {
+            "projectedXY": [
+              549.02,
+              1343.18
+            ],
+            "errorPixels": 211.03
+          },
+          "v2": {
+            "projectedXY": [
+              724.42,
+              1240.48
+            ],
+            "errorPixels": 8.77
+          }
+        },
+        {
+          "photo": 7,
+          "side": "R",
+          "marked": [
+            862,
+            842
+          ],
+          "v1": {
+            "projectedXY": [
+              804.81,
+              828.45
+            ],
+            "errorPixels": 58.77
+          },
+          "v2": {
+            "projectedXY": [
+              871.35,
+              851.16
+            ],
+            "errorPixels": 13.09
+          }
+        },
+        {
+          "photo": 6,
+          "side": "R",
+          "marked": [
+            1018,
+            1004
+          ],
+          "v1": {
+            "projectedXY": [
+              1049.56,
+              978.68
+            ],
+            "errorPixels": 40.46
+          },
+          "v2": {
+            "projectedXY": [
+              1007.03,
+              1008.09
+            ],
+            "errorPixels": 11.7
+          }
+        },
+        {
+          "photo": 4,
+          "side": "R",
+          "marked": [
+            185,
+            866
+          ],
+          "v1": {
+            "projectedXY": [
+              70.23,
+              899.78
+            ],
+            "errorPixels": 119.64
+          },
+          "v2": {
+            "projectedXY": [
+              163.64,
+              871.22
+            ],
+            "errorPixels": 21.98
+          }
+        },
+        {
+          "photo": 5,
+          "side": "R",
+          "marked": [
+            77,
+            1112
+          ],
+          "v1": {
+            "projectedXY": [
+              184.26,
+              1120.9
+            ],
+            "errorPixels": 107.62
+          },
+          "v2": {
+            "projectedXY": [
+              105.79,
+              1072.73
+            ],
+            "errorPixels": 48.7
+          }
+        }
+      ]
+    },
+    "surfaces": {
+      "TransparentWavyHelmet": {
+        "names": [
+          "DOME07_TransparentWavyHelmet"
+        ],
+        "weldedVertices": 9410,
+        "triangles": 18816,
+        "degenerate": 0,
+        "unmatchedDirectedEdges": 0,
+        "volume": 301752.591
+      },
+      "LeafSaucer": {
+        "names": [
+          "DOME07_LeafSaucer"
+        ],
+        "weldedVertices": 7106,
+        "triangles": 14208,
+        "degenerate": 0,
+        "unmatchedDirectedEdges": 0,
+        "volume": 305250.608
+      }
+    },
+    "crossGroupIntersections": {
+      "HERO/DOME": [],
+      "REGALIA/BLUE": [],
+      "REGALIA/DOME": [],
+      "HERO/BLUE": []
+    }
+  }
+}

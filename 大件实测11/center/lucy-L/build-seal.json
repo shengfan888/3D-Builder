@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-737595422-2574063999-586348851-1344730950-3296597863-2195727006-1077668483",
+  "appcontainer": true,
+  "job": "detail11-build-lucy-l-2627ab5a0",
+  "input": {
+    "evidence.npz": "96535fca5762ce85fe900d4a93adb9d0354a4911f69a8cc4ebd921023d6afb6c",
+    "job.json": "6ea5d675c06dfa73e356e8d6f861972af12700e52da9435cdac459a468fce567",
+    "produce.py": "d7037696252289d0fd7b74e884a78d01c352d29bcecc93c88fd4c2f57219e56d"
+  },
+  "outputs": {
+    "model.blend": "ea3af93c5cb923a6b5cbaef2071a89e304f6aad5e1d8d94567db0cc64719ef4f",
+    "model.glb": "e202e1ad583274666c43bb9e7abd1ea03de449bdf16f795ff0cba411cc930ada",
+    "report.json": "470d2f7cb8bda799b2f0d18e0bbb031df0c1658941063e9f8e265bf957c952b2"
+  }
+}

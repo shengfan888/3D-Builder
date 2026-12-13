@@ -1,0 +1,10 @@
+{
+ "hash": "3e28db506295c8d5981eec199a3bc0c2f5d385c24e959b4763b8a68776f53e97",
+ "cloud_sha": "71639ceb234da3fb7ba18e48de592d9a10a689c0d40dde75159e037ddc415662",
+ "rgb_sha": "7f0d24ee50ae5a37f40a52c30cd2baa18876f0bf37866c3f7acb824cb69a07d1",
+ "registration": "W. fixed x flip before ICP",
+ "count": 96658,
+ "step": 0.3,
+ "level": 1.285337209701538,
+ "depth_pct": null
+}

@@ -1,0 +1,58 @@
+{
+  "photo": {
+    "path": "3DRecorder/00000012_image.jpg",
+    "sha": "9918fb000158eb435cf5cd4b982779de3ee8807e",
+    "bytes": 1069221,
+    "source": "https://github.com/remmel/recorder-3d/blob/master/Recorder3D/src/test/resources/00000012_image.jpg",
+    "project": "remmel/recorder-3d"
+  },
+  "depth": {
+    "path": "3DRecorder/00000012_depth.png",
+    "sha": "06563ae5534d6bec2c66a292b84f8e6864b847c7",
+    "bytes": 39402,
+    "source": "https://github.com/remmel/recorder-3d/blob/master/Recorder3D/src/test/resources/00000012_depth.png",
+    "project": "remmel/recorder-3d"
+  },
+  "points": {
+    "path": "3DRecorder/00000012.ply",
+    "sha": "bff392321f667336e1a1fec331f6aea0bc3c48a8",
+    "bytes": 1470693,
+    "source": "https://github.com/remmel/recorder-3d/blob/master/Recorder3D/src/test/resources/00000012.ply",
+    "project": "remmel/recorder-3d"
+  },
+  "rawdepth": {
+    "path": "3DRecorder/00000012_depth16.bin",
+    "sha": "e2718320d01cf75563f03c1c2e53d0a7bc479cf4",
+    "bytes": 86400,
+    "source": "https://github.com/remmel/recorder-3d/blob/master/Recorder3D/src/test/resources/00000012_depth16.bin",
+    "project": "remmel/recorder-3d"
+  },
+  "ply": {
+    "path": "3DRecorder/plymeshlab.png",
+    "sha": "4cc93324a0b6944aa2a574d9dd1528ff38745c77",
+    "bytes": 129737,
+    "source": "https://github.com/remmel/recorder-3d/blob/master/doc/plymeshlab.png",
+    "project": "remmel/recorder-3d"
+  },
+  "nphoto": {
+    "path": "NeRFCapture/NeRFCaptureReal.png",
+    "sha": "8b84ad6a360b5d0b7a4f4049984e12535222de0b",
+    "bytes": 2021630,
+    "source": "https://github.com/jc211/NeRFCapture/blob/main/docs/assets_readme/NeRFCaptureReal.png",
+    "project": "jc211/NeRFCapture"
+  },
+  "nresult": {
+    "path": "NeRFCapture/NeRFCaptureSample.gif",
+    "sha": "7548744bc7032fb2a26a70f5964041ce4ea7b716",
+    "bytes": 1158124,
+    "source": "https://github.com/jc211/NeRFCapture/blob/main/docs/assets_readme/NeRFCaptureSample.gif",
+    "project": "jc211/NeRFCapture"
+  },
+  "sterahero": {
+    "path": "SteraSDK/hero.png",
+    "sha": "291f15d3f6e7375518dcb092fdba650f3ee860c5",
+    "bytes": 665217,
+    "source": "https://github.com/fpv-labs/stera-sdk/blob/main/assets/hero.png",
+    "project": "fpv-labs/stera-sdk"
+  }
+}

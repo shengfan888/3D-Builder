@@ -1,0 +1,23 @@
+{
+  "sha256": "7d961e28d02421dd74a97c1beecc6da3558b843592adb6f5f64a5912e3308764",
+  "bytes": 3212194,
+  "contents": [
+    "随身手册.html",
+    "补拍机位.html",
+    "手机采集清单.csv",
+    "先拍4张清单.csv",
+    "补拍16张清单.csv",
+    "专项近照清单.csv",
+    "扫描72张清单.csv"
+  ],
+  "csventries": {
+    "手机采集清单.csv": 10,
+    "先拍4张清单.csv": 4,
+    "补拍16张清单.csv": 16,
+    "专项近照清单.csv": 6,
+    "扫描72张清单.csv": 72
+  },
+  "docsLocalLinksVerified": 21,
+  "externalReferences": 57,
+  "htmlTopics": 11
+}

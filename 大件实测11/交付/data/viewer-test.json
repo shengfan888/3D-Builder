@@ -1,0 +1,1205 @@
+{
+ "errors": [],
+ "net": [],
+ "widths": {
+  "360": {
+   "w": 360,
+   "overflow": []
+  },
+  "390": {
+   "w": 390,
+   "overflow": []
+  },
+  "560": {
+   "w": 560,
+   "overflow": []
+  },
+  "820": {
+   "w": 820,
+   "overflow": []
+  },
+  "1020": {
+   "w": 1020,
+   "overflow": []
+  },
+  "1250": {
+   "w": 1250,
+   "overflow": []
+  }
+ },
+ "views": 234,
+ "min_iou": 0.9999326009301072,
+ "max_channel_mae": 0.00029192209850285666,
+ "results": [
+  {
+   "key": "lucy-0000-A-base.png",
+   "iou": 1,
+   "rgb": 0.00007780526897281484
+  },
+  {
+   "key": "lucy-0000-K-base.png",
+   "iou": 1,
+   "rgb": 0.00008746610688358261
+  },
+  {
+   "key": "lucy-0000-B-base.png",
+   "iou": 1,
+   "rgb": 0.00007906857221925715
+  },
+  {
+   "key": "lucy-0000-C-base.png",
+   "iou": 1,
+   "rgb": 0.00011551612605119675
+  },
+  {
+   "key": "lucy-0000-R-base.png",
+   "iou": 1,
+   "rgb": 0.00008746610688358261
+  },
+  {
+   "key": "lucy-0000-T-base.png",
+   "iou": 1,
+   "rgb": 0.00004272956458573687
+  },
+  {
+   "key": "lucy-0000-L-base.png",
+   "iou": 1,
+   "rgb": 0.00004020908725371934
+  },
+  {
+   "key": "lucy-0000-P-base.png",
+   "iou": 1,
+   "rgb": 0.00011400558627372742
+  },
+  {
+   "key": "lucy-0000-H-base.png",
+   "iou": 1,
+   "rgb": 0.0000848824378236143
+  },
+  {
+   "key": "lucy-0000-J-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "lucy-0000-W-base.png",
+   "iou": 1,
+   "rgb": 0.00016028723472462654
+  },
+  {
+   "key": "lucy-0012-A-base.png",
+   "iou": 1,
+   "rgb": 0.000017627357659086903
+  },
+  {
+   "key": "lucy-0012-K-base.png",
+   "iou": 1,
+   "rgb": 0.00019808256081134618
+  },
+  {
+   "key": "lucy-0012-B-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "lucy-0012-C-base.png",
+   "iou": 1,
+   "rgb": 0.00010491252917879718
+  },
+  {
+   "key": "lucy-0012-R-base.png",
+   "iou": 1,
+   "rgb": 0.00021789081689248079
+  },
+  {
+   "key": "lucy-0012-T-base.png",
+   "iou": 1,
+   "rgb": 0.0000991842098737881
+  },
+  {
+   "key": "lucy-0012-L-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "lucy-0012-P-base.png",
+   "iou": 1,
+   "rgb": 0.00019238168526356292
+  },
+  {
+   "key": "lucy-0012-H-base.png",
+   "iou": 1,
+   "rgb": 0.00011584129742253113
+  },
+  {
+   "key": "lucy-0012-J-base.png",
+   "iou": 1,
+   "rgb": 0.00010434274504893674
+  },
+  {
+   "key": "lucy-0012-W-base.png",
+   "iou": 1,
+   "rgb": 0.00007303934994978545
+  },
+  {
+   "key": "lucy-0024-A-base.png",
+   "iou": 1,
+   "rgb": 0.0001476886722788362
+  },
+  {
+   "key": "lucy-0024-K-base.png",
+   "iou": 1,
+   "rgb": 0.00008315662550413704
+  },
+  {
+   "key": "lucy-0024-B-base.png",
+   "iou": 1,
+   "rgb": 0.00011025844579694805
+  },
+  {
+   "key": "lucy-0024-C-base.png",
+   "iou": 1,
+   "rgb": 0.00013270695649865967
+  },
+  {
+   "key": "lucy-0024-R-base.png",
+   "iou": 1,
+   "rgb": 0.00008315662550413704
+  },
+  {
+   "key": "lucy-0024-T-base.png",
+   "iou": 1,
+   "rgb": 0.0001019523882346944
+  },
+  {
+   "key": "lucy-0024-L-base.png",
+   "iou": 0.9999326009301072,
+   "rgb": 0.00004493574188909859
+  },
+  {
+   "key": "lucy-0024-P-base.png",
+   "iou": 1,
+   "rgb": 0.0001130480001808768
+  },
+  {
+   "key": "lucy-0024-H-base.png",
+   "iou": 1,
+   "rgb": 0.00002039484418339044
+  },
+  {
+   "key": "lucy-0024-J-base.png",
+   "iou": 1,
+   "rgb": 0.00004417936823503424
+  },
+  {
+   "key": "lucy-0024-W-base.png",
+   "iou": 1,
+   "rgb": 0.0000778952698097408
+  },
+  {
+   "key": "lucy-0036-A-base.png",
+   "iou": 1,
+   "rgb": 0.00008288162845823595
+  },
+  {
+   "key": "lucy-0036-K-base.png",
+   "iou": 1,
+   "rgb": 0.00013076290816707762
+  },
+  {
+   "key": "lucy-0036-B-base.png",
+   "iou": 1,
+   "rgb": 0.00016764108044676348
+  },
+  {
+   "key": "lucy-0036-C-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "lucy-0036-R-base.png",
+   "iou": 1,
+   "rgb": 0.00007472166180975865
+  },
+  {
+   "key": "lucy-0036-T-base.png",
+   "iou": 1,
+   "rgb": 0.000046248121170077466
+  },
+  {
+   "key": "lucy-0036-L-base.png",
+   "iou": 1,
+   "rgb": 0.00006363752068219422
+  },
+  {
+   "key": "lucy-0036-P-base.png",
+   "iou": 1,
+   "rgb": 0.00010206789556412925
+  },
+  {
+   "key": "lucy-0036-H-base.png",
+   "iou": 1,
+   "rgb": 0.00009089586969168121
+  },
+  {
+   "key": "lucy-0036-J-base.png",
+   "iou": 1,
+   "rgb": 0.00007939816193255126
+  },
+  {
+   "key": "lucy-0036-W-base.png",
+   "iou": 1,
+   "rgb": 0.00006877460841457334
+  },
+  {
+   "key": "lucy-0048-A-base.png",
+   "iou": 1,
+   "rgb": 0.00005365382551775942
+  },
+  {
+   "key": "lucy-0048-K-base.png",
+   "iou": 1,
+   "rgb": 0.00016089457383049757
+  },
+  {
+   "key": "lucy-0048-B-base.png",
+   "iou": 1,
+   "rgb": 0.000045640218160242804
+  },
+  {
+   "key": "lucy-0048-C-base.png",
+   "iou": 1,
+   "rgb": 0.00005344021376085504
+  },
+  {
+   "key": "lucy-0048-R-base.png",
+   "iou": 1,
+   "rgb": 0.00012067093037287318
+  },
+  {
+   "key": "lucy-0048-T-base.png",
+   "iou": 1,
+   "rgb": 0.00007558007709167864
+  },
+  {
+   "key": "lucy-0048-L-base.png",
+   "iou": 1,
+   "rgb": 0.00004616805170821791
+  },
+  {
+   "key": "lucy-0048-P-base.png",
+   "iou": 1,
+   "rgb": 0.00008708904855214457
+  },
+  {
+   "key": "lucy-0048-H-base.png",
+   "iou": 1,
+   "rgb": 0.00013717421124828533
+  },
+  {
+   "key": "lucy-0048-J-base.png",
+   "iou": 1,
+   "rgb": 0.00008483922965979469
+  },
+  {
+   "key": "lucy-0048-W-base.png",
+   "iou": 1,
+   "rgb": 0.00011108642523883582
+  },
+  {
+   "key": "lucy-0060-A-base.png",
+   "iou": 1,
+   "rgb": 0.0001735749496632646
+  },
+  {
+   "key": "lucy-0060-K-base.png",
+   "iou": 1,
+   "rgb": 0.00023434296092331126
+  },
+  {
+   "key": "lucy-0060-B-base.png",
+   "iou": 1,
+   "rgb": 0.00010301419535612007
+  },
+  {
+   "key": "lucy-0060-C-base.png",
+   "iou": 1,
+   "rgb": 0.00007608034083992696
+  },
+  {
+   "key": "lucy-0060-R-base.png",
+   "iou": 1,
+   "rgb": 0.00013670006053859824
+  },
+  {
+   "key": "lucy-0060-T-base.png",
+   "iou": 1,
+   "rgb": 0.00012272950417280314
+  },
+  {
+   "key": "lucy-0060-L-base.png",
+   "iou": 1,
+   "rgb": 0.000042124773579342014
+  },
+  {
+   "key": "lucy-0060-P-base.png",
+   "iou": 1,
+   "rgb": 0.000021494282520849452
+  },
+  {
+   "key": "lucy-0060-H-base.png",
+   "iou": 1,
+   "rgb": 0.0001332647971519409
+  },
+  {
+   "key": "lucy-0060-J-base.png",
+   "iou": 1,
+   "rgb": 0.000041986816139732125
+  },
+  {
+   "key": "lucy-0060-W-base.png",
+   "iou": 1,
+   "rgb": 0.00018026787806680727
+  },
+  {
+   "key": "dragon-0000-A-base.png",
+   "iou": 1,
+   "rgb": 0.0000753097111872576
+  },
+  {
+   "key": "dragon-0000-K-base.png",
+   "iou": 1,
+   "rgb": 0.00014056987025400975
+  },
+  {
+   "key": "dragon-0000-B-base.png",
+   "iou": 1,
+   "rgb": 0.00006361626667938992
+  },
+  {
+   "key": "dragon-0000-C-base.png",
+   "iou": 1,
+   "rgb": 0.00011662584761999966
+  },
+  {
+   "key": "dragon-0000-R-base.png",
+   "iou": 1,
+   "rgb": 0.0001686838443048117
+  },
+  {
+   "key": "dragon-0000-T-base.png",
+   "iou": 1,
+   "rgb": 0.00017745441639678807
+  },
+  {
+   "key": "dragon-0000-L-base.png",
+   "iou": 1,
+   "rgb": 0.00004775093114315729
+  },
+  {
+   "key": "dragon-0000-P-base.png",
+   "iou": 1,
+   "rgb": 0.00010140077933741834
+  },
+  {
+   "key": "dragon-0000-H-base.png",
+   "iou": 1,
+   "rgb": 0.00006964467287897148
+  },
+  {
+   "key": "dragon-0000-J-base.png",
+   "iou": 1,
+   "rgb": 0.000057234432234432234
+  },
+  {
+   "key": "dragon-0000-W-base.png",
+   "iou": 1,
+   "rgb": 0.00010826465294412191
+  },
+  {
+   "key": "dragon-0012-A-base.png",
+   "iou": 1,
+   "rgb": 0.00015058256630338623
+  },
+  {
+   "key": "dragon-0012-K-base.png",
+   "iou": 1,
+   "rgb": 0.00011615505644079788
+  },
+  {
+   "key": "dragon-0012-B-base.png",
+   "iou": 1,
+   "rgb": 0.00010908694229300753
+  },
+  {
+   "key": "dragon-0012-C-base.png",
+   "iou": 1,
+   "rgb": 0.00003739855641572235
+  },
+  {
+   "key": "dragon-0012-R-base.png",
+   "iou": 1,
+   "rgb": 0.00012671460702632495
+  },
+  {
+   "key": "dragon-0012-T-base.png",
+   "iou": 1,
+   "rgb": 0.00003338340844600234
+  },
+  {
+   "key": "dragon-0012-L-base.png",
+   "iou": 1,
+   "rgb": 0.000048651146950789365
+  },
+  {
+   "key": "dragon-0012-P-base.png",
+   "iou": 1,
+   "rgb": 0.000021725433965543462
+  },
+  {
+   "key": "dragon-0012-H-base.png",
+   "iou": 1,
+   "rgb": 0.00002099274700590946
+  },
+  {
+   "key": "dragon-0012-J-base.png",
+   "iou": 0.9999677523379555,
+   "rgb": 0.00003224870198974491
+  },
+  {
+   "key": "dragon-0012-W-base.png",
+   "iou": 1,
+   "rgb": 0.00007135357736256792
+  },
+  {
+   "key": "dragon-0024-A-base.png",
+   "iou": 1,
+   "rgb": 0.00008455359544947922
+  },
+  {
+   "key": "dragon-0024-K-base.png",
+   "iou": 1,
+   "rgb": 0.00011195797269947896
+  },
+  {
+   "key": "dragon-0024-B-base.png",
+   "iou": 1,
+   "rgb": 0.00011504711702383567
+  },
+  {
+   "key": "dragon-0024-C-base.png",
+   "iou": 1,
+   "rgb": 0.00008717730774679351
+  },
+  {
+   "key": "dragon-0024-R-base.png",
+   "iou": 1,
+   "rgb": 0.00009473366920725144
+  },
+  {
+   "key": "dragon-0024-T-base.png",
+   "iou": 1,
+   "rgb": 0.00005422552395412521
+  },
+  {
+   "key": "dragon-0024-L-base.png",
+   "iou": 1,
+   "rgb": 0.00009363880392034459
+  },
+  {
+   "key": "dragon-0024-P-base.png",
+   "iou": 1,
+   "rgb": 0.00007941129758060247
+  },
+  {
+   "key": "dragon-0024-H-base.png",
+   "iou": 1,
+   "rgb": 0.00005971116854756848
+  },
+  {
+   "key": "dragon-0024-J-base.png",
+   "iou": 1,
+   "rgb": 0.00006110281858573161
+  },
+  {
+   "key": "dragon-0024-W-base.png",
+   "iou": 1,
+   "rgb": 0.000032638140931492545
+  },
+  {
+   "key": "dragon-0036-A-base.png",
+   "iou": 1,
+   "rgb": 0.00005629679671226707
+  },
+  {
+   "key": "dragon-0036-K-base.png",
+   "iou": 1,
+   "rgb": 0.00007606587304605789
+  },
+  {
+   "key": "dragon-0036-B-base.png",
+   "iou": 1,
+   "rgb": 0.00008695652173913044
+  },
+  {
+   "key": "dragon-0036-C-base.png",
+   "iou": 1,
+   "rgb": 0.00007647715627342113
+  },
+  {
+   "key": "dragon-0036-R-base.png",
+   "iou": 1,
+   "rgb": 0.00007606587304605789
+  },
+  {
+   "key": "dragon-0036-T-base.png",
+   "iou": 1,
+   "rgb": 0.0000806939681258826
+  },
+  {
+   "key": "dragon-0036-L-base.png",
+   "iou": 1,
+   "rgb": 0.000057981098161999185
+  },
+  {
+   "key": "dragon-0036-P-base.png",
+   "iou": 1,
+   "rgb": 0.00007889857588070535
+  },
+  {
+   "key": "dragon-0036-H-base.png",
+   "iou": 1,
+   "rgb": 0.00006280065815089742
+  },
+  {
+   "key": "dragon-0036-J-base.png",
+   "iou": 1,
+   "rgb": 0.0000518786558240276
+  },
+  {
+   "key": "dragon-0036-W-base.png",
+   "iou": 1,
+   "rgb": 0.00010951303205081405
+  },
+  {
+   "key": "dragon-0048-A-base.png",
+   "iou": 1,
+   "rgb": 0.00007810262685168312
+  },
+  {
+   "key": "dragon-0048-K-base.png",
+   "iou": 1,
+   "rgb": 0.00006826005129255283
+  },
+  {
+   "key": "dragon-0048-B-base.png",
+   "iou": 1,
+   "rgb": 0.00011419827103817649
+  },
+  {
+   "key": "dragon-0048-C-base.png",
+   "iou": 1,
+   "rgb": 0.0000701188514532132
+  },
+  {
+   "key": "dragon-0048-R-base.png",
+   "iou": 1,
+   "rgb": 0.00009751435898936119
+  },
+  {
+   "key": "dragon-0048-T-base.png",
+   "iou": 1,
+   "rgb": 0.000030830892554339447
+  },
+  {
+   "key": "dragon-0048-L-base.png",
+   "iou": 1,
+   "rgb": 0.00014873291001658945
+  },
+  {
+   "key": "dragon-0048-P-base.png",
+   "iou": 1,
+   "rgb": 0.00010018735034514543
+  },
+  {
+   "key": "dragon-0048-H-base.png",
+   "iou": 1,
+   "rgb": 0.00006779004454774356
+  },
+  {
+   "key": "dragon-0048-J-base.png",
+   "iou": 1,
+   "rgb": 0.000019839498457478995
+  },
+  {
+   "key": "dragon-0048-W-base.png",
+   "iou": 1,
+   "rgb": 0.00008484642796538266
+  },
+  {
+   "key": "dragon-0060-A-base.png",
+   "iou": 1,
+   "rgb": 0.0001493588239059466
+  },
+  {
+   "key": "dragon-0060-K-base.png",
+   "iou": 1,
+   "rgb": 0.00007933485656257934
+  },
+  {
+   "key": "dragon-0060-B-base.png",
+   "iou": 1,
+   "rgb": 0.00007622532205198568
+  },
+  {
+   "key": "dragon-0060-C-base.png",
+   "iou": 1,
+   "rgb": 0.00011051499989953182
+  },
+  {
+   "key": "dragon-0060-R-base.png",
+   "iou": 1,
+   "rgb": 0.00007933485656257934
+  },
+  {
+   "key": "dragon-0060-T-base.png",
+   "iou": 1,
+   "rgb": 0.00008402867058240272
+  },
+  {
+   "key": "dragon-0060-L-base.png",
+   "iou": 1,
+   "rgb": 0.0000473081653893462
+  },
+  {
+   "key": "dragon-0060-P-base.png",
+   "iou": 1,
+   "rgb": 0.00008189404548395287
+  },
+  {
+   "key": "dragon-0060-H-base.png",
+   "iou": 1,
+   "rgb": 0.0000393007608627303
+  },
+  {
+   "key": "dragon-0060-J-base.png",
+   "iou": 1,
+   "rgb": 0.00005663567885951925
+  },
+  {
+   "key": "dragon-0060-W-base.png",
+   "iou": 1,
+   "rgb": 0.00007532956685499058
+  },
+  {
+   "key": "drill-1182-A-base.png",
+   "iou": 1,
+   "rgb": 0.0001727563272004837
+  },
+  {
+   "key": "drill-1182-K-base.png",
+   "iou": 1,
+   "rgb": 0.00016735701435086398
+  },
+  {
+   "key": "drill-1182-B-base.png",
+   "iou": 1,
+   "rgb": 0.0001250625312656328
+  },
+  {
+   "key": "drill-1182-C-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "drill-1182-L-base.png",
+   "iou": 1,
+   "rgb": 0.00029192209850285666
+  },
+  {
+   "key": "drill-1182-O-base.png",
+   "iou": 1,
+   "rgb": 0.00014440954547095564
+  },
+  {
+   "key": "drill-1182-V-base.png",
+   "iou": 1,
+   "rgb": 0.00011224604332697273
+  },
+  {
+   "key": "drill-0761-A-base.png",
+   "iou": 1,
+   "rgb": 0.00013209167162010435
+  },
+  {
+   "key": "drill-0761-K-base.png",
+   "iou": 1,
+   "rgb": 0.00016005633983162074
+  },
+  {
+   "key": "drill-0761-B-base.png",
+   "iou": 1,
+   "rgb": 0.00006379585326953749
+  },
+  {
+   "key": "drill-0761-C-base.png",
+   "iou": 1,
+   "rgb": 0.00006598046978094485
+  },
+  {
+   "key": "drill-0761-L-base.png",
+   "iou": 1,
+   "rgb": 0.00009578544061302682
+  },
+  {
+   "key": "drill-0761-O-base.png",
+   "iou": 1,
+   "rgb": 0.0001456494509015701
+  },
+  {
+   "key": "drill-0761-V-base.png",
+   "iou": 1,
+   "rgb": 0.00014930275612887813
+  },
+  {
+   "key": "drill-0629-A-base.png",
+   "iou": 1,
+   "rgb": 0.00014890923981833071
+  },
+  {
+   "key": "drill-0629-K-base.png",
+   "iou": 1,
+   "rgb": 0.00017969451931716083
+  },
+  {
+   "key": "drill-0629-B-base.png",
+   "iou": 1,
+   "rgb": 0.00007164606842199535
+  },
+  {
+   "key": "drill-0629-C-base.png",
+   "iou": 1,
+   "rgb": 0.00007433009997398447
+  },
+  {
+   "key": "drill-0629-L-base.png",
+   "iou": 1,
+   "rgb": 0.0000359040643400833
+  },
+  {
+   "key": "drill-0629-O-base.png",
+   "iou": 1,
+   "rgb": 0.00022972662531587412
+  },
+  {
+   "key": "drill-0629-V-base.png",
+   "iou": 1,
+   "rgb": 0.00023495451951800758
+  },
+  {
+   "key": "drill-0561-A-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "drill-0561-K-base.png",
+   "iou": 1,
+   "rgb": 0.00007831160186381613
+  },
+  {
+   "key": "drill-0561-B-base.png",
+   "iou": 1,
+   "rgb": 0.0001172882946281961
+  },
+  {
+   "key": "drill-0561-C-base.png",
+   "iou": 1,
+   "rgb": 0.000040635539843146815
+  },
+  {
+   "key": "drill-0561-L-base.png",
+   "iou": 1,
+   "rgb": 0.00011779950524207798
+  },
+  {
+   "key": "drill-0561-O-base.png",
+   "iou": 1,
+   "rgb": 0.0000697350069735007
+  },
+  {
+   "key": "drill-0561-V-base.png",
+   "iou": 1,
+   "rgb": 0.00007074136955291455
+  },
+  {
+   "key": "drill-0379-A-base.png",
+   "iou": 1,
+   "rgb": 0.00006684045184145445
+  },
+  {
+   "key": "drill-0379-K-base.png",
+   "iou": 1,
+   "rgb": 0.000043041298125551464
+  },
+  {
+   "key": "drill-0379-B-base.png",
+   "iou": 1,
+   "rgb": 0.00006441638752898738
+  },
+  {
+   "key": "drill-0379-C-base.png",
+   "iou": 1,
+   "rgb": 0.000066124446207763
+  },
+  {
+   "key": "drill-0379-L-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "drill-0379-O-base.png",
+   "iou": 0.9999409716073432,
+   "rgb": 0.0001770956316410862
+  },
+  {
+   "key": "drill-0379-V-base.png",
+   "iou": 0.999939649969825,
+   "rgb": 0.0001408252358822701
+  },
+  {
+   "key": "drill-0399-A-base.png",
+   "iou": 1,
+   "rgb": 0.0002328763135679562
+  },
+  {
+   "key": "drill-0399-K-base.png",
+   "iou": 1,
+   "rgb": 0.00005616873086752605
+  },
+  {
+   "key": "drill-0399-B-base.png",
+   "iou": 1,
+   "rgb": 0.00013984449292386866
+  },
+  {
+   "key": "drill-0399-C-base.png",
+   "iou": 1,
+   "rgb": 0.00008681309141418526
+  },
+  {
+   "key": "drill-0399-L-base.png",
+   "iou": 1,
+   "rgb": 0.00016809547823163558
+  },
+  {
+   "key": "drill-0399-O-base.png",
+   "iou": 1,
+   "rgb": 0.0001267523512561158
+  },
+  {
+   "key": "drill-0399-V-base.png",
+   "iou": 1,
+   "rgb": 0.00010467367980321348
+  },
+  {
+   "key": "lucy-0006-C-base.png",
+   "iou": 1,
+   "rgb": 0
+  },
+  {
+   "key": "lucy-0006-H-base.png",
+   "iou": 1,
+   "rgb": 0.00010535742506453143
+  },
+  {
+   "key": "lucy-0006-J-base.png",
+   "iou": 1,
+   "rgb": 0.00007571885588808753
+  },
+  {
+   "key": "lucy-0006-W-base.png",
+   "iou": 1,
+   "rgb": 0.00006605237953697282
+  },
+  {
+   "key": "lucy-0018-C-base.png",
+   "iou": 1,
+   "rgb": 0.00005508276184967914
+  },
+  {
+   "key": "lucy-0018-H-base.png",
+   "iou": 1,
+   "rgb": 0.00004165104752384522
+  },
+  {
+   "key": "lucy-0018-J-base.png",
+   "iou": 1,
+   "rgb": 0.000022606533288120268
+  },
+  {
+   "key": "lucy-0018-W-base.png",
+   "iou": 1,
+   "rgb": 0.000059499018266198606
+  },
+  {
+   "key": "lucy-0030-C-base.png",
+   "iou": 1,
+   "rgb": 0.00015552099533437013
+  },
+  {
+   "key": "lucy-0030-H-base.png",
+   "iou": 1,
+   "rgb": 0.00005713959202331295
+  },
+  {
+   "key": "lucy-0030-J-base.png",
+   "iou": 1,
+   "rgb": 0.00006312732782021337
+  },
+  {
+   "key": "lucy-0030-W-base.png",
+   "iou": 1,
+   "rgb": 0.00007186231181057095
+  },
+  {
+   "key": "lucy-0042-C-base.png",
+   "iou": 1,
+   "rgb": 0.00010169577708285663
+  },
+  {
+   "key": "lucy-0042-H-base.png",
+   "iou": 1,
+   "rgb": 0.00011191315539141626
+  },
+  {
+   "key": "lucy-0042-J-base.png",
+   "iou": 1,
+   "rgb": 0.00004013646397752358
+  },
+  {
+   "key": "lucy-0042-W-base.png",
+   "iou": 1,
+   "rgb": 0.00008783024170882519
+  },
+  {
+   "key": "lucy-0054-C-base.png",
+   "iou": 1,
+   "rgb": 0.00005416091206975925
+  },
+  {
+   "key": "lucy-0054-H-base.png",
+   "iou": 1,
+   "rgb": 0.000081172125492106
+  },
+  {
+   "key": "lucy-0054-J-base.png",
+   "iou": 1,
+   "rgb": 0.0001124682277256675
+  },
+  {
+   "key": "lucy-0054-W-base.png",
+   "iou": 1,
+   "rgb": 0.000038473376423514926
+  },
+  {
+   "key": "lucy-0066-C-base.png",
+   "iou": 1,
+   "rgb": 0.0000965134515623115
+  },
+  {
+   "key": "lucy-0066-H-base.png",
+   "iou": 1,
+   "rgb": 0.00005319714863283328
+  },
+  {
+   "key": "lucy-0066-J-base.png",
+   "iou": 1,
+   "rgb": 0.000039394118458114204
+  },
+  {
+   "key": "lucy-0066-W-base.png",
+   "iou": 1,
+   "rgb": 0.000050020008003201284
+  },
+  {
+   "key": "dragon-0006-C-base.png",
+   "iou": 1,
+   "rgb": 0.00009175658812302723
+  },
+  {
+   "key": "dragon-0006-H-base.png",
+   "iou": 1,
+   "rgb": 0.0000439734400422145
+  },
+  {
+   "key": "dragon-0006-J-base.png",
+   "iou": 1,
+   "rgb": 0.00004699689820471849
+  },
+  {
+   "key": "dragon-0006-W-base.png",
+   "iou": 1,
+   "rgb": 0.00007080448050752652
+  },
+  {
+   "key": "dragon-0018-C-base.png",
+   "iou": 1,
+   "rgb": 0.00004443555733297785
+  },
+  {
+   "key": "dragon-0018-H-base.png",
+   "iou": 1,
+   "rgb": 0.00007084097087550585
+  },
+  {
+   "key": "dragon-0018-J-base.png",
+   "iou": 1,
+   "rgb": 0.0000633661932306801
+  },
+  {
+   "key": "dragon-0018-W-base.png",
+   "iou": 1,
+   "rgb": 0.00012766826677561025
+  },
+  {
+   "key": "dragon-0030-C-base.png",
+   "iou": 1,
+   "rgb": 0.00016490765171503957
+  },
+  {
+   "key": "dragon-0030-H-base.png",
+   "iou": 1,
+   "rgb": 0.0000887941751021133
+  },
+  {
+   "key": "dragon-0030-J-base.png",
+   "iou": 1,
+   "rgb": 0.00006373486297004461
+  },
+  {
+   "key": "dragon-0030-W-base.png",
+   "iou": 1,
+   "rgb": 0.000025741350906095552
+  },
+  {
+   "key": "dragon-0042-C-base.png",
+   "iou": 1,
+   "rgb": 0.00011218937566612442
+  },
+  {
+   "key": "dragon-0042-H-base.png",
+   "iou": 1,
+   "rgb": 0.000058929255428857655
+  },
+  {
+   "key": "dragon-0042-J-base.png",
+   "iou": 1,
+   "rgb": 0.00011031265758951084
+  },
+  {
+   "key": "dragon-0042-W-base.png",
+   "iou": 1,
+   "rgb": 0.00009960017643459825
+  },
+  {
+   "key": "dragon-0054-C-base.png",
+   "iou": 1,
+   "rgb": 0.00007297595963386918
+  },
+  {
+   "key": "dragon-0054-H-base.png",
+   "iou": 1,
+   "rgb": 0.00014579030494472117
+  },
+  {
+   "key": "dragon-0054-J-base.png",
+   "iou": 1,
+   "rgb": 0.00008286308532411895
+  },
+  {
+   "key": "dragon-0054-W-base.png",
+   "iou": 1,
+   "rgb": 0.00008583021223470661
+  },
+  {
+   "key": "dragon-0066-C-base.png",
+   "iou": 1,
+   "rgb": 0.000066006600660066
+  },
+  {
+   "key": "dragon-0066-H-base.png",
+   "iou": 1,
+   "rgb": 0.00009899208063354932
+  },
+  {
+   "key": "dragon-0066-J-base.png",
+   "iou": 1,
+   "rgb": 0.00010138435731534222
+  },
+  {
+   "key": "dragon-0066-W-base.png",
+   "iou": 1,
+   "rgb": 0.00008708449808849526
+  },
+  {
+   "key": "direct-lucy-0000-S-base.png",
+   "iou": 1,
+   "rgb": 0.00009392317084624777
+  },
+  {
+   "key": "direct-lucy-0012-S-base.png",
+   "iou": 1,
+   "rgb": 0.0000709031286005495
+  },
+  {
+   "key": "direct-lucy-0024-S-base.png",
+   "iou": 1,
+   "rgb": 0.000019866102469356536
+  },
+  {
+   "key": "direct-lucy-0036-S-base.png",
+   "iou": 1,
+   "rgb": 0.00013438150910434723
+  },
+  {
+   "key": "direct-lucy-0048-S-base.png",
+   "iou": 1,
+   "rgb": 0.00005438033607047691
+  },
+  {
+   "key": "direct-lucy-0060-S-base.png",
+   "iou": 1,
+   "rgb": 0.00003568879371877231
+  },
+  {
+   "key": "direct-dragon-0000-S-base.png",
+   "iou": 0.9999577345731192,
+   "rgb": 0.000014089071107541879
+  },
+  {
+   "key": "direct-dragon-0012-S-base.png",
+   "iou": 1,
+   "rgb": 0.00008287493136919746
+  },
+  {
+   "key": "direct-dragon-0024-S-base.png",
+   "iou": 1,
+   "rgb": 0.000025666692333359
+  },
+  {
+   "key": "direct-dragon-0036-S-base.png",
+   "iou": 1,
+   "rgb": 0.0000867765009235499
+  },
+  {
+   "key": "direct-dragon-0048-S-base.png",
+   "iou": 1,
+   "rgb": 0.00007554510514934323
+  },
+  {
+   "key": "direct-dragon-0060-S-base.png",
+   "iou": 1,
+   "rgb": 0.00005483100301570517
+  }
+ ]
+}

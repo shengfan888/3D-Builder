@@ -1,0 +1,42 @@
+{
+ "sharp": "0.35.6",
+ "onnx": {
+  "common": "1.22.0",
+  "node": "1.22.0"
+ },
+ "models": [
+  {
+   "rfilename": "onnx/realesr-general-x4v3.onnx",
+   "blobId": "6bff64d30c711ca4bff57d26f40a3672733e390e",
+   "size": 4866418,
+   "lfs": {
+    "sha256": "5518a106453e751655edc12f208973207ab8355d0cafc1816b8a9041b01810dd",
+    "size": 4866418,
+    "pointerSize": 132
+   },
+   "url": "https://huggingface.co/thisismert/real-esrgan-onnx/resolve/238b42ef61dcf2cd2c8b3632208ae29b847f194d/onnx/realesr-general-x4v3.onnx"
+  },
+  {
+   "rfilename": "onnx/realesr-general-wdn-x4v3.onnx",
+   "blobId": "c1e01172f8a8304bdc4b470f8de746abb1d69d09",
+   "size": 4866418,
+   "lfs": {
+    "sha256": "1a94b28646b806071cf2d8d2d28d71e7f4b0cfc375536aa00c6c70856f115ece",
+    "size": 4866418,
+    "pointerSize": 132
+   },
+   "url": "https://huggingface.co/thisismert/real-esrgan-onnx/resolve/238b42ef61dcf2cd2c8b3632208ae29b847f194d/onnx/realesr-general-wdn-x4v3.onnx"
+  }
+ ],
+ "conditions": [
+  "scale",
+  "jpeg"
+ ],
+ "order": [
+  "cubic",
+  "unsharp",
+  "general",
+  "wdn"
+ ],
+ "cases": 108
+}

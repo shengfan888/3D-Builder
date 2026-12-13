@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-1795933108-1560979740-2371310243-1065072332-2530215555-3807629857-2623005871",
+  "appcontainer": true,
+  "job": "lm10-build-cat-b-7ca0cce4c",
+  "input": {
+    "evidence.npz": "ecc9b302a7a6ad2f010320366b9be7afbdf3e3adc73e4af6faf2ae588ef5fe8e",
+    "job.json": "51d488855b06012398e0065bd65df149d9abcafdc5ccf614b4ca1af2359d6503",
+    "produce.py": "c602c423f543c5f90c60b8cfb90921d7ca21218fae38c645a85f25460f1d31b1"
+  },
+  "outputs": {
+    "model.blend": "d327046a436a015bd9bd23cdb50ac285f492abde26100a331ed1bbf93caab698",
+    "model.glb": "a2804a9b4fcc8e0ce9d38739af6c5568741483ceb985bb0d352c02c54792daf8",
+    "report.json": "c445887e6b2ab251b4f651219413639e5875fd019381e7ec3924a7caaca463f3"
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "no_new_capture": true,
+  "portraitWidthHeight": [
+    2160.0,
+    3840.0
+  ],
+  "sampleBoundaryMarginMin": 0.08,
+  "levels": [
+    5,
+    40
+  ],
+  "cameraCount": 48,
+  "focalPx": 2785.9393453303337,
+  "simulations": [
+    {
+      "seconds": 15,
+      "shutterDen": 60,
+      "framesAt30fps": 450,
+      "arcPerFrameAt30fps": 0.8,
+      "observations": 102833,
+      "body": {
+        "medianPx": 1.468,
+        "p90Px": 3.561,
+        "p95Px": 4.146,
+        "underOnePct": 33.449
+      },
+      "hand": {
+        "medianPx": 2.107,
+        "p90Px": 3.341,
+        "p95Px": 3.601,
+        "underOnePct": 12.11
+      },
+      "ribbons": {
+        "medianPx": 2.198,
+        "p90Px": 4.651,
+        "p95Px": 5.722,
+        "underOnePct": 19.491
+      },
+      "blue_expression": {
+        "medianPx": 1.762,
+        "p90Px": 3.147,
+        "p95Px": 3.428,
+        "underOnePct": 13.869
+      },
+      "canopy": {
+        "medianPx": 2.07,
+        "p90Px": 3.884,
+        "p95Px": 4.136,
+        "underOnePct": 14.778
+      }
+    },
+    {
+      "seconds": 15,
+      "shutterDen": 125,
+      "framesAt30fps": 450,
+      "arcPerFrameAt30fps": 0.8,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.704,
+        "p90Px": 1.709,
+        "p95Px": 1.99,
+        "underOnePct": 66.044
+      },
+      "hand": {
+        "medianPx": 1.012,
+        "p90Px": 1.604,
+        "p95Px": 1.729,
+        "underOnePct": 49.104
+      },
+      "ribbons": {
+        "medianPx": 1.055,
+        "p90Px": 2.232,
+        "p95Px": 2.747,
+        "underOnePct": 47.66
+      },
+      "blue_expression": {
+        "medianPx": 0.846,
+        "p90Px": 1.51,
+        "p95Px": 1.645,
+        "underOnePct": 61.778
+      },
+      "canopy": {
+        "medianPx": 0.993,
+        "p90Px": 1.864,
+        "p95Px": 1.985,
+        "underOnePct": 50.396
+      }
+    },
+    {
+      "seconds": 15,
+      "shutterDen": 250,
+      "framesAt30fps": 450,
+      "arcPerFrameAt30fps": 0.8,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.352,
+        "p90Px": 0.855,
+        "p95Px": 0.995,
+        "underOnePct": 95.119
+      },
+      "hand": {
+        "medianPx": 0.506,
+        "p90Px": 0.802,
+        "p95Px": 0.864,
+        "underOnePct": 99.72
+      },
+      "ribbons": {
+        "medianPx": 0.527,
+        "p90Px": 1.116,
+        "p95Px": 1.373,
+        "underOnePct": 85.623
+      },
+      "blue_expression": {
+        "medianPx": 0.423,
+        "p90Px": 0.755,
+        "p95Px": 0.823,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.497,
+        "p90Px": 0.932,
+        "p95Px": 0.993,
+        "underOnePct": 95.466
+      }
+    },
+    {
+      "seconds": 30,
+      "shutterDen": 60,
+      "framesAt30fps": 900,
+      "arcPerFrameAt30fps": 0.4,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.734,
+        "p90Px": 1.781,
+        "p95Px": 2.073,
+        "underOnePct": 64.297
+      },
+      "hand": {
+        "medianPx": 1.054,
+        "p90Px": 1.67,
+        "p95Px": 1.801,
+        "underOnePct": 45.437
+      },
+      "ribbons": {
+        "medianPx": 1.099,
+        "p90Px": 2.325,
+        "p95Px": 2.861,
+        "underOnePct": 45.754
+      },
+      "blue_expression": {
+        "medianPx": 0.881,
+        "p90Px": 1.573,
+        "p95Px": 1.714,
+        "underOnePct": 58.471
+      },
+      "canopy": {
+        "medianPx": 1.035,
+        "p90Px": 1.942,
+        "p95Px": 2.068,
+        "underOnePct": 48.107
+      }
+    },
+    {
+      "seconds": 30,
+      "shutterDen": 125,
+      "framesAt30fps": 900,
+      "arcPerFrameAt30fps": 0.4,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.352,
+        "p90Px": 0.855,
+        "p95Px": 0.995,
+        "underOnePct": 95.119
+      },
+      "hand": {
+        "medianPx": 0.506,
+        "p90Px": 0.802,
+        "p95Px": 0.864,
+        "underOnePct": 99.72
+      },
+      "ribbons": {
+        "medianPx": 0.527,
+        "p90Px": 1.116,
+        "p95Px": 1.373,
+        "underOnePct": 85.623
+      },
+      "blue_expression": {
+        "medianPx": 0.423,
+        "p90Px": 0.755,
+        "p95Px": 0.823,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.497,
+        "p90Px": 0.932,
+        "p95Px": 0.993,
+        "underOnePct": 95.466
+      }
+    },
+    {
+      "seconds": 30,
+      "shutterDen": 250,
+      "framesAt30fps": 900,
+      "arcPerFrameAt30fps": 0.4,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.176,
+        "p90Px": 0.427,
+        "p95Px": 0.498,
+        "underOnePct": 99.976
+      },
+      "hand": {
+        "medianPx": 0.253,
+        "p90Px": 0.401,
+        "p95Px": 0.432,
+        "underOnePct": 100.0
+      },
+      "ribbons": {
+        "medianPx": 0.264,
+        "p90Px": 0.558,
+        "p95Px": 0.687,
+        "underOnePct": 99.855
+      },
+      "blue_expression": {
+        "medianPx": 0.211,
+        "p90Px": 0.378,
+        "p95Px": 0.411,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.248,
+        "p90Px": 0.466,
+        "p95Px": 0.496,
+        "underOnePct": 100.0
+      }
+    },
+    {
+      "seconds": 45,
+      "shutterDen": 60,
+      "framesAt30fps": 1350,
+      "arcPerFrameAt30fps": 0.26666666666666666,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.489,
+        "p90Px": 1.187,
+        "p95Px": 1.382,
+        "underOnePct": 82.738
+      },
+      "hand": {
+        "medianPx": 0.702,
+        "p90Px": 1.114,
+        "p95Px": 1.2,
+        "underOnePct": 81.717
+      },
+      "ribbons": {
+        "medianPx": 0.733,
+        "p90Px": 1.55,
+        "p95Px": 1.907,
+        "underOnePct": 66.449
+      },
+      "blue_expression": {
+        "medianPx": 0.587,
+        "p90Px": 1.049,
+        "p95Px": 1.143,
+        "underOnePct": 85.733
+      },
+      "canopy": {
+        "medianPx": 0.69,
+        "p90Px": 1.295,
+        "p95Px": 1.379,
+        "underOnePct": 71.129
+      }
+    },
+    {
+      "seconds": 45,
+      "shutterDen": 125,
+      "framesAt30fps": 1350,
+      "arcPerFrameAt30fps": 0.26666666666666666,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.235,
+        "p90Px": 0.57,
+        "p95Px": 0.663,
+        "underOnePct": 99.472
+      },
+      "hand": {
+        "medianPx": 0.337,
+        "p90Px": 0.535,
+        "p95Px": 0.576,
+        "underOnePct": 100.0
+      },
+      "ribbons": {
+        "medianPx": 0.352,
+        "p90Px": 0.744,
+        "p95Px": 0.916,
+        "underOnePct": 96.69
+      },
+      "blue_expression": {
+        "medianPx": 0.282,
+        "p90Px": 0.503,
+        "p95Px": 0.548,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.331,
+        "p90Px": 0.621,
+        "p95Px": 0.662,
+        "underOnePct": 100.0
+      }
+    },
+    {
+      "seconds": 45,
+      "shutterDen": 250,
+      "framesAt30fps": 1350,
+      "arcPerFrameAt30fps": 0.26666666666666666,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.117,
+        "p90Px": 0.285,
+        "p95Px": 0.332,
+        "underOnePct": 100.0
+      },
+      "hand": {
+        "medianPx": 0.169,
+        "p90Px": 0.267,
+        "p95Px": 0.288,
+        "underOnePct": 100.0
+      },
+      "ribbons": {
+        "medianPx": 0.176,
+        "p90Px": 0.372,
+        "p95Px": 0.458,
+        "underOnePct": 100.0
+      },
+      "blue_expression": {
+        "medianPx": 0.141,
+        "p90Px": 0.252,
+        "p95Px": 0.274,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.166,
+        "p90Px": 0.311,
+        "p95Px": 0.331,
+        "underOnePct": 100.0
+      }
+    },
+    {
+      "seconds": 60,
+      "shutterDen": 60,
+      "framesAt30fps": 1800,
+      "arcPerFrameAt30fps": 0.2,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.367,
+        "p90Px": 0.89,
+        "p95Px": 1.037,
+        "underOnePct": 93.957
+      },
+      "hand": {
+        "medianPx": 0.527,
+        "p90Px": 0.835,
+        "p95Px": 0.9,
+        "underOnePct": 99.186
+      },
+      "ribbons": {
+        "medianPx": 0.549,
+        "p90Px": 1.163,
+        "p95Px": 1.431,
+        "underOnePct": 83.414
+      },
+      "blue_expression": {
+        "medianPx": 0.441,
+        "p90Px": 0.787,
+        "p95Px": 0.857,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.517,
+        "p90Px": 0.971,
+        "p95Px": 1.034,
+        "underOnePct": 92.622
+      }
+    },
+    {
+      "seconds": 60,
+      "shutterDen": 125,
+      "framesAt30fps": 1800,
+      "arcPerFrameAt30fps": 0.2,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.176,
+        "p90Px": 0.427,
+        "p95Px": 0.498,
+        "underOnePct": 99.976
+      },
+      "hand": {
+        "medianPx": 0.253,
+        "p90Px": 0.401,
+        "p95Px": 0.432,
+        "underOnePct": 100.0
+      },
+      "ribbons": {
+        "medianPx": 0.264,
+        "p90Px": 0.558,
+        "p95Px": 0.687,
+        "underOnePct": 99.855
+      },
+      "blue_expression": {
+        "medianPx": 0.211,
+        "p90Px": 0.378,
+        "p95Px": 0.411,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.248,
+        "p90Px": 0.466,
+        "p95Px": 0.496,
+        "underOnePct": 100.0
+      }
+    },
+    {
+      "seconds": 60,
+      "shutterDen": 250,
+      "framesAt30fps": 1800,
+      "arcPerFrameAt30fps": 0.2,
+      "observations": 102833,
+      "body": {
+        "medianPx": 0.088,
+        "p90Px": 0.214,
+        "p95Px": 0.249,
+        "underOnePct": 100.0
+      },
+      "hand": {
+        "medianPx": 0.126,
+        "p90Px": 0.2,
+        "p95Px": 0.216,
+        "underOnePct": 100.0
+      },
+      "ribbons": {
+        "medianPx": 0.132,
+        "p90Px": 0.279,
+        "p95Px": 0.343,
+        "underOnePct": 100.0
+      },
+      "blue_expression": {
+        "medianPx": 0.106,
+        "p90Px": 0.189,
+        "p95Px": 0.206,
+        "underOnePct": 100.0
+      },
+      "canopy": {
+        "medianPx": 0.124,
+        "p90Px": 0.233,
+        "p95Px": 0.248,
+        "underOnePct": 100.0
+      }
+    }
+  ],
+  "independentIllustrationOnly": [
+    {
+      "baselineMM": 15,
+      "depthMM": 300,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 80.0,
+      "first_order_depth_error_MM_for_half_pixel": 1.875
+    },
+    {
+      "baselineMM": 15,
+      "depthMM": 500,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 48.0,
+      "first_order_depth_error_MM_for_half_pixel": 5.208
+    },
+    {
+      "baselineMM": 15,
+      "depthMM": 1000,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 24.0,
+      "first_order_depth_error_MM_for_half_pixel": 20.833
+    },
+    {
+      "baselineMM": 50,
+      "depthMM": 300,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 266.667,
+      "first_order_depth_error_MM_for_half_pixel": 0.562
+    },
+    {
+      "baselineMM": 50,
+      "depthMM": 500,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 160.0,
+      "first_order_depth_error_MM_for_half_pixel": 1.562
+    },
+    {
+      "baselineMM": 50,
+      "depthMM": 1000,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 80.0,
+      "first_order_depth_error_MM_for_half_pixel": 6.25
+    },
+    {
+      "baselineMM": 100,
+      "depthMM": 300,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 533.333,
+      "first_order_depth_error_MM_for_half_pixel": 0.281
+    },
+    {
+      "baselineMM": 100,
+      "depthMM": 500,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 320.0,
+      "first_order_depth_error_MM_for_half_pixel": 0.781
+    },
+    {
+      "baselineMM": 100,
+      "depthMM": 1000,
+      "rectifiedFocalPx": 1600,
+      "disparityPx": 160.0,
+      "first_order_depth_error_MM_for_half_pixel": 3.125
+    }
+  ]
+}

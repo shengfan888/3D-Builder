@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-2451526401-218281827-2845475166-89025979-2057819936-2834470691-53382620",
+  "appcontainer": true,
+  "job": "detail11-build-dragon-w-63a17e43a",
+  "input": {
+    "evidence.npz": "372fff7d3d362c16895551199329289bb7edef9264c9602c15c2c09f9efc0ab5",
+    "job.json": "fda6b11cc55ba5357c915fd82f7e656a4cbca5ec51913e467fb4f947e05caa51",
+    "produce.py": "d026233b81f822772a35e7fde205618efd44bd067d7ecead083eb5bf93b8ac2a"
+  },
+  "outputs": {
+    "model.blend": "fd384018d3f311b9e8a05164f494b2250fdea2694d4e5cc2128f1add0326b8ba",
+    "model.glb": "a50a3ee1faf79768ed3d67d76558d7ce641fc594afc0698a3d8aa23372d49bd0",
+    "report.json": "76de3e2274d34ff8590df4cbd5395b5d3e06978c57b9e9605a650829a3028a4f"
+  }
+}

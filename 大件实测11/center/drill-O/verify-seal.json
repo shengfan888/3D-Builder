@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-4237046409-4019109740-157159762-917279775-666076772-1489782987-2675353521",
+  "appcontainer": true,
+  "job": "detail11-verify-drill-o-539b8335b",
+  "input": {
+    "cameras.json": "43edb6b5d6a8ac9e5d6021ce56fb69c6c66ea9510d1c234c592b059f212eb7f9",
+    "model.glb": "5fe3fa2f216496d0ef994b29ed25efacbfae4db03d9e85277512f07581820579",
+    "report.json": "0ec7491d5ce287ec52cc51729eb43eb4a73985f3e1522369b7226dc61ee983f6",
+    "verify.py": "aca5797910a859973569271f0a7a0c07929d5788e6a7c892d4233ef8b106f3f4"
+  },
+  "outputs": {
+    "observed.npz": "efc7c6796f622cb210a0bb877148e8932415cc23a968d3b35a530d486337901d",
+    "verify.json": "a530ccfda160473f9f71bf6ae27bb344b243f696790f9bc47926e4ffaf0a23f8"
+  }
+}

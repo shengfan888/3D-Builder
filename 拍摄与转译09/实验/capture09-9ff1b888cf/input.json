@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "angles.json": "dc4b1fd81e2fa94f94206943da5fde5ff1cc25b38412c2e362fce48b3a4553c3",
+    "asset.glb": "2fe222b4f42dfc938287a225833078cd32df1cfee30f199b838c5e8835e5d0e9",
+    "trace.py": "13045351a8890407ef945676cbfdfd38747d9f2e50eee88f5ed071021d048a22"
+  },
+  "token": {
+    "appcontainer": true,
+    "sid": "S-1-15-2-1032753633-3076279293-2305792298-2783449062-2065473388-1054276297-2879893153",
+    "runtime_capability": "S-1-15-3-1024-2145104828-2906572602-1515624204-3162238245-2431415084-4208861883-2420238422-40376085",
+    "capability_count": 1,
+    "pid": 48924,
+    "exit": 0,
+    "lpac_requested": false,
+    "child_limit": 0,
+    "memory_limit": 4294967296
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "part": "HERO raised boot shin scarlet",
+    "against": "HERO raised boot calf",
+    "vertices": 110,
+    "triangles": 2636,
+    "allInside": 110,
+    "allOutside": 0,
+    "ambiguous": 0
+  },
+  {
+    "part": "HERO delicate closed mouth",
+    "against": "HERO sculpted face and jaw",
+    "vertices": 160,
+    "triangles": 19456,
+    "allInside": 0,
+    "allOutside": 160,
+    "ambiguous": 0
+  },
+  {
+    "part": "BLUE_closed right lilac eyelid",
+    "against": "BLUE_sculpted continuous face and cranium",
+    "vertices": 641,
+    "triangles": 27648,
+    "allInside": 0,
+    "allOutside": 641,
+    "ambiguous": 0
+  },
+  {
+    "part": "HERO raised boot ankle blade",
+    "against": "HERO raised boot calf",
+    "vertices": 576,
+    "triangles": 2636,
+    "allInside": 96,
+    "allOutside": 480,
+    "ambiguous": 0
+  }
+]

@@ -1,0 +1,1180 @@
+[
+ {
+  "uri": "dragon-A.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.479Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2739684
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 57075,
+   "totalTriangleCount": 114164,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-B.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.533Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2395728
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 49908,
+   "totalTriangleCount": 99840,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-C.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.561Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2124972
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 44269,
+   "totalTriangleCount": 88548,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-H.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.645Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 8041296
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 134016,
+   "totalTriangleCount": 268060,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-J.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.738Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 7486116
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 124761,
+   "totalTriangleCount": 249560,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-K.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.780Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2750004
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 57289,
+   "totalTriangleCount": 114600,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-L.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.832Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2375124
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 49479,
+   "totalTriangleCount": 98980,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-P.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.872Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2536068
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 52833,
+   "totalTriangleCount": 105680,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-R.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:11.936Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2750004
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 57289,
+   "totalTriangleCount": 114600,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-S.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.145Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 17439120
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 290652,
+   "totalTriangleCount": 581304,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-T.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.191Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 2461032
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 51270,
+   "totalTriangleCount": 102552,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "dragon-W.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.298Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 9063492
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 151029,
+   "totalTriangleCount": 302204,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-A.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.310Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 628584
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 13096,
+   "totalTriangleCount": 26188,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-B.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.322Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 630336
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 13132,
+   "totalTriangleCount": 26264,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-C.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.335Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 602976
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 12562,
+   "totalTriangleCount": 25124,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-K.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.345Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 628224
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 13088,
+   "totalTriangleCount": 26176,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-L.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.356Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 631656
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 13160,
+   "totalTriangleCount": 26316,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-O.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.369Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 731484
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 15239,
+   "totalTriangleCount": 30480,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "drill-V.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.380Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 664488
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 13844,
+   "totalTriangleCount": 27684,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-A.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.395Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 611112
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 12732,
+   "totalTriangleCount": 25460,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-B.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.405Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 541128
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 11274,
+   "totalTriangleCount": 22544,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-C.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.412Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 427080
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 8898,
+   "totalTriangleCount": 17792,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-H.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.435Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 1417284
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 29527,
+   "totalTriangleCount": 59052,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-J.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.455Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 1262532
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 26303,
+   "totalTriangleCount": 52604,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-K.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.466Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 608232
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 12672,
+   "totalTriangleCount": 25340,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-L.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.475Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 530184
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 11046,
+   "totalTriangleCount": 22088,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-P.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.484Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 536232
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 11172,
+   "totalTriangleCount": 22340,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-R.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.494Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 608232
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 12672,
+   "totalTriangleCount": 25340,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-S.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.612Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 10577640
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 176294,
+   "totalTriangleCount": 352588,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-T.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.625Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 464808
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 9684,
+   "totalTriangleCount": 19364,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ },
+ {
+  "uri": "lucy-W.glb",
+  "mimeType": "model/gltf-binary",
+  "validatorVersion": "2.0.0-dev.3.10",
+  "validatedAt": "2026-12-12T13:36:12.662Z",
+  "issues": {
+   "numErrors": 0,
+   "numWarnings": 0,
+   "numInfos": 0,
+   "numHints": 0,
+   "messages": [],
+   "truncated": false
+  },
+  "info": {
+   "version": "2.0",
+   "generator": "Khronos glTF Blender I/O v4.5.49",
+   "resources": [
+    {
+     "pointer": "/buffers/0",
+     "mimeType": "application/gltf-buffer",
+     "storage": "glb",
+     "byteLength": 1579116
+    }
+   ],
+   "animationCount": 0,
+   "materialCount": 1,
+   "hasMorphTargets": false,
+   "hasSkins": false,
+   "hasTextures": false,
+   "hasDefaultScene": true,
+   "drawCallCount": 1,
+   "totalVertexCount": 32897,
+   "totalTriangleCount": 65804,
+   "maxUVs": 0,
+   "maxInfluences": 0,
+   "maxAttributes": 3
+  }
+ }
+]

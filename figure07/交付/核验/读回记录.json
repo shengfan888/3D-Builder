@@ -1,0 +1,202 @@
+{
+  "software": "4.5.5 LTS",
+  "order": "figures-07",
+  "build": "d01",
+  "groups": {
+    "plinth": {
+      "min": [
+        -0.316879,
+        -0.366191,
+        -0.078
+      ],
+      "max": [
+        0.319947,
+        0.292752,
+        0.00046
+      ],
+      "objects": 11,
+      "vertices": 1790,
+      "triangles": 2620
+    },
+    "regalia": {
+      "min": [
+        -0.495887,
+        -0.088363,
+        0.050942
+      ],
+      "max": [
+        0.420254,
+        0.380601,
+        0.780605
+      ],
+      "objects": 104,
+      "vertices": 79261,
+      "triangles": 105450
+    },
+    "hero": {
+      "min": [
+        -0.2,
+        -0.125,
+        0.0
+      ],
+      "max": [
+        0.282788,
+        0.147599,
+        0.9364
+      ],
+      "objects": 201,
+      "vertices": 104329,
+      "triangles": 207402
+    },
+    "blue": {
+      "min": [
+        -0.361619,
+        -0.166734,
+        -0.0
+      ],
+      "max": [
+        -0.03958,
+        0.020014,
+        0.328158
+      ],
+      "objects": 128,
+      "vertices": 98724,
+      "triangles": 196342
+    },
+    "dome": {
+      "min": [
+        0.109248,
+        -0.1446,
+        0.0
+      ],
+      "max": [
+        0.332496,
+        0.04243,
+        0.394835
+      ],
+      "objects": 217,
+      "vertices": 122875,
+      "triangles": 243308
+    }
+  },
+  "isolatedWorkers": 5,
+  "inputs": {
+    "blue.py": "00d3913e00662e19787b95c97152a04a3f9c8a6302b2ea67a3e07b718f1430f3",
+    "dome.py": "4f055f83bc5914cc563768c1d4ae2265ad2edb0251c9bd3a90ebe788f158e28e",
+    "hero.py": "383a854e45bd1d8a129687e6ab81a2b073d679eb7b0159619012e97e3659f410",
+    "order.json": "2543f6f6f9260720acda10b6d461eb4c6b520dfdeac04b289744a23e2ed02a06",
+    "params.json": "28b60c801bf668ef0eeb6228f852a38aa04ccdd4a276c609edf9c83f099e67a0",
+    "plinth.py": "a520baf82e26ca3eb92c60d4a3a5ae1aea108157b9a7dc5282671e33837a67a9",
+    "regalia.py": "c48c89c988c6e22b849c60a24ef3d3225acdd916d6d17dc87c438cdc2d666d73",
+    "stage.py": "972bd08fe55475b1f540ffd3c6d358dd1ddea4aef1f0867256f8040dbb401470"
+  },
+  "roundtrips": [
+    {
+      "id": "d03",
+      "source": "glb",
+      "view": "front",
+      "sourceHash": "336c43bf3f8d8af1d8c9ab9269d61f351552eb8760fdfb5407e8d170bf9c9bf1",
+      "previewHash": "e1bb37d3f05c6de99a7feab2ba0a2d63559f724c6eaf3a0ca2d75ad777874eed",
+      "width": 1080,
+      "height": 1440,
+      "maxBoundsDifference": 0,
+      "photoDigest": "7b53a01490a9cda04ed96d79e374daf56790f4cd45b091b6d43614beea86d599"
+    },
+    {
+      "id": "d06",
+      "source": "blend",
+      "view": "low",
+      "sourceHash": "6478d84748a9b473243675d137d74b21eea874977cc0d56542a2836f3d614ada",
+      "previewHash": "b9d85d377993a19a00b3959a2b36b10b9463407fb0d0f0263409700da1c0ef47",
+      "width": 892,
+      "height": 1040,
+      "maxBoundsDifference": 0,
+      "photoDigest": "f2d4310a17ac090093497accee0944cdc9abfce2b07e9aa17514ad97269852a3"
+    },
+    {
+      "id": "d04",
+      "source": "blend",
+      "view": "reverse",
+      "sourceHash": "6478d84748a9b473243675d137d74b21eea874977cc0d56542a2836f3d614ada",
+      "previewHash": "15046635660813134334b5655fb377e703b037bfab6c0e16dc03791cbcf26c7c",
+      "width": 886,
+      "height": 1014,
+      "maxBoundsDifference": 0,
+      "photoDigest": "f2f86e63efdf1cb7be838cd418dcd312fc81adbc539df6f99df0a9aa2f067581"
+    },
+    {
+      "id": "d05",
+      "source": "blend",
+      "view": "back",
+      "sourceHash": "6478d84748a9b473243675d137d74b21eea874977cc0d56542a2836f3d614ada",
+      "previewHash": "d1c9f55b0846d0b3015507c8efa00d6ad72c41abf626258a92223e5a276feb04",
+      "width": 902,
+      "height": 978,
+      "maxBoundsDifference": 0,
+      "photoDigest": "c729096a2c635cc31ce4df9b21d730424fc947175d5202256806889e5b74b2c3"
+    }
+  ],
+  "pack": {
+    "source": "d01",
+    "original": {
+      "size": 16092856,
+      "sha256": "336c43bf3f8d8af1d8c9ab9269d61f351552eb8760fdfb5407e8d170bf9c9bf1",
+      "triangles": 755122,
+      "draws": 689,
+      "materials": 77,
+      "errors": 0,
+      "warnings": 0,
+      "issues": [
+        "UNUSED_OBJECT"
+      ]
+    },
+    "web": {
+      "size": 2664344,
+      "sha256": "73fc7ed23efb7952d1de493089e7a1a348bb925d5b25d2fc8e6fc08b2add13ec",
+      "triangles": 509498,
+      "draws": 77,
+      "materials": 77,
+      "errors": 0,
+      "warnings": 0,
+      "issues": [
+        "UNSUPPORTED_EXTENSION",
+        "UNUSED_OBJECT"
+      ]
+    },
+    "flags": [
+      "-i",
+      "in.glb",
+      "-o",
+      "web.glb",
+      "-kn",
+      "-km",
+      "-cc",
+      "-ce",
+      "ext",
+      "-vp",
+      "16",
+      "-vn",
+      "12",
+      "-vc",
+      "12",
+      "-si",
+      "0.67",
+      "-se",
+      "0.001",
+      "-slb"
+    ],
+    "log": ""
+  },
+  "browser": "159.0.8154.58",
+  "browserViewports": [
+    [
+      1220,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "frameworkDigestsMatched": true
+}

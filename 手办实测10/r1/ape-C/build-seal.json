@@ -1,0 +1,15 @@
+{
+  "identity": "S-1-15-2-1139008833-3492605786-2554194149-810349010-830800921-4084608436-3013736764",
+  "appcontainer": true,
+  "job": "lm10-build-ape-c-589332171",
+  "input": {
+    "evidence.npz": "800c867ed035f8a7006dc3210049b77b9320fe6491984ce63abbfbd34ca1b056",
+    "job.json": "c0dd5583fec45ac5435d6e5ce393a36c6ff580fade5bbf93af86173dffdc8a37",
+    "produce.py": "29909023e29ecc3e4eff3c087ec93e00e4af99d3668f6a36c83f33cf40061743"
+  },
+  "outputs": {
+    "model.blend": "3131a6e3fa944db07454279e7622d638c604fb67fe818b197cd075f114e1d03c",
+    "model.glb": "681f1c5bb0f53ebcd39f59e5c3adb12e385df42c97510551a2e54489440a0d38",
+    "report.json": "0ab108e4f3d50f50839f522cd6491e4fcc5651c648b610df443a7fd8df79cf64"
+  }
+}

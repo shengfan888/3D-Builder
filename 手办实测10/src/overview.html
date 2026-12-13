@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>实拍与模型 · 同机位对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f7f2;margin:0;color:#232c2a;font:18px/1.5 "Microsoft YaHei",sans-serif;width:1344px;padding:36px 44px 30px}
+header,footer,aside{display:flex;align-items:baseline;justify-content:space-between}
+header{border-bottom:2px solid #27342f;padding-bottom:18px}h1{font-size:37px;line-height:1.3;letter-spacing:1px;margin:0;font-weight:700}header b,footer i{font:600 16px/1.4 Consolas,monospace;letter-spacing:1.4px;color:#49625a}
+main{display:grid;grid-template-columns:repeat(4,1fr);gap:17px 12px;padding:16px 0 21px}
+h2{margin:0 0 -6px;font-size:24px;line-height:1.42}h2 b{font:600 21px Consolas;color:#167361;margin-right:12px}h2 small{display:block;font-size:16px;font-weight:400;color:#5c6660;margin-top:3px}
+.pic{height:260px;background:#e6e7e1;position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden}canvas{width:260px;height:260px}
+img{position:absolute;max-width:none}
+aside{margin-top:7px;padding:0 3px;font-size:18px;font-weight:550;font-variant-numeric:tabular-nums}
+aside span{font-weight:400;color:#545f59;font-size:16px}
+footer{border-top:1px solid #acb1a8;padding:14px 0 0;font-size:17px;color:#46524b}
+footer i{font-size:14px;letter-spacing:.2px}
+</style>
+<header><h1 id="title">桌面摆件　实拍与模型对照</h1><b>LINEMOD　/　GLB　　01</b></header>
+<main id="grid"></main>
+<footer><div id="notes">数据为画面所示留验视角的轮廓 IoU ↑ 与表面深度平均绝对误差 ↓。同排同机位、同倍率。</div><i>Hinterstoisser et al. · CC BY 4.0</i></footer>
+<script src="data/overview.js"></script>
+<script>
+const grid=document.getElementById('grid')
+function draw(mode='color'){
+ const extra=mode==='extra',loss=mode==='loss',eye=mode==='eye',gain=mode==='gain'||loss,clay=mode==='clay'
+ document.querySelector('header b').textContent='LINEMOD　/　GLB　　0'+({color:1,clay:2,gain:3,extra:4,loss:5,eye:6})[mode]
+ document.getElementById('title').textContent=({color:'桌面摆件　实拍与模型对照',clay:'灰模对照　去掉颜色看几何',gain:'加深度后，哪些表面更接近实拍？',extra:'补测　同样的深度，不同的容差',loss:'反例　加深度后误差增大的机位',eye:'眼部特写　模型保留了多少明暗细节？'})[mode]
+ const heads=extra?[['实拍','新留验视角'],['B','已知机位','彩照、内参和位姿'],['C','加深度','容差 1.45 mm'],['D','放宽容差','容差 3.45 mm']]:gain?[['实拍','未参与建模'],['B','已知机位','无深度约束'],['C','加深度','有深度约束'],['Δ','误差变化','青色改善 · 橙红变差']]:[['实拍','未参与建模'],['A','只用照片','从画面方格自估镜头与机位'],['B','已知机位','照片 + 镜头内参 + 相对位姿'],['C','再加深度','其余步骤与 B 组一致']]
+ grid.innerHTML=heads.map(h=>'<h2>'+(h.length===3?'<b>'+h[0]+'</b>'+h[1]:h[0])+'<small>'+h.at(-1)+'</small></h2>').join('')
+ for(const [i,item] of (extra?SUPP:MAIN).items.entries()){
+  const j=loss?[5,2,3][i]:0,f=item.shots[j],key=item.k,scale=260/f.crop[2],name=MAIN.items[i].name
+  const append=(inside,info)=>{let e=document.createElement('div');e.innerHTML='<div class="pic">'+inside+'</div><aside>'+info+'</aside>';grid.append(e);return e}
+  if(eye){
+   if(i>=2)break
+   const g=DETAIL[i],size=260/19
+   for(let a of ['ref','A','B','C']){
+    const u=(a==='ref'?'rgb/'+g.tag:'views/'+g.tag+'-'+a)+'.png'
+    append('<img src="'+u+'" style="width:'+size*640+'px;left:calc(50% - '+((g.x+.5)*size)+'px);top:calc(50% - '+((g.y+.5)*size)+'px)">',(a==='ref'?name+' #'+g.id:'相对实拍 '+(g.stats[a]/g.stats.ref*100).toFixed(0)+'%')+'<span>梯度 '+g.stats[a].toFixed(1)+'</span>')
+   }
+   continue
+  }
+  const place=url=>'<img src="'+url+'" style="width:'+640*scale+'px;left:calc(50% - '+(f.crop[0]*scale)+'px);top:calc(50% - '+(f.crop[1]*scale)+'px)">'
+  append(place('rgb/'+f.tag+'.png'),name+'　#'+String(f.id).padStart(6,'0')+'<span>主体 '+f.bbox[2]+' × '+f.bbox[3]+' px</span>')
+  for(const a of (extra?'BCD':gain?'BC':'ABC')){
+   const m=f.metrics[a]
+   const c=append('<canvas></canvas>',m.iou.toFixed(1)+'%<span>'+m.mae.toFixed(2)+' mm</span>').querySelector('canvas')
+   renderGLB(c,item,a,j,f.crop,clay||gain?'clay':'color',0,0,640)
+  }
+  if(gain)append(place('views/'+f.tag+'-gain.png'), '变化 ≥ 2 mm<span>占共同区域 '+(100*f.changed/f.common).toFixed(1)+'%</span>')
+ }
+ document.getElementById('notes').textContent=gain?'青色越深，误差下降越多。浅米色表示差异小，灰色表示未纳入评价。下方占比按模型深度差计。':'数据为画面所示留验视角的轮廓 IoU ↑ 与表面深度平均绝对误差 ↓。同排同机位、同倍率。'
+ if(eye)document.getElementById('notes').textContent='原生分辨率同窗放大。中心 13 × 13 像素的亮度梯度第 95 百分位，仅反映两个局部的明暗变化。'
+}
+draw()
+</script></html>
