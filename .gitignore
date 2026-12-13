@@ -71,7 +71,9 @@ build/
 **/inspect/overview.js
 **/四向对照.html
 **/细节校对.html
-/拍摄与转译09/补拍机位.html
+/figure07/校对/screen-*.png
+/figure08/evidence/compare-*.png
+/拍摄与转译09/手机样片/打开样片.html
 /拍摄与转译09/手机样片/cloud-data.js
 /手办实测10/交付/打开实拍对照.html
 /大件实测11/交付/打开大件对照.html
@@ -85,4 +87,3 @@ build/
 /大件实测11/source/pro/
 /大件实测11/source/calib_pro/
 /固体外显研究/evidence/raw/
-

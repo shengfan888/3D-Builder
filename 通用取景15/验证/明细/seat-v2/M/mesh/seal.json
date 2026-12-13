@@ -1,0 +1,18 @@
+{
+  "job": "take15-mesh-seatM-00f23ed560",
+  "worker": "S-1-15-2-910336122-2628836593-1228836937-3639726609-3478026496-647321354-401928514",
+  "appcontainer": true,
+  "seconds": 7.16,
+  "args": {},
+  "inputs": {
+    "evidence.npz": "3024ed016fae203f6c35a84c17771ea4aa5a704faf6489ab787fee44189f9323",
+    "job.json": "8410d1533f3f734adf6d632be4ef5adf1af190766c95ba8dc473e7b540c415d2",
+    "plan.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "run.py": "2317500e23f76632313c56793dc32785d408f6c65711a817706c64dca10e942c"
+  },
+  "outputs": {
+    "model.blend": "28e09cb2b368c484b413024c2d0bbccf435f111b676b743e254a5dbf458e347c",
+    "model.glb": "2f3dc31a7c96939d863c9ee13b88beb461ae12e951f61b392887acb5416ce66c",
+    "report.json": "4912a3fe888d83f74e7dfd48a005a933e39050cc3a683ed2dfb234761df0cbe6"
+  }
+}

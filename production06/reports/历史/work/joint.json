@@ -1,0 +1,10 @@
+{
+  "sample_count": 9308,
+  "inside_count": 29,
+  "min_clearance_mm": -0.7090084254741669,
+  "bottom_top_in_wall": [
+    334,
+    318
+  ],
+  "passed": false
+}

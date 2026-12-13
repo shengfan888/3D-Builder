@@ -1,0 +1,45 @@
+{
+  "job": "take15-studio-02927e820b",
+  "worker": "S-1-15-2-388022195-3292804420-4213468528-3092852174-4152468029-3572610761-1533227116",
+  "appcontainer": true,
+  "seconds": 345.1,
+  "args": {
+    "mode": "final",
+    "size": 820,
+    "spp": 12,
+    "views": [
+      "line0",
+      "line1",
+      "line2",
+      "line3",
+      "line4",
+      "line5",
+      "space0",
+      "space1",
+      "space2",
+      "space3",
+      "space4",
+      "space5"
+    ]
+  },
+  "inputs": {
+    "plan.json": "ea14de2466619640d5a6b74c8f496e9fe6de681cad2864099a5f4f737da66a02",
+    "run.py": "df2ebe6e3eb51fbc2dfb091038fad342e0d180a5c0791dacd42fe920db969dbb"
+  },
+  "outputs": {
+    "line0.jpg": "968680a02902434e2f06138fc25c4226230f54ec1e85f0ae95190a0aab468eb5",
+    "line1.jpg": "ce9bd4d2ce61195d30052af26c894d334ccae9b4425c70a6c7ea6fbd8f5a213d",
+    "line2.jpg": "38785f6438f83822792eb3f51f764e5f997ff4b1f856ba9fc6fc0fddada5c93a",
+    "line3.jpg": "15f8e5bfb098dc9aca2ac03057d43b03e32039cac3f57e4b2c434978b363c85a",
+    "line4.jpg": "a7d61454352453d67a510c3d37f23ce95fb1a735caad118e6db0ff8b6c63ab99",
+    "line5.jpg": "94187fc5d08612a20a270bdea17feac640091cac341a449eb50eb97ef48f9d8d",
+    "poses.json": "7b8b850187295af4e357dbcd502d63f6b2c4b43985996a28ac65a217ab1e6acb",
+    "progress.txt": "4a8949bcaa9294f64d67e8008f42c07b879fedecdea9f8b826ed52408a12f4c5",
+    "space0.jpg": "afac3f0da7367adf403f3d14b6d5cf80dd1f445a7e0be049051292630a3200c2",
+    "space1.jpg": "36094428710996c019ab50638dd808a33d4d54787c61aaf2a840aaa8e950a376",
+    "space2.jpg": "af012ce89d57a46d968bc79450ed371ccfe71a2baba04d8e00fc70a48250b450",
+    "space3.jpg": "d96eee21c46a38eeace95ba0636b99d570bb2f37c88b4e90b6290ebc10d0c647",
+    "space4.jpg": "407e67c8dd05ec631d465108d806ba29036c4f868d7b35b2a90812ccc7aafc5b",
+    "space5.jpg": "c918f6bdac4e87ec78f59fa9dcb01f016cd7eb4c329defe84e98baf057339924"
+  }
+}

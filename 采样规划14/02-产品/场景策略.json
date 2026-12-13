@@ -1,0 +1,1212 @@
+{
+  "version": "guide.1.0",
+  "unit": "degree",
+  "measured": false,
+  "scenes": [
+    {
+      "id": "group",
+      "title": "手办补拍",
+      "subject": "三件组像",
+      "legend": "四角保留外沿，圆点表示计划机位。正面朝下，透明罩在右。",
+      "stop": "看清连接和间隙。场景动过就另建摆位。",
+      "tags": [
+        "套组手办",
+        "薄片与镂空"
+      ],
+      "slots": [
+        {
+          "id": "A01",
+          "name": "透明罩侧面",
+          "cue": "向透明罩侧移动，让靴尖离开罩顶。",
+          "check": "看清抬膝、靴尖与罩顶的前后关系。靴尖若被挡，左右挪小半步再留一张。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 90,
+          "planDown": 5
+        },
+        {
+          "id": "A02",
+          "name": "正背与飘带",
+          "cue": "移动到正背，保留底座和所有带尾。",
+          "check": "带根、分叉、背篮与后跟同时入画。若飘带位置和原来不同，请另记一组。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 180,
+          "planDown": 5
+        },
+        {
+          "id": "A03",
+          "name": "蓝发一侧",
+          "cue": "绕到蓝发侧，分开耳机与袖口。",
+          "check": "检查耳机、蝴蝶与左袖的间距，以及两只小像在底座上的前后排布。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 270,
+          "planDown": 5
+        },
+        {
+          "id": "A04",
+          "name": "蓝发侧前",
+          "cue": "在蓝发侧前方，留出带尾和指尖。",
+          "check": "让左袖、带尾、蝴蝶与指尖分开。保留底座边缘，避免裁掉红色带尖。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 315,
+          "planDown": 5
+        },
+        {
+          "id": "A05",
+          "name": "高位 · 伸手与肩甲",
+          "cue": "抬高手机，看清发顶与肩甲间隙。",
+          "check": "同时看到发缝、猫耳根部、伸手与肩甲。锐度落在主体，尤其注意指尖。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 30,
+          "planDown": 40
+        },
+        {
+          "id": "A06",
+          "name": "高位 · 后跟与篮口",
+          "cue": "抬高到右后方，分开后跟和篮口。",
+          "check": "让后跟与篮口、叶舟边缘错开。看清右侧飘带内外两片。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 135,
+          "planDown": 40
+        },
+        {
+          "id": "A07",
+          "name": "高位 · 带根与背发",
+          "cue": "从左后上方看带根与背发。",
+          "check": "核对带根连接、背发、肩甲叠层和袖片反面。发顶不能过曝。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 225,
+          "planDown": 40
+        },
+        {
+          "id": "A08",
+          "name": "高位 · 左袖与底座",
+          "cue": "从左前上方看袖口与底座。",
+          "check": "看清三件摆放、蝴蝶上沿和袖口内侧。检查蓝发小像是否移动过。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": 315,
+          "planDown": 40
+        },
+        {
+          "id": "B01",
+          "name": "主角双眼与发际",
+          "cue": "降到眼高，带上发际和衣领。",
+          "check": "睫毛尖、虹膜、高光与下巴同时清楚。组像的正面并非角色的正脸。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": 60,
+          "planDown": 0
+        },
+        {
+          "id": "B02",
+          "name": "主角侧脸与发尾",
+          "cue": "向侧面移动，鼻尖移到轮廓上。",
+          "check": "核对发束尖端、鼻唇凸度、脸与领口的间隙。让鼻尖尽量落在外轮廓上。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": 135,
+          "planDown": 0
+        },
+        {
+          "id": "B03",
+          "name": "蓝发眼妆与耳机",
+          "cue": "平视小像，分清一闭一睁与额点。",
+          "check": "放大原始照片，确认半睁眼、闭眼、额头双点、唇缝各自可辨，不使用美颜。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": 0,
+          "planDown": 0
+        },
+        {
+          "id": "B04",
+          "name": "罩沿正面和内件",
+          "cue": "靠近罩沿，保留内件和下颌。",
+          "check": "分别找外轮廓、内侧亮线、罩下脸和蘑菇。白色反光不要盖住整条下缘。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": 0,
+          "planDown": 2
+        },
+        {
+          "id": "B05",
+          "name": "罩沿侧前与耳朵",
+          "cue": "移到侧前方，让耳朵与罩沿分开。",
+          "check": "哪条边跟结构走，哪条高光在移动。看清内件和壳之间的空隙。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": 45,
+          "planDown": 5
+        },
+        {
+          "id": "B06",
+          "name": "脚跟与背篮",
+          "cue": "从后跟拍到篮口，留住支撑腿。",
+          "check": "核对后跟包边、篮子把手、肩绳和带尾谁在前。若完全重叠，向正背面移动。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": 165,
+          "planDown": 20
+        },
+        {
+          "id": "C01",
+          "name": "留验 · 蓝发侧前",
+          "cue": "只作留验，蓝发侧前方稍高。",
+          "check": "只用于最终核对。不得参加配准、造型、贴图、选模或调参。允许用独立标记定位相机。",
+          "guide": "test",
+          "role": "holdout",
+          "planAz": 335,
+          "planDown": 18
+        },
+        {
+          "id": "C02",
+          "name": "留验 · 透明罩侧后",
+          "cue": "只作留验，透明罩侧后方稍高。",
+          "check": "同样单独存放。先冻结模型，再核对靴尖、手、罩沿、背面飘带的相对遮挡。",
+          "guide": "test",
+          "role": "holdout",
+          "planAz": 115,
+          "planDown": 18
+        }
+      ],
+      "quick": [
+        "A01",
+        "A02",
+        "A04",
+        "A05"
+      ]
+    },
+    {
+      "id": "orbit",
+      "title": "单件环绕",
+      "subject": "桌面单件",
+      "legend": "角标提醒留边。环上的点表示计划进度，不能测量实际重叠率。",
+      "stop": "三圈完成后检查盲区。连接帧和另拍的 4 至 6 张留验单独建组。",
+      "tags": [
+        "白色或弱纹理",
+        "天然不规则表面"
+      ],
+      "slots": [
+        {
+          "id": "L01",
+          "name": "低位圈 · 第 1 张",
+          "cue": "对准起点，保留整件和固定标记。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 0,
+          "planDown": 5
+        },
+        {
+          "id": "L02",
+          "name": "低位圈 · 第 2 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 15,
+          "planDown": 5
+        },
+        {
+          "id": "L03",
+          "name": "低位圈 · 第 3 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 30,
+          "planDown": 5
+        },
+        {
+          "id": "L04",
+          "name": "低位圈 · 第 4 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 45,
+          "planDown": 5
+        },
+        {
+          "id": "L05",
+          "name": "低位圈 · 第 5 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 60,
+          "planDown": 5
+        },
+        {
+          "id": "L06",
+          "name": "低位圈 · 第 6 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 75,
+          "planDown": 5
+        },
+        {
+          "id": "L07",
+          "name": "低位圈 · 第 7 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 90,
+          "planDown": 5
+        },
+        {
+          "id": "L08",
+          "name": "低位圈 · 第 8 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 105,
+          "planDown": 5
+        },
+        {
+          "id": "L09",
+          "name": "低位圈 · 第 9 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 120,
+          "planDown": 5
+        },
+        {
+          "id": "L10",
+          "name": "低位圈 · 第 10 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 135,
+          "planDown": 5
+        },
+        {
+          "id": "L11",
+          "name": "低位圈 · 第 11 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 150,
+          "planDown": 5
+        },
+        {
+          "id": "L12",
+          "name": "低位圈 · 第 12 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 165,
+          "planDown": 5
+        },
+        {
+          "id": "L13",
+          "name": "低位圈 · 第 13 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 180,
+          "planDown": 5
+        },
+        {
+          "id": "L14",
+          "name": "低位圈 · 第 14 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 195,
+          "planDown": 5
+        },
+        {
+          "id": "L15",
+          "name": "低位圈 · 第 15 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 210,
+          "planDown": 5
+        },
+        {
+          "id": "L16",
+          "name": "低位圈 · 第 16 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 225,
+          "planDown": 5
+        },
+        {
+          "id": "L17",
+          "name": "低位圈 · 第 17 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 240,
+          "planDown": 5
+        },
+        {
+          "id": "L18",
+          "name": "低位圈 · 第 18 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 255,
+          "planDown": 5
+        },
+        {
+          "id": "L19",
+          "name": "低位圈 · 第 19 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 270,
+          "planDown": 5
+        },
+        {
+          "id": "L20",
+          "name": "低位圈 · 第 20 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 285,
+          "planDown": 5
+        },
+        {
+          "id": "L21",
+          "name": "低位圈 · 第 21 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 300,
+          "planDown": 5
+        },
+        {
+          "id": "L22",
+          "name": "低位圈 · 第 22 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 315,
+          "planDown": 5
+        },
+        {
+          "id": "L23",
+          "name": "低位圈 · 第 23 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 330,
+          "planDown": 5
+        },
+        {
+          "id": "L24",
+          "name": "低位圈 · 第 24 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 345,
+          "planDown": 5
+        },
+        {
+          "id": "M01",
+          "name": "中位圈 · 第 1 张",
+          "cue": "对准起点，保留整件和固定标记。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 0,
+          "planDown": 25
+        },
+        {
+          "id": "M02",
+          "name": "中位圈 · 第 2 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 15,
+          "planDown": 25
+        },
+        {
+          "id": "M03",
+          "name": "中位圈 · 第 3 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 30,
+          "planDown": 25
+        },
+        {
+          "id": "M04",
+          "name": "中位圈 · 第 4 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 45,
+          "planDown": 25
+        },
+        {
+          "id": "M05",
+          "name": "中位圈 · 第 5 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 60,
+          "planDown": 25
+        },
+        {
+          "id": "M06",
+          "name": "中位圈 · 第 6 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 75,
+          "planDown": 25
+        },
+        {
+          "id": "M07",
+          "name": "中位圈 · 第 7 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 90,
+          "planDown": 25
+        },
+        {
+          "id": "M08",
+          "name": "中位圈 · 第 8 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 105,
+          "planDown": 25
+        },
+        {
+          "id": "M09",
+          "name": "中位圈 · 第 9 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 120,
+          "planDown": 25
+        },
+        {
+          "id": "M10",
+          "name": "中位圈 · 第 10 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 135,
+          "planDown": 25
+        },
+        {
+          "id": "M11",
+          "name": "中位圈 · 第 11 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 150,
+          "planDown": 25
+        },
+        {
+          "id": "M12",
+          "name": "中位圈 · 第 12 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 165,
+          "planDown": 25
+        },
+        {
+          "id": "M13",
+          "name": "中位圈 · 第 13 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 180,
+          "planDown": 25
+        },
+        {
+          "id": "M14",
+          "name": "中位圈 · 第 14 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 195,
+          "planDown": 25
+        },
+        {
+          "id": "M15",
+          "name": "中位圈 · 第 15 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 210,
+          "planDown": 25
+        },
+        {
+          "id": "M16",
+          "name": "中位圈 · 第 16 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 225,
+          "planDown": 25
+        },
+        {
+          "id": "M17",
+          "name": "中位圈 · 第 17 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 240,
+          "planDown": 25
+        },
+        {
+          "id": "M18",
+          "name": "中位圈 · 第 18 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 255,
+          "planDown": 25
+        },
+        {
+          "id": "M19",
+          "name": "中位圈 · 第 19 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 270,
+          "planDown": 25
+        },
+        {
+          "id": "M20",
+          "name": "中位圈 · 第 20 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 285,
+          "planDown": 25
+        },
+        {
+          "id": "M21",
+          "name": "中位圈 · 第 21 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 300,
+          "planDown": 25
+        },
+        {
+          "id": "M22",
+          "name": "中位圈 · 第 22 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 315,
+          "planDown": 25
+        },
+        {
+          "id": "M23",
+          "name": "中位圈 · 第 23 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 330,
+          "planDown": 25
+        },
+        {
+          "id": "M24",
+          "name": "中位圈 · 第 24 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 345,
+          "planDown": 25
+        },
+        {
+          "id": "H01",
+          "name": "高位圈 · 第 1 张",
+          "cue": "对准起点，保留整件和固定标记。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 0,
+          "planDown": 40
+        },
+        {
+          "id": "H02",
+          "name": "高位圈 · 第 2 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 15,
+          "planDown": 40
+        },
+        {
+          "id": "H03",
+          "name": "高位圈 · 第 3 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 30,
+          "planDown": 40
+        },
+        {
+          "id": "H04",
+          "name": "高位圈 · 第 4 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 45,
+          "planDown": 40
+        },
+        {
+          "id": "H05",
+          "name": "高位圈 · 第 5 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 60,
+          "planDown": 40
+        },
+        {
+          "id": "H06",
+          "name": "高位圈 · 第 6 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 75,
+          "planDown": 40
+        },
+        {
+          "id": "H07",
+          "name": "高位圈 · 第 7 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 90,
+          "planDown": 40
+        },
+        {
+          "id": "H08",
+          "name": "高位圈 · 第 8 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 105,
+          "planDown": 40
+        },
+        {
+          "id": "H09",
+          "name": "高位圈 · 第 9 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 120,
+          "planDown": 40
+        },
+        {
+          "id": "H10",
+          "name": "高位圈 · 第 10 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 135,
+          "planDown": 40
+        },
+        {
+          "id": "H11",
+          "name": "高位圈 · 第 11 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 150,
+          "planDown": 40
+        },
+        {
+          "id": "H12",
+          "name": "高位圈 · 第 12 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 165,
+          "planDown": 40
+        },
+        {
+          "id": "H13",
+          "name": "高位圈 · 第 13 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 180,
+          "planDown": 40
+        },
+        {
+          "id": "H14",
+          "name": "高位圈 · 第 14 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 195,
+          "planDown": 40
+        },
+        {
+          "id": "H15",
+          "name": "高位圈 · 第 15 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 210,
+          "planDown": 40
+        },
+        {
+          "id": "H16",
+          "name": "高位圈 · 第 16 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 225,
+          "planDown": 40
+        },
+        {
+          "id": "H17",
+          "name": "高位圈 · 第 17 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 240,
+          "planDown": 40
+        },
+        {
+          "id": "H18",
+          "name": "高位圈 · 第 18 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 255,
+          "planDown": 40
+        },
+        {
+          "id": "H19",
+          "name": "高位圈 · 第 19 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 270,
+          "planDown": 40
+        },
+        {
+          "id": "H20",
+          "name": "高位圈 · 第 20 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 285,
+          "planDown": 40
+        },
+        {
+          "id": "H21",
+          "name": "高位圈 · 第 21 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 300,
+          "planDown": 40
+        },
+        {
+          "id": "H22",
+          "name": "高位圈 · 第 22 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 315,
+          "planDown": 40
+        },
+        {
+          "id": "H23",
+          "name": "高位圈 · 第 23 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 330,
+          "planDown": 40
+        },
+        {
+          "id": "H24",
+          "name": "高位圈 · 第 24 张",
+          "cue": "移一格再停稳，保留上一张大部分表面。",
+          "check": "回看两帧，检查同一块表面约七成重叠。看不清就加过渡帧。",
+          "guide": "orbit",
+          "role": "fit",
+          "planAz": 345,
+          "planDown": 40
+        }
+      ]
+    },
+    {
+      "id": "label",
+      "title": "包装与铭牌",
+      "subject": "字标与图案",
+      "legend": "内框对齐字行，短边线提示平行。保留图案两端。",
+      "stop": "原片逐字能读，侧面可判断刻痕与平面印刷。",
+      "tags": [
+        "硬表面与铭牌",
+        "重复纹样与平面"
+      ],
+      "slots": [
+        {
+          "id": "P01",
+          "name": "定位",
+          "cue": "先保留物体两个转角和标牌。",
+          "check": "标牌可定位到具体一面。",
+          "guide": "edge",
+          "role": "fit",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "P02",
+          "name": "正拍",
+          "cue": "与标牌平行，让字行落在框内。",
+          "check": "原尺寸能读出首尾字符、点和横线。",
+          "guide": "label",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "P03",
+          "name": "左斜",
+          "cue": "向左平移，观察笔画边缘。",
+          "check": "高光离开字面，保留一个转角。",
+          "guide": "label",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "P04",
+          "name": "右斜",
+          "cue": "换到右侧，看边缘有没有凸起。",
+          "check": "两边读数冲突时标记待核。",
+          "guide": "label",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        }
+      ]
+    },
+    {
+      "id": "relief",
+      "title": "浅纹与织物",
+      "subject": "衣褶或雕纹",
+      "legend": "十字标定位，箭头只指灯的位置。相机和物体保持不动。",
+      "stop": "不同光向下暗边换侧，可区分阴影和色纹。",
+      "tags": [
+        "深色雕像与浮雕",
+        "织物与毛绒"
+      ],
+      "slots": [
+        {
+          "id": "R01",
+          "name": "柔光定位",
+          "cue": "固定相机，先拍一张柔光参考。",
+          "check": "保留相邻结构，选一处清楚的交点。",
+          "guide": "anchor",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "R02",
+          "name": "左侧斜光",
+          "cue": "只移灯到左侧，保持定位点不动。",
+          "check": "看同一条沟的明暗是否随光向变化。相机动过则重开组。",
+          "guide": "lampL",
+          "role": "light",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "R03",
+          "name": "右侧斜光",
+          "cue": "只移灯到右侧，保持定位点不动。",
+          "check": "看同一条沟的明暗是否随光向变化。相机动过则重开组。",
+          "guide": "lampR",
+          "role": "light",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "R04",
+          "name": "上侧斜光",
+          "cue": "只移灯到上侧，保持定位点不动。",
+          "check": "看同一条沟的明暗是否随光向变化。相机动过则重开组。",
+          "guide": "lampU",
+          "role": "light",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "R05",
+          "name": "下侧斜光",
+          "cue": "只移灯到下侧，保持定位点不动。",
+          "check": "看同一条沟的明暗是否随光向变化。相机动过则重开组。",
+          "guide": "lampD",
+          "role": "light",
+          "planAz": null,
+          "planDown": null
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "title": "透明与亮面",
+      "subject": "透明罩与内件",
+      "legend": "两条短边提示观察区。保留壳的外缘和内部遮挡。",
+      "stop": "至少能分清轮廓与移动高光。不能确认壳厚时标未知。",
+      "tags": [
+        "透明与半透明",
+        "高光与金属"
+      ],
+      "slots": [
+        {
+          "id": "G01",
+          "name": "普通光",
+          "cue": "先拍完整轮廓，保留支撑点。",
+          "check": "边缘亮部有层次。",
+          "guide": "edge",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "G02",
+          "name": "暗底",
+          "cue": "固定手机，换暗底看亮边。",
+          "check": "深浅背景之间保留同一外壳边。",
+          "guide": "glass",
+          "role": "light",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "G03",
+          "name": "亮底",
+          "cue": "保持同机位，换亮底看暗边。",
+          "check": "看清内件与外壳。无法换底就说明原因。",
+          "guide": "glass",
+          "role": "light",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "G04",
+          "name": "侧斜观察",
+          "cue": "向一侧平移，让高光移开罩沿。",
+          "check": "区别移动高光和结构，侧视记录厚度。",
+          "guide": "glass",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        }
+      ]
+    },
+    {
+      "id": "macro",
+      "title": "微小零件",
+      "subject": "扣件与细齿",
+      "legend": "定位框保留两端。近中远指焦平面，需由使用者主动控制。",
+      "stop": "能数齿并确定厚度。多焦平面只算一个机位。",
+      "tags": [
+        "微小部件"
+      ],
+      "slots": [
+        {
+          "id": "D01",
+          "name": "带尺定位",
+          "cue": "刻度尺贴近同一平面，拍全零件。",
+          "check": "清晰端点可量取，保留上下文。",
+          "guide": "edge",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "D02",
+          "name": "近焦平面",
+          "cue": "固定支架，检查近处纹路。",
+          "check": "若机型无法手动调焦，后退至能合焦，跳过无效重复。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "D03",
+          "name": "中焦平面",
+          "cue": "固定支架，检查中处纹路。",
+          "check": "若机型无法手动调焦，后退至能合焦，跳过无效重复。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "D04",
+          "name": "远焦平面",
+          "cue": "固定支架，检查远处纹路。",
+          "check": "若机型无法手动调焦，后退至能合焦，跳过无效重复。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "D05",
+          "name": "侧斜厚度",
+          "cue": "移动手机，从侧斜拍清边缘。",
+          "check": "边缘厚度和间隙可见。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "title": "家具与房间",
+      "subject": "展柜与墙角",
+      "legend": "竖线用于参照，保留前一帧的共同地标。走动时先看路。",
+      "stop": "前后两段接得上，接地点、两条尺度和起点闭环可核。",
+      "tags": [
+        "大型家具与场景"
+      ],
+      "slots": [
+        {
+          "id": "S01",
+          "name": "标记起点",
+          "cue": "站稳后拍门口与第一处地标。",
+          "check": "记起点和两条不同方向的实测长度。",
+          "guide": "vertical",
+          "role": "fit",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "S02",
+          "name": "沿边平移",
+          "cue": "横移一步，停稳后保留前一处地标。",
+          "check": "前后两帧有共同边角，不能只转手机。",
+          "guide": "overlap",
+          "role": "fit",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "S03",
+          "name": "转角衔接",
+          "cue": "让转角两侧同时入画。",
+          "check": "相邻两段各保留独立的真实特征。",
+          "guide": "vertical",
+          "role": "fit",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "S04",
+          "name": "接触与连接",
+          "cue": "降低机位，看清柜脚和墙缝。",
+          "check": "能判断是否接地、靠墙，必要时另补连接件。",
+          "guide": "detail",
+          "role": "reference",
+          "planAz": null,
+          "planDown": null
+        },
+        {
+          "id": "S05",
+          "name": "回到起点",
+          "cue": "从新位置再次拍到最初地标。",
+          "check": "确认路线闭合，有缺口时返回对应段。",
+          "guide": "overlap",
+          "role": "fit",
+          "planAz": null,
+          "planDown": null
+        }
+      ]
+    }
+  ]
+}

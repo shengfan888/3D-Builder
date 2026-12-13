@@ -1,0 +1,113 @@
+{
+  "browser": "159.0.8154.58",
+  "offline": true,
+  "touchEmulation": true,
+  "matrix": [
+    {
+      "width": 390,
+      "height": 844,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 805
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 820
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 533
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 637
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 892
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 984
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 320
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 265
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "samples": 111,
+      "issues": [],
+      "tiny": [],
+      "ratio": 0.75,
+      "shutterBottom": 695
+    }
+  ],
+  "checks": [
+    "逐格浏览",
+    "开关辅助",
+    "退出面板",
+    "重试",
+    "采用",
+    "复拍不重计",
+    "重载",
+    "撤销重置",
+    "转换转台",
+    "无框特写",
+    "独立留验",
+    "72 槽走完",
+    "JSON 下载",
+    "全部跳过后结束",
+    "重新补拍"
+  ],
+  "issues": [],
+  "fast": {
+    "taps": 78,
+    "adopted": 72,
+    "stage": "end"
+  },
+  "perPhotoActions": 144,
+  "fastSetupExcluded": true
+}

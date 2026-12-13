@@ -1,0 +1,26 @@
+{
+  "files": 4,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [
+        "随拍归档17/源码/随拍.css",
+        "随拍归档17/源码/随拍.js",
+        "随拍归档17/源码/本机归档.js",
+        "随拍归档17/源码/交付.js"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

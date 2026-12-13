@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline' 'self'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>随拍 · 物体采样演练</title><link rel="stylesheet" href="lens.tokens.css"></head>
+<body><main class="lens">
+<aside class="stand"><div class="signature"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12V4h8m10 0h8v8M3 20v8h8m10 0h8v-8"/><circle cx="16" cy="16" r="6.3"/><circle cx="16" cy="16" r="1.7" fill="currentColor"/></svg>随拍</div>
+<h1>按场景试拍</h1><p>试试快门、复拍和换角度。<br>画面为示例，不会调用相机。</p>
+<nav id="quick" aria-label="试用不同场景"></nav>
+<div class="lightnote">点画面下方的提示，可查看拍法。</div></aside>
+<section id="camera" aria-label="移动采样演练">
+ <div class="headbar">
+  <button id="scene" aria-haspopup="dialog"><span id="sceneName"></span><svg class="symbol" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+  <span class="mock">演练</span>
+  <button id="ink" aria-pressed="true" aria-label="显示构图辅助"></button>
+ </div>
+ <figure id="window"><div id="imageBox"><img id="actual" alt="手办实拍参考"><svg id="art" viewBox="0 0 300 400" role="img" aria-label="静态物体示意"></svg><svg id="drawing" viewBox="0 0 300 400" fill="none" aria-hidden="true"></svg></div></figure>
+ <div id="trail" aria-hidden="true"></div>
+ <div class="below">
+  <div id="where"></div>
+  <button id="hint" aria-haspopup="dialog"><span id="pict"></span><span id="saying" aria-live="polite"></span><span id="more"></span></button>
+ </div>
+ <div class="thumbs" id="live">
+  <button id="queueOpen" aria-haspopup="dialog"><span id="miniIcon"></span><span id="count"></span></button>
+  <button id="shoot" class="metal" aria-label="模拟快门"></button>
+  <button id="skip"><span id="skipIcon"></span><span id="skipText">稍后拍</span></button>
+ </div>
+ <div class="thumbs" id="confirm" hidden><button id="again">重拍</button><button id="use">用这张</button></div>
+ <div class="thumbs" id="end" hidden><button id="checkQueue">查看清单</button><button id="resume">继续补拍</button></div>
+ <p id="safety" role="status">仅用样图练习，不会拍照</p>
+ <dialog id="panel" aria-labelledby="panelTitle">
+  <div class="panel-top"><h2 id="panelTitle"></h2><button id="close" aria-label="收起面板"></button></div>
+  <div id="contents"></div>
+ </dialog>
+</section></main>
+<script>const data=/*CONFIG*/,photos=/*PHOTOS*/</script><script src="对象示意.js"></script><script src="mobile.js"></script>
+</body></html>

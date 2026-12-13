@@ -1,0 +1,26 @@
+{
+  "files": 4,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [
+        "照片归档16/源码/归档.css",
+        "照片归档16/源码/归档.js",
+        "照片归档16/源码/命名和打包.js",
+        "照片归档16/源码/同步目录.js"
+      ],
+      "skipped": []
+    },
+    "render": {
+      "checked": [],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

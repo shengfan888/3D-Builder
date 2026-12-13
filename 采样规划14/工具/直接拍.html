@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline' 'self'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>拍一组照片</title><link rel="stylesheet" href="easy.tokens.css">
+</head><body>
+<main class="easy">
+ <section id="capture" aria-label="拍摄演练">
+  <header><button id="objects" aria-haspopup="dialog"><span id="name">手办</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><button id="progress" aria-label="看已拍照片">已拍 0 张</button><button id="toggle" aria-label="构图辅助线" aria-pressed="true" title="构图辅助线"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m13-5v5h-5"/><path id="slash" d="m3 3 18 18"/></svg></button></header>
+  <div id="preview"><div id="paper"><img id="photo" alt="手办拍摄示例"><svg id="example" viewBox="0 0 300 400" role="img" aria-label="固定构图示意"></svg><svg id="lines" viewBox="0 0 300 400" fill="none" aria-hidden="true"></svg></div></div>
+  <div class="words" aria-live="polite" aria-atomic="true"><span id="step"></span><h1 id="cue"></h1></div>
+  <div class="commands"><button id="last">上一步</button><button id="simulate"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4a1 1 0 011 1v11a1 1 0 01-1 1H3a1 1 0 01-1-1V8a1 1 0 011-1Z"/><circle cx="12" cy="13" r="4"/></svg><span id="go">模拟拍照</span></button><button id="later">稍后拍</button></div>
+  <p id="status" role="status">示例练习，不会打开相机</p>
+ </section>
+ <section id="done" hidden aria-label="照片和缺项">
+  <div class="toprow"><button id="return">‹　返回</button><button id="swap">换个例子</button></div>
+  <h2 id="result"></h2><p id="resultNote"></p>
+  <div id="strip"></div><button class="primary" id="next"></button>
+  <button id="saveNow">先保存现有记录</button>
+  <p id="saved" role="status"></p>
+  <div class="links"><button id="again">重新练习</button><a href="完整路线演练.html">需要更多角度？</a></div>
+ </section>
+ <dialog id="choices" aria-labelledby="chooseTitle"><div class="toprow"><h2 id="chooseTitle">你想拍什么？</h2><button id="dismiss">关闭</button></div><div id="options"></div><p>换个例子，之前的进度会保留。</p></dialog>
+</main>
+<script>const photos=/*PHOTOS*/</script><script src="对象示意.js"></script><script src="easy.js"></script>
+</body></html>

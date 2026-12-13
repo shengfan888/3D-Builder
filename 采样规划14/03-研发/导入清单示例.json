@@ -1,0 +1,147 @@
+{
+  "schema": "capture.1",
+  "kind": "private-backup",
+  "projectID": "demo-figures",
+  "revision": "r001",
+  "parent": null,
+  "guide": "guide.1.0",
+  "purpose": "手办旧片登记示例",
+  "access": "private",
+  "batches": [
+    {
+      "batchID": "import-4",
+      "sessionID": "legacy-import",
+      "objectID": "group",
+      "poseGroup": "unknown-4",
+      "source": "file",
+      "condition": "unknown"
+    },
+    {
+      "batchID": "import-5",
+      "sessionID": "legacy-import",
+      "objectID": "group",
+      "poseGroup": "unknown-5",
+      "source": "file",
+      "condition": "unknown"
+    },
+    {
+      "batchID": "import-6",
+      "sessionID": "legacy-import",
+      "objectID": "group",
+      "poseGroup": "unknown-6",
+      "source": "file",
+      "condition": "unknown"
+    },
+    {
+      "batchID": "import-7",
+      "sessionID": "legacy-import",
+      "objectID": "group",
+      "poseGroup": "unknown-7",
+      "source": "file",
+      "condition": "unknown"
+    }
+  ],
+  "attempts": [
+    {
+      "attemptID": "old-4",
+      "batchID": "import-4",
+      "objectID": "group",
+      "segmentID": "legacy",
+      "slotID": null,
+      "role": "reference",
+      "status": "pending",
+      "plan": null,
+      "poseMeasured": null,
+      "intrinsicsMeasured": null,
+      "takenAt": null,
+      "resource": {
+        "sourceName": "ref-04.jpg",
+        "path": "originals/old-4.jpg",
+        "bytes": 147647,
+        "sha256": "f2f86e63efdf1cb7be838cd418dcd312fc81adbc539df6f99df0a9aa2f067581",
+        "pixels": [
+          1080,
+          1440
+        ],
+        "orientation": null
+      }
+    },
+    {
+      "attemptID": "old-5",
+      "batchID": "import-5",
+      "objectID": "group",
+      "segmentID": "legacy",
+      "slotID": null,
+      "role": "reference",
+      "status": "pending",
+      "plan": null,
+      "poseMeasured": null,
+      "intrinsicsMeasured": null,
+      "takenAt": null,
+      "resource": {
+        "sourceName": "ref-05.jpg",
+        "path": "originals/old-5.jpg",
+        "bytes": 208797,
+        "sha256": "c729096a2c635cc31ce4df9b21d730424fc947175d5202256806889e5b74b2c3",
+        "pixels": [
+          1080,
+          1440
+        ],
+        "orientation": null
+      }
+    },
+    {
+      "attemptID": "old-6",
+      "batchID": "import-6",
+      "objectID": "group",
+      "segmentID": "legacy",
+      "slotID": null,
+      "role": "reference",
+      "status": "pending",
+      "plan": null,
+      "poseMeasured": null,
+      "intrinsicsMeasured": null,
+      "takenAt": null,
+      "resource": {
+        "sourceName": "ref-06.jpg",
+        "path": "originals/old-6.jpg",
+        "bytes": 166876,
+        "sha256": "f2d4310a17ac090093497accee0944cdc9abfce2b07e9aa17514ad97269852a3",
+        "pixels": [
+          1080,
+          1440
+        ],
+        "orientation": null
+      }
+    },
+    {
+      "attemptID": "old-7",
+      "batchID": "import-7",
+      "objectID": "group",
+      "segmentID": "legacy",
+      "slotID": null,
+      "role": "reference",
+      "status": "pending",
+      "plan": null,
+      "poseMeasured": null,
+      "intrinsicsMeasured": null,
+      "takenAt": null,
+      "resource": {
+        "sourceName": "ref-07.jpg",
+        "path": "originals/old-7.jpg",
+        "bytes": 301360,
+        "sha256": "7b53a01490a9cda04ed96d79e374daf56790f4cd45b091b6d43614beea86d599",
+        "pixels": [
+          1080,
+          1440
+        ],
+        "orientation": null
+      }
+    }
+  ],
+  "gaps": [
+    "正背和高位",
+    "独立留验未采集",
+    "实尺未核"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "job": "take15-studio-b01f0e3f60",
+  "worker": "S-1-15-2-2073023634-1452897060-2847421648-3553544616-4066932340-3247326410-2977241142",
+  "appcontainer": true,
+  "seconds": 7.24,
+  "args": {
+    "mode": "objects",
+    "size": 820,
+    "spp": 14,
+    "views": [
+      "seat0"
+    ]
+  },
+  "inputs": {
+    "plan.json": "6e1eb52ea9334f487d66a48129bf100b85351d0819ba3fb065956ae685f05544",
+    "run.py": "199efb79fa73c1854e6379a198cb65f702a333576254676feeac0276a446a881"
+  },
+  "outputs": {
+    "poses.json": "7b8b850187295af4e357dbcd502d63f6b2c4b43985996a28ac65a217ab1e6acb",
+    "seat.blend": "fcb6f9a9452636024d769d8204272d028d3986766dd19f05df1c440ef076c1e8",
+    "seat.glb": "36afc69d31c59aec0502c56e79fbf972b1a7958687f6e78fdf0a76d419ae24ae",
+    "seat.npz": "6e5b86d0b30c5671c89cb2bfea927b5a976344c3d91e4b5ffb8bd9cff7d9510a"
+  }
+}

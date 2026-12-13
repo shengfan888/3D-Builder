@@ -1,0 +1,17 @@
+{
+  "job": "take15-test-archR-eee0fcba1a",
+  "worker": "S-1-15-2-679472347-712771694-2859322265-3373818073-3044373019-4214312818-2588141180",
+  "appcontainer": true,
+  "seconds": 16.63,
+  "args": {},
+  "inputs": {
+    "cameras.json": "b44e38982482562044ddfd6fca276a893cbf8f45b959c0202b2ff031f37aff33",
+    "model.glb": "6e3631624d96df76fa3fd80237ada62c0ee8abc28b6f62d6f4826b005706ccf0",
+    "plan.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "run.py": "aca5797910a859973569271f0a7a0c07929d5788e6a7c892d4233ef8b106f3f4"
+  },
+  "outputs": {
+    "observed.npz": "a6228538c9ef2bc0c7ebe2eaadca257c6a1417570cd7e20ff4f459b98b7c8f3c",
+    "verify.json": "3cb22f736e63378469c7d99d91290734d1b525b25bec402ebad01c3346666b41"
+  }
+}

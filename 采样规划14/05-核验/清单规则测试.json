@@ -1,0 +1,26 @@
+{
+  "inputPhotos": 4,
+  "priorSHA": "matched",
+  "exampleSelected": 0,
+  "roleTest": "synthetic",
+  "syntheticSelected": {
+    "fit": 2,
+    "holdout": 1,
+    "reference": 1,
+    "light": 0
+  },
+  "negative": {
+    "format": "rejected",
+    "guideVersion": "rejected",
+    "attemptID": "rejected",
+    "binding": "rejected",
+    "slotRole": "rejected",
+    "twoChosen": "rejected",
+    "unverifiedCalibration": "rejected",
+    "unsafeName": "rejected",
+    "pathCollision": "rejected",
+    "fileMismatch": "rejected",
+    "splitLeak": "rejected",
+    "doubleCredit": "rejected"
+  }
+}

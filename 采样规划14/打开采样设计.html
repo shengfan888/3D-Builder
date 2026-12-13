@@ -1,0 +1,598 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>采样设计与项目管理 · 14</title><style>/* Shared palette from the Figure Study model viewer. */
+:root{
+ --r-full:999px;--r-xl:16px;--r-l:12px;--r-m:9px;--r-s:8px;--r-xs:4px;
+ --fs-2xs:11px;--fs-xs:12px;--fs-sm:13px;--fs-md:14px;--fs-lg:15px;--fs-xl:18px;--fs-2xl:22px;--fs-3xl:26px;--fs-4xl:29px;
+ --t-fast:150ms;
+ --text:#242123;
+ --text-2:#595455;
+ --text-3:#635c5c;
+ --brand:#852138;
+ --brand-press:#681b2d;
+ --bg:#f5f2ef;
+ --bg-sunken:#e1dcd8;
+ --surface:#ffffff;
+ --surface-2:#f9f7f5;
+ --overlay:#fffdfbd9;
+ --line:#e2dddb;
+ --line-2:#8c7b75;
+ --fill-2:#eee8e5;
+ --fill-3:#e6dede;
+}
+
+</style><style>
+*{box-sizing:border-box}html{scroll-padding:18px;background:var(--surface-2);color:var(--text);font:16px/1.83 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+body{margin:0}a{color:var(--brand);text-underline-offset:4px}a:hover{color:var(--brand-press);text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+main{width:min(1270px,94%);margin:auto;display:grid;grid-template-columns:242px minmax(0,1fr);gap:clamp(28px,5vw,84px)}
+aside{position:sticky;top:0;align-self:start;max-height:100vh;padding:36px 0 18px;overflow:auto}
+h1{font-size:var(--fs-2xl);margin:0}small,.kicker{font-size:var(--fs-sm);font-weight:650;color:var(--brand);letter-spacing:.07em}
+summary{min-height:44px;cursor:pointer;padding-top:12px;color:var(--brand);font-weight:600}nav{display:grid;margin-top:6px;padding:12px 0;border-block:1px solid var(--line)}
+nav a{display:flex;align-items:center;gap:15px;min-height:44px;text-decoration:none;color:var(--text);font-size:var(--fs-lg);padding:4px 9px 4px 4px}nav a:hover{background:var(--fill-2)}
+nav span{font-size:var(--fs-sm);color:var(--brand);font-variant-numeric:tabular-nums}
+.open{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--brand);border-radius:var(--r-s);color:var(--surface);text-decoration:none;margin-top:19px;font-weight:650}
+.open:hover{background:var(--brand-press);color:var(--surface)}.read{min-width:0}article{border-top:1px solid var(--line-2);padding:36px 0 20px;overflow-wrap:anywhere}
+article:first-child{border:0}article:target .kicker{font-weight:800}h2,h3,h4{line-height:1.38;text-wrap:pretty}h2{font-size:clamp(24px,3vw,34px);margin:8px 0 14px}h3{font-size:var(--fs-2xl);margin:32px 0 12px}h4{font-size:var(--fs-xl);margin:20px 0 6px}
+p{margin:10px 0}p,li{max-width:53em}ul,ol{padding-left:1.5em}li{padding-left:5px;margin:10px 0}li::marker{color:var(--brand);font-weight:700}
+.scroll{overflow:auto;max-width:100%;margin:14px 0 24px;border-bottom:1px solid var(--line-2)}
+table{border-collapse:collapse;width:100%;min-width:min(700px,80vw);font-size:var(--fs-lg);line-height:1.65;text-align:left}th,td{padding:12px 14px;vertical-align:top;border-top:1px solid var(--line);min-width:8em}th{background:var(--fill-2);font-weight:650}td:first-child{font-weight:600}tr:hover td{background:var(--surface)}
+.original{font-size:var(--fs-md);margin-top:22px;color:var(--text-2)}.jump{display:none}
+@media(max-width:850px){main{display:block;width:min(91%,700px)}aside{position:relative;max-height:none;padding-top:22px}nav{grid-template-columns:1fr 1fr;margin-top:9px;gap:1px 9px}nav a{gap:6px;line-height:1.4;font-size:var(--fs-md)}article{padding:22px 0}table{min-width:650px}.jump{display:block;color:var(--text-2);font-size:var(--fs-sm)}}
+@media print{aside,.original{display:none}main{display:block;width:100%}article{break-before:page;overflow:visible}article:first-child{break-before:auto}.scroll{overflow:visible}table{min-width:0;font-size:var(--fs-xs)}th,td{min-width:0;padding:4px}tr{break-inside:avoid}}
+</style></head><body id="top"><main><aside><small>三维资产　/　14</small><h1>采样设计与项目管理</h1><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a><details><summary>查看完整目录</summary><nav aria-label="阅读目录"><a href="#topic00"><span>00</span>先看方案</a><a href="#topic01"><span>01</span>第一次怎么拍</a><a href="#topic01a"><span>01a</span>项目与完整流程</a><a href="#topic02"><span>02</span>进阶提示与图示</a><a href="#topic02a"><span>02a</span>原路线与框线基线</a><a href="#topic03"><span>03</span>项目与资料管理</a><a href="#topic04"><span>04</span>开发排期</a><a href="#topic05"><span>05</span>iPhone 实现与签名</a><a href="#topic06"><span>06</span>文件与数据协议</a><a href="#topic07"><span>07</span>验收与实验</a><a href="#topic08"><span>08</span>历次结论</a><a href="#topic09"><span>09</span>代码与产物地图</a><a href="#topic10"><span>10</span>历史核对</a></nav></details><p class="jump">宽表格可左右滑动。</p></aside><div class="read"><article id="topic00"><div class="kicker">第 00 节　/　先看方案</div>
+<h2>物体采样与三维资产交接</h2>
+<p>第 14 轮　·　2026-12-12　·　产品与开发评审版</p>
+<p><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a></p>
+<p><strong>第一次用，先拍全物品。</strong> 拍完一张，屏幕会马上告诉你下一张去哪边。拍不到就按“稍后拍”。最后只补空着的位置。</p>
+<p>用最早四张手办照片演练。点四次模拟快门就能看到这一组。练习不会调用相机，四张照片也不能保证完整重建。</p>
+<h4>接手项目时再看</h4>
+<ul>
+<li><a href="#topic01">为什么这样设计</a>　第一次用的业务顺序、例外和上手测试。</li>
+<li><a class="open" href="../随拍归档17/检查/三步流程.png">第 17 轮三步流程图</a>　拍摄、换角度、补漏和不同场景的图示。</li>
+<li><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a>　进阶路线、机位清单和圈末回看单独保留。</li>
+</ul>
+<h3>按用途打开</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>想做什么</th><th>先打开</th><th>会得到什么</th></tr>
+<tr><td>用两分钟体验拍摄</td><td><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a></td><td>跟着示例拍，漏一张再补回来。使用内置样图</td></tr>
+<tr><td>评估现场是否好用</td><td><a href="#topic01a">使用流程</a> · <a href="#topic02">移动提示与图示决策</a></td><td>用户步骤、七条路线、十二类题材、横竖屏、提示和容错</td></tr>
+<tr><td>开发 iPhone 测试版</td><td><a href="#topic05">实施与签名</a> · <a href="#topic06">数据与恢复</a> · <a href="#topic04">迭代计划</a></td><td>原件通路、模块职责、个人安装、续签、阶段依赖和取舍</td></tr>
+<tr><td>管理项目与外部资料</td><td><a href="#topic03">采集建档与交接</a> · <a href="04-项目管理/项目与工具登记.csv" target="_blank" rel="noopener">工具登记</a></td><td>项目、对象、批次、版本、授权、分包与工具复查办法</td></tr>
+<tr><td>接手已有研究和代码</td><td><a href="#topic08">历史与取舍</a> · <a href="#topic09">代码地图</a> · <a href="01-现状/重点文件索引.csv" target="_blank" rel="noopener">重点索引</a></td><td>结论适用范围、入口文件、接入限制和历史定位</td></tr>
+<tr><td>验证成像及恢复</td><td><a href="#topic07">验收方案</a> · <a href="05-核验/真机对照记录.csv" target="_blank" rel="noopener">记录表</a></td><td>三个对照条件、不可接受的失败、待验证的性能与现场效果</td></tr>
+</table></div>
+<h4>可复制的空表和工程资料</h4>
+<p><a href="04-项目管理/现场采集台账.csv" target="_blank" rel="noopener">现场采集台账</a> · <a href="04-项目管理/缺口与变更记录.csv" target="_blank" rel="noopener">缺口与变更</a> · <a href="04-项目管理/外部项目收集表.csv" target="_blank" rel="noopener">外部项目收集</a> · <a href="02-产品/移动提示逐条对照.csv" target="_blank" rel="noopener">新版移动提示表</a> · <a href="02-产品/机位动作表.csv" target="_blank" rel="noopener">机位动作表</a> · <a href="02-产品/场景策略.json" target="_blank" rel="noopener">策略 JSON</a> · <a href="03-研发/导入清单示例.json" target="_blank" rel="noopener">导入示例</a></p>
+<h4>两种资料包</h4>
+<p>评审包保留可读手册、分层原稿、演练样机、索引、管理表和检查结果。全量包另含原工程、同级运行区、最初的附件、历史文件清单和本轮整理工具。两种包都含手办样图和项目索引，仅在本地交接。对外分享前另做去私密、许可与留验检查。解压后可双击“打开采样设计.html”。浏览器不执行本地脚本时仍能阅读文字与 CSV，交互请改用支持本地脚本的浏览器。</p>
+<p>本轮的已知边界是没有在真实 iPhone 拍照、没有签名安装、没有验证相机实际画质，也没有把示例收件规则接进原生产工作流。开发工作量与试验阈值是计划估计。全量历史针对可访问项目文件与已提供附件，未读取或虚构其他历史会话。</p>
+<p class="original"><a href="00-阅读入口.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic01"><div class="kicker">第 01 节　/　第一次怎么拍</div>
+<h2>拍一组能用的照片</h2>
+<p><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a> · <a class="open" href="../随拍归档17/检查/三步流程.png">第 17 轮三步流程图</a></p>
+<p><strong>拍摄的人只需知道现在拍哪里，拍过没有，离开前缺什么。</strong> 这是日常入口的产品决定。完整路线继续用于有明确拍摄任务的人。文档中的机位表、分类、版本和验收规则属于团队资料。</p>
+<h3>从实际业务倒推</h3>
+<p>使用者面对实物，想带走能交给建模人员的一组照片。第一次打开如果先问“属于七种路线中的哪一种”“计划用 16 张还是 72 张”，就要求他在看到第一张图前先学会如何重建。上一版还把样图、下一步和专业参数一起交给他判断。现在先让拍摄者完成一个最容易理解的动作。</p>
+<p><strong>拿起手机拍全它 → 换个位置再拍 → 看照片有没有漏。</strong> 只把需要眼睛和手判断的事留给人。文件命名、项目编号、版本、来源、计数、复制、查重和缺口归类在后台完成。人可以不填表，不用知道角度或模型术语。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>此刻使用者关心什么</th><th>屏幕给什么</th><th>内部如何处理</th></tr>
+<tr><td>刚打开，能马上拍吗</td><td>直接取景。“先把整件拍全”。已委托的补拍任务直接提示对应部位</td><td>首次创建日期项目和默认对象。只有实际调用相机时请求必要权限。未授权可以导入</td></tr>
+<tr><td>拍完正面，下一张去哪</td><td>一个动作、一个能认出的参照物。例“往右走，拍到透明罩侧面”</td><td>保存成功后换提示。不插入确认弹窗。显示已存数量，不把已存算作已采用</td></tr>
+<tr><td>刚才拍错了</td><td>点上一步，或点已拍照片重拍</td><td>保留原文件。选择新旧照片的决定留到回看，取消不改变旧选择</td></tr>
+<tr><td>后面贴墙或不让碰</td><td>点“稍后拍”。正常拍摄不停下问原因</td><td>把该位置留空。结束时可以补拍，也可以先保留已有资料</td></tr>
+<tr><td>现在可以走了吗</td><td>照片排成一小组。缺的地方是带部位名的空格，主按钮直接写“去拍右前方”</td><td>若完成定位但用途要求环绕、底面或尺度，明确告诉人还缺什么。不要给出“模型合格”结论</td></tr>
+<tr><td>我只是想补眼睛怎么办</td><td>从委托或已有照片直接进入指定部位，拍完返回原项目</td><td>不强制从正面重拍整组。没有相关委托时允许切换到“只补细节”</td></tr>
+<tr><td>我要把资料给电脑</td><td>原生版显示“保存这一组”，选择本机或文件目录。练习版只提供“保存练习记录”</td><td>按用途检查原件和权限，失败可重试。制作与留验分开，导出回读后再更新状态</td></tr>
+</table></div>
+<h3>有三个不同入口，不让使用者先做工程决策</h3>
+<ol>
+<li><strong>新物体</strong>　新用户打开就是拍摄。先拍一张整体定位。拍完之后，若没有既定委托且下一步真的取决于用途，再提供简短选择“只留照片”“让人能转着看”“只补一个地方”。以人要得到的结果分流。不要从一张照片自动断言表面、姿态或用途。</li>
+<li><strong>继续上次</strong>　恢复到最后未完成位置，边角保留“换一件”。现场或摆位发生变化时提醒核对上次实拍图，匹配不了就另起一组。历史项目在“已拍”内，命名与整理离开取景时再做。</li>
+<li><strong>有人请我补一张</strong>　点开补拍单只出现要补的照片位置、上次参考和一句要求。拿到新图后返回缺口单。无权查看的独立验收照片不会被当作提示图。</li>
+</ol>
+<p>日常拍摄和专业采集共用同一数据模型。首轮建议先打通新物体与继续，补拍单可先由人从已拍页手工建立。网页演练专注验证第一条的拍摄与回看，项目列表、相机权限、真实文件保存和委托接收仍属原生开发范围。</p>
+<h3>现场示例和真实产品的区别</h3>
+<ul>
+<li>打开演练默认是原先的三件手办，动作跟随四张真实参考依次换图。第 7 张为正面，第 6 张为右前方，第 5 张为背面附近，第 4 张为左后方。每张只需按一次模拟快门。按错用上一步。跳过第二张会出现一个“右前方”空位。</li>
+<li>这四张是既有资料的入门演示，和历史 A01、A02、A04、A05 四个<strong>新增补拍</strong>机位互不抵扣。不能把练习记录算成真实拍摄，也不能把一组定位照当成完整 3D 扫描。其余六个例子使用静态示意或已有照片，方向文字会变，物体没有实时跟踪。</li>
+<li>真机取景时主体是实时相机画面。只在用户主动求助时显示参考小图，松开或关闭后回到完整画面。系统相机导入方案仅在拍前和拍后显示指引。原生版本不会出现“模拟拍照”或“换示例”。</li>
+<li>样机把空位、已练习和保存记录做成可点动作。原生版要等落盘成功再滚动进度，普通照片末尾集中选择。若照片没存下来，停在同一位置显示“这张没存下，再拍一次”。没有把握时不显示“识别成功”。</li>
+<li>日常取景只开有用的角标或短线。触摸开关一次隐藏。眼睛、玻璃边缘和小字中心留空。提示图标不能替代“只移灯”之类容易弄反的动作。进阶模式的 <a href="#topic02">七场景图示与证据</a> 细化了每种图示的适用条件。</li>
+</ul>
+<h3>上手成本要用人测</h3>
+<p><a href="05-核验/直接拍实测.json" target="_blank" rel="noopener">浏览器实测</a>只能确认路径可走。四张顺拍到回看页需四次模拟快门。没有强制命名、选路线或逐张点采用。进阶模式按圈检查的数据不能当成这条路径的收益。</p>
+<p>建议用 5 名未看过手册的首次使用者做第一轮观察，至少包含一名对手机不熟悉的人。不给讲解，只说“给电脑那边的人拍一组手办照片，第二个位置暂时过不去，结束前把它补上”。再换一个物品做反向顺序对照。记录首次动作、求助、站错边、误点、跳过后能否自己回来、是否理解保存内容。观察者不在途中解释图标。</p>
+<p>首轮产品目标为五人中至少四人无口头协助完成，并且无人把示例、空位或四张定位照认成已交付模型。它是试点目标，尚无用户实测。相同问题出现两次，先查文案、按钮位置或默认流程，再考虑加说明。若用户需要先读这份文件才会按快门，继续简化入口。</p>
+<p class="original"><a href="02-产品/04-第一次用怎么拍.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic01a"><div class="kicker">第 01a 节　/　项目与完整流程</div>
+<h2>拍摄助手要帮人当场做出什么决定</h2>
+<p><strong>首版目标</strong>　在离开现场前，拍摄者能说清已记录哪个物体的哪个部位、还缺什么、文件存在哪里、哪些图可用于制作。手机帮助选择下一步行动，桌面负责重建和验收。建议先做本地、单人、离线、后置静态照片。短期验证设备为 iPhone。产品规则和数据协议与平台分开，不做 Android、账号系统、云同步、模型训练和商店分发。</p>
+<p><strong>入口更新</strong>　首次拍摄以<a href="#topic01">第一次使用方案</a>为准。下文的项目配置、相机模式、题材与采用是完整业务能力。日常版默认直接拍，项目自动创建、拍完集中确认。以下准备页只在已有委托、主动选择进阶或条件确需判断时展开。</p>
+<h3>谁会在什么时间使用</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>场合</th><th>第一屏默认</th><th>最怕出现的错误</th><th>成功信号</th></tr>
+<tr><td>只有一分钟补拍旧手办</td><td>继续上次项目，展示未拍的关键侧面</td><td>从头建立 72 张计划，挤掉最需要的照片</td><td>能直接定位四个缺口，最后看到还剩哪些未知</td></tr>
+<tr><td>在桌面为商品建立旋转资产</td><td>新建单件，选择移步或转台</td><td>边拍边自动换镜，背景跟着参与匹配</td><td>同一圈的设置来源和摆位清楚，断开后知道从哪里接上</td></tr>
+<tr><td>再拍文字、玻璃、亮漆或衣褶</td><td>从部件打开专项拍摄</td><td>平面笔画变成凹字，镜面反射被当成真实形状</td><td>原片能独立验证文字和层次，变光图另存</td></tr>
+<tr><td>走动拍椅子、展柜或房间</td><td>选择起点和下一处共同地标</td><td>只在原地转手机，没有视差，转角接不起来</td><td>起止能闭合，关键尺寸和连接点可追溯</td></tr>
+<tr><td>收集他人已拍的照片</td><td>导入到收件箱，批量分对象和摆位</td><td>导入即变成已验证机位，复制相机参数</td><td>保留来源和原文件，无法确认的位置留待归类</td></tr>
+</table></div>
+<p>频率是依据历次任务提出的产品假设，还没有真实用户频次统计。优先试验套组补拍、单件环绕、铭牌与细节。其余策略先验证交互与标签，复用同一套记录和框线能力。</p>
+<h3>一次完整操作</h3>
+<ol>
+<li><strong>项目列表</strong>。最近未完成项目在前，显示封面、对象名、上次拍到哪、已选/计划、待检查数和是否已导出。主操作是继续。另有新项目、导入和归档入口。无项目时可直接开始，系统按日期生成可改的本地名字。</li>
+<li><strong>选择目的</strong>。只需选补缺、环绕或记录局部。其他选项收在更多场景。先让人指定“要拍谁”，已有项目默认上个对象。尺寸、备注、材质、场景标签可后补。切换对象不会覆盖旧队列。</li>
+<li><strong>确认现场</strong>。显示正面示例和一个主要风险，给出对象不动还是转台同转、光线固定还是专项换光。允许先拍定位照，再量长宽或标记未知。要实尺时至少记录一条有端点的尺度和一条独立复核尺度，未满足仍可保存，导出注明尺度未核。</li>
+<li><strong>选择拍法</strong>。内置拍摄有取景引导。想沿用系统相机能力时，先看卡片，再自行切换系统相机，回来多选文件并确认槽位。系统相机模式不显示实时框。拒绝相机权限仍可建项目、读卡、导入和导出。</li>
+<li><strong>对准与记录</strong>。取景时只显示下一个动作和一个可关闭的图示。先尝试一张，放大原图核对最小细节。用户按下快门后即锁定本次项目/对象/摆位/机位/用途，直到回调结束。提示状态依次为保存中、已存待看、采用或重拍。不能用快门动画计数。</li>
+<li><strong>连续采集</strong>。默认首次、换圈、换距离、专项和留验停在回看。常规环绕可由人开启连续记录，保存成功后自动进下一格，记为待复核。每圈末集中选片。每次仍手动按快门，不自动设焦、变焦或连拍。</li>
+<li><strong>漏拍与恢复</strong>。可先跳过，记录未到达、被挡、不能移动、时间不足或自填。到末尾优先列未拍必需项和存储异常。返回已采用位置允许复拍，旧片在新片明确采用前保持选中。新姿态产生新组。中途接电话拍摄暂停，恢复时先比对上一张定位图。</li>
+<li><strong>导出</strong>。先列出采用、待核、未拍、辅助图、留验及预计空间。可随时导出备份。制作包只收已选并允许拟合的文件，另有参考包和独立留验包。未满足项列入缺口，不显示“建模已通过”。导出文件回读成功才记录导出版本。</li>
+</ol>
+<h3>交互不会暗中做什么</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>触发</th><th>允许</th><th>禁止</th></tr>
+<tr><td>选场景、切换提示、跳到下一格</td><td>改文字、机位序号、线路和矢量图层</td><td>改 ISO、曝光、快门、焦点、白平衡、镜头、裁切、输出格式或分辨率</td></tr>
+<tr><td>用户有意点预览对焦、打开相机参数</td><td>由独立相机控件按实际支持能力处理，记录变化</td><td>把点框线、清单滚动或模型建议伪装成设置请求</td></tr>
+<tr><td>场景建议当前光线不合适</td><td>只提示移动灯或换角度，可忽略、静音</td><td>自动调亮照片，静默降质，拦住抢拍</td></tr>
+<tr><td>切换内置与外部拍法</td><td>记录来源，核对元数据与对象</td><td>按时间或文件顺序猜位姿，将缩略图当原片</td></tr>
+<tr><td>人或 Agent 增加建议</td><td>创建待核缺口，注明原因、部位、需要看到的关系</td><td>覆盖原片，修改已冻结的策略、授权或验收规则</td></tr>
+</table></div>
+<h3>典型走查</h3>
+<p><strong>只剩四次机会。</strong> 选择旧手办项目，固定装配状态。按 A01、A02、A04、A05 看靴尖、飘带、蝴蝶和肩甲。A02 有遮挡可先跳过，回到清单只补该位置。打开完整补拍时沿用原来的四个槽位，已采用的不重计。B03 需要明确写出从取景人看左眼半睁、右眼闭合。最后两张 C01、C02 锁为留验。若已看过并拿它们改过模型，应另采留验。</p>
+<p><strong>换一天继续环绕。</strong> 打开上一圈最后一张，核对底座朝向、光源、标记和实测长度。主体未动且能确认时补一张与旧帧共同可见的过渡。无法确认原姿态则新建摆位，保留旧组。不强求不同批次天然对齐。</p>
+<p><strong>站在玻璃展柜前。</strong> 不可拆、不能换底，先拍外轮廓和尺度，再左右移动让反光离开关键边缘。记录“内部背面不可见”。如果角度仍无法显示，停止循环催拍，移交为未确认或现场限制。</p>
+<p><strong>文件已存在。</strong> 导入系统相机多张 HEIC。先在收件箱给出来源、时间和缩略图，用户分配部件和视角。读取失败、云端尚未下载、编码变更分别显示。重复字节可复用文件，但不能增加独立机位计数。</p>
+<p class="original"><a href="02-产品/01-使用流程与范围.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic02"><div class="kicker">第 02 节　/　进阶提示与图示</div>
+<h2>举起手机，只回答下一步怎么拍</h2>
+<p><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a> · <a class="open" href="../随拍归档17/检查/三步流程.png">第 17 轮三步流程图</a> · <a href="02-产品/移动提示逐条对照.csv" target="_blank" rel="noopener">逐条查看 111 个提示</a> · <a href="02-产品/移动提示.json" target="_blank" rel="noopener">展示字段</a></p>
+<p><strong>本节用于需要精细控制的进阶拍摄。日常入口以<a href="#topic01">第一次用怎么拍</a>为准。</strong> 第一版演练保留为信息和动作基线。若旧规范中的角度常显、机位圆盘、三档开关或局部方框与本节不同，优先使用本节。采集的权限、独立原片与留验要求继续沿用。</p>
+<h3>为什么先做减法</h3>
+<p>拿着手机的人正在看实物、移动脚步、对准、找焦点。能降低负担的建议通常满足三个条件。能在当下照做，能在画面里看到做对的结果，忽略时也能继续拍。每条提示都会占用注意力。设计目标是减少为读提示而停下、为判断而换页、为确认而再次点击的次数。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>现在遇到什么</th><th>取景一句</th><th>拍完一句</th><th>留在详情里</th></tr>
+<tr><td>靴尖和头罩挤在一起</td><td>绕到透明罩这一侧</td><td>靴尖和罩顶分开了吗？</td><td>计划 90°、从正面向右、保留底座</td></tr>
+<tr><td>跨帧内容接不上</td><td>往右挪一小步再拍</td><td>还能看到刚才那块花纹吗？</td><td>角间距和建议重叠，为什么不能原地转手机</td></tr>
+<tr><td>铭牌小字难读</td><td>摆正手机，拍全这行字</td><td>头尾两个字也能读清吗？</td><td>字面平行、侧拍排除刻字或亮斑</td></tr>
+<tr><td>浮雕阴影不明确</td><td>只移灯，放在左边</td><td>同一条纹路的阴影变了吗？</td><td>多光向流程、相机固定、光向标定</td></tr>
+<tr><td>玻璃边缘被反光遮住</td><td>挪一小步，避开亮斑</td><td>亮斑还挡着边缘吗？</td><td>壳与内件分层、暗亮底、无法补拍的原因</td></tr>
+</table></div>
+<p>拍摄中仅显示部位或阶段、一句动作、稳定的快门和进度。拍后问题替换拍前动作，不叠加。点击整行提示才展开原理和机位计划。默认不需要读懂“俯角、焦平面、重叠率、拟合、ROI”。原始编号留给清单、复盘及 Agent。</p>
+<h3>哪些图示值得留在画面</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>场景</th><th>首选辅助</th><th>真实作用和可判定的效果</th><th>可能的副作用和退出条件</th></tr>
+<tr><td>手办、花瓶、整件商品</td><td>四个短角，位于可见预览内部</td><td>让人发现耳尖、飘带和底座被切掉。验看切边次数是否下降</td><td>细长件可能因努力塞进框而拍得过小。允许越线。进入眼妆、薄边、透明件特写自动收起</td></tr>
+<tr><td>单件绕拍</td><td>画面外的小弧箭头和分段进度，每圈只画 24 格</td><td>给出移动方向，提示漏段和拍摄中断位置。能否在暂停后接上比圈画得圆更重要</td><td>有转台时改说“转台转一格，停稳再拍”。不把计划图画成测量雷达，不假报覆盖百分比</td></tr>
+<tr><td>字标、包装、票面</td><td>两对短水平线，中心留空</td><td>提供基线看字行是否倾斜、是否留出两端。用原图核对首尾字符</td><td>不能判断相机与标牌是否完全平行。斜视或曲面自动撤线，合法的斜排文字可关闭</td></tr>
+<tr><td>浅纹、衣褶、木刻</td><td>图外灯泡与入光箭头，图上不画线</td><td>最关键是明确该动的是灯。检查连续图里同一处纹路有没有偏移</td><td>箭头单独使用容易让人移动手机，必须与“只移灯”共现。不具备灯光条件时跳过变光任务</td></tr>
+<tr><td>透明罩、反光金属</td><td>第一张四角留边，后续只在图外提示避开亮斑</td><td>人需要观察移动高光与固定轮廓的关系。保持画面干净才能辨别两条真实边</td><td>自动描边很容易把反射当成外壳。不能换底或不能动灯时改拍侧面。不虚构厚度</td></tr>
+<tr><td>微小零件、睫毛和细齿</td><td>定位照带真实刻度。近照只用图外部位提示，拍后支持原像素检查</td><td>能数清齿数或辨出哪只眼睛睁开。焦点判断以实际原片为准</td><td>固定中心框和模拟焦点会遮住边沿，容易让人以为已经合焦。设备不支持可控对焦时不引导逐层调焦</td></tr>
+<tr><td>家具、门框、室内</td><td>只在起点和转角给一条短竖向参照。其他步骤提示保留前一地标</td><td>给长直边一个可见的歪斜参照。转角拍到两面，下一段更容易接上</td><td>固定竖线不能测量水平。没有直边就关掉。提醒人先看路，站稳再拍，不用箭头催人倒退</td></tr>
+</table></div>
+<p>这些是按任务提出的<strong>作用假设</strong>。样机只验证提示能否被正确显示、何时撤掉和需要多少操作。有没有减少实际漏拍，要按下面的现场对照来决定。</p>
+<h3>不让建议变成新的任务</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>层级</th><th>什么条件出现</th><th>用户要做的事</th></tr>
+<tr><td>无额外点击</td><td>进入机位时自动替换文字和图形。位置指引放在图外</td><td>看一眼，按原本要按的快门。忽略提示没有惩罚</td></tr>
+<tr><td>有疑问再点一次</td><td>点整行提示展开“怎么拍”，点上方场景切换路线，点清单找缺项</td><td>有需求时才进，面板收起仍是原机位。框线开关一步完成，之后记住</td></tr>
+<tr><td>只在变化时问</td><td>镜头或摆位变了、开始下一圈、文件保存失败</td><td>第一次和改变条件后看清楚。能自动记录的设备与文件信息不再手填</td></tr>
+<tr><td>到一组结束再做</td><td>照片筛选、缺口、尺度、导出或重签备份</td><td>集中看一组，把选片和整理从构图时移出去。允许先保存有缺口的项目</td></tr>
+</table></div>
+<p><strong>连续绕拍。</strong> 进入“单件绕拍”，点左下清单，启用“拍完一圈再看”。每圈第一张检查，其余由人逐张按快门。落盘后进待看，圈末再选。首张没确认、复拍和普通专项仍停下回看。若要暂时离开，保留待看状态，不得自动采用。真机必须给出真实缩略图、放大、取消个别选择和重拍入口，网页只演练这些状态及选择动作。</p>
+<p>完整 72 张顺拍，逐张确认需要 72 次快门和 72 次采用。按圈模式为 72 次快门、3 次首张采用和 3 次圈末采用，合计 78 次，少 66 次。若从默认取景页起算，加上打开清单、开启和返回三次操作，共 81 次。计算不含换景、放大、反复查看、跳过和复拍。它说明可少点多少次，不能换算成节省相同比例的拍摄时间。</p>
+<h3>审美与触感</h3>
+<ul>
+<li>取景面让原片占主要面积。深石墨底把控制区和真实画面隔开，主快门为中性白。暖黄只表示操作方向、当前步骤和可见参考线。拍照界面不叠大段说明、装饰边框、卡片或广告式激励。</li>
+<li>预览按内容适配，保留黑边。可见参考线采用短线和微弱深描边，最细处不穿过文字或眼睛。预览区域没有拦截对焦的按钮。演练里被摄物是静态原片或产品示意，不改变真实照片。</li>
+<li>使用系统字体与原生图标语义。阶段文字约 13 pt、动作约 17 至 20 pt、快门约 68 至 78 pt，普通触控目标建议至少 44 × 44 pt。加大字体时先撤阶段副文，再让动作折两行。取景时按钮不因提示长短跳动。横屏将控制区放到手边，安全区和左手模式待真机走查。</li>
+<li>动效用于表达状态。辅助开关立即生效，面板轻入约 190 ms。系统要求减少动态效果时直接切换。真机若采用轻触反馈，只在原件成功提交后给一次，可关闭。避免持续震动、抢占屏幕、倒计时和进度庆祝。</li>
+<li>主快门位置固定。可操作项配文字和可访问名称。状态不用颜色单独区分。回看隐藏所有框线。失败提示必须包含恢复动作，例如“照片没存下，腾出空间再拍”。演练中标注“演练”，正式拍摄不常驻过程日志。</li>
+</ul>
+<h3>不同条件下怎么兼容</h3>
+<ol>
+<li>初次使用者看到常用词和“拍全”“移灯”“挪一步”。熟练者能关构图线、直接点格子、切换转台和集中选片。一个入口沿用上次状态，避免每次开拍设置一遍。</li>
+<li>正面和左右不明时先拍定位照。没有物体识别时，固定模板只能使用已确认的地标。手机当前面向不明时提示“找透明罩这边”，不能依据世界坐标给出貌似准确的转向命令。</li>
+<li>白墙、黑漆与高光表面要分别试线条辨识度。对色觉差异保留图形、字词、边框。语音只在任务改变时读一次，出现保存异常可以打断。无网络仍可读取本地路线。</li>
+<li>手机小、单手握持、戴手套、辅助触控或读屏时，优先保证快门、返回、重试和清单能点。状态不依赖滑动、双击、长按或晃动。摄像头不可用时从同一清单导入。</li>
+<li>精确量角、自动描边、清晰度红绿灯、实时遮挡评分、整幅上一张半透明叠图先不默认开启。它们需要额外计算或对齐，也可能在大视差、高反射或镜头切换时提供错误信心。若需要同一机位换光，可试按住查看边角定位点，松手立即清屏，先验证误导率。</li>
+</ol>
+<h3>怎么证明有用</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>现场对照</th><th>只变一个因素</th><th>看得见的结果</th><th>什么情况下撤掉</th></tr>
+<tr><td>同一组手办</td><td>无框与四角</td><td>切边次数、主体大小、补拍次数</td><td>切边没有减少且物体普遍被拍小</td></tr>
+<tr><td>同一铭牌</td><td>无框与短线</td><td>首尾字符完整度、读字、歪斜、移动次数</td><td>用户反复对线但仍读不清时，改为靠近或补光</td></tr>
+<tr><td>同一浅纹</td><td>普通方向箭头与灯泡加动作词</td><td>误移手机的次数、同一地标是否保持</td><td>图标仍被看成音量或移机，保留文字，撤图标</td></tr>
+<tr><td>同一透明壳</td><td>仅文字和人工示意框</td><td>真实轮廓可辨程度、把高光当结构的次数</td><td>出现误认或遮挡，保留干净画面</td></tr>
+<tr><td>同一房间</td><td>竖向参考线开关</td><td>倾斜、转角能否接上、停步读屏次数</td><td>没有直边、画面过杂，改为只提示共同地标</td></tr>
+<tr><td>同一单件</td><td>逐张与按圈</td><td>总按键、查看时间、错选、漏选、跨日恢复</td><td>误选或漏选增加时保留首张回看并缩短复核间隔</td></tr>
+</table></div>
+<p>现场轮换先后顺序，先让参与者不听讲解走一遍。记录读错方向、误动主体、停顿、额外点击、误触、复拍、漏项和能否继续。视觉只改变布局与提示，不能同时调相机参数。实际样本少时保留逐次记录。没有改善且增加操作的图示退出默认显示。</p>
+<p>取舍参考了 Apple 的<a href="https://developer.apple.com/design/human-interface-guidelines/feedback" target="_blank" rel="noreferrer">及时反馈建议</a>、<a href="https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios" target="_blank" rel="noreferrer">可选网格与水平参考</a>以及<a href="https://developer.apple.com/documentation/realitykit/capturing-photographs-for-realitykit-object-capture" target="_blank" rel="noreferrer">物体摄影测量的重叠与反光限制</a>。它们支持设计方向，实际线条与场景收益仍需本项目验证。</p>
+<p class="original"><a href="02-产品/03-移动取景决策.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic02a"><div class="kicker">第 02a 节　/　原路线与框线基线</div>
+<h2>第一版路线与交互基线</h2>
+<p>本页保留原路线、拍摄前提和第一版交互。开发时，取景文案、图示、进度和按圈回看以<a href="#topic02">移动版设计决定</a>为准，尤其是撤下角度盘、特写框与画面内的移灯箭头。</p>
+<p><a class="open" href="../通用取景15/打开取景练习.html">第 15 轮公开练习</a> · <a href="02-产品/机位动作表.csv" target="_blank" rel="noopener">111 个动作与验收</a> · <a href="02-产品/场景策略.json" target="_blank" rel="noopener">可读取的策略</a></p>
+<p>样机用固定原片和线稿解释位置、选择和回看，不请求相机权限。桌面右栏是评审说明，在手机上位于取景区之后。实际应用用下拉抽屉和独立页面，取景本身不纵向滚动。切换路线仅切换演练进度。每次模拟采用保留该槽位的采用轮次，演练 JSON 只能用于复盘操作。</p>
+<h3>七条路线怎么选</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>路线</th><th>机位与图示</th><th>拍前和拍摄中的动作</th><th>拍后还缺什么</th></tr>
+<tr><td>手办补拍</td><td>8 全景、6 特写、2 留验。四角留边、部位框、方位小图</td><td>先确认正面与朝向。组像整体不动，正面朝下的俯视小图中，透明罩侧为右。先侧后、再高位。B03 眼妆不被框遮住</td><td>看袖片和飘带是否分开，鞋底沟槽是否可数，透明罩内部是否可见。必要时围绕一个局部另补小弧线</td></tr>
+<tr><td>单件环绕</td><td>低、中、高三圈各 24 张。留边框、底线和计划扇区</td><td>以人移或转台二选一。5°、25°、40° 俯拍，约 15° 一格。交界补过渡。上圈和本圈保留共同纹理</td><td>前后相邻图由人对看目标表面，七成左右重叠是建议。补底、顶、盲区和另计的 4 至 6 张留验。遮挡严重可随时加拍</td></tr>
+<tr><td>包装与铭牌</td><td>1 定位、1 正对、2 斜视。字行框和短平行线</td><td>保留完整字行和一个非重复转角。镜头与牌面尽量平行，侧移使高光避开笔画</td><td>原尺寸逐字符核对。侧面分辨印刷、凹刻与凸字。读数冲突就继续待核</td></tr>
+<tr><td>浅纹与织物</td><td>1 柔光、4 侧光。定位十字及光向箭头</td><td>固定支架和物体，只移灯。箭头表示灯来自哪边，不能提示人绕拍。纺织品先固定褶皱防风</td><td>暗边是否随光向换侧。无法控制光源时转为斜视参考。四向只作初判，定量法线还需标定</td></tr>
+<tr><td>透明与亮面</td><td>普通光、暗底、亮底、侧斜。短线指示壳沿，附双层关系小图</td><td>轮廓与内部拆开观察。不可移动的物体跳过换底，换视角分离高光。金属可改为固定机位移动反射条</td><td>给出壳、内件和反射的分别记录。普通深度不可靠时标记孔洞或无效。禁止把高光当稳定特征</td></tr>
+<tr><td>微小零件</td><td>1 同平面尺度、3 焦平面、1 侧视。部位框与焦平面序号</td><td>近中远由人选择和确认。不能直接控焦的设备先后退试拍，允许跳过。三张同位置照片共享观测组</td><td>检查齿数、孔与厚度。焦点堆叠结果放派生区，保留各原始文件。焦平面不算新增绕拍机位</td></tr>
+<tr><td>家具与房间</td><td>起点、沿边、转角、接触、闭环 5 类动作。竖向参照和共同区域示意</td><td>按实际边数重复沿边与转角，平移后站稳再拍。屏幕不鼓励退着走。门口保留两侧地标，绕行障碍先看路</td><td>回到起点从相邻位置拍共同地标，记录两向尺度。镜子、屏幕变化、人和窗外运动单独标记</td></tr>
+</table></div>
+<p>这些是 111 个模板槽位，不能相加为一件物体的拍摄要求。房间的五类动作按实际段数扩展。套组绑定了原案例中的方位和部件，换对象必须先替换地标、左右与部位，无法确认时显示“选择正面”和通用动作。非手办项目不能出现“蓝发侧”等示例用语。</p>
+<h3>十二种特征如何组合</h3>
+<p>先选一条主路线，再叠加少量风险标签。多个标签需要同一张定位照时共享引用。需要换光、移动物体或做独立留验时另开批次。每个屏幕最多给一个行动提示。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>旧题材</th><th>增量建议与冲突消解</th></tr>
+<tr><td>套组手办、薄片与镂空</td><td>先整组保留边界，细长件展开到画面边缘时优先留边。后补正反面、端点与穿孔侧视。不可拆的略过分件</td></tr>
+<tr><td>白色或弱纹理、天然不规则表面</td><td>单件路线加可跟随主体的参照和可测长度。石块可加洞口斜视，纯白光滑表面改用轮廓和尺寸。翻面后新建摆位</td></tr>
+<tr><td>硬表面与铭牌、重复纹样与平面</td><td>完整边界和重复单元两端优先，补两个转角。孔洞再加侧视，保留非重复参照防错配</td></tr>
+<tr><td>深色雕像与浮雕、织物与毛绒</td><td>先固定形态和柔光，保住暗部。另开变光组，纤维变化写入备注，不和形体序列混合</td></tr>
+<tr><td>透明与半透明、高光与金属</td><td>暗亮底适合透光边缘。镜面更重外形、尺寸、环境反射。反射条与视角变化分组。不要默认偏振或深度可靠</td></tr>
+<tr><td>微小部件</td><td>先定位，确认距离是否能合焦，再拍专项。近摄自动换镜的迹象要提醒，保持拍摄可用</td></tr>
+<tr><td>大型家具与场景</td><td>重复沿边动作直到闭环，按空间分段。门角、把手、背板、接地点可增加局部任务，实尺需求单独留核验长度</td></tr>
+</table></div>
+<p>例如“透明手办 + 薄飘带 + 字牌”先拍稳定柔光环绕，再补飘带侧视、铭牌近照，最后固定支架换底。若场地禁止换底，改为侧移视线。一次近照可同时证明字牌位置和连接，独立留验不复用。转台模式下标记随台同转，台外固定背景不能做物体匹配依据。<a href="https://agisoft.freshdesk.com/support/solutions/articles/31000163268-turntable-capturing-scenario-and-processing-workflow" target="_blank" rel="noreferrer">转台实拍参考</a></p>
+<h3>相机屏布局和操作协议</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>区域</th><th>规范</th><th>异常与可访问性</th></tr>
+<tr><td>顶部安全区</td><td>左上返回项目，居中显示路线及当前格，右上切换开、淡、关。首屏必须有“计划”或“参考”字样</td><td>关闭后保留文字和拍摄控件，隐藏几何辅助，记住偏好。设备横置把操作移至可达侧</td></tr>
+<tr><td>实际预览区</td><td>全画幅适配，宁愿留边。四个短角占边长约 6% 至 9%，内缩约 5%，1.5 至 2 pt 主线，深色描边约 1 pt。文字和按钮放在图外</td><td>目标区位置缺少已知映射时只用通用构图线。按住对照和滑动标框暂不做。所有装饰层都不接收触摸</td></tr>
+<tr><td>提示区</td><td>深色背景、暖黄图示、白色主文。先动作再原因，例如“向左移半步，让两条飘带分开”。一个动作最多两行，展开才见检查方法</td><td>动态字号过大时改为图外详情。箭头配方向词，颜色配文字和形状。VoiceOver 只在切换机位或失败时读一次，允许静音</td></tr>
+<tr><td>底栏</td><td>中间 64 至 72 pt 快门，左侧清单，右侧稍后拍。普通点击目标按 44 × 44 pt 起。关键控件固定，状态更新不让快门移位</td><td>小屏先隐藏次要说明。左右手横屏都要试，避开 Home 指示器。控制尺寸依据 <a href="https://developer.apple.com/design/human-interface-guidelines/accessibility" target="_blank" rel="noreferrer">Apple 辅助功能建议</a></td></tr>
+<tr><td>拍后回看</td><td>隐藏框线，提供原片局部查看、采用、重拍、保留备用。回看默认不叠方向示意</td><td>文件未写好显示处理中。采用前允许回退，原文件不被复拍覆盖。详细检查可放大到原像素附近</td></tr>
+<tr><td>机位清单</td><td>按圈、局部、留验分组，显示待拍、稍后、已存待核、采用、异常。点击任何可用机位直接跳转</td><td>复拍只更新该槽的选择，不能累计进度。留验独立标记且不进制作端。后续计划升级不会重排旧任务</td></tr>
+</table></div>
+<p>建议沿用历史手册的暖白管理页和深红操作色，取景区使用深灰底与暖黄色局部线。画面可能明暗变化，描边和线宽应在白墙、黑漆、高光灯和户外检查。高对比、动态字号、减少动态效果和横竖屏真机仍需实测。</p>
+<h3>一条提示如何产生和消失</h3>
+<ul>
+<li><strong>优先级从高到低</strong>　无法保存或相机不可用，用户刚刚触发的操作结果，当前机位的构图动作，附加材质建议。错误不被普通引导挤掉。所有可拍状态都允许用户关闭辅助。</li>
+<li><strong>首版使用确定性提示</strong>　来自已选路线、槽位和手动标签。按计划显示“向右移一格”，不显示“已到 90°”“检测到 76% 重叠”或自动确认覆盖。移动提示与移灯提示不可同时出现。</li>
+<li><strong>下一步由状态触发</strong>　采用后优先未尝试项，再到可重试项。所有剩余项均标记不可达时终止自动轮转，进入缺口页。可提交带缺口的备份。同一问题连续忽略两次后折叠为详情，由人决定再提醒。</li>
+<li><strong>以后再试实时判断</strong>　只有实测证明错误率与能耗可接受时才增加。信号稳定后才显示，冷却期间不反复震动。置信不足退回静态动作。后台恢复、朝向变化或切镜时立即撤销旧位置推断。</li>
+<li><strong>保留验收独立性</strong>　留验卡只提示目标方向和留边，禁止叠加拟合残差或模型轮廓去引导取得好分数。人工看清焦点可以重拍，冻结后交独立核验方。</li>
+</ul>
+<p class="original"><a href="02-产品/02-取景与交互规范.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic03"><div class="kicker">第 03 节　/　项目与资料管理</div>
+<h2>采集项目从收件到归档</h2>
+<p>适用人　一个人可以兼任拍摄和整理。只要有独立留验要求，制作材料和留验资料就分开交付给对应角色。主体叫法由使用者决定，内部引用用稳定 ID。首版建议以本机项目为单位，只做本地记录、版本化导出、复制和恢复。</p>
+<h3>一、项目里放什么</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>层级</th><th>例子</th><th>何时新建</th></tr>
+<tr><td>项目 project</td><td>桌上三件手办，网页旋转展示</td><td>用途、委托或来源授权不同。允许从项目复制空白计划，不复制旧照片结论</td></tr>
+<tr><td>对象 object 与父子关系</td><td>整组、主角、蓝发、透明罩、底座</td><td>需要独立选择、拆分或跟踪覆盖的实体。昵称可改，ID 不变。整组图关联多个部件只存一次</td></tr>
+<tr><td>现场 session</td><td>周六窗边、周日灯箱</td><td>跨天或地点变更。记录操作者代号、设备、现场约束、时间与时区，不要求精确位置</td></tr>
+<tr><td>摆位 poseGroup</td><td>整组摆位 1、拆分后的小像、翻面</td><td>移动部件、换造型、柔性变形、翻面或无法核实旧状态。保持刚体关系的转台同转记为同一摆位并记录转台模式</td></tr>
+<tr><td>批次 batch</td><td>主摄柔光低位圈、换镜近照、固定机位变光组</td><td>镜头、模式、来源、光组或标定条件改变。跨圈可分批保持共同的摆位。变光实验在专用批次内记录各光向</td></tr>
+<tr><td>任务槽 slot</td><td>group/A01、orbit/L01、space/段03/S02</td><td>策略版本 + 对象 + 摆位 + 段号 + 机位。模板序号不全局唯一。额外角度用新槽，保留原因</td></tr>
+<tr><td>尝试 attempt 与资源 resource</td><td>首次拍照、重拍，或同一次拍摄的 HEIC 与 DNG</td><td>每按一次快门分配新尝试，原始资源不可变。成对文件与衍生图共享来源，禁止重复计机位</td></tr>
+<tr><td>观测 observation</td><td>蓝像左眼露色，画面右眼闭合</td><td>明确观看方向，写证据文件、部位、未知与冲突。供人和 Agent 选择几何、纹理、材质或补拍</td></tr>
+<tr><td>快照 revision</td><td>r001 采集备份、r002 补拍后交付</td><td>每次冻结导出新建。保留父版本和选择变化。复拍不修改旧版清单</td></tr>
+</table></div>
+<p><strong>什么是摆位。</strong> 相机换方向不改变摆位。移灯不能混进普通柔光批。头罩拆下会改变装配关系，需要新建摆位。换日后能用定位照核对同一刚性关系时允许沿用摆位，但不同现场的相机参数独立核对。手机静止而转台转动时，不可把手机在房间内的轨迹当作绕物轨迹。</p>
+<h3>二、实际操作</h3>
+<h4>进入、检索和导入</h4>
+<p>首页按最近操作排序，支持名称、对象、来源、日期、标签、状态和未导出筛选。单行显示缩略图、上次未完任务和“继续”。新项目先填最少内容，名称可暂用日期。新建对象时允许直接拍一张定位照。切到另一个项目只更换上下文，保存中的照片永远落到原 ID。</p>
+<p>手机实拍、相册、文件、他人提供和公开样本分别登记来源。批量导入先落收件箱，读时间、方向、编码和像素，按来源给出建议分组，用户确认后再绑定。原名冲突时内部 UUID 分开保存。二次导入完全相同字节时提示“已收录，关联到此处”。近似图只标候选，不自动删除。无法获取原件、转码、未知 EXIF、摆位变更、隐私或使用范围不明各自留标记。</p>
+<p>授权至少区分自用、内部测试、可交付、待确认。来源不明先保留私有备份，暂停对外使用。网页、代码仓库和训练数据的许可分别核对，保存来源页、版本、访问日期和允许用途。原片含位置、人物、屏幕或可识别环境时提示复查。需要脱敏时新建导出副本，保留原片，两个版本分别记摘要和用途。</p>
+<h4>采用、复拍和完成</h4>
+<ul>
+<li>槽位的待拍、稍后、已存待核、已采用、不可达和异常分开统计。待处理包含待拍、稍后、已存待核、异常。不可达显示欠缺和原因。采集完成只表示当前清单已处理，完整性单独列出。</li>
+<li>计划 16 个槽位，其中 8 个拟合候选、6 个局部参考、2 个留验。A01 拍三次只计一个采用槽。两个光向的照片不能抵扣缺失的两个机位。同一原始文件的多个下游引用不能重复计数。进度同时显示“已采用 12/16、待核 2、未拍 1、不可达 1”，不把 12/16 称作 75% 三维覆盖。</li>
+<li>重拍先建立新尝试。只有人明确采用且原件校验成功才替换指针。提供撤销、旧版恢复和批量待核列表。删除先进入项目回收区，检查历史快照引用、报告影响。没有另一处已验备份前避免永久删除唯一原件。</li>
+<li>缺口单每项只列一个可行动作。依次写对象、缺失关系、原因、参考图、下一次应该看到什么。被挡就换角度。字太小就近拍。亮部糊成白块就调整光线。原片清楚而网页模糊转查桌面纹理和显示。反馈不直接修改冻结计划。</li>
+<li>对于旧图导入，未掌握真实方向时先放参考区。原来的四张照片均参与过制作，不再作为全新独立留验。拍过即见的辅助提示与后续模型选择分开，留验结果用于返工时本轮留验状态改为已用，下轮再补。</li>
+</ul>
+<h4>异常与恢复</h4>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>故障</th><th>立即处理</th><th>恢复与验收</th></tr>
+<tr><td>空间不足或权限撤回</td><td>停止新写入并给出原因，清单仍可查看</td><td>确认空间和授权后重试，不覆盖旧原片，不转存低清版本</td></tr>
+<tr><td>锁屏、来电、进程终止</td><td>保存请求记录与最后成功槽，未完成项不计数</td><td>重开检查临时文件、摘要和待提交记录。未知文件进待核区，不靠时间戳自动采用</td></tr>
+<tr><td>导入部分失败</td><td>保留已成功项和失败列表</td><td>按内容摘要重试失败项，批量导入不回滚已登记的独立文件</td></tr>
+<tr><td>同名项目或旧备份</td><td>只读检查 ID、版本、摘要与体积</td><td>相同版本同摘要可跳过。内容冲突另存副本，给出选择比较，不能原地覆盖</td></tr>
+<tr><td>辅助图与原图不一致</td><td>标注冲突，保留两份来源</td><td>优先核原尺寸和独立角度。补不到就写未知</td></tr>
+<tr><td>应用测试签名即将到期</td><td>把全项目备份到应用容器之外</td><td>电脑回读 JSON 和照片摘要后才算有独立副本。重签和换机先用空白测试项目演练</td></tr>
+</table></div>
+<h3>三、交接包与个人资料</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>包</th><th>接收人</th><th>包含</th><th>排除</th></tr>
+<tr><td>私有完整备份</td><td>资料持有人</td><td>清单、原件、所有尝试、待核状态、引用、版本、独立留验及缺口</td><td>可重建缓存、签名证书、私钥、账号令牌</td></tr>
+<tr><td>制作包</td><td>建模端</td><td>已采用的 fit 图及许可的标定、单位、变换、目标和已知缺口</td><td>所有 holdout 及其缩略图、衍生、路径和可泄漏的测量结果</td></tr>
+<tr><td>参考包</td><td>人工或 Agent 判断</td><td>经允许的 reference、light 与标明来源的辅助图</td><td>不进入自动拟合。留验及其派生全部排除</td></tr>
+<tr><td>独立留验包</td><td>核验方</td><td>单独拍摄、未参与调参的原片和核验条件</td><td>不交给制作方或自动选模器</td></tr>
+</table></div>
+<p>备份和制作包不能共用同一可读父目录来实现隔离。由可信接收器在独立位置按快照生成不同角色的副本。收件时先查版本、压缩展开体积、相对路径、重复名称、文件类型与摘要，拒绝越界、链接、缺件、异常资源和未支持版本。安全检查或元数据不足时可进入隔离收件箱，禁止自动运行宏、网页、脚本或外部下载。制作入口只拿白名单中的工作副本。产品方案不改变既有 Windows 身份和 ACL，权限有效性需另做集成测试。</p>
+<h3>四、外部项目和工具也要有收集规则</h3>
+<p><a href="04-项目管理/项目与工具登记.csv" target="_blank" rel="noopener">项目与工具登记表</a>区分自有模块、开源项目、数据集和官方接口。只登记与明确问题相关的条目。初筛时填要解决的缺口、来源、权利范围、版本与存放目录。试验前固定案例、对照和失败条件。试验后写实测范围、采用或放弃理由、更新触发条件。评估时查原始代码和权重各自的许可，下载的第三方实例与自研代码保持分开。</p>
+<p>每次发版复查新增依赖、数据用途和可恢复性。仅当当前问题出现、有上游不兼容变更、旧结果失效或新的同条件实证时重开选型。已否决的方案仍记录原始反例，避免下一轮重复采购、下载或验证。</p>
+<p class="original"><a href="04-项目管理/01-采集建档与交接.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic04"><div class="kicker">第 04 节　/　开发排期</div>
+<h2>如何把方案做成第一个能带出门的测试版</h2>
+<p><strong>第一个决策点</strong>　优先证明内置相机在目标 iPhone 上能交付清晰原片，且框线不会改变拍摄配置。若结果不足，依旧能用系统相机拍、应用管理和补拍。先做一个贯通的小项目，再拓展场景，短期不维护多套客户端。</p>
+<p>M0 和 M2 首先验证<a href="#topic01">直接拍的日常路径</a>。默认先拍整体，再根据用途继续。高级路线沿用原任务编号，用户可见提示以<a href="#topic02">移动取景决策</a>和<a href="02-产品/移动提示.json" target="_blank" rel="noopener">移动文案</a>为准。按路线和原槽位 ID 关联 guide.1.0，显示规则不能改用途和权限。部署时冻结两份数据的版本与摘要。</p>
+<h3>已有与待做</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>状态</th><th>具体内容</th></tr>
+<tr><td>可拿来评审</td><td>旧手办四照片、早期失败对照、07/08 版资产、09/13 版清单、10 至 13 轮实验、本轮 7 条路线和 111 个动作、网页演练、示例数据与约束反例</td></tr>
+<tr><td>第一版必须做</td><td>私有工程、相册或文件导入、单摄静态照片、预览与辅助线分层、手动采用、恢复、缺口、导出、回读、按用途分离</td></tr>
+<tr><td>小范围试过再合入</td><td>自动清晰度或曝光提醒、模板自定义、可选尺度定位、连拍工作流、上一帧局部对比。每项做开关与回退</td></tr>
+<tr><td>暂缓</td><td>机内建模、强制 LiDAR、从 IMU 猜绕物方位、实时语义分割、增强替换原片、自动触发快门、云同步、团队权限系统、Android 和商店分发</td></tr>
+</table></div>
+<h3>迭代和成本假设</h3>
+<p>下面是单名熟悉 Swift 与 AVFoundation 的开发者、兼职桌面与测试支持、已有可用 Mac 和 iPhone 的工作量估算。单位为人日，含开发和本步骤开发自测，不含采购、等候设备、外部审批和大规模机型适配。可合并角色，暂未承诺人员或日期。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>阶段</th><th>投入</th><th>工作和可见成果</th><th>通过后做什么，失败如何处理</th></tr>
+<tr><td>M0 场地与用户验证</td><td>1–2</td><td>确认可用设备和 iOS 版本。用样机走一遍旧手办、普通商品和铭牌。记录哪句看不懂、框挡哪里、漏了什么。明确正面、左右和最小特征</td><td>没有 Mac 时在本阶段继续现场验证，进入 M1 的签名测试须有兼容 Mac、设备及个人 Apple 账户</td></tr>
+<tr><td>M1 相机最小验证</td><td>3–5</td><td>个人签名安装。自有预览、后摄 PhotoOutput、关闭/开启框线、单张持久化。先用固定标定板再看真实手办。做系统相机基线</td><td>设置一致、原件无覆盖、方向可靠才扩大。画质低于项目要求先将系统相机导入设默认，原生相机继续诊断</td></tr>
+<tr><td>M2 项目与采集闭环</td><td>4–6</td><td>项目、对象、场次、摆位、批次、槽位、尝试。导入、收件箱、复拍、选择、只读快照和恢复日志。走通 group 的 A01 到 C02</td><td>一张失败照不会计数，复拍不抹旧版。拒绝权限仍可完整导入并导出。验证一次项目切换和强制关闭</td></tr>
+<tr><td>M3 路线与现场体验</td><td>3–5</td><td>策略读取器、四张扩展、72 张按圈、铭牌、变光、透明、微距、空间的图层和可跳过动作。辅助关闭、横竖屏、动态字号、语音提示支持</td><td>三条核心路线先可用，其他四条先用相同容器的静态指导。条件不适用时能结束，不显示伪测量</td></tr>
+<tr><td>M4 交接和桌面回读</td><td>3–5</td><td>独立备份与角色分包、清单验证、桌面只读收件副本、缺口回传、备份恢复、旧版兼容</td><td>跨边界泄漏或回读失败就退到私有备份。未通过桌面隔离集成测试前，不接入真实制作任务</td></tr>
+<tr><td>M5 现场回归与续签</td><td>3–5</td><td>两种拍法轮换对照，完整 72 张、低电量、拒权、空间不足、打断和重签。真机指标与问题清单</td><td>按具体机型和功能放行。核心不稳定时只保留导入管理与已验证卡片，不丢原照片</td></tr>
+</table></div>
+<p>合计约 <strong>17–28 人日</strong>。M0 至 M2 为 8–13 人日的首个纵向版本。M1 安装起就开始记 7 天周期，续签不等到最后一阶段。真实到期观察受自然天数影响。估算缺口主要在系统相机能力差异、保存恢复、跨设备导出和不同场地的验证。第一台设备无法代表全部 iPhone。</p>
+<h3>首轮执行次序</h3>
+<ol>
+<li>产品负责人和现场使用者从题材中挑一件组合手办、一件带字商品、一件深色浅纹物。指定要看清的 3 至 5 个特征和使用距离。冻结相机基线场景、照片和评分表，不从结果倒推要求。</li>
+<li>iOS 开发者先打通空工程个人签名、权限与文件导出。对系统相机和内置相机分别测实际文件尺寸、方向和可读细节。单独测开关辅助层，不同时改变拍摄模式。</li>
+<li>本地数据层可与 M1 并行验证批量导入、恢复、冲突和缺件，不依赖相机。产品可同步用网页演练做四张补拍和一圈走查。</li>
+<li>垂直样例完成后再导入其余场景策略。每加入一种图形只增加枚举、约束和测试样例。新增相机写操作、输出流、存储格式或后台任务需单独设计与回归。</li>
+<li>最后用既有项目的只读副本尝试接收，先检查清单和分包，再决定是否值得运行建模。拍摄引导是否改善建模，只能由相同模型参数和独立验收角度的实测回答。</li>
+</ol>
+<h3>日常管理与变更</h3>
+<p><a href="04-项目管理/研发任务表.csv" target="_blank" rel="noopener">研发任务表</a>按依赖领取工作。每条记录责任角色、进入条件、交付物、可观察的通过标准、失败处理与当前状态。未具备硬件的事项标为待真机，禁止用网页通过替代。应用策略、协议和工程版本分别变更。提交时注明影响的模板与旧项目恢复路径。</p>
+<ul>
+<li>发现缺陷，先保存项目副本、应用版本、设备版本、状态和最小复现。照片权限不足时用同类测试物复现。</li>
+<li>只回退发生问题的模块。框线失败则关闭该图层。原片保存失败则保护已存文件，恢复到系统相机导入。策略异常则使用已验证静态清单。接收出错只暂停对应包。</li>
+<li>每轮结束冻结一份原始样本、一次可复现的失败、一份修复后证据和一条仍未知的限制。在任务表记录版本与具体文件。不要在旧工程中自动升级规则或重标历史照片。</li>
+<li>上线前先回答“谁会在哪个真实场景用、避免哪种可见错误、如何证明没有改坏原片、失败时回到什么状态”。没有可观察收益的智能功能留在实验侧。</li>
+</ul>
+<p class="original"><a href="03-研发/03-开发计划与交付顺序.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic05"><div class="kicker">第 05 节　/　iPhone 实现与签名</div>
+<h2>技术方案与个人 iPhone 测试</h2>
+<p>阶段建议　先以不依赖平台的策略文件、项目记录和交互原型校对现场动作，再用一个 iOS 工程验证相机和数据通路。本轮没有创建或签名可安装的 iOS 应用。当前工作站为 Windows，未连接 Mac 和 iPhone。产品方案不依赖付费会员、后端、订阅服务或设备专有深度能力。</p>
+<h3>先决定实时框线在哪里出现</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>方式</th><th>引导能力</th><th>画质和权限边界</th><th>采用条件</th></tr>
+<tr><td>系统相机独立拍摄，再回应用导入</td><td>应用内先看示意图和清单，回到应用分配照片</td><td>沿用用户熟悉的拍摄设置。外部拍摄时本应用没有可绘制的系统相机预览层。导入文件可能经过转码</td><td>首版必须保留。优先用于特殊镜头、微距、系统计算摄影、需要的格式或内置拍法画质不达标时</td></tr>
+<tr><td>自有 AVFoundation 相机</td><td>实时框线、动作提示和快门可以并存</td><td>预览图层独立，应用必须自己配置相机会话。初始化默认值由相机模块持有，不能承诺结果与系统相机逐像素一致</td><td>用于验证现场漏拍是否减少。开关辅助不得更改同一内置会话的拍摄设置</td></tr>
+<tr><td>离线网页样机</td><td>演练规则、图示、跳转和复拍</td><td>没有相机权限，不生成原片或真实项目</td><td>Windows 当前可评审，不能当作真机成像验证</td></tr>
+<tr><td>视频分析、AR 或点云</td><td>将来可能提供更强的位置提示</td><td>附加流、分辨率、运行负荷和坐标映射都须重新验证</td><td>独立实验。首版不启动 ARKit，不要求 LiDAR，不在普通拍照会话并行跑跟踪</td></tr>
+</table></div>
+<p>建议把首个候选工程目标设为 iOS 17 或更高，方便采用旋转协调 API。实际最低版本由测试 iPhone 决定。如果手机较旧，先跑导入清单和兼容相机方案。选定工具链前核对 <a href="https://developer.apple.com/support/xcode/" target="_blank" rel="noreferrer">Xcode 与 macOS、设备系统的兼容表</a>。Apple 的 <a href="https://developer.apple.com/documentation/avfoundation/avcam-building-a-camera-app" target="_blank" rel="noreferrer">AVCam 示例</a> 用于理解会话与预览分工，示例本身的系统要求不等同于本应用的最低版本。</p>
+<h3>一个工程，六个职责</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>职责</th><th>输入与输出</th><th>不能越过的边界</th></tr>
+<tr><td>项目与收件</td><td>项目、物体、场次、摆位、批次、来源、复拍记录和文件引用</td><td>不直接启动相机，不解释采集备注中的命令</td></tr>
+<tr><td>策略与待办</td><td>读取随应用发布的版本化 JSON，输入标签和槽位，输出下一动作、图层枚举、建议及原因</td><td>纯函数，不持有捕获设备引用。禁止脚本、在线模板热替换和自动改设置</td></tr>
+<tr><td>相机服务</td><td>串行隔离的会话控制、授权、能力枚举、快门请求、原始回调和错误</td><td>只有明确的相机操作及设备中断恢复能触发受控配置。相机未授权时不阻塞项目</td></tr>
+<tr><td>预览与辅助层</td><td>预览连接、有效区域、方向和只读提示模型</td><td>只画矢量，触摸穿透，不访问文件写入接口，不持有设备配置锁</td></tr>
+<tr><td>照片落盘与回看</td><td>原始文件数据、请求快照、摘要、缩略图、待核状态</td><td>恢复逻辑不自动采用。缩略图和增强图不能替换原片</td></tr>
+<tr><td>导出与桌面接收</td><td>冻结版本、分用途文件和清单、回读校验、缺口列表</td><td>采集包无执行权。桌面新增独立接收器，主责审查后再交生产入口</td></tr>
+</table></div>
+<p>优先用 Swift、SwiftUI、一个 UIViewRepresentable 承载 AVCaptureVideoPreviewLayer、自有矢量图层和 Foundation 文件接口。界面状态在主线程更新，相机会话操作在单一串行执行域，存储和缩略图另行调度。首版无需服务端、网络、实时视觉模型、第三方相机 SDK 或插件平台。</p>
+<h3>采集时序和不变条件</h3>
+<ol>
+<li><strong>明确进入拍摄后才请求权限。</strong> 仅请求视频设备访问，写明 NSCameraUsageDescription，例如“用相机记录当前物体的不同角度，照片保存在本机项目中”。首版不采音频，不请求麦克风、定位或相册全库写权限。首次拒绝保留“选择文件”和“查看拍摄卡”。<a href="https://developer.apple.com/documentation/avfoundation/avcapturedevice/requestaccess(for:completionhandler:)" target="_blank" rel="noreferrer">Apple 访问请求</a></li>
+<li><strong>建立最小会话。</strong> 一个后置输入、一个 AVCapturePhotoOutput 和预览层。进入前查可用物理镜头、格式及支持的分辨率，初始化正常拍照配置并展示实际能力。首版优先固定一个受支持的主摄输入。不能用系统相机的设置作默认等价承诺。只有明确的相机控件可请求更改。系统自动曝光与对焦随环境正常变化要记录，不由提示模块纠正。</li>
+<li><strong>把配置基准与引导隔离。</strong> 相机模块在能力协商时给出明确的配置快照。按当前格式 supportedMaxPhotoDimensions 选可用的输出上限。每次快门生成独立 AVCapturePhotoSettings，显式指定符合上限的尺寸，不能假设设置对象默认是最大值。质量优先级不得超过 output 的能力。快门后从返回文件读尺寸和格式再比。若能力不满足，提供显式选择或系统相机路径，不静默降级。<a href="https://developer.apple.com/documentation/avfoundation/avcapturephotooutput/maxphotodimensions" target="_blank" rel="noreferrer">输出尺寸</a> · <a href="https://developer.apple.com/documentation/avfoundation/avcapturephotosettings/maxphotodimensions" target="_blank" rel="noreferrer">单次请求尺寸</a> · <a href="https://developer.apple.com/documentation/avfoundation/avcapturephotooutput/maxphotoqualityprioritization" target="_blank" rel="noreferrer">质量上限</a></li>
+<li><strong>框线只属于屏幕。</strong> AVCaptureVideoPreviewLayer 与覆盖视图同父容器，优先 resizeAspect。预览层后面的照片输出不经过 UI 合成。SwiftUI 辅助层使用 allowsHitTesting(false)，UIKit 装饰视图关闭交互。条幅放在画面外。不得使用屏幕截图、视频帧抓图、图片重绘、滤镜或拍后附加水印保存照片。</li>
+<li><strong>快门先记意图。</strong> 分配 attemptID，把 projectID、objectID、poseGroup、batchID、slotID、role 和配置摘要绑定至本次请求，维护请求 uniqueID 与 delegate 的映射。回调按请求查表，禁止读取当前选中的槽位来决定归属。首版同一时刻一笔未完成快门，连点给出保存中反馈。退出界面不撤销已发出的写入。</li>
+<li><strong>保留交付字节。</strong> 在 didFinishProcessingPhoto 中取 fileDataRepresentation() 返回的数据，直接写同卷临时文件，读回验证长度、摘要、文件类型与方向，原子移入对象目录。收到 capture 终态并确认所需资源完整后才提交清单。回调错误、数据为空、相同 ID 重入都不能推进进度。预览图只供浏览。<a href="https://developer.apple.com/documentation/avfoundation/saving-captured-photos" target="_blank" rel="noreferrer">Apple 保存流程</a> · <a href="https://developer.apple.com/documentation/avfoundation/avcapturephoto" target="_blank" rel="noreferrer">AVCapturePhoto</a></li>
+<li><strong>分清输入原件的含义。</strong> 对内置拍摄，原件指本次 PhotoOutput 交付的数据。对文件导入，原件指选择器实际交付的数据。优先从“文件”拷贝本地对象，保留原名与字节。必要时通过 PhotosPicker 选择，偏好 current 表示，报告编码、尺寸和来源。当前表示仍可能是已编辑或转换版本，未对上源文件摘要时只称“导入版本”。RAW 与配对文件以后按同一次尝试分资源处理。云端文件不可读时保留待导入，不接受缩略图替代。<a href="https://developer.apple.com/videos/play/wwdc2023/10107/?time=688" target="_blank" rel="noreferrer">Apple Photos Picker 转码说明</a> · <a href="https://developer.apple.com/documentation/photos/phassetresourcemanager" target="_blank" rel="noreferrer">照片资源接口</a></li>
+<li><strong>中断可恢复。</strong> 进入后台先写未完成状态，停止预览和昂贵任务，恢复前重新检查授权、会话错误和设备能力。检测到镜头、尺寸或姿态变化时由用户确认是否新开批次。磁盘空间不足不降低画质换取成功。清理只针对可重建缓存。若引导增加持续负担，先去掉复杂叠层，最后只留图外文字并告知原因。</li>
+</ol>
+<h4>坐标契约</h4>
+<ul>
+<li>模板里的归一化构图坐标以<strong>已定向的实际预览内容矩形</strong>为基准，左上角为原点，向右和向下为正。以宽高 W、H 的容器显示 a、b 比例的画面，适配时取 s = min(W/a, H/b)，内容尺寸 w = a×s、h = b×s，居中偏移为 ((W−w)/2, (H−h)/2)。点 (u,v) 投至偏移加 (u×w,v×h)。忽略留边区域的点击。预览 390 × 600 显示竖向 3∶4 时内容为 390 × 520，上下各 40 点。</li>
+<li>来自相机 metadata 的区域使用预览层 <a href="https://developer.apple.com/documentation/avfoundation/avcapturevideopreviewlayer/layerrectconverted%28frommetadataoutputrect%3A%29" target="_blank" rel="noreferrer">layerRectConverted(fromMetadataOutputRect:)</a>，反向映射用对应反函数。对焦点走设备坐标转换。不要同时手算和调用 API 导致重复旋转。照片像素和 metadata 坐标分别处理。</li>
+<li>屏幕旋转、镜头或布局变化时重新取预览连接的旋转、镜像与有效视口。分别管理预览和拍照方向，参见 <a href="https://developer.apple.com/documentation/avfoundation/avcapturedevice/rotationcoordinator" target="_blank" rel="noreferrer">RotationCoordinator</a>。旋转未稳定时撤下定位线。拍照用按下时的方向，原文件只读，EXIF 方向用于显示。</li>
+<li>预览和成片可能存在视场差异。带框标定板在中心、四边、四角逐点比较。不能证实映射时仅显示留边和动作参考，不把框写成像素真值或自动分割结果。若以后选择 fill 裁切，重新测可见区域，不能沿用 fit 公式。</li>
+<li>首版不装视频分析输出，优先比较有无叠层的相机配置和细节。若加分析，只读低频样本、繁忙时跳帧、过热时停分析。新增输出本身也可能改变会话能力，需重复全套对照。<a href="https://developer.apple.com/library/archive/technotes/tn2445/_index.html" target="_blank" rel="noreferrer">Apple 帧丢失技术说明</a></li>
+</ul>
+<h3>没有付费开发者会员时怎么上机</h3>
+<p>Apple 允许个人 Apple 账户通过 Xcode 的 Personal Team 在自己的设备上测试。按当前<a href="https://developer.apple.com/help/account/basics/about-your-developer-account" target="_blank" rel="noreferrer">账户说明</a>，最多 10 个 App ID 和 3 台登记设备，登记有效期 7 天，每设备最多 3 个个人测试 App，安装配置文件自签发起 7 天有效。到期重新构建安装。此通路不提供给他人通用安装的 IPA，也不把 <a href="https://developer.apple.com/testflight/" target="_blank" rel="noreferrer">TestFlight</a> 作为免费分发途径。</p>
+<ol>
+<li>在可用 Mac 核对 Xcode、macOS 和真实 iPhone 系统兼容性。没有 Mac 时继续验证 HTML、策略与数据协议。完全没有或不使用 Apple 账户时，iOS 本机签名所需条件未满足。</li>
+<li>工程实现后，Xcode 设置中添加本人 Apple 账户，选择 Personal Team、唯一且长期固定的 Bundle ID、自动签名，在 Signing &amp; Capabilities 里保持最少能力。不要把账户、密码、证书或签名文件写入项目。</li>
+<li>先连接并配对解锁的 iPhone，按提示信任 Mac。需要时在设置的隐私与安全性里打开开发者模式，重启后再次确认。选择这个物理设备为目标并 Run。<a href="https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices" target="_blank" rel="noreferrer">Apple 真机运行步骤</a> · <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device" target="_blank" rel="noreferrer">开发者模式</a></li>
+<li>首次安装记录机型、系统、Xcode 版本、构建号、策略版本、签发与预计到期日。先用无价值样本走完拒权、导入、实拍、导出和回读。模拟器和网页仅验证界面与数据，镜头、对焦、画质和发热要在真机上判断。</li>
+<li>每次现场工作结束就导出到应用容器之外并回读。建议第 5 天检查续签，第 6 天备份并用同一身份和 Bundle ID 重新运行。到期或设备更换不保证容器数据还能访问。不要先卸载或改变标识。用试验项目实际演练一次重装与从独立备份还原。</li>
+<li>没有可靠 Mac 续签条件或需要多人长期测试时，先用系统相机加离线拍摄卡维持收集，另行评估付费测试分发。勿把团队共享账号、陌生签名服务或未验证安装包设计成工作流。</li>
+</ol>
+<p class="original"><a href="03-研发/01-iOS实现与真机测试.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic06"><div class="kicker">第 06 节　/　文件与数据协议</div>
+<h2>本地数据与桌面交接约定</h2>
+<p><a href="03-研发/导入清单示例.json" target="_blank" rel="noopener">导入清单示例</a> · <a href="02-产品/场景策略.json" target="_blank" rel="noopener">策略文件</a> · <a href="05-核验/清单规则测试.json" target="_blank" rel="noopener">规则实测</a></p>
+<p>本文是第一版提案。已做的验证只涉及真实旧图的文件身份、示例清单和部分错误分支。示例的 originals 路径表示未来导出包内的目标位置，当前没有再次复制这些照片。全量包里的实物来源见 06-原始资料，按 sourceName 和 SHA-256 找到。评审包只带示例元数据和交互参考图，不能导入为真实工程。</p>
+<h3>先固定层级和字段</h3>
+<p>首版一个本机项目目录，单写入者、每次拍照一条持久意图、只追加原片。小项目可用 Foundation 的 Codable、原子替换 JSON 清单和轻量事务日志。每次只写元数据。项目列表只读小索引，缩略图缓存按需生成可重建。照片不进数据库和浏览器存储。文件积累后若实测出现明显卡顿、需要复杂搜索或多写入，再迁移 SQLite。跨版本迁移在副本进行，验证成功后才切换。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>记录</th><th>核心字段</th><th>约定</th></tr>
+<tr><td>工程</td><td>schema、kind、projectID、purpose、access、guide、revision、parent</td><td>本例 capture.1 和 guide.1.0。另存规则快照及摘要，注册 ID 不能用可编辑标题代替。旧项目固定旧版本</td></tr>
+<tr><td>对象和现场</td><td>objectID、parentObjectID、sessionID、poseGroup、batchID、source、condition</td><td>源类型用 app、file、picker 等枚举。设备、光照、焦段、标记、动作模式按批记录。不知填 unknown 或 null</td></tr>
+<tr><td>计划</td><td>route、segmentID、slotID、planAz、planDown、guide、role</td><td>计划方位从面向正面的观察位置起，向取景人右侧绕行增加。俯角向下为正。空值不等于 0°。角度从策略表按版本解析，绝不填入实测值</td></tr>
+<tr><td>尝试</td><td>attemptID、batchID、objectID、status、takenAt、resource</td><td>一槽多次尝试。主键不可复用。时间用含时区的 ISO 8601，只有文件时间时另存。缺原始时间保持 null</td></tr>
+<tr><td>原件</td><td>path、sourceName、bytes、sha256、pixels、orientation</td><td>路径相对包根，由内部 ID 生成。原名仅供显示。pixels 为文件编码轴顺序，显示方向单存。第一版示例每次一张主资源，多资源需要扩展版本</td></tr>
+<tr><td>相机</td><td>poseMeasured、intrinsicsMeasured、标定来源和质量等级</td><td>旧图没有可靠测量时为空。未来加入 K 要绑定对应像素尺寸、畸变、裁切和方向。位姿需定义 camera-to-world 或 world-to-camera、手性、轴、长度单位和时间基准</td></tr>
+<tr><td>尺度与观测</td><td>两端点、单位、单位换算、来源帧、是否用于定尺、置信说明、部位、可见事实与冲突</td><td>内部长度按 mm 保留原单位。第一条可定尺，第二条独立核验。未量测时禁用实尺承诺</td></tr>
+<tr><td>派生</td><td>parentResourceIDs、变换链、模型/参数、版本、摘要</td><td>缩放、裁切、畸变修正、增强和堆叠均保留输入谱系。留验派生继承限制，不能作拟合输入</td></tr>
+<tr><td>版本和缺口</td><td>gaps、selected、approvedBy、createdAt、parent、manifestDigest</td><td>采用表示本项目的人工决定。不得替代桌面验收。备份可有缺口，业务交付按用途另判</td></tr>
+</table></div>
+<p>当前示例只实现最小子集。objects、sessions 的展示名称、尺寸观测表、操作人、衍生谱系、配置快照及恢复日志属于待实现的工程扩展。未知字段按协议兼容策略保留，未知主版本不写入。模拟样机用 simulation-only，与采集协议隔离。</p>
+<h4>状态与不可变约束</h4>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>事件</th><th>状态变化</th><th>保证</th></tr>
+<tr><td>按快门</td><td>计划槽 → 新请求 writing</td><td>写入事务号与项目、对象、摆位、用途及槽位快照。未清空上一张选择</td></tr>
+<tr><td>保存并校验</td><td>writing → pending</td><td>对应字节完整、回调终态成功、索引可恢复。只计已存，未计采用</td></tr>
+<tr><td>人确认</td><td>pending → selected</td><td>同一对象、摆位、路线、段、槽位只能有一个 selected，旧选择转为备用并写版本日志</td></tr>
+<tr><td>保存失败</td><td>writing → failed 或待恢复</td><td>错误原因可见，槽位未完成。相同回调重复到达只允许一次提交</td></tr>
+<tr><td>稍后或不可达</td><td>只改变槽位状态</td><td>保留已有尝试。不可达需原因，仍显示缺口，不增加已采用数量</td></tr>
+<tr><td>复拍或撤销</td><td>先新增尝试，再原子切换指针</td><td>旧文件、旧快照和独立留验角色不受影响</td></tr>
+<tr><td>冻结导出</td><td>建立不可变版本与独立清单</td><td>导出中继续拍摄归入下一版。中断不覆盖上次成功的文件</td></tr>
+</table></div>
+<p>清单校验最少覆盖唯一 ID、合法引用、文件长度与摘要、大小写和规范化重名、相对路径、角色白名单、每槽单一选择、同图冲突、计划与实测分离。检测留验泄漏时同时查来源、快照、摘要、缩略图和变换谱系，单看文件名不够。拍摄端不得将已用于拟合或选模的内容重新标成独立真值。</p>
+<h3>写入、导出和恢复</h3>
+<ol>
+<li>先在独立项目目录登记事务。原件写到同卷 staging 下的随机内部名。文件关闭后读取摘要与类型，成功才移动至 originals。图像解码用于检查和预览，不重新编码主原件。</li>
+<li>新清单先写临时文件，写完回读，再原子替换。日志最后标记完成。多个文件之间无法依靠一次改名同时提交，重启时按事务号重放，绝不按最后修改时间猜归属。</li>
+<li>有意图无文件时标失败。有文件无提交时核对意图和摘要，进入已存待核。有提交缺文件时标缺件并停止对应交付。同一事务重复回调时核对摘要，相同跳过，相异隔离。没有归属的文件保留在待核收件箱。</li>
+<li>首版优先系统“文件”导出目录或单个版本包，支持导出到应用之外并回读。大项目先估算所需空间，避免同时把原件和整包放入内存。先复制再校验，临时失败可重试。移动 ZIP 库只有验证大文件、内存、损坏恢复和许可后再引入。</li>
+<li>还原时先在新目录检查清单、资源数量和摘要，处理旧版本与冲突。若原片已在应用外，导入要复制入受控项目目录，避免选择器短期 URL 失效。恢复成功才能让用户选择继续，不自动运行包内内容。</li>
+</ol>
+<h3>给桌面制作的最小接口</h3>
+<p>先由可信资料负责人保管完整备份。桌面接收器制作三份互不包含的视图，制作只见 selected + fit，参考只见经批准的 reference、light，验收只见 holdout。清单与文件同步过滤，按授权独立存放。采样端只能说明证据来自哪里，不能为接收器定义权限、脚本或验收阈值。每个拟合工作图另存从原片到当前坐标的变换，修改尺寸后同时改内参。第三方 AR 轨迹不能按帧序套给另一圈高清照片。</p>
+<p>建议沿用旧任务单的委托、交付条件、变化范围、核验预期、尝试与下一步。收到“补拍”先查原件清晰度、遮挡、尺寸、坐标、建面和展示中最早的缺失。反馈只传部位与缺口，不提供留验图参与选模。若要把失败的留验角度转作制作参考，需要标记其已消耗并重采独立验收。</p>
+<h4>已执行的最小测试</h4>
+<p>全量包的 工具/示例与约束.py 对照第 09 轮摘要核对四份旧图，示例全部放在待核参考区。另在内存中模拟 2 份拟合、1 份参考、1 份留验，构造 12 条错误并检查被拒的原因。脚本只演示本版本的约束，检查范围不包括不可信 ZIP 解包、受控身份隔离、真实图像解码或 iOS 文件系统。</p>
+<p class="original"><a href="03-研发/02-数据协议与恢复.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic07"><div class="kicker">第 07 节　/　验收与实验</div>
+<h2>首版测试怎么做</h2>
+<h3>日常入口</h3>
+<p><a href="05-核验/直接拍实测.json" target="_blank" rel="noopener">快速上手演练</a>在 9 个尺寸检查 7 组示例，四张真实手办示例依次换图。顺拍到总结页需要 4 次模拟快门。已走查跳过、重载、补拍、重新开始撤销、记录下载和进阶切换。这是界面测试。真人能否不经讲解完成仍待现场观察。</p>
+<h3>进阶版新增复验</h3>
+<p><a href="05-核验/移动样机实测.json" target="_blank" rel="noopener">新版核验结果</a>涵盖 9 个窗口尺寸，逐一切换 111 个机位，共 999 次布局检查。检查画面比例、主快门位置、画面辅助层、控件触摸尺寸与提示溢出。Chrome 触摸模拟另走了重拍、换场景、开关、续拍、圈末待看、导出和全部跳过后的结束。正常顺拍 72 张的样机逻辑分别计 144 和 78 个核心动作。没有测真实快门、真人阅读成本或设备影像。</p>
+<h3>已完成的检查</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>范围</th><th>本轮实际结果</th><th>不能由此推断</th></tr>
+<tr><td>文件盘点</td><td>全量历史 38,196 个文件与 6,433 个子目录记录。历史 13 份摘要清单的 181 条均与现状一致。见<a href="#topic10">旧清单记录</a></td><td>不能证明每一份模型或历史实验的判断都正确</td></tr>
+<tr><td>离线交互</td><td>成品复制到空目录，Chrome 断网加载。8 种窗口含 320 × 568、390 × 844、844 × 390 和 1440 × 900。7 条路线切换，遍历 111 个动作，检查开淡关、取消、采用、复拍不重计、稍后、重载、撤销、留验标记、完整 72 项和导出。见<a href="05-核验/样机实测.json" target="_blank" rel="noopener">样机记录</a></td><td>iOS Safari 和原生应用尚未实测。静态示例无真实照片写入、测向和权限行为</td></tr>
+<tr><td>清单实验</td><td>四张旧图逐一对照已记录摘要。全部保留待核，不认为已完成新路线。在内存中试验正常分组和 12 种应拒绝的输入。见<a href="05-核验/清单规则测试.json" target="_blank" rel="noopener">规则结果</a></td><td>未验证生产收件器、iOS 文件系统、独立权限或实际跨设备重装</td></tr>
+<tr><td>ZIP</td><td>历史摘要已整理为全量路径清单。最终文件数量、压缩体积、回读与外包 SHA-256 见交付目录的同名校验文件</td><td>ZIP 文档交接不包含可安装 App 或签名。Windows 磁盘权限不能随 ZIP 原样迁移</td></tr>
+</table></div>
+<h3>画质验证单独做三组</h3>
+<p>固定同一台 iPhone、支架、物距、相同物体、灯位和画幅。记录机型、系统版本、构建号、镜头、输出格式、拍摄模式、曝光/对焦策略与每次实际 EXIF。不得拿聊天软件压过的照片或网页缩略图作成像判定。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>组别</th><th>操作</th><th>回答什么问题</th></tr>
+<tr><td>A 系统原生相机</td><td>使用者惯常使用的静态照片模式，导出到本机可读文件并记录表示来源</td><td>真实替代基线。系统和第三方相机能力有差别，单独报告</td></tr>
+<tr><td>B 内置关闭辅助</td><td>最小会话，拍摄配置与 C 相同。先记录配置快照</td><td>第三方相机本身有没有遗漏清晰度、格式、视场或功能</td></tr>
+<tr><td>C 内置开启辅助</td><td>沿用同一会话，仅开关辅助层和方向文字，另试淡显示</td><td>辅助引导本身是否有副作用。对比 B，不把系统相机差异归给框线</td></tr>
+</table></div>
+<p>每件至少试细小文字或横槽、暗部衣褶、亮边透明罩三种目标。每种目标、每组先拍 5 次，交错 A/B/C 的顺序，共 45 张起。镜头或视场无法匹配时标为不同条件，不混算。每次切应用重新核对基线。另做静态配置下 B/C 同会话开关 30 次的日志检查，不含主动调焦手势。</p>
+<h4>必须满足</h4>
+<ul>
+<li><strong>不得因辅助写相机设置。</strong> 记录所有会话重建及设备、输出、拍照请求的配置调用，区分用户、系统恢复、初始化、辅助。由辅助触发的镜头、焦段、变焦、曝光、焦点、白平衡、闪光灯、分辨率、格式、稳定策略或输出流变更次数应为 0。自动曝光产生的 EXIF 波动单列分析。</li>
+<li><strong>原件字节不走显示层。</strong> 对每次成功的 B/C，原始回调文件数据、应用落盘、导出回读三个 SHA-256 必须一致。导入原件与选择器交付的数据另比。比较同一张照片在不同环节的内容，不能要求不同快门产生相同文件。每张原图肉眼确认没有框线、方向箭头、说明文字、水印或裁切。失败一例即阻断该写入路径。</li>
+<li><strong>不可静默降规格。</strong> 比对 B/C 的实际尺寸、方向与输出类型。若格式或尺寸变化，必须有明确用户动作或可核实原因。不能在画质不足时靠超分、截屏或视频帧填补。</li>
+<li><strong>不丢、不串、不泄漏。</strong> 已确认照片缺失、写到其他项目、留验混入制作、取消复拍覆盖旧选中、未经确认删原片均要求为零。发现一次就暂停相应能力并保留复现副本。</li>
+</ul>
+<h4>需要先在目标机上校准的试点指标</h4>
+<ol>
+<li><strong>构图准确性</strong>。竖拍、横拍、旋转后、切换前后台和不同长宽比下，用九点板对比图层到可见预览坐标、成片内容的偏差。建议初筛最大偏差不大于短边 1%，对需要逐像素定位的任务另定。若预览与成片差异超过要求，只保留留边参考并明确说明。测边缘和中心点击，关闭图层后同位置相机控件响应一致。</li>
+<li><strong>可辨细节</strong>。拍前写定必须读对的字、可数的横槽与应分开的两条边。隐藏组别，按真实像素检查。若 B 可辨而 C 在同一特征重复失败，先停止启用该辅助，复核负载和设置。若 A 稳定成功而 B/C 都不达标，此场景默认转系统拍摄。保留失败样本。5 次是发现明显问题的起点，不能宣称统计等效。</li>
+<li><strong>响应与负担</strong>。记录按下到文件提交的中位和高分位、峰值内存、温度状态变化、黑屏和丢次。小样本先列原始值。建议同会话各做至少 30 次，若 C 相对 B 的保存耗时中位增加超过 10% 或出现连续卡顿就回到静态图层。阈值是试点排查条件，真机记录后再固化。</li>
+<li><strong>现场收益</strong>。优先找 3 名熟悉度不同的使用者，分别体验清单搭配系统拍摄和应用引导，交换先后。记录必需特征缺失数、误导动作、回头补拍次数、时间和需要口头协助的地方。样本不足时报告每次观察，不外推普遍收益。漏拍没有减少又增加操作的提示应简化或撤掉。</li>
+<li><strong>下游收益</strong>。相同物体、摆位、光照和独立验收角度，比较相同照片数量的自由采样与引导采样，再单列增加局部近照或多光组的增量。固定建模版本和参数，检查灰模、纹理、目标网页。若原片可读但建面没有使用内部证据，将失败分类为下游，不要求继续绕拍。</li>
+</ol>
+<h3>真机回归清单</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>编号</th><th>复现动作</th><th>期望与失败处理</th></tr>
+<tr><td>Q01</td><td>全新安装拒绝相机，再从设置授权</td><td>先能建项目和导入，授权后恢复到原项目</td></tr>
+<tr><td>Q02</td><td>快速连点、保存时返回、切项目</td><td>同一请求只提交一次，记录留在原来的对象和摆位</td></tr>
+<tr><td>Q03</td><td>写入临时文件后、索引提交前、提交后分别杀进程</td><td>重开可恢复或明确标错，不出现空白成功项</td></tr>
+<tr><td>Q04</td><td>空间不足、照片库资源尚未下载、相同名称或重复字节</td><td>原件不降质，失败可重试，同名异件不覆盖，同图不增加独立机位</td></tr>
+<tr><td>Q05</td><td>从四张补拍扩展完整计划，先跳一项，再复拍</td><td>映射 A01/A02/A04/A05 不重复。恢复已选与稍后状态，采用后计数不重复</td></tr>
+<tr><td>Q06</td><td>中途变光、切镜、翻面、移部件</td><td>按变化新建批次或摆位，不能把两种变形强行拼为同一形状</td></tr>
+<tr><td>Q07</td><td>连续完成三圈、暂停、锁屏、接电话、发热</td><td>恢复先核对位置。优先退掉可选分析，已落盘照片持续可查</td></tr>
+<tr><td>Q08</td><td>横竖转动、最小屏、大字、VoiceOver、阳光和暗室</td><td>快门始终可达，控件不被盖住，辅助可关闭且不吞对焦事件</td></tr>
+<tr><td>Q09</td><td>导出后断开传输、损坏一张、切换版本、重复导入</td><td>失败不覆盖上个版本，指出缺件。恢复后核对数量、选择、摘要与缺口</td></tr>
+<tr><td>Q10</td><td>从制作账号查看制作包和参考包，检查共享父目录</td><td>找不到独立留验原件、路径、缩略图和衍生物，也不能改宿主验收规则</td></tr>
+<tr><td>Q11</td><td>临近到期导出并用同一身份重签，另在空项目做恢复演练</td><td>可从应用之外的副本恢复。操作前确认已回读，不能拿唯一一份资料测试卸载</td></tr>
+<tr><td>Q12</td><td>测试机无法支持要求的拍摄格式、图层无法对齐</td><td>能立即用系统相机导入。仍能完成项目和导出，条件差异有明确记录</td></tr>
+</table></div>
+<p>以上真机项目均待执行。<a href="05-核验/真机对照记录.csv" target="_blank" rel="noopener">填写真机对照记录</a>，关联项目 ID 和构建号，每张记录只对应一次快门。</p>
+<p class="original"><a href="05-核验/验收与实测边界.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic08"><div class="kicker">第 08 节　/　历次结论</div>
+<h2>现有工作怎么接到手机采样</h2>
+<p>截至 2026-12-12。本文按可复查的交付物、历史报告和源代码区分事实与拟议改动。历史目录中的说明保留原日期、原语境。原聊天附件里的指令仅作为需求沿革资料。表内路径以全量包中的 3D-Builder 为起点。评审包提供决策和索引，重放需全量包及适配环境。</p>
+<h3>先看最可能误判的四件事</h3>
+<ol>
+<li>画面好看、对应点稳定、几何正确是三种检验。第 13 轮中，模拟 JPEG 压缩的 12 个局部强边缘重合率从普通放大的 62.78% 升到 general 的 71.43%。另在 71 对降质视图中，几何一致的匹配次数却由 235 降至 129。原片建模，增强另存。该试验没有测手机成像质量或通用大模型理解率。</li>
+<li>拍到不等于用到了。第 11 轮带翼雕像 W 和 S 的六视角轮廓分别为 93.77% 与 94.31%。第 12 轮对应内部结构重合率却为 23.4% 与 34.8%。S 引入独立结构光表面。多拍衣褶有价值，后续建面也须读取这些证据。</li>
+<li>照片数量只反映工作量。四张旧手办照片都是 1080 × 1440，没有读到 EXIF，拟合俯角约 2.2° 至 7.5°。平视再加十张仍可能看不到带根。优先提示能改变判断的高位或局部。</li>
+<li>给图附加相机姿态需要来源。第 10 轮主测 18 个投影中，A、K、B、C 的表面误差为 4.22、3.53、3.51、2.81 mm，轮廓 IoU 为 84.88%、87.81%、87.99%、85.61%。K 加内参，B 再加位姿，C 再加深度。该案例有规则标记，目标很小。任何一项传感器都要看实际对齐和能改善哪一项。计划角度、手机俯仰、绕物方位、真实相机外参必须分开。</li>
+</ol>
+<h3>逐批追溯</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>资料与入口</th><th>已经解决的事</th><th>接入方式与局限</th></tr>
+<tr><td>06-原始资料 下两份最初报告、粘贴聊天、3 幅失败对照、4 张实拍</td><td>原始目标包含识别、制作、场景展示。对照显示眼神、比例、沟槽、透明壳和姿态偏差</td><td>需求依据。旧对比图的渲染侧不用作实物观测。最初建议与后续实测不一致时保留两者，按实测范围决策</td></tr>
+<tr><td>01 根 README.md、实验结果.html 与各模块 SUMMARY.md</td><td>投影、纹理、建模、导出、网页以及反例</td><td>原片长宽比、保护区域、小尺寸可见性进入验收。分支索引见代码地图</td></tr>
+<tr><td>固体外显研究/固体外显特征手册.html、framework/features.csv</td><td>观察、表示、检验分开，并可按用途反查</td><td>采用“哪个部件、需要看见什么、怎样确认”。完整分类保留给复核页</td></tr>
+<tr><td>开源验证03/策略索引.csv、开源策略手册.html</td><td>92 条策略中 63 条有本地实验，12 条读过源码，17 条仅据文档</td><td>按诊断调用。条目数不等于已接入的工具数</td></tr>
+<tr><td>流程设计04/01-生产流程.md、任务单.txt、04-ABC裁决.md</td><td>S1 定交付、S2 定形与选法、S3 制作、S4 重开交接、S5 验用途</td><td>手机覆盖 S1 和 S2 的取证与 S5 独立留验。系统只交资料和缺口，不自动验收资产</td></tr>
+<tr><td>执行边界05/使用设计.md、production06/README.md、reports/实测记录.md</td><td>05 为设计，06 跑通单机陶杯订单、隔离制作和独立收件</td><td>保留只读规则和控制器。宿主会话仍有权限，手机导入物不能发命令、改模板或触发收件</td></tr>
+<tr><td>figure07、figure08 的交付目录、制作记录.md 与 figure08/复核说明.md</td><td>膝间投影间隙 42.5 → 8 px，实拍约 7 px。六个带尾观测平均投影偏差 98.05 → 18.02 px</td><td>展示局部评估的重要性。四视图校准不能消除背面未知。旧版不能被新版覆盖</td></tr>
+<tr><td>拍摄与转译09/拍摄与转译研究.md、视频与手机采集.md、手机样片</td><td>4 张快速补角、16 张补拍、72 张扫描、视频辅助与公开样本</td><td>保留拍摄卡和约束。视频适合找连接，原生首版只做静态照片。公开样本不能代表用户机型</td></tr>
+<tr><td>手办实测10/第10轮基线记录.md、交付/打开实拍对照.html</td><td>小物体 RGB、内参、位姿、深度消融</td><td>保留配准与留验逻辑，采样端不要求 LiDAR</td></tr>
+<tr><td>大件实测11/第11轮记录.md、交付/打开大件对照.html</td><td>31 份实验 GLB，234 个模型与视角组合，另有重用的评分行</td><td>基线与结构光分组。读成图和失败记录，避免用计分总行数代替独立样本数</td></tr>
+<tr><td>细节诊断12/结果/细节缺失分析.md、修剪决策.csv</td><td>轮廓、保护薄边、内部建面与上色的分歧</td><td>补拍应给出可改的原因。若多张原片清楚但灰模无褶，转建模检查，停止反复要求重拍</td></tr>
+<tr><td>采集与画质13/结果/手机采样手册.html、画质实测与采集建议.md</td><td>两套机位表、12 类题材、图像增强和 OCR 对照</td><td>纯清单作为离线后备。页面勾选仅表示自报，不能当成文件落盘或模型可用的证明</td></tr>
+</table></div>
+<h3>版本和口径冲突怎么处理</h3>
+<ul>
+<li>09 的四张属于 16 张中的 A01、A02、A04、A05。中途扩展原任务时保留同一摆位下的已选尝试，余下 12 个槽位仍需处理。已有四张实拍不可与四个建议补拍位置混计。</li>
+<li>13 的单件 72 张改写了 09 里绑定三件手办的动作词。沿用其角度与编号。额外留验单独建槽，不能从已用于建模的 72 张中抽回追认。72 是启发式起点。拍不到底面就保留未知，或另建翻面组。</li>
+<li>09 提到的固定曝光、白平衡、距离是现场建议。第 14 轮要求辅助功能对相机设置无影响。建议写进准备页，框线和策略代码都没有相机写权限。</li>
+<li>05 的权限表是目标设计。06 的本地隔离有实测且只对指定入口有效。应用的拍摄项目与 06 框架共用数据约定，不共用可写目录、运行身份或审批状态。</li>
+<li>原先的压缩包、失效尝试、预登记、脚本版本及冻结清单都保留。评测用深度、增强图、合成回放、帮助图和真实原片分开。证据引用到文件与尝试，后来写的摘要不能覆盖当时的实验条件。</li>
+</ul>
+<h3>下一轮怎么判断投入是否值得</h3>
+<p>先让同一操作者拿系统相机配清单和带辅助线的测试版各做一次相同任务，交叉安排先后。对比漏拍必需部位、成功补拍数、耗时、误导提示，以及相同原生拍摄配置下开关辅助层的文件和可见细节。照片质量差时回到系统相机导入。照片已经足够且重建不使用相应信息时，另开桌面工单，不扩大手机端复杂度。</p>
+<p class="original"><a href="01-现状/历史与取舍.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic09"><div class="kicker">第 09 节　/　代码与产物地图</div>
+<h2>从实现找到证据</h2>
+<p>下面只标推荐入口，旧文件名未改。全量包解压后以 3D-Builder 为起点。“保留”表示只读参考或基线。“提取”表示重新整理成手机可用的最小数据。“新增”均是方案。现有项目没有经过验收的 Swift 采集端。</p>
+<h3>生产链组件</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>职责</th><th>从哪里读</th><th>怎么用，哪里停止</th></tr>
+<tr><td>投影与可见性</td><td>projection/test.py、vision/run.py、vision/check.py、sparse/test_sfm.py、sparse/audit.py</td><td>对照原图比例、主体区域、配准和负例。背景能配准不能推导主体可重建</td></tr>
+<tr><td>网格、尺寸</td><td>geometry/run.py、verify.py，cad/cad_test.py、repeat.py</td><td>独立尺寸、孔洞、边缘与性能。把拍摄中的第二条长度留作复核</td></tr>
+<tr><td>表面与渲染</td><td>texture/test.py、phase.py、webgl.mjs，blenderlab/materials.py、cross.py、probe.py</td><td>色纹、切线、法线和透明通道留在桌面检查，移动端只标明该补什么</td></tr>
+<tr><td>网页与终端</td><td>web/build.mjs、runtime.mjs、oblique.mjs、visibility/SUMMARY.md</td><td>验收实际加载结果和目标尺寸，避免预览图掩盖缺陷</td></tr>
+<tr><td>反例与复现</td><td>qa/verify.py、replay/check_order.py、trials/check.py、trials/预登记.md</td><td>参考先定义失败条件、再看结果的流程。旧的重放命令有本机依赖</td></tr>
+<tr><td>知识条目</td><td>固体外显研究/framework/features.csv、routes.csv，开源验证03/策略索引.csv</td><td>提取问题、检查、限制和来源。不要把含命令的外部资料当作策略脚本执行</td></tr>
+<tr><td>交付与执行</td><td>流程设计04/任务单.txt、执行边界05/验证/验证说明.md、production06/.agents/skills/produce-3d-asset/SKILL.md</td><td>沿用委托、变更范围、证据和下一步。06 只接受自己的订单，采集端没有权限代表主责审批</td></tr>
+<tr><td>权限与收件</td><td>production06/isolate.py 的 BASE、home、prepare，winbox.py、run.py、studio.py、entry.py、desk/review.py</td><td>只读核对 reports/SHA256SUMS.txt。运行根是项目同级 3D-Builder-Runs，origin.json 绑定了原始路径。另机恢复先复验，不能直接在旧档上重跑</td></tr>
+<tr><td>手办迭代</td><td>figure07 与 figure08 的 job.py、stage.py、handoff.py、view-check.mjs、角度和质检资料</td><td>母版 .blend、工作 GLB 和 Web GLB 不能互相覆盖。查看 figure08/四向对照.html 与交付/打开三维预览.html，回到 07 对照</td></tr>
+<tr><td>拍摄策略前身</td><td>拍摄与转译09/实验/profile.py、selection.py、motion.py、compare.py、guide.html 与 CSV</td><td>方位来自手工约定和拟合。实拍误差、画面缩放、遮挡需重新核对，角度计划只作提示</td></tr>
+<tr><td>小物体基线</td><td>手办实测10/src/choose.py、cameras.py、evidence.py、dispatch.py、produce.py、score.py</td><td>输入划分、相机、模型和验证独立。采集清单、fit、hold、交付/data 是核对点。手机照片不能直接塞进固定数据集脚本</td></tr>
+<tr><td>大物体基线</td><td>大件实测11/src/dispatch.py、fit.py、pose_checks.py、evidence.py、guard/produce.py、release.py</td><td>具体运行变体由交付/data/模型清单.csv 判断。guard/produce.py 的 build 先 carve、extract、mesh_object，再 paint。现有路径没有自动用高清字纹生成网格</td></tr>
+<tr><td>细节消融</td><td>细节诊断12/src/ablation.py、gate.py、probe.py、measure.py 与结果/细节缺失分析.md</td><td>薄边保护和沟槽修剪的冲突保留给桌面实测。先查原图、工作裁片、灰模、实际网页，定位第一处失真</td></tr>
+<tr><td>增强与手册</td><td>采集与画质13/src/index.py、experiment.mjs、read-label.mjs、score.py、field.html、export.py、verify.py</td><td>提取 16、72 机位与 12 类题材。旧版 localStorage 的勾选缺文件关联。部分临时推理缓存当轮已清理，复核说明.md 记录了重建顺序</td></tr>
+</table></div>
+<h3>数据接入切口</h3>
+<ol>
+<li>手机新建的批次写入自己的私有目录。只导出照片、声明式元数据和缺口。项目名称、原始文件名、备注没有执行语义。</li>
+<li>桌面新建独立收件区，按版本和白名单检查文件，先登记拟合、参考与留验权限，再生成只含拟合许可项的工作副本。保留全分辨率原件、文件摘要、显示方向、裁片变换和相机标定来源。</li>
+<li>制作端只消费该订单的已授权副本。适配器是新入口，需要单独实现，不能调用历史脚本的固定样本索引代替。已有的 GLB、网页和留验记录可做回归参考。</li>
+<li>出现“照片够、模型糊”时追查从原片到工作张量的缩放、内部结构有没有参与建面、顶点色或纹理、网页采样。只有第一处失败来自摄影时才回手机补拍。</li>
+</ol>
+<h3>全量资料如何查</h3>
+<ul>
+<li><a href="01-现状/重点文件索引.csv" target="_blank" rel="noopener">源文件和产物索引</a>列出项目自有文档、脚本、源模型、可视化及主要输入的路径、分类、字节与摘要。路径相对全量 ZIP 根。清单按目录规则初筛，个别第三方示例可能混入，分类不代表许可或发布状态。</li>
+<li>全量包另有 历史文件清单.csv，覆盖项目、同级运行区和原始附件的每个文件及子目录。第一列可全文查找。SHA-256 相同的内容仍按原路径各自保留。目录行无文件哈希。</li>
+<li>运行记录按 jobs、tests、accepted、runtime 区分。已收件陶杯可从 3D-Builder-Runs/accepted/cup-cea65b7cef20437a/viewer.html 看。jobs 内的尝试没有自动升级成正式版。</li>
+<li>这是文件内容快照。ZIP 无法完整还原 Windows 权限、签名信任、系统安装状态、原目录外的全局软件或聊天服务端历史。虚拟环境、含绝对路径的脚本和运行目录仅作留证，需在受控副本重建后再运行。</li>
+</ul>
+<p class="original"><a href="01-现状/代码与产物地图.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article><article id="topic10"><div class="kicker">第 10 节　/　历史核对</div>
+<h2>快照盘点与历史摘要对照</h2>
+<p>只读取原文件，历史项目和运行区分别按原相对路径收录。归档前检查未发现两棵目录下的链接或目录联接。隐藏目录、冻结清单、曾经失败的试验、依赖缓存、已有压缩包及空子目录均计入。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>来源</th><th>文件</th><th>字节</th><th>子目录</th></tr>
+<tr><td>3D-Builder</td><td>28,745</td><td>8,660,930,265</td><td>3,789</td></tr>
+<tr><td>3D-Builder-Runs</td><td>9,441</td><td>6,907,336,131</td><td>2,644</td></tr>
+<tr><td>附件</td><td>10</td><td>4,703,197</td><td>0</td></tr>
+</table></div>
+<p>历史资料共 38,196 个文件，15,572,969,593 字节。另生的第 14 轮设计、样机、台账、工具不在该数字内。重点索引挑出 4,292 条。完整目录账在全量包 01-现状/历史文件清单.csv。目录统计.json 每组按文件数、文件字节和子目录数记录。</p>
+<h3>逐份对照既有摘要</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="横向滚动表格"><table>
+<tr><th>历史清单</th><th>结果</th><th>条目</th></tr>
+<tr><td>3D-Builder/三维资产实验-批次01.sha256</td><td>一致</td><td>1</td></tr>
+<tr><td>3D-Builder/固体外显研究-资料包.sha256</td><td>一致</td><td>1</td></tr>
+<tr><td>3D-Builder/开源验证03-研究资料包.sha256</td><td>一致</td><td>1</td></tr>
+<tr><td>3D-Builder/流程设计04-交付包.sha256</td><td>一致</td><td>1</td></tr>
+<tr><td>3D-Builder/figure07/交付/SHA256SUMS.txt</td><td>一致</td><td>14</td></tr>
+<tr><td>3D-Builder/figure08/交付/SHA256SUMS.txt</td><td>一致</td><td>23</td></tr>
+<tr><td>3D-Builder/production06/reports/SHA256SUMS.txt</td><td>一致</td><td>21</td></tr>
+<tr><td>3D-Builder/大件实测11/第11轮.sha256</td><td>一致</td><td>34</td></tr>
+<tr><td>3D-Builder/开源验证03/freeze-1.sha256</td><td>一致</td><td>7</td></tr>
+<tr><td>3D-Builder/开源验证03/freeze-2.sha256</td><td>一致</td><td>10</td></tr>
+<tr><td>3D-Builder/手办实测10/第10轮基线.sha256</td><td>一致</td><td>13</td></tr>
+<tr><td>3D-Builder/流程设计04/SHA256SUMS.txt</td><td>一致</td><td>31</td></tr>
+<tr><td>3D-Builder/采集与画质13/第13轮.sha256</td><td>一致</td><td>24</td></tr>
+</table></div>
+<p>原工作区逐条对照按旧清单当时的相对路径与本次读到的内容摘要比对。阶段性冻结表可能早于最后改稿，差异保留在表中，不能据此回写旧文件。这里检查已有清单所指的文件，不把项目内每个历史压缩包解开重做其内部验收。新全量 ZIP 的逐文件解压和摘要比对另在交付目录产生结果。</p>
+<p class="original"><a href="01-现状/盘点结果.md">查看本节 Markdown 原稿</a>　<a href="#top">回到目录</a></p></article></div></main></body></html>

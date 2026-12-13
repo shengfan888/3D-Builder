@@ -1,0 +1,18 @@
+{
+  "job": "take15-mesh-archM-782a3669c3",
+  "worker": "S-1-15-2-119242995-2232152393-3025964729-4276215309-1469047580-1632217000-1309924887",
+  "appcontainer": true,
+  "seconds": 12.57,
+  "args": {},
+  "inputs": {
+    "evidence.npz": "2df354854bf2d01d2b2a4d100ef308a1718603f68236bb489b83b89aa2970d10",
+    "job.json": "32581dab7fb91886b2695e54a2eaf7f5abd7d1376b97ec4cde9bc52d0f4a230a",
+    "plan.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "run.py": "2317500e23f76632313c56793dc32785d408f6c65711a817706c64dca10e942c"
+  },
+  "outputs": {
+    "model.blend": "7957e57c73f3cac62d9dda018157ffa900903f409249afea8685b0d89f506ac3",
+    "model.glb": "3fc225257969370c4ce34609de4a5ed65431530477d64ffbbb53f2dab6623a80",
+    "report.json": "7c120d6292000c9eedd02c51260e212827f0b7aa2527253cdf443afd8ef8c34f"
+  }
+}

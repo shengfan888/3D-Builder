@@ -1,0 +1,101 @@
+{
+  "browser": "159.0.8154.58",
+  "layouts": [
+    {
+      "width": 390,
+      "height": 844,
+      "scrollX": 0,
+      "shutterBottom": 727,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "scrollX": 0,
+      "shutterBottom": 512,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scrollX": 0,
+      "shutterBottom": 611,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scrollX": 0,
+      "shutterBottom": 779,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollX": 0,
+      "shutterBottom": 806,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scrollX": 0,
+      "shutterBottom": 318,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scrollX": 0,
+      "shutterBottom": 662,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollX": 0,
+      "shutterBottom": 736,
+      "guideDiff": 0,
+      "ratio": 0.75,
+      "buttonsSmall": 0
+    }
+  ],
+  "net": [],
+  "errors": [],
+  "scenes": [
+    "group",
+    "orbit",
+    "label",
+    "relief",
+    "glass",
+    "macro",
+    "space"
+  ],
+  "count": 111,
+  "offline": true,
+  "checks": [
+    "辅助开淡关",
+    "取消与采用",
+    "稍后拍",
+    "复拍不重计",
+    "重载恢复",
+    "撤销重置",
+    "独立留验标记",
+    "72项走完",
+    "JSON演练导出"
+  ]
+}

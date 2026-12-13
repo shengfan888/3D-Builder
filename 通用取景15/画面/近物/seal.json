@@ -1,0 +1,57 @@
+{
+  "job": "take15-studio-049da8a195",
+  "worker": "S-1-15-2-510818781-848328957-2219122866-1607490087-3688479397-2883202515-2807088466",
+  "appcontainer": true,
+  "seconds": 571.77,
+  "args": {
+    "mode": "final",
+    "size": 820,
+    "spp": 14,
+    "views": [
+      "arch0",
+      "arch1",
+      "arch2",
+      "arch3",
+      "arch4",
+      "arch5",
+      "near0",
+      "near1",
+      "near2",
+      "seat0",
+      "seat1",
+      "seat2",
+      "seat3",
+      "seat4",
+      "seat5",
+      "join0",
+      "join1",
+      "join2"
+    ]
+  },
+  "inputs": {
+    "plan.json": "af35c3827b4cb2def48a4c86d4b97f079f9a58d689a41d2f40eba0e8a387f4f0",
+    "run.py": "9efeb04aafd96ed96a0fbedc8fcaa7a063b51824796c9d7e88ccba63bae17fc8"
+  },
+  "outputs": {
+    "arch0.jpg": "f3e675d98b21ba2f5fbffa76e8c814c8249234bd69e17ece192d7db3eed33398",
+    "arch1.jpg": "9c1ec54cccd668e7600a9069af0ef0b00a35783ed76d6372e74499c3f01b0936",
+    "arch2.jpg": "b3b1ab8af34f3bdb78c748c12f7528e1f4d713739c264ab6211efe874efa899f",
+    "arch3.jpg": "e657acef1c58479a73d98977fc632e6b220faae25463adcfb82ca12c373402b0",
+    "arch4.jpg": "4c7c7b002a2bb9026b26338b21b60888ba35e479c42b6512e3abceb802387a8c",
+    "arch5.jpg": "cee0fe0c849f5bfd6f206d5d8b3475ba6f294fa20a7fb93dcf64358278fb4971",
+    "join0.jpg": "ab6321e2f6eeb6e58eaa9ad957127f0ca3eb15dafe9a3112b0d9eefd0ca2b535",
+    "join1.jpg": "d40230fd584b0df508e16b9703a897926df371f12e16566051726604d26b5fb3",
+    "join2.jpg": "79bab3c9ec4d950f14d0896dd52fd8fc20556e2afd899decacba1be436abfcd5",
+    "near0.jpg": "97510f11e189b53b0bb8c7365b659947254053d2f7c295cfe0c00fb1c0910bc2",
+    "near1.jpg": "4a203062fa89e02826e4700e1283d225aab8caab846f7921e201421338465933",
+    "near2.jpg": "f69d1d1cab43584c57e2e3f7874fb97fe433bb473d423b446896072ce6bec02b",
+    "poses.json": "7b8b850187295af4e357dbcd502d63f6b2c4b43985996a28ac65a217ab1e6acb",
+    "progress.txt": "9a3026cbf513e155e7b4e6e576e32980ab2093cb07854964b9a2c36bedfe5e2c",
+    "seat0.jpg": "ecbed5d80859e8973a8daea89b16e7a3696235698e13971e6aa02cf3a4e7cac0",
+    "seat1.jpg": "f8d743ad41f26f811008f0922bc6b71e98af0ccbf6f1b2d59dbae45ea4b11b45",
+    "seat2.jpg": "cf43eab0113db081f24b6b6efcdf9c74f2a61fd409a332649befe3ac0eac5905",
+    "seat3.jpg": "ebfbd0c38efdf438adc405f85841ccd518e844b09a9cd587b09d5ef40cb2284f",
+    "seat4.jpg": "197ca14230a218570c66871ad8733c94264aab3df84c2ef36c0e7aee012ef8ba",
+    "seat5.jpg": "0e4d5fc057793c597a830550a3550201e1b67a244dab051ec8d4310f5ee7c46f"
+  }
+}

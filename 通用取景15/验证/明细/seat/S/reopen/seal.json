@@ -1,0 +1,17 @@
+{
+  "job": "take15-test-seatS-109d0a815a",
+  "worker": "S-1-15-2-1653697693-1683295553-1745819851-1332255030-3349361893-2116620796-3901588313",
+  "appcontainer": true,
+  "seconds": 9.98,
+  "args": {},
+  "inputs": {
+    "cameras.json": "781975e872a728affa4e6dd882e16ade585c7bb0c02169c57e0f42eaece43110",
+    "model.glb": "8a17f2427f1ace5595c0014a85972f83d5760e57afb1dd200462f5b3310f1f78",
+    "plan.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "run.py": "aca5797910a859973569271f0a7a0c07929d5788e6a7c892d4233ef8b106f3f4"
+  },
+  "outputs": {
+    "observed.npz": "a90fd062c341c2fffc94e2c5e542a0956153d55b70f30b2f71f88b6e7cf8f4af",
+    "verify.json": "fb5ac0b55ef226ce5ec57189b3b068ba32b301364e8c446b74e356a6d5bfb8a9"
+  }
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>取景演练 · 物体采样</title>
+<link rel="stylesheet" href="field.tokens.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--surface-2);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+h1,h2,p,figure{margin:0}h1{font-size:var(--fs-3xl);line-height:1.35;letter-spacing:.01em}h2{font-size:var(--fs-xl)}
+button,select{font:inherit;cursor:pointer;min-height:44px;padding:8px 13px;border:1px solid var(--line-2);color:inherit;border-radius:var(--r-m);background:var(--surface)}
+button:hover,select:hover{background:var(--fill-2)}button:active{background:var(--fill-3)}button:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+main{max-width:970px;margin:auto;display:grid;grid-template-columns:minmax(320px,393px) minmax(330px,1fr);gap:clamp(26px,6vw,80px);padding:clamp(16px,3vh,44px) 22px;align-items:start}
+.phone{background:var(--camera);border-radius:var(--r-xl);color:var(--surface);overflow:hidden}
+.phone button{color:inherit;border-color:transparent;background:transparent;font-size:var(--fs-lg);white-space:nowrap}
+.phone :focus-visible{outline-color:var(--mark);outline-offset:-3px}
+.phone button:hover{background:var(--tint)}.phone button:active{background:var(--tap)}
+.lens-row{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.bar{min-height:56px;padding:4px 8px;gap:3px}
+.bar .indicator{font-size:var(--fs-sm);white-space:nowrap;letter-spacing:.04em;color:var(--mark)}
+#level{color:var(--mark);padding-inline:9px}
+.plate{position:relative;display:grid;container-type:size;grid-template:1fr / minmax(0,1fr);place-items:center;width:100%;height:clamp(260px,53dvh,540px);overflow:hidden;background:var(--plate)}
+#frame{position:relative;aspect-ratio:3/4;height:min(100cqh,133.3333cqw);width:auto;max-width:100%;overflow:hidden}
+#reference,#drawing,#guides{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#guides{color:var(--mark);filter:drop-shadow(0 1px 1.5px var(--camera));stroke-linecap:round;stroke-linejoin:round}
+#guides[data-show="1"]{opacity:.48}#guides[data-show="0"]{display:none}
+#under{display:flex;justify-content:space-between;gap:6px;align-items:center;color:var(--whisper);font-size:var(--fs-xs);padding:8px 16px 0}
+#purpose{color:var(--mark);font-weight:600}
+.cue{padding:8px 16px 0;display:flex;gap:9px;align-items:center;min-height:76px}
+#map{display:block;width:66px;height:66px;flex-shrink:0;color:var(--mark)}
+#location{font-size:var(--fs-sm);color:var(--whisper);font-variant-numeric:tabular-nums}
+#action{line-height:1.42;font-weight:600;font-size:var(--fs-cue);margin-top:3px;text-wrap:pretty}
+#shoots{padding:9px 16px 6px;display:grid;grid-template-columns:1fr 84px 1fr;gap:6px;align-items:center;text-align:center}
+#shoots button{padding:5px}
+#shoots #shutter{border:3px solid var(--surface);background:var(--surface);background-clip:content-box;padding:4px;min-height:64px;width:64px;height:64px;border-radius:50%;justify-self:center}
+#shutter:active{transform:scale(.96)}#shutter:hover{box-shadow:0 0 0 2px var(--mark)}
+#shutter:focus-visible{outline-offset:2px}
+#foot{font-size:var(--fs-xs);color:var(--whisper);text-align:center;padding:0 8px max(12px,env(safe-area-inset-bottom))}
+#review{display:flex;gap:9px;justify-content:center;padding:16px 12px 12px}
+#review button{min-width:110px;border:1px solid var(--whisper)}
+#review #keep{color:var(--camera);background:var(--mark);border-color:var(--mark);font-weight:650}
+#review #keep:hover{opacity:.9}
+.desk{padding:12px 0;min-width:0}.eyebrow{font-size:var(--fs-sm);color:var(--brand);font-weight:650;margin-bottom:8px}
+#select{width:100%;font-size:var(--fs-body);min-height:46px}
+#help{font-size:var(--fs-lg);color:var(--text-2);margin:10px 0 16px}label{display:block;font-weight:650;font-size:var(--fs-lg);margin:18px 0 6px}
+.stage{padding:15px 0 14px;border-block:1px solid var(--line)}
+#check{margin:7px 0;min-height:2.9em}#legend,#stop{font-size:var(--fs-md);color:var(--text-2)}
+.lead{color:var(--brand);font-size:var(--fs-md);font-weight:650;margin-bottom:5px}
+#progress{font-weight:650;font-variant-numeric:tabular-nums}#scale{height:5px;border-radius:var(--r-l);background:var(--line);overflow:hidden;margin:11px 0}
+#scale div{height:5px;background:var(--brand)}
+.summary{margin-top:15px}#toggle{font-weight:600;color:var(--brand)}
+#queue{display:grid;grid-template-columns:repeat(auto-fit,minmax(52px,1fr));gap:5px;max-height:244px;overflow:auto;padding:5px}
+#queue button{padding:5px;font:14px/1.45 ui-monospace,monospace;min-height:51px}
+#queue small{display:block;font:12px/1.2 sans-serif}
+#queue button[aria-current="true"]{border:2px solid var(--brand);color:var(--brand);font-weight:700;text-decoration:underline}
+#queue button.used{background:var(--fill-2)}
+.lens-hint{font-size:var(--fs-sm);color:var(--text-2);margin:13px 0}.utility{margin-top:14px;display:flex;gap:9px;flex-wrap:wrap}
+.utility button{font-size:var(--fs-md)}#save{background:var(--brand);color:var(--surface);border-color:var(--brand)}
+#save:hover{background:var(--brand-press)}#notice{font-size:var(--fs-md);min-height:1.6em;margin-top:9px;color:var(--brand)}
+[hidden]{display:none!important}
+@media(max-width:740px){main{display:block;padding:0;max-width:460px}.phone{border-radius:0;padding-top:env(safe-area-inset-top)}.bar{min-height:48px;padding:2px 6px}.plate{height:min(calc(100dvh - 276px - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 130vw);min-height:248px}#frame{max-height:min(130vw,597px)}.desk{padding:24px 18px 36px}h1{font-size:var(--fs-2xl)}.cue{padding-top:5px}#action{font-size:var(--fs-body)}#shoots{padding-top:5px}.bar button{padding:6px 8px}}
+@media(max-width:355px){.bar button{font-size:var(--fs-md);padding:5px}.bar .indicator{font-size:var(--fs-xs)}.cue{padding-inline:10px;gap:6px}#map{width:52px;height:52px}#action{font-size:var(--fs-lg)}#under{font-size:var(--fs-xs);padding-inline:12px}}
+@media(orientation:landscape) and (max-height:520px) and (min-width:620px){main{display:block;max-width:none;padding:0}.phone{display:grid;grid-template-columns:54% 46%;border-radius:0;align-items:center;min-height:100dvh}.plate{grid-column:1;grid-row:1/6;height:100dvh}.desk{padding:24px 6vw}.bar{min-height:46px}#under{padding-top:0}.cue{min-height:66px}#shoots{padding-block:3px}.bar button{padding:4px}#foot{padding-bottom:6px}}
+</style></head><body>
+<main>
+<section class="phone" aria-label="相机取景交互模拟">
+ <div class="lens-row bar"><button id="change">切换场景</button><span class="indicator">取景演练</span><button id="level">辅助线 · 开</button></div>
+ <div class="plate"><div id="frame"><img id="reference" alt="实拍参考"><svg id="drawing" viewBox="0 0 300 400" role="img" aria-label="拍摄对象示意"></svg><svg id="guides" viewBox="0 0 300 400" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"></svg></div></div>
+ <div id="under"><span id="refname"></span><span id="purpose"></span></div>
+ <div class="cue"><svg id="map" viewBox="0 0 74 74" role="img" aria-label="计划机位示意"></svg><div aria-live="polite"><div id="location"></div><p id="action"></p></div></div>
+ <div id="shoots"><button id="slots">进度</button><button id="shutter" aria-label="模拟按下快门"></button><button id="later">稍后拍</button></div>
+ <div id="review" hidden><button id="reject">重试</button><button id="keep">采用本次</button></div>
+ <p id="foot">模拟快门 · 不调用相机 · 不保存照片</p>
+</section>
+<section class="desk" id="desk" aria-label="拍摄任务">
+ <p class="eyebrow">物体采样　/　操作样机 14</p><h1>按缺失的细节安排拍摄</h1>
+ <p id="help">切换一种场景，试拍、跳过或复拍。画面使用固定示例，图线只指示构图位置。</p>
+ <label for="select">选择拍摄路线</label><select id="select"></select>
+ <p class="lens-hint" id="legend"></p>
+ <div class="stage"><p class="lead" id="slotName"></p><h2>拍后看哪里</h2><p id="check"></p><p id="stop"></p></div>
+ <div class="summary"><div class="lens-row"><span id="progress"></span><button id="toggle" aria-expanded="false" aria-controls="queue">查看机位</button></div>
+ <div id="scale"><div></div></div><div id="queue" hidden></div><p class="lens-hint" id="summary"></p></div>
+ <div class="utility"><button id="save">导出演练记录</button><button id="clear">重置此路线</button><button id="back">回到取景</button></div>
+ <p id="notice" role="status"></p><p class="lens-hint">仅记录本地演练状态。样图取自原有手办照片，其他图案为操作示意。导出的 JSON 不含图像或测量数据，不能作为建模输入。</p>
+</section></main>
+<script>
+const cfg=/*CONFIG*/,images=/*PHOTOS*/
+</script><script src="preview.js"></script></body></html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf8f3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; media-src 'none';">
+<title>取景练习 · 离线拍摄指南</title>
+<style>/*TOKENS*//*STYLE*/</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.45" stroke-linecap="round"><path d="M3 11V7a4 4 0 014-4h4M21 3h4a4 4 0 014 4v4M29 21v4a4 4 0 01-4 4h-4M11 29H7a4 4 0 01-4-4v-4"/><ellipse cx="16" cy="16" rx="10" ry="4.8" transform="rotate(-34 16 16)" stroke-width="1.75"/></g><circle cx="16" cy="16" r="3.3" fill="var(--logo-dot)"/></svg>取景练习</div>
+  <nav><button id="compare"><span data-i="photos"></span><span>照片对照</span></button><button id="list"><span data-i="list"></span><span>现场清单</span></button></nav>
+</header>
+<main>
+ <section class="lesson" aria-label="拍摄动作">
+  <div class="choose">
+    <button id="route" aria-haspopup="dialog"><span id="routeIcon"></span><span id="routeTitle">绕着拍</span><span data-i="chevron"></span></button>
+    <div class="sequence"><span id="step"></span><div id="ticks"></div></div>
+  </div>
+  <div id="visual">
+   <div class="frame">
+    <img id="preview" draggable="false" alt="">
+    <svg viewBox="0 0 400 438" id="guide" aria-hidden="true"></svg>
+    <button id="switch" class="photo-btn" aria-label="切换示例"><span data-i="swap"></span>换个示例</button>
+    <button id="lines" class="photo-btn" aria-label="辅助线" aria-pressed="true"><span data-i="focus"></span></button>
+    <button id="peek" class="photo-btn" aria-pressed="false"><span data-i="layers"></span>对照上一张</button>
+   </div>
+  </div>
+  <div class="direction" aria-live="polite" aria-atomic="true"><h1 id="heading"></h1><p id="copy"></p></div>
+  <button class="map" id="map" aria-haspopup="dialog" aria-label="放大走位示意">
+   <span class="maptag">手机走位</span><canvas id="mini"></canvas><span class="magnify" data-i="grow"></span>
+  </button>
+  <div class="controls"><button class="back" id="back" aria-label="上一步"><span data-i="left"></span></button>
+  <button class="primary" id="next"><span>下一步</span><span data-i="right"></span></button><button id="help">拍不到？</button></div>
+ </section>
+ <div class="foot">三维演示，未开启相机<span>·</span>图中步数仅供练习</div>
+</main>
+<dialog id="sheet" aria-labelledby="sheetTitle"><div class="sheethead"><h2 id="sheetTitle"></h2><button id="close" aria-label="关闭"><span data-i="close"></span></button></div><div id="contents"></div></dialog>
+<div id="toast" role="status"></div>
+<script>
+const lesson=/*DATA*/,shots=/*SHOTS*/,poses=/*POSES*/;
+/*MAP*/
+/*APP*/
+</script>
+</body></html>

@@ -1,0 +1,28 @@
+{
+  "files": 1,
+  "errors": 0,
+  "warnings": 0,
+  "findings": [],
+  "coverage": {
+    "static": {
+      "checked": [],
+      "skipped": [
+        {
+          "file": "照片归档16/取景与照片归档.html",
+          "reason": "size_limit"
+        }
+      ]
+    },
+    "render": {
+      "checked": [
+        "照片归档16/取景与照片归档.html"
+      ],
+      "skipped": []
+    },
+    "contrast": {
+      "checked": []
+    },
+    "behavior": "not_run",
+    "offline": "not_run"
+  }
+}

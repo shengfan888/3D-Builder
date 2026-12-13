@@ -1,0 +1,81 @@
+{
+  "job": "take15-bridge-e5101ec1a7",
+  "worker": "S-1-15-2-1531974513-4149893979-988897865-2868095977-3955513519-2775902005-603210124",
+  "appcontainer": true,
+  "seconds": 73.35,
+  "args": {
+    "arch": {
+      "midNear": [
+        [
+          0.76,
+          -2.48,
+          1.058
+        ],
+        [
+          0.636,
+          -0.35,
+          0.771
+        ],
+        55,
+        4.25
+      ],
+      "midArch": [
+        [
+          2.3993899448639815,
+          -3.9932554553952655,
+          3.2156452701402505
+        ],
+        [
+          0,
+          0,
+          1.19
+        ],
+        53,
+        4.4
+      ]
+    },
+    "seat": {
+      "midJoin": [
+        [
+          0.147,
+          -0.756,
+          2.274
+        ],
+        [
+          0.54,
+          0.444,
+          2.01
+        ],
+        56,
+        6.3
+      ],
+      "midSeat": [
+        [
+          2.3238186080178718,
+          -3.867483630028486,
+          3.097845419112211
+        ],
+        [
+          0,
+          0,
+          1.136
+        ],
+        54,
+        5
+      ]
+    }
+  },
+  "inputs": {
+    "arch.blend": "24e944abf6ca05169fe77df2b917b3ba08864828eb82d0593dde4704caf834c2",
+    "plan.json": "7fcdc8b408d261ceceb543b2f04e134bc8dd2c1d489182e420e54a6e8c238e73",
+    "run.py": "8e106b8e6be1962e0059a5fcf0e54f643d6a9fc0ad5ee61f490617f606afa868",
+    "seat.blend": "c47b036a968b6e32b2f7001b2f3a547fa6ad8bfe51a25de42435fc3d4417ec61"
+  },
+  "outputs": {
+    "midArch.jpg": "484d405e82805501531ab2e9c28da62d4c65f0dd478975d4769dd99ca14fc44e",
+    "midJoin.jpg": "d0c3918176fadbdbecb4c245fc8fcfd1a1c49e4ef680052a9c5bc01bd8ba3af5",
+    "midNear.jpg": "f29bb0c732c4ac8dcfdc0aa8591b6387943fa4fd456370a850e54e24c9c8fd75",
+    "midSeat.jpg": "cc1107adccd55b7a9e1085db556251f602164ec254c3289e27a414f3f047b176",
+    "poses.json": "3bbe68db78a7fd8a6a058962306f17400fc298f8e7517a6cff56b3b65355ad10"
+  }
+}

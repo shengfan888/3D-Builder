@@ -1,0 +1,50 @@
+<!-- header -->
+<button id="exitLearn" class="flat" aria-label="返回拍摄"><span data-i="left"></span>返回</button>
+<button id="library" class="flat"><span data-i="photos"></span>照片组<span id="pending" hidden></span></button>
+<div class="shootTitle">
+  <button id="pause" aria-label="暂时离开，保留本组"><span data-i="left"></span></button>
+  <bdi id="groupTitle"></bdi>
+  <strong id="count" role="status"></strong>
+</div>
+<!-- END -->
+<!-- choose -->
+<button id="learn" class="flat"><span data-i="play17"></span>拍法图解</button>
+<button id="trouble" class="flat">拍不到？</button>
+<!-- END -->
+<!-- frame -->
+<video muted playsinline id="lens" aria-label="相机预览" hidden></video>
+<div id="system" hidden>
+  <div id="cameraNotice"><span data-i="camera17"></span><strong>使用系统相机</strong><p id="why"></p></div>
+</div>
+<span id="badge" hidden>示例试拍</span>
+<!-- END -->
+<!-- lesson -->
+<section class="setup" aria-label="准备拍摄">
+ <div id="config">
+  <div class="nameField"><label for="groupName">组名</label><input type="text" maxlength="28" id="groupName" placeholder="留空按时间命名" autocomplete="off" spellcheck="false" enterkeyhint="done"></div>
+  <p id="filename" hidden></p>
+  <button id="place"><span data-i="folder17"></span><span id="placeLabel"></span><span data-i="right"></span></button>
+  <button class="primary" id="start" disabled><span data-i="camera17"></span>开始拍摄</button>
+  <button class="flat" id="try" disabled>用示例试拍</button>
+ </div>
+ <div id="paused" hidden>
+  <p class="bt-name">上次拍到这里</p>
+  <p class="pauseText"><bdi id="pName"></bdi><span id="pCount"></span></p>
+  <button class="primary" id="resume">继续拍摄</button><button class="flat" id="stopPaused">结束这组</button>
+ </div>
+ <p id="problem" role="alert"></p>
+</section>
+<div class="shootTools">
+ <button id="guideMap" class="flat"><span data-i="orbit"></span>看走位</button>
+ <div class="shutters">
+  <button id="last" aria-label="查看刚拍的照片" disabled><span data-i="photos"></span></button>
+  <button id="snap" aria-label="拍一张" disabled></button>
+  <button id="end">结束</button>
+ </div>
+ <p id="destination"></p>
+</div>
+<!-- END -->
+<!-- body -->
+<input type="file" id="one" accept="image/*" capture="environment" hidden>
+<!-- END -->
+

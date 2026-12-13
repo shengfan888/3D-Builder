@@ -1,0 +1,62 @@
+{
+  "木椅修订/join0.jpg": {
+    "original": "c0b0ac1840d8570fbae6c8b59a933b5c101f38c649f5e0d2ca9217b160464318",
+    "public": "0aa297c0220f4725ae9f4e33f9d67f486e154c1dd0f818e3ca3d0015b5f8f278"
+  },
+  "木椅修订/join1.jpg": {
+    "original": "dea2964a46352e824bf9c64c2c588443154bdb558dd004c67761c1ff7231835d",
+    "public": "4765136a098bf404490476da047db2c249db29abcfc69f525be5bfb7a875edf9"
+  },
+  "木椅修订/join2.jpg": {
+    "original": "4b7f6fb4f3431a3e5cc56ce4f3150b65c4ea3562f034a559c2696c2e61aafda9",
+    "public": "7550f05fd3fc40099ab06103a73e26a3124f4a39ddf1cb5b3b99ccd96adaee99"
+  },
+  "木椅修订/midJoin.jpg": {
+    "original": "8084789c8ee1dcb286aab5d57df84660c89fc884c516a5e30912d29ecb5159f9",
+    "public": "b0440c33350e020ac362361cd3bc78be94712efee9f40ff15b4a5b2a95904bdf"
+  },
+  "木椅修订/midSeat.jpg": {
+    "original": "8390185028b66cafee93d4a4f16719697c3195bb52fd3ade7f16bf64cdec41f3",
+    "public": "3d123203bac70199d399b7e59920e8338512082b6bae0fa1f24f8d4858a41715"
+  },
+  "木椅修订/seat0.jpg": {
+    "original": "f1716fc3cbe710fc78ca7d50833bfa90b39655948fd5f6a5c390d68899bc1f01",
+    "public": "e2f29a0771bd249fb8ea6a5b81b90316244afc7a59ed8b95b26958157b160fc2"
+  },
+  "木椅修订/seat1.jpg": {
+    "original": "dcd86d47d74ecc599f10317fc68abb4d908327420ad8f043c06ffb15d3160bac",
+    "public": "5b33a4e002530737cac5aed4aaa20275d93c9f2135a231f27fa1b1c2a1f4ead3"
+  },
+  "木椅修订/seat2.jpg": {
+    "original": "720480450c2287c636ffd406459ca0d362beff82b7c2c66c52d179abca93a2ac",
+    "public": "5f6c0c5fd63ba23fbeceb71e5ec7c8e5311139f5c894571fd9acd01f221995a9"
+  },
+  "木椅修订/seat3.jpg": {
+    "original": "74ecf81228242cd0a62279c87c84b5c8d5e9d6110b1581a1d1ce3c7d5315fa0c",
+    "public": "92be91ddc6044178c6f7e7e09c7c4759dd841516f4b2b8bb4bf57fdf2468b6e9"
+  },
+  "木椅修订/seat4.jpg": {
+    "original": "3e8d9f8ea3890d7cdb53a7fb073f12e9614e3e9dbec93ac9f2833e7dee9d1453",
+    "public": "dae15d0bbf89bb97c0b2f598b3e0620512b1676295de30bbf28b404fac5954d6"
+  },
+  "木椅修订/seat5.jpg": {
+    "original": "222bcef20c44e746a8faf99ae7aa0bc1790721db9fbda116f72985a7f074dc5f",
+    "public": "f83656224b1628c4560004e8220f929e4d4b6109efd29e5dc66b2e3c99a8d89e"
+  },
+  "过渡/midArch.jpg": {
+    "original": "484d405e82805501531ab2e9c28da62d4c65f0dd478975d4769dd99ca14fc44e",
+    "public": "d806c551f065eb54279ca067104c2713e22904a27c5d116af7661c310ce1f354"
+  },
+  "过渡/midJoin.jpg": {
+    "original": "d0c3918176fadbdbecb4c245fc8fcfd1a1c49e4ef680052a9c5bc01bd8ba3af5",
+    "public": "497e086811eba2d6014cb7aec423eca45c3c3543c2499b57573c6adc98c2c31d"
+  },
+  "过渡/midNear.jpg": {
+    "original": "f29bb0c732c4ac8dcfdc0aa8591b6387943fa4fd456370a850e54e24c9c8fd75",
+    "public": "58eab402b4b180b79681b544d0af5dfb33235d3e9ea5eceb7cd7eb11a0d52051"
+  },
+  "过渡/midSeat.jpg": {
+    "original": "cc1107adccd55b7a9e1085db556251f602164ec254c3289e27a414f3f047b176",
+    "public": "c45d99282800c752272824916f71bc7aaa10dfa8d1965b0b6e7c455340aaf564"
+  }
+}

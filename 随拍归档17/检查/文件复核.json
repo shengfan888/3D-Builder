@@ -1,0 +1,38 @@
+{
+  "single": {
+    "files": 1,
+    "names": true,
+    "crc": true,
+    "sha256": true
+  },
+  "same": {
+    "files": 4,
+    "names": true,
+    "crc": true,
+    "sha256": true
+  },
+  "bulk": {
+    "files": 72,
+    "names": true,
+    "crc": true,
+    "sha256": true
+  },
+  "retry": {
+    "files": 3,
+    "names": true,
+    "crc": true,
+    "sha256": true
+  },
+  "本机组": {
+    "files": 4,
+    "names": true,
+    "crc": true,
+    "sha256": true
+  },
+  "示例组": {
+    "files": 4,
+    "names": true,
+    "crc": true,
+    "sha256": true
+  }
+}

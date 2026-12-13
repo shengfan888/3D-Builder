@@ -1,0 +1,30 @@
+{
+  "job": "take15-studio-bfd2ef3e69",
+  "worker": "S-1-15-2-260925992-3991298824-1667449106-2009101325-3593930876-156425827-895727846",
+  "appcontainer": true,
+  "seconds": 79.2,
+  "args": {
+    "mode": "objects",
+    "size": 820,
+    "spp": 14,
+    "views": [
+      "arch0",
+      "seat0",
+      "space3"
+    ]
+  },
+  "inputs": {
+    "plan.json": "2461f7e93e91a7f2c6c24c8ae0048d04c7bd22ba47c3d4854c5f47fb4a4aece7",
+    "run.py": "9efeb04aafd96ed96a0fbedc8fcaa7a063b51824796c9d7e88ccba63bae17fc8"
+  },
+  "outputs": {
+    "arch.blend": "24e944abf6ca05169fe77df2b917b3ba08864828eb82d0593dde4704caf834c2",
+    "arch.glb": "9b2a90e49d171211ca20103007e4e95c7606bbb1ead402b2eda7cdeacc6b22e2",
+    "arch.npz": "70b3b3b1e46b9d07609237c29d7548ac688206fdb10fb7aabd2c9b9bcbb1a5f6",
+    "poses.json": "7b8b850187295af4e357dbcd502d63f6b2c4b43985996a28ac65a217ab1e6acb",
+    "room.blend": "82fb57bcaef1775df9eb29f5f9aa74c098e5c1e0a9ed6a7717a06167fa88d1d6",
+    "seat.blend": "c47b036a968b6e32b2f7001b2f3a547fa6ad8bfe51a25de42435fc3d4417ec61",
+    "seat.glb": "9287bab9ba2e59bff43d21a3d79368246d35e558aed04e7c6e9183a55624bd6b",
+    "seat.npz": "af4cff61a323fffe8bd34f0627331bfc372cb67f8a9b61b20a2993a0ef5479ff"
+  }
+}

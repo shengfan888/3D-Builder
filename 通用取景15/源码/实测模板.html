@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none';">
+<title>换个高度，有用吗？ · 取景实测</title>
+<style>/*TOKENS*/
+*{box-sizing:border-box}body{background:var(--bg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);margin:0;padding:28px 4vw}
+main{max-width:1130px;margin:auto}header,.tools,.results-seg,.results-pager,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--report-divider);padding-bottom:13px}a{color:var(--link);text-underline-offset:4px;font-size:var(--type-15)}
+h1{font-size:clamp(27px,3.4vw,44px);line-height:1.25;letter-spacing:-.025em;margin:30px 0 10px}
+p{margin:0 0 12px;color:var(--report-muted);text-wrap:pretty}
+button{font:inherit;color:inherit;background:none;border:0;min-height:44px;padding:4px 16px;cursor:pointer;border-radius:var(--radius-24);font-size:var(--type-15);font-weight:570}
+.results-seg{background:var(--report-control);border-radius:var(--radius-29);padding:3px;gap:0;flex-wrap:nowrap}
+button[aria-pressed=true]{color:var(--white);background:var(--teal);box-shadow:0 3px 8px var(--on-press)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--report-focus);outline-offset:2px}
+.results-pager button{min-width:44px;background:var(--report-button);font-size:var(--type-21);line-height:1}.results-pager span{font-size:var(--type-14);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tools{margin:22px 0 12px}.results-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:19px 0 5px}
+figure{margin:0;min-width:0}figure i{display:block;width:100%;aspect-ratio:1;margin-bottom:56px}figure img{width:100%;display:block;background:var(--surface);border-radius:var(--radius-18);margin-bottom:7px;aspect-ratio:1}
+figcaption{font-size:var(--type-16);font-weight:640;text-align:center}small{font-size:var(--type-13);font-weight:400;display:block;color:var(--report-sub)}
+#legend{font-size:var(--type-13);margin-top:16px}
+h2{font-size:var(--type-23);margin:27px 0 8px;letter-spacing:-.015em}
+#conclusion{max-width:78ch;color:var(--summary)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:11px 4px;border-bottom:1px solid var(--report-table);font-size:var(--type-15)}
+th:first-child,td:first-child{text-align:left}th{color:var(--report-muted);font-weight:500}
+.note{font-size:var(--type-14);margin:15px 0 22px;line-height:1.7}
+details{border-top:1px solid var(--report-edge);margin-top:22px;padding:14px 0}
+summary{cursor:pointer;font-weight:600;min-height:44px;line-height:44px}#heat{margin-left:0}
+#sections{max-width:860px;margin:0 auto}
+@media(max-width:835px){.results-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}.results-pager{width:100%;justify-content:space-between}.results-seg{order:-1}body{padding:18px 4vw}.tools{margin:14px 0 4px}.results-grid{margin-top:12px}th,td{font-size:var(--type-13);padding:8px 2px}small{font-size:var(--type-12)}button{padding-inline:12px;font-size:var(--type-14)}p{font-size:var(--type-15)}}
+@media(max-width:385px){button{padding-inline:9px;font-size:var(--type-13)}th,td{font-size:var(--type-12)}.results-seg{padding:2px}h1{margin-top:20px}figcaption{font-size:var(--type-14)}small{font-size:var(--type-11)}header{font-size:var(--type-14)}a{font-size:var(--type-14)}}
+</style>
+<main>
+<header><strong>取景实测　/　几何对照</strong><a href="打开取景练习.html">回到拍摄练习 ↗</a></header>
+<h1>换个高度拍，有用吗？</h1>
+<p>同样 32 张，每件物体做三次轮廓重建。换一件，看看结果有什么不同。</p>
+<div class="tools">
+<div class="results-seg" id="items"><button id="seat">木椅</button><button id="arch">拱形摆件</button></div>
+<div class="results-pager"><button id="prev" aria-label="上一视角">←</button><span id="view">视角 6 / 6　方位 251° · 俯角 52°</span><button id="next" aria-label="下一视角">→</button></div>
+<div class="results-seg" id="heat"><button id="plain">看形状</button><button id="error">看误差</button></div>
+</div>
+<section class="results-grid" id="grid"><figure><i aria-hidden="true"></i></figure><figure><i aria-hidden="true"></i></figure><figure><i aria-hidden="true"></i></figure><figure><i aria-hidden="true"></i></figure></section>
+<p id="legend"></p>
+<div id="sections">
+<h2 id="finding"></h2><p id="conclusion" aria-live="polite"></p>
+<table><thead><tr><th>6 个留出视角均值</th><th>轮廓重合 ↑</th><th>深度误差 ↓</th></tr></thead><tbody id="summary"></tbody></table>
+<p class="note">轮廓重合看投影面积的交并比。深度误差看重叠部分的表面前后相差多少，以母版最长包围盒边为 100%。两项要一起看。图下数字属于当前视角，表格是六个视角等权平均。</p>
+<details><summary>这些画面和数值是怎么来的？</summary>
+<p>左上或最左侧的母版来自本轮原创三维模型，其他三张来自实际重建文件。在独立进程里重新打开各自的 GLB，以同一机位打出射线。比较图使用同一套光照公式显示表面法线，没有贴回原图。</p>
+<p>每个方案输入 32 张合成轮廓，已知相机参数，未提供深度、纹理或母版网格。重复组在同一高度取 8 个方位各 4 次。同高组取 32 个不同方位。高低组保留 16 个原方位在 8°，另外 16 个交错的方位抬到 38°。评估用的六个角度都没有参与重建。</p>
+<p>这里把一半平视机位分给高位，无法回答在原有 32 张上继续增加照片会怎样。已有建模流程会筛选轮廓，重复输入也会改变权重。实际手机的曝光、纹理、抠图和机位估计误差均未加入。沿面、室内和特写也不能用这两件的结果背书。</p>
+<p>拍摄练习中的彩色图只用于说明移动方法。此实验使用了同一三维母版，独立生成完整一圈的合成观测。原始表、虚拟相机位置、输入和输出校验见完整包中的验证目录。</p>
+</details></div></main>
+<script>
+const D=/*VALUES*/,pick=s=>document.querySelector(s)
+let selected='seat',t=5,heat=false
+const fmt=x=>x.toFixed(2)+'%',names={O:'母版',R:'重复拍',S:'同一高度',M:'高低两层'}
+function show(){
+ const a=D[selected],chair=selected==='seat'
+ for(const id of ['seat','arch','plain','error'])pick('#'+id).setAttribute('aria-pressed',String(id===selected||id===(heat?'error':'plain')))
+ pick('#view').textContent='视角 '+(t+1)+' / 6　方位 '+D.angles[t][0]+'° · 俯角 '+D.angles[t][1]+'°'
+ pick('#grid').innerHTML=Object.entries(names).map(([k,n])=>{
+    let z=a[k]
+    const h=heat&&k!=='O'
+    return '<figure><img width="410" height="410" style="height:auto" src="'+z.img[t][h?1:0]+'" alt="'+n+' · '+(h?'逐像素误差图':'网格形状')+'"><figcaption>'+n+'<small>'+(k==='O'?'独立留出的角度':'重合 '+fmt(z.sample[t][0])+' · 误差 '+fmt(z.sample[t][1]))+'</small></figcaption></figure>'
+ }).join('')
+ pick('#legend').textContent=heat?'橙色越深，前后偏差越大。浅绿色表示接近。紫色表示缺失，蓝色表示多出来的部分。偏差达到最大边长的 10% 时颜色饱和。':'使用相同角度和光照。'+(chair?'留意椅背和椅面之间的空隙。':'留意拱洞内侧、球体和底座之间的缝隙。')
+ pick('#finding').textContent=chair?'这把椅子，换高度有帮助':'这件摆件，保留同高视角更好'
+ pick('#conclusion').textContent=(chair?'把 16 张改从上方拍，平均深度误差从 ':'把 16 张改从上方拍，平均深度误差从 ')+fmt(a.S.mean[1])+(chair?' 降到 ':' 升到 ')+fmt(a.M.mean[1])+(chair?'。高位能帮助还原椅背弧线，但细杆之间的缝隙仍有缺失。':'。即使轮廓已经很像，内部仍可能被填平。')+' 先看换高度能不能看到新内容，再决定是否值得。'
+ pick('#summary').innerHTML=['R','S','M'].map((k,i)=>'<tr><td>'+['8 个位置各 4 次','32 个不同方位','上下各 16 个方位'][i]+'</td><td>'+fmt(a[k].mean[0])+'</td><td>'+fmt(a[k].mean[1])+'</td></tr>').join('')
+}
+for(const k of ['seat','arch'])pick('#'+k).onclick=()=>{selected=k;show()}
+pick('#prev').onclick=()=>{t=(t+5)%6;show()};pick('#next').onclick=()=>{t=(t+1)%6;show()}
+pick('#plain').onclick=()=>{heat=false;show()};pick('#error').onclick=()=>{heat=true;show()}
+show()
+</script></html>

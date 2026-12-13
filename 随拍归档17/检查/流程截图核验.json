@@ -1,0 +1,23 @@
+{
+  "source": "3D renders supplied by a camera test double",
+  "destination": "temporary browser filesystem",
+  "hashes": [
+    [
+      "窗边摆件_20261213_011231_001.jpg",
+      "f3e675d98b21ba2f5fbffa76e8c814c8249234bd69e17ece192d7db3eed33398"
+    ],
+    [
+      "窗边摆件_20261213_011231_002.jpg",
+      "9c1ec54cccd668e7600a9069af0ef0b00a35783ed76d6372e74499c3f01b0936"
+    ],
+    [
+      "窗边摆件_20261213_011231_003.jpg",
+      "b3b1ab8af34f3bdb78c748c12f7528e1f4d713739c264ab6211efe874efa899f"
+    ],
+    [
+      "窗边摆件_20261213_011231_004.jpg",
+      "e657acef1c58479a73d98977fc632e6b220faae25463adcfb82ca12c373402b0"
+    ]
+  ],
+  "network": "offline interception only"
+}

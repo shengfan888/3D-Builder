@@ -1,0 +1,27 @@
+nav{gap:16px}nav button{min-width:44px}
+#batchOpen{padding-inline:14px;border-radius:var(--radius-24);background:var(--tint);color:var(--teal);font-weight:650}
+#batchEmpty{text-align:center;padding:22px 0 5px}
+#batchEmpty p{font-size:var(--type-17);font-weight:550;margin-bottom:21px}
+#batchPick,#batchSend,#batchZip{width:100%}
+#batchSelected{padding-top:5px}
+.bt-row{display:flex;align-items:center;gap:14px;margin-bottom:21px}
+#btThumb{height:62px;width:62px;flex:none;border-radius:var(--radius-12);background:var(--map);color:var(--teal);overflow:hidden;display:grid;place-items:center}
+#btThumb img{width:100%;height:100%;object-fit:cover}
+.bt-count{display:grid;gap:4px}.bt-count strong{font-size:var(--type-17)}
+.bt-count small,.bt-name small,#btCaption{font-size:var(--type-13);color:var(--muted);font-weight:400}
+#batchReplace,#batchZip{font-size:var(--type-14);font-weight:560;color:var(--teal)}
+#batchReplace{margin-left:auto}
+.bt-name{display:flex;align-items:baseline;gap:9px;font-size:var(--type-16);font-weight:600}
+#batchName{border:1px solid var(--choice-line);background:var(--sheet);width:100%;margin:8px 0 13px;padding:13px 14px;border-radius:var(--radius-12);font-size:var(--type-16)}
+#batchName:focus{outline:2px solid var(--teal);outline-offset:0}
+.bt-example{padding:13px 15px 14px;border-radius:var(--radius-14);background:var(--neutral);display:grid;gap:4px;margin-bottom:14px}
+.bt-example bdi{display:block;font-size:var(--type-14);font-weight:540;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.bt-place{display:flex;align-items:baseline;gap:8px;justify-content:space-between}
+.bt-place .caption,#btState{overflow-wrap:anywhere}
+#btChange{flex:none;min-width:48px;font-size:var(--type-14);color:var(--teal);font-weight:550}
+#btState:not(:empty){font-size:var(--type-14);color:var(--teal);margin:8px 0 12px}
+#batchZip{margin-top:4px}
+@media(max-width:700px){nav{gap:9px}nav button{gap:3px;font-size:var(--type-14)}#batchOpen{padding-inline:11px}
+.bt-row{gap:11px}#btThumb{height:54px;width:54px}}
+@media(max-width:380px){nav{gap:3px}#batchOpen{padding-inline:9px}nav button{font-size:var(--type-13)}}
+

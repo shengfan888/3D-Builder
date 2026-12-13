@@ -1,0 +1,70 @@
+{
+  "browser": "159.0.8154.58",
+  "dimensions": [
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      640
+    ],
+    [
+      375,
+      667
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      430,
+      932
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      568,
+      320
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      820,
+      900
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      360,
+      780
+    ],
+    [
+      812,
+      375
+    ]
+  ],
+  "checks": [
+    "4 files, identical names, including a byte-for-byte duplicate kept as a separate entry",
+    "72 local file inputs, two synthetic binary payloads with HEIC and DNG names, path punctuation cleaned",
+    "invalid input, empty input, reselect, single file, no loss of current lesson",
+    "native handoff mocked, cancellation/retry with unchanged names, verified hashes, fallback on share error, no external data transfer",
+    "picker simulated with temporary browser file storage. Actual writes, hash readback, collision test, folder reused then forgotten, cancellation and failure"
+  ],
+  "http": [],
+  "errors": []
+}
